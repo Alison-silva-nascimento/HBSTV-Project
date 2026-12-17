@@ -2818,7 +2818,8 @@ window.HBSTV_TEAMS = [
           "Ezeq",
           "Zenn",
           "Valknut",
-          "Alfa"
+          "Alfa",
+          "Insani"
         ],
         "blocks": [
           {
@@ -2904,6 +2905,16 @@ window.HBSTV_TEAMS = [
       {
         "id": "ezeq",
         "name": "Ezeq",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "major-history"
+        ]
+      },
+      {
+        "id": "insani",
+        "name": "Insani",
         "years": [
           2021
         ],

@@ -5575,8 +5575,8 @@ window.HBSTV_PLAYER_INDEX = {
       "name": "INSANI",
       "aliases": [
         "INSANI",
-        "insani",
         "Insani",
+        "insani",
         "BETÃO",
         "BETAO"
       ],
@@ -5631,6 +5631,13 @@ window.HBSTV_PLAYER_INDEX = {
           "name": "PURE",
           "years": [
             2024
+          ]
+        },
+        {
+          "id": "gt2021",
+          "name": "GT 2021",
+          "years": [
+            2021
           ]
         },
         {
@@ -5731,6 +5738,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "FENIX",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "major:86ed67893904be137a59",
+          "title": "TSL | MAJOR",
+          "year": 2021,
+          "teamId": "gt2021",
+          "team": "GT 2021",
+          "major": true,
+          "source": "major-history"
         }
       ],
       "mvps": [

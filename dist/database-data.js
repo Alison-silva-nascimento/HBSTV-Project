@@ -7835,8 +7835,8 @@ window.HBSTV_DATABASE = {
       "name": "Insani",
       "aliases": [
         "INSANI",
-        "insani",
         "Insani",
+        "insani",
         "BETÃO",
         "BETAO"
       ],
@@ -7891,6 +7891,13 @@ window.HBSTV_DATABASE = {
           "name": "PURE",
           "years": [
             2024
+          ]
+        },
+        {
+          "id": "gt2021",
+          "name": "GT 2021",
+          "years": [
+            2021
           ]
         },
         {
@@ -7991,6 +7998,15 @@ window.HBSTV_DATABASE = {
           "team": "FENIX",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "major:86ed67893904be137a59",
+          "title": "TSL | MAJOR",
+          "year": 2021,
+          "teamId": "gt2021",
+          "team": "GT 2021",
+          "major": true,
+          "source": "major-history"
         }
       ],
       "mvps": [
@@ -8107,6 +8123,14 @@ window.HBSTV_DATABASE = {
         }
       ],
       "historicalTitles": [
+        {
+          "id": "major:86ed67893904be137a59",
+          "title": "TSL | MAJOR",
+          "year": 2021,
+          "organizer": "TSL",
+          "major": true,
+          "source": "hall-of-fame"
+        },
         {
           "id": "hof:2023:XMS:leaguecup",
           "title": "XMS | LEAGUE CUP 2023",
@@ -8244,6 +8268,12 @@ window.HBSTV_DATABASE = {
           "name": "FENIX",
           "year": 2024,
           "rank": 5
+        },
+        {
+          "teamId": "gt2021",
+          "name": "GT 2021",
+          "year": 2021,
+          "rank": 2
         }
       ]
     },
@@ -23499,6 +23529,7 @@ window.HBSTV_DATABASE = {
           "4kkp",
           "alfa",
           "ezeq",
+          "insani",
           "niko",
           "valknut",
           "zenn"
@@ -23779,6 +23810,7 @@ window.HBSTV_DATABASE = {
           "4kkp",
           "alfa",
           "ezeq",
+          "insani",
           "niko",
           "valknut",
           "zenn"
@@ -23845,7 +23877,8 @@ window.HBSTV_DATABASE = {
         "ezeq",
         "zenn",
         "valknut",
-        "alfa"
+        "alfa",
+        "insani"
       ],
       "mvps": [
         "4i2o"
@@ -23895,6 +23928,7 @@ window.HBSTV_DATABASE = {
           "4kkp",
           "alfa",
           "ezeq",
+          "insani",
           "niko",
           "valknut",
           "zenn"
@@ -23929,6 +23963,7 @@ window.HBSTV_DATABASE = {
           "4kkp",
           "alfa",
           "ezeq",
+          "insani",
           "niko",
           "valknut",
           "zenn"
@@ -28091,7 +28126,8 @@ window.HBSTV_DATABASE = {
             "Ezeq",
             "Zenn",
             "Valknut",
-            "Alfa"
+            "Alfa",
+            "Insani"
           ],
           "blocks": [
             {
@@ -28177,6 +28213,16 @@ window.HBSTV_DATABASE = {
         {
           "id": "ezeq",
           "name": "Ezeq",
+          "years": [
+            2021
+          ],
+          "sources": [
+            "major-history"
+          ]
+        },
+        {
+          "id": "insani",
+          "name": "Insani",
           "years": [
             2021
           ],
