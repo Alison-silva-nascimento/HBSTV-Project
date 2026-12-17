@@ -1,3 +1,9 @@
 name = "hbstv"
 pages_build_output_dir = "./dist"
 compatibility_date = "2026-11-04"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "hbstv-records"
+database_id = "4ee5c39c-c9f5-4944-8ed8-c693eafd5e83"
+preview_database_id = "local-hbstv-records"

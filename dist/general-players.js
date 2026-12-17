@@ -16,7 +16,7 @@ function events(rows, kind) {
     const label = name + ' · ' + record.year + ' · ' + kind;
     const classes = 'gp-title gp-trophy' + (major ? ' gp-major' : '');
     const badge = major && kind === 'TÍTULO' ? 'MAJOR' : kind;
-    const content = `<b class="gp-award-kind">${badge}</b>${window.renderOrganizationEmblem?.(name)||''}<strong class="gp-trophy-org">${esc(window.getTitleOrganization?.(name).short||'—')}</strong><small class="gp-trophy-year">${record.year}</small>`;
+    const content = `<b class="gp-award-kind">${badge}</b>${window.renderEventEmblem?.(event||record)||''}<strong class="gp-trophy-org">${esc(window.getTitleOrganization?.(name).short||'—')}</strong><small class="gp-trophy-year">${record.year}</small>`;
     if (!event) return `<span class="${classes}" role="img" aria-label="${esc(label)}" title="${esc(label)}">${content}</span>`;
     return `<a href="${window.HBSTV.eventHref(event.id)}" data-entity-close class="${classes}" title="${esc(label)}" aria-label="${esc(label)} — abrir campeonato">${content}</a>`;
   });

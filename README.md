@@ -45,7 +45,7 @@ Prefira a integração Git desde a criação se desejar deploy automático. Cons
 - research/MAINTENANCE.md: incorporação de correções exportadas pelo painel.
 - validate-*.cjs: verificações dos dados históricos.
 
-O painel #manutencao salva rascunhos no navegador. Exportar um rascunho não altera a base pública: incorpore o arquivo ao projeto, revise, execute as verificações e publique por Git.
+O painel #manutencao envia sugestões de campeonatos para uma fila compartilhada no Cloudflare D1. O responsável revisa e aprova em #revisao; os registros aprovados atualizam torneios, equipes, jogadores e estatísticas ao recarregar o site. Equipes, jogadores e logos novos são aceitos. Consulte [a configuração e operação da revisão](research/COMMUNITY-REGISTRY.md).
 
 Totais agregados do Hall of Fame e registros individualizados têm coberturas diferentes. Filtros anuais usam as fichas documentadas. Equipes de gerações distintas, como GC 2018/2019 e GT 2021/2023, têm IDs separados.
 
