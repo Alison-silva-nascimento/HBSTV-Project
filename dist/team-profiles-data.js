@@ -1,288 +1,5 @@
 window.HBSTV_TEAMS = [
   {
-    "id": "pentaesports",
-    "name": "PENTA eSports",
-    "aliases": [
-      "PENTA",
-      "Penta E-sports",
-      "PENTA SPORTS"
-    ],
-    "titles": [
-      {
-        "id": "2020:acecup",
-        "title": "ACE Cup",
-        "year": 2020,
-        "source": "top-1-teams-of-years",
-        "major": false,
-        "roster": [],
-        "summary": true
-      },
-      {
-        "id": "2020:gseproleague",
-        "title": "GSE Pro League",
-        "year": 2020,
-        "source": "top-1-teams-of-years",
-        "major": false,
-        "roster": [],
-        "summary": true
-      },
-      {
-        "id": "2020:gsetour",
-        "title": "GSE Tour",
-        "year": 2020,
-        "source": "top-1-teams-of-years",
-        "major": false,
-        "roster": [],
-        "summary": true
-      },
-      {
-        "id": "2020:lcbproleague",
-        "title": "LCB Pro League",
-        "year": 2020,
-        "source": "top-1-teams-of-years",
-        "major": false,
-        "roster": [],
-        "summary": true
-      },
-      {
-        "id": "2020:mawares",
-        "title": "MAWARE Season",
-        "year": 2020,
-        "source": "top-1-teams-of-years",
-        "major": false,
-        "roster": [],
-        "summary": true
-      },
-      {
-        "id": "2020:tslmjonircup",
-        "title": "TSL Mjonir Cup",
-        "year": 2020,
-        "source": "top-1-teams-of-years",
-        "major": false,
-        "roster": [],
-        "summary": true
-      },
-      {
-        "id": "2020:tslnodus",
-        "title": "TSL Nodus",
-        "year": 2020,
-        "source": "top-1-teams-of-years",
-        "major": false,
-        "roster": [],
-        "summary": true
-      },
-      {
-        "id": "2020:tslrenovatedgameleague",
-        "title": "TSL Renovated Game League",
-        "year": 2020,
-        "source": "top-1-teams-of-years",
-        "major": false,
-        "roster": [],
-        "summary": true
-      },
-      {
-        "id": "2018:tslproleague",
-        "title": "TSL | PRO LEAGUE",
-        "year": 2018,
-        "source": "owner-confirmed",
-        "sourceNote": "Título e escalação informados pelo responsável pelo site.",
-        "manual": true,
-        "major": false,
-        "roster": [
-          "ShelzZ",
-          "4KKp",
-          "StronG",
-          "Pasha",
-          "KNS",
-          "SoniC",
-          "PaiN"
-        ]
-      }
-    ],
-    "members": [
-      {
-        "id": "adren",
-        "name": "AdreN",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "top-1-teams-of-years"
-        ]
-      },
-      {
-        "id": "conjure",
-        "name": "c0njure",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "top-1-teams-of-years"
-        ]
-      },
-      {
-        "id": "fugly",
-        "name": "FugLY",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "top-1-teams-of-years"
-        ]
-      },
-      {
-        "id": "nescau",
-        "name": "Nescau",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "top-1-teams-of-years"
-        ]
-      },
-      {
-        "id": "rn",
-        "name": "RN",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "top-1-teams-of-years"
-        ]
-      },
-      {
-        "id": "ryota",
-        "name": "ry0ta",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "top-1-teams-of-years"
-        ]
-      },
-      {
-        "id": "scream",
-        "name": "ScreaM",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "top-1-teams-of-years"
-        ]
-      },
-      {
-        "id": "shelzz",
-        "name": "ShelzZ",
-        "years": [
-          2020,
-          2018
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "Elenco da PENTA SPORTS na TSL Pro League 2018 informado pelo responsável pelo site.",
-          "Título e escalação informados pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "zenn",
-        "name": "zenn",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "top-1-teams-of-years"
-        ]
-      },
-      {
-        "id": "4kkp",
-        "name": "4KKp",
-        "years": [
-          2018
-        ],
-        "sources": [
-          "Elenco da PENTA SPORTS na TSL Pro League 2018 informado pelo responsável pelo site.",
-          "Título e escalação informados pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "kns",
-        "name": "KNS",
-        "years": [
-          2018
-        ],
-        "sources": [
-          "Elenco da PENTA SPORTS na TSL Pro League 2018 informado pelo responsável pelo site.",
-          "Título e escalação informados pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "pain",
-        "name": "PaiN",
-        "years": [
-          2018
-        ],
-        "sources": [
-          "Elenco da PENTA SPORTS na TSL Pro League 2018 informado pelo responsável pelo site.",
-          "Título e escalação informados pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "pasha",
-        "name": "Pasha",
-        "years": [
-          2018
-        ],
-        "sources": [
-          "Elenco da PENTA SPORTS na TSL Pro League 2018 informado pelo responsável pelo site.",
-          "Título e escalação informados pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "sonic",
-        "name": "SoniC",
-        "years": [
-          2018
-        ],
-        "sources": [
-          "Elenco da PENTA SPORTS na TSL Pro League 2018 informado pelo responsável pelo site.",
-          "Título e escalação informados pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "strong",
-        "name": "StronG",
-        "years": [
-          2018
-        ],
-        "sources": [
-          "Elenco da PENTA SPORTS na TSL Pro League 2018 informado pelo responsável pelo site.",
-          "Título e escalação informados pelo responsável pelo site."
-        ]
-      }
-    ],
-    "rankings": [
-      {
-        "year": 2020,
-        "rank": 1
-      }
-    ],
-    "logo": {
-      "src": "assets/archive/dfd80ec13b6069c38926.jpg",
-      "crop": {
-        "x": 0.02403846153846154,
-        "y": 0.029787234042553193,
-        "w": 0.1794871794871795,
-        "h": 0.15886524822695036
-      }
-    },
-    "searchAliases": [
-      "pentasports",
-      "penta",
-      "pentaesports",
-      "pnt"
-    ]
-  },
-  {
     "id": "chaos",
     "name": "Chaos",
     "aliases": [
@@ -968,6 +685,201 @@ window.HBSTV_TEAMS = [
       "chaos",
       "chaossportsclub",
       "chs"
+    ]
+  },
+  {
+    "id": "pentaesports",
+    "name": "PENTA eSports",
+    "aliases": [
+      "PENTA",
+      "Penta E-sports"
+    ],
+    "titles": [
+      {
+        "id": "2020:acecup",
+        "title": "ACE Cup",
+        "year": 2020,
+        "source": "top-1-teams-of-years",
+        "major": false,
+        "roster": [],
+        "summary": true
+      },
+      {
+        "id": "2020:gseproleague",
+        "title": "GSE Pro League",
+        "year": 2020,
+        "source": "top-1-teams-of-years",
+        "major": false,
+        "roster": [],
+        "summary": true
+      },
+      {
+        "id": "2020:gsetour",
+        "title": "GSE Tour",
+        "year": 2020,
+        "source": "top-1-teams-of-years",
+        "major": false,
+        "roster": [],
+        "summary": true
+      },
+      {
+        "id": "2020:lcbproleague",
+        "title": "LCB Pro League",
+        "year": 2020,
+        "source": "top-1-teams-of-years",
+        "major": false,
+        "roster": [],
+        "summary": true
+      },
+      {
+        "id": "2020:mawares",
+        "title": "MAWARE Season",
+        "year": 2020,
+        "source": "top-1-teams-of-years",
+        "major": false,
+        "roster": [],
+        "summary": true
+      },
+      {
+        "id": "2020:tslmjonircup",
+        "title": "TSL Mjonir Cup",
+        "year": 2020,
+        "source": "top-1-teams-of-years",
+        "major": false,
+        "roster": [],
+        "summary": true
+      },
+      {
+        "id": "2020:tslnodus",
+        "title": "TSL Nodus",
+        "year": 2020,
+        "source": "top-1-teams-of-years",
+        "major": false,
+        "roster": [],
+        "summary": true
+      },
+      {
+        "id": "2020:tslrenovatedgameleague",
+        "title": "TSL Renovated Game League",
+        "year": 2020,
+        "source": "top-1-teams-of-years",
+        "major": false,
+        "roster": [],
+        "summary": true
+      }
+    ],
+    "members": [
+      {
+        "id": "adren",
+        "name": "AdreN",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "top-1-teams-of-years"
+        ]
+      },
+      {
+        "id": "conjure",
+        "name": "c0njure",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "top-1-teams-of-years"
+        ]
+      },
+      {
+        "id": "fugly",
+        "name": "FugLY",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "top-1-teams-of-years"
+        ]
+      },
+      {
+        "id": "nescau",
+        "name": "Nescau",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "top-1-teams-of-years"
+        ]
+      },
+      {
+        "id": "rn",
+        "name": "RN",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "top-1-teams-of-years"
+        ]
+      },
+      {
+        "id": "ryota",
+        "name": "ry0ta",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "top-1-teams-of-years"
+        ]
+      },
+      {
+        "id": "scream",
+        "name": "ScreaM",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "top-1-teams-of-years"
+        ]
+      },
+      {
+        "id": "shelzz",
+        "name": "ShelzZ",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "top-1-teams-of-years"
+        ]
+      },
+      {
+        "id": "zenn",
+        "name": "zenn",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "top-1-teams-of-years"
+        ]
+      }
+    ],
+    "rankings": [
+      {
+        "year": 2020,
+        "rank": 1
+      }
+    ],
+    "logo": {
+      "src": "assets/archive/dfd80ec13b6069c38926.jpg",
+      "crop": {
+        "x": 0.02403846153846154,
+        "y": 0.029787234042553193,
+        "w": 0.1794871794871795,
+        "h": 0.15886524822695036
+      }
+    },
+    "searchAliases": [
+      "pentasports",
+      "penta",
+      "pentaesports",
+      "pnt"
     ]
   },
   {
@@ -3060,6 +2972,46 @@ window.HBSTV_TEAMS = [
     ],
     "titles": [
       {
+        "id": "2022:llpstrikeonesfive",
+        "title": "LLP | STRIKE ONE SEASON FIVE",
+        "year": 2022,
+        "source": "owner-confirmed",
+        "sourceNote": "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "RN",
+          "Mary",
+          "Felpera",
+          "Roggers",
+          "Whezz",
+          "SharP",
+          "Helix",
+          "Surf",
+          "Ezeq"
+        ]
+      },
+      {
+        "id": "2022:seltournament",
+        "title": "SEL | TOURNAMENT",
+        "year": 2022,
+        "source": "owner-confirmed",
+        "sourceNote": "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "RN",
+          "Mary",
+          "Felpera",
+          "Roggers",
+          "Whezz",
+          "SharP",
+          "Helix",
+          "Surf",
+          "Ezeq"
+        ]
+      },
+      {
         "id": "2021:clutcherssone",
         "title": "CLUTCHERS | SEASON ONE",
         "year": 2021,
@@ -3076,28 +3028,6 @@ window.HBSTV_TEAMS = [
           "SharP",
           "Helix",
           "Surf",
-          "T10",
-          "Ezeq"
-        ]
-      },
-      {
-        "id": "2021:llpstrikeonesfive",
-        "title": "LLP | STRIKE ONE SEASON FIVE",
-        "year": 2021,
-        "source": "owner-confirmed",
-        "sourceNote": "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site.",
-        "manual": true,
-        "major": false,
-        "roster": [
-          "RN",
-          "Mary",
-          "Felpera",
-          "Roggers",
-          "Whezz",
-          "SharP",
-          "Helix",
-          "Surf",
-          "T10",
           "Ezeq"
         ]
       },
@@ -3118,28 +3048,6 @@ window.HBSTV_TEAMS = [
           "SharP",
           "Helix",
           "Surf",
-          "T10",
-          "Ezeq"
-        ]
-      },
-      {
-        "id": "2021:seltournament",
-        "title": "SEL | TOURNAMENT",
-        "year": 2021,
-        "source": "owner-confirmed",
-        "sourceNote": "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site.",
-        "manual": true,
-        "major": false,
-        "roster": [
-          "RN",
-          "Mary",
-          "Felpera",
-          "Roggers",
-          "Whezz",
-          "SharP",
-          "Helix",
-          "Surf",
-          "T10",
           "Ezeq"
         ]
       },
@@ -3160,7 +3068,6 @@ window.HBSTV_TEAMS = [
           "SharP",
           "Helix",
           "Surf",
-          "T10",
           "Ezeq"
         ]
       }
@@ -3170,101 +3077,109 @@ window.HBSTV_TEAMS = [
         "id": "ezeq",
         "name": "Ezeq",
         "years": [
+          2022,
           2021
         ],
         "sources": [
-          "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site."
+          "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site.",
+          "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site."
         ]
       },
       {
         "id": "felpera",
         "name": "Felpera",
         "years": [
+          2022,
           2021
         ],
         "sources": [
           "Passagem pela LUVV confirmada pelo responsável pelo site.",
-          "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site."
+          "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site.",
+          "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site."
         ]
       },
       {
         "id": "helix",
         "name": "Helix",
         "years": [
+          2022,
           2021
         ],
         "sources": [
-          "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site."
+          "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site.",
+          "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site."
         ]
       },
       {
         "id": "mary",
         "name": "Mary",
         "years": [
+          2022,
           2021
         ],
         "sources": [
-          "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site."
+          "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site.",
+          "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site."
         ]
       },
       {
         "id": "rn",
         "name": "RN",
         "years": [
+          2022,
           2021
         ],
         "sources": [
-          "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site."
+          "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site.",
+          "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site."
         ]
       },
       {
         "id": "roggers",
         "name": "Roggers",
         "years": [
+          2022,
           2021
         ],
         "sources": [
-          "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site."
+          "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site.",
+          "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site."
         ]
       },
       {
         "id": "sharp",
         "name": "SharP",
         "years": [
+          2022,
           2021
         ],
         "sources": [
-          "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site."
+          "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site.",
+          "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site."
         ]
       },
       {
         "id": "surf",
         "name": "Surf",
         "years": [
+          2022,
           2021
         ],
         "sources": [
-          "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "t1o",
-        "name": "T10",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site."
+          "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site.",
+          "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site."
         ]
       },
       {
         "id": "whezz",
         "name": "Whezz",
         "years": [
+          2022,
           2021
         ],
         "sources": [
-          "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site."
+          "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site.",
+          "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site."
         ]
       }
     ],
@@ -3500,203 +3415,6 @@ window.HBSTV_TEAMS = [
       "teaminfinity",
       "fy"
     ]
-  },
-  {
-    "id": "vanx",
-    "name": "VANX",
-    "aliases": [
-      "VANX"
-    ],
-    "titles": [
-      {
-        "id": "2020:elitestrike",
-        "title": "? | Elite Strike 2020",
-        "year": 2020,
-        "source": "owner-confirmed",
-        "sourceNote": "Títulos e elenco de 2020 informados pelo responsável pelo site.",
-        "manual": true,
-        "major": false,
-        "roster": [
-          "Oskar",
-          "Scuba",
-          "Force",
-          "Bale",
-          "SpinarD",
-          "zMAT",
-          "iNovate"
-        ]
-      },
-      {
-        "id": "2020:gseevolutionchampionship",
-        "title": "GSE | Evolution Championship 2020",
-        "year": 2020,
-        "source": "owner-confirmed",
-        "sourceNote": "Títulos e elenco de 2020 informados pelo responsável pelo site.",
-        "manual": true,
-        "major": false,
-        "roster": [
-          "Oskar",
-          "Scuba",
-          "Force",
-          "Bale",
-          "SpinarD",
-          "zMAT",
-          "iNovate"
-        ]
-      },
-      {
-        "id": "2020:gsetuescup",
-        "title": "GSE | TUES CUP 2020",
-        "year": 2020,
-        "source": "owner-confirmed",
-        "sourceNote": "Títulos e elenco de 2020 informados pelo responsável pelo site.",
-        "manual": true,
-        "major": false,
-        "roster": [
-          "Oskar",
-          "Scuba",
-          "Force",
-          "Bale",
-          "SpinarD",
-          "zMAT",
-          "iNovate"
-        ]
-      },
-      {
-        "id": "2020:suvohloftuscup",
-        "title": "SUVOH | Loftus Cup 2020",
-        "year": 2020,
-        "source": "owner-confirmed",
-        "sourceNote": "Títulos e elenco de 2020 informados pelo responsável pelo site.",
-        "manual": true,
-        "major": false,
-        "roster": [
-          "Oskar",
-          "Scuba",
-          "Force",
-          "Bale",
-          "SpinarD",
-          "zMAT",
-          "iNovate"
-        ]
-      },
-      {
-        "id": "2020:tslcbbs40",
-        "title": "TSL | CBBS 4.0 2020",
-        "year": 2020,
-        "source": "owner-confirmed",
-        "sourceNote": "Títulos e elenco de 2020 informados pelo responsável pelo site.",
-        "manual": true,
-        "major": false,
-        "roster": [
-          "Oskar",
-          "Scuba",
-          "Force",
-          "Bale",
-          "SpinarD",
-          "zMAT",
-          "iNovate"
-        ]
-      }
-    ],
-    "members": [
-      {
-        "id": "amz",
-        "name": "Amz",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Passagem registrada no Hall of Fame. Temporada confirmada pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "bale",
-        "name": "Bale",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Títulos e elenco de 2020 informados pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "force",
-        "name": "Force",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Títulos e elenco de 2020 informados pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "inovate",
-        "name": "iNovate",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Títulos e elenco de 2020 informados pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "oskar",
-        "name": "Oskar",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Títulos e elenco de 2020 informados pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "scuba",
-        "name": "Scuba",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Títulos e elenco de 2020 informados pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "spinard",
-        "name": "SpinarD",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Títulos e elenco de 2020 informados pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "zmat",
-        "name": "zMAT",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Títulos e elenco de 2020 informados pelo responsável pelo site."
-        ]
-      }
-    ],
-    "rankings": [
-      {
-        "year": 2020,
-        "rank": 2
-      }
-    ],
-    "logo": {
-      "src": "assets/archive/dfd80ec13b6069c38926.jpg",
-      "crop": {
-        "x": 0.16185897435897437,
-        "y": 0.22695035460992907,
-        "w": 0.1794871794871795,
-        "h": 0.15886524822695036
-      }
-    },
-    "searchAliases": []
   },
   {
     "id": "miracle",
@@ -4974,6 +4692,175 @@ window.HBSTV_TEAMS = [
       "sdp",
       "sdpinterlude"
     ]
+  },
+  {
+    "id": "vanx",
+    "name": "VANX",
+    "aliases": [
+      "VANX"
+    ],
+    "titles": [
+      {
+        "id": "2020:elitestrike",
+        "title": "? | Elite Strike 2020",
+        "year": 2020,
+        "source": "owner-confirmed",
+        "sourceNote": "Títulos e elenco de 2020 informados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "Oskar",
+          "Scuba",
+          "Force",
+          "Bale",
+          "SpinarD",
+          "zMAT",
+          "iNovate"
+        ]
+      },
+      {
+        "id": "2020:gseevolutionchampionship",
+        "title": "GSE | Evolution Championship 2020",
+        "year": 2020,
+        "source": "owner-confirmed",
+        "sourceNote": "Títulos e elenco de 2020 informados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "Oskar",
+          "Scuba",
+          "Force",
+          "Bale",
+          "SpinarD",
+          "zMAT",
+          "iNovate"
+        ]
+      },
+      {
+        "id": "2020:gsetuescup",
+        "title": "GSE | TUES CUP 2020",
+        "year": 2020,
+        "source": "owner-confirmed",
+        "sourceNote": "Títulos e elenco de 2020 informados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "Oskar",
+          "Scuba",
+          "Force",
+          "Bale",
+          "SpinarD",
+          "zMAT",
+          "iNovate"
+        ]
+      },
+      {
+        "id": "2020:suvohloftuscup",
+        "title": "SUVOH | Loftus Cup 2020",
+        "year": 2020,
+        "source": "owner-confirmed",
+        "sourceNote": "Títulos e elenco de 2020 informados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "Oskar",
+          "Scuba",
+          "Force",
+          "Bale",
+          "SpinarD",
+          "zMAT",
+          "iNovate"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "id": "bale",
+        "name": "Bale",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Títulos e elenco de 2020 informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "force",
+        "name": "Force",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Títulos e elenco de 2020 informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "inovate",
+        "name": "iNovate",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Títulos e elenco de 2020 informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "oskar",
+        "name": "Oskar",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Títulos e elenco de 2020 informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "scuba",
+        "name": "Scuba",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Títulos e elenco de 2020 informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "spinard",
+        "name": "SpinarD",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Títulos e elenco de 2020 informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "zmat",
+        "name": "zMAT",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Títulos e elenco de 2020 informados pelo responsável pelo site."
+        ]
+      }
+    ],
+    "rankings": [
+      {
+        "year": 2020,
+        "rank": 2
+      }
+    ],
+    "logo": {
+      "src": "assets/archive/dfd80ec13b6069c38926.jpg",
+      "crop": {
+        "x": 0.16185897435897437,
+        "y": 0.22695035460992907,
+        "w": 0.1794871794871795,
+        "h": 0.15886524822695036
+      }
+    },
+    "searchAliases": []
   },
   {
     "id": "controlz",
@@ -8337,6 +8224,116 @@ window.HBSTV_TEAMS = [
     "searchAliases": []
   },
   {
+    "id": "chaos2020",
+    "name": "CHAOS 2020",
+    "aliases": [
+      "CHAOS 2020"
+    ],
+    "titles": [
+      {
+        "id": "2020:tslcbbs40",
+        "title": "TSL | CBBS 4.0 2020",
+        "year": 2020,
+        "source": "owner-confirmed",
+        "sourceNote": "Título da TSL CBBS 4.0 e elenco da CHAOS 2020 confirmados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "Bale",
+          "Force",
+          "iNovate",
+          "Oskar",
+          "Scuba",
+          "SpinarD",
+          "zMAT"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "id": "bale",
+        "name": "Bale",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Título da TSL CBBS 4.0 e elenco da CHAOS 2020 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "force",
+        "name": "Force",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Título da TSL CBBS 4.0 e elenco da CHAOS 2020 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "inovate",
+        "name": "iNovate",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Título da TSL CBBS 4.0 e elenco da CHAOS 2020 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "oskar",
+        "name": "Oskar",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Título da TSL CBBS 4.0 e elenco da CHAOS 2020 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "scuba",
+        "name": "Scuba",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Título da TSL CBBS 4.0 e elenco da CHAOS 2020 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "spinard",
+        "name": "SpinarD",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Título da TSL CBBS 4.0 e elenco da CHAOS 2020 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "zmat",
+        "name": "zMAT",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Título da TSL CBBS 4.0 e elenco da CHAOS 2020 confirmados pelo responsável pelo site."
+        ]
+      }
+    ],
+    "rankings": [],
+    "searchAliases": [],
+    "logo": {
+      "src": "assets/archive/1820aa6462d811fec48e.jpg",
+      "crop": {
+        "x": 0.043689320388349516,
+        "y": 0.03463203463203463,
+        "w": 0.1766990291262136,
+        "h": 0.15757575757575756
+      }
+    }
+  },
+  {
     "id": "csl",
     "name": "CSL",
     "aliases": [
@@ -8835,6 +8832,94 @@ window.HBSTV_TEAMS = [
     "searchAliases": []
   },
   {
+    "id": "ibp",
+    "name": "IBP",
+    "aliases": [
+      "IBP"
+    ],
+    "titles": [
+      {
+        "id": "2020:ebss1",
+        "title": "EBS | SEASON 1 2020",
+        "year": 2020,
+        "source": "owner-confirmed",
+        "sourceNote": "Título, elenco e campeã da EBS Season 1 2020 confirmados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "Roggers",
+          "Sun",
+          "Madara",
+          "Pão",
+          "sadzera"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "id": "madara",
+        "name": "Madara",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Título, elenco e campeã da EBS Season 1 2020 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "pao",
+        "name": "Pão",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Título, elenco e campeã da EBS Season 1 2020 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "roggers",
+        "name": "Roggers",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Título, elenco e campeã da EBS Season 1 2020 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "sadzera",
+        "name": "sadzera",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Título, elenco e campeã da EBS Season 1 2020 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "sun",
+        "name": "Sun",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Título, elenco e campeã da EBS Season 1 2020 confirmados pelo responsável pelo site."
+        ]
+      }
+    ],
+    "rankings": [],
+    "searchAliases": [],
+    "logo": {
+      "src": "assets/ibp-logo.png",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      }
+    }
+  },
+  {
     "id": "kc",
     "name": "KC",
     "aliases": [
@@ -9021,6 +9106,123 @@ window.HBSTV_TEAMS = [
         "y": 0,
         "w": 1,
         "h": 1
+      }
+    }
+  },
+  {
+    "id": "pentaesports2018",
+    "name": "PENTA eSports 2018",
+    "aliases": [
+      "PENTA eSports 2018"
+    ],
+    "titles": [
+      {
+        "id": "2018:tslproleague",
+        "title": "TSL | PRO LEAGUE",
+        "year": 2018,
+        "source": "owner-confirmed",
+        "sourceNote": "Título e escalação informados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "ShelzZ",
+          "4KKp",
+          "StronG",
+          "Pasha",
+          "KNS",
+          "SoniC",
+          "PaiN"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "id": "4kkp",
+        "name": "4KKp",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Elenco da PENTA SPORTS na TSL Pro League 2018 informado pelo responsável pelo site.",
+          "Título e escalação informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "kns",
+        "name": "KNS",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Elenco da PENTA SPORTS na TSL Pro League 2018 informado pelo responsável pelo site.",
+          "Título e escalação informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "pain",
+        "name": "PaiN",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Elenco da PENTA SPORTS na TSL Pro League 2018 informado pelo responsável pelo site.",
+          "Título e escalação informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "pasha",
+        "name": "Pasha",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Elenco da PENTA SPORTS na TSL Pro League 2018 informado pelo responsável pelo site.",
+          "Título e escalação informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "shelzz",
+        "name": "ShelzZ",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Elenco da PENTA SPORTS na TSL Pro League 2018 informado pelo responsável pelo site.",
+          "Título e escalação informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "sonic",
+        "name": "SoniC",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Elenco da PENTA SPORTS na TSL Pro League 2018 informado pelo responsável pelo site.",
+          "Título e escalação informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "strong",
+        "name": "StronG",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Elenco da PENTA SPORTS na TSL Pro League 2018 informado pelo responsável pelo site.",
+          "Título e escalação informados pelo responsável pelo site."
+        ]
+      }
+    ],
+    "rankings": [],
+    "searchAliases": [],
+    "logo": {
+      "src": "assets/archive/dfd80ec13b6069c38926.jpg",
+      "crop": {
+        "x": 0.02403846153846154,
+        "y": 0.029787234042553193,
+        "w": 0.1794871794871795,
+        "h": 0.15886524822695036
       }
     }
   },
@@ -9455,6 +9657,415 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "events-2024"
+        ]
+      }
+    ],
+    "rankings": [],
+    "searchAliases": []
+  },
+  {
+    "id": "selecaobr2018",
+    "name": "SELEÇÃO BR 2018",
+    "aliases": [
+      "SELEÇÃO BR"
+    ],
+    "titles": [
+      {
+        "id": "2018:tslmundial",
+        "title": "TSL | MUNDIAL 2018",
+        "year": 2018,
+        "source": "owner-confirmed",
+        "sourceNote": "Campeã e elenco da TSL Mundial 2018 confirmados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "ShelzZ",
+          "4i20",
+          "StronG",
+          "Pasha",
+          "Fabri",
+          "Hardzera",
+          "Kmblack",
+          "Andr3"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "id": "4i2o",
+        "name": "4i20",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Campeã e elenco da TSL Mundial 2018 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "andr3",
+        "name": "Andr3",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Campeã e elenco da TSL Mundial 2018 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "fabri",
+        "name": "Fabri",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Campeã e elenco da TSL Mundial 2018 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "hardzera",
+        "name": "Hardzera",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Campeã e elenco da TSL Mundial 2018 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "kmblack",
+        "name": "Kmblack",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Campeã e elenco da TSL Mundial 2018 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "pasha",
+        "name": "Pasha",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Campeã e elenco da TSL Mundial 2018 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "shelzz",
+        "name": "ShelzZ",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Campeã e elenco da TSL Mundial 2018 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "strong",
+        "name": "StronG",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Campeã e elenco da TSL Mundial 2018 confirmados pelo responsável pelo site."
+        ]
+      }
+    ],
+    "rankings": [],
+    "searchAliases": [],
+    "logo": {
+      "src": "assets/selecao-br-logo.png",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      }
+    }
+  },
+  {
+    "id": "selecaobr2020",
+    "name": "SELEÇÃO BR 2020",
+    "aliases": [
+      "SELEÇÃO BR"
+    ],
+    "titles": [
+      {
+        "id": "2020:tslmundial",
+        "title": "TSL | MUNDIAL 2020",
+        "year": 2020,
+        "source": "owner-confirmed",
+        "sourceNote": "Campeã e elenco da TSL Mundial 2020 confirmados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "RN",
+          "SharP",
+          "ScreaM",
+          "Force",
+          "Nescau",
+          "ry0ta",
+          "c0njure"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "id": "conjure",
+        "name": "c0njure",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã e elenco da TSL Mundial 2020 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "force",
+        "name": "Force",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã e elenco da TSL Mundial 2020 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "nescau",
+        "name": "Nescau",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã e elenco da TSL Mundial 2020 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "rn",
+        "name": "RN",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã e elenco da TSL Mundial 2020 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "ryota",
+        "name": "ry0ta",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã e elenco da TSL Mundial 2020 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "scream",
+        "name": "ScreaM",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã e elenco da TSL Mundial 2020 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "sharp",
+        "name": "SharP",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã e elenco da TSL Mundial 2020 confirmados pelo responsável pelo site."
+        ]
+      }
+    ],
+    "rankings": [],
+    "searchAliases": [],
+    "logo": {
+      "src": "assets/selecao-br-logo.png",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      }
+    }
+  },
+  {
+    "id": "selecaobr2021",
+    "name": "SELEÇÃO BR 2021",
+    "aliases": [
+      "SELEÇÃO BR"
+    ],
+    "titles": [
+      {
+        "id": "2021:mundial",
+        "title": "MUNDIAL 2021",
+        "year": 2021,
+        "source": "owner-confirmed",
+        "sourceNote": "Campeã e elenco do Mundial 2021 confirmados pelo responsável pelo site; torneio sem vínculo com a TSL.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "RN",
+          "Mary",
+          "Roggers",
+          "ScreaM",
+          "ry0ta"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "id": "mary",
+        "name": "Mary",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "Campeã e elenco do Mundial 2021 confirmados pelo responsável pelo site; torneio sem vínculo com a TSL."
+        ]
+      },
+      {
+        "id": "rn",
+        "name": "RN",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "Campeã e elenco do Mundial 2021 confirmados pelo responsável pelo site; torneio sem vínculo com a TSL."
+        ]
+      },
+      {
+        "id": "roggers",
+        "name": "Roggers",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "Campeã e elenco do Mundial 2021 confirmados pelo responsável pelo site; torneio sem vínculo com a TSL."
+        ]
+      },
+      {
+        "id": "ryota",
+        "name": "ry0ta",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "Campeã e elenco do Mundial 2021 confirmados pelo responsável pelo site; torneio sem vínculo com a TSL."
+        ]
+      },
+      {
+        "id": "scream",
+        "name": "ScreaM",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "Campeã e elenco do Mundial 2021 confirmados pelo responsável pelo site; torneio sem vínculo com a TSL."
+        ]
+      }
+    ],
+    "rankings": [],
+    "searchAliases": [],
+    "logo": {
+      "src": "assets/selecao-br-logo.png",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      }
+    }
+  },
+  {
+    "id": "st",
+    "name": "ST",
+    "aliases": [
+      "ST"
+    ],
+    "titles": [
+      {
+        "id": "2020:tslmundialclubs",
+        "title": "TSL | MUNDIAL CLUBS 2020",
+        "year": 2020,
+        "source": "owner-confirmed",
+        "sourceNote": "Nome corrigido, campeã e elenco da TSL Mundial Clubs 2020 confirmados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "Yoda",
+          "SharP",
+          "Oskar",
+          "Passarin",
+          "Badzera",
+          "Sadzera"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "id": "badzera",
+        "name": "Badzera",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Nome corrigido, campeã e elenco da TSL Mundial Clubs 2020 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "oskar",
+        "name": "Oskar",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Nome corrigido, campeã e elenco da TSL Mundial Clubs 2020 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "passarin",
+        "name": "Passarin",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Nome corrigido, campeã e elenco da TSL Mundial Clubs 2020 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "sadzera",
+        "name": "Sadzera",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Nome corrigido, campeã e elenco da TSL Mundial Clubs 2020 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "sharp",
+        "name": "SharP",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Nome corrigido, campeã e elenco da TSL Mundial Clubs 2020 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "yoda",
+        "name": "Yoda",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Nome corrigido, campeã e elenco da TSL Mundial Clubs 2020 confirmados pelo responsável pelo site."
         ]
       }
     ],

@@ -68,6 +68,12 @@ for (const row of confirmedTournaments.filter(row => row.confirmedRoster || row.
   }
 }
 require('./reconcile-historical-titles.cjs')({ archive: c.window.RANKS_ARCHIVE, players: index.players, events, key });
+const historicalTitleExclusions = JSON.parse(fs.readFileSync('research/historical-title-exclusions.json', 'utf8'));
+for (const row of historicalTitleExclusions) {
+  const player = index.players.find(player => player.id === row.playerId);
+  if (!player) throw new Error('Historical title exclusion has unknown player: ' + row.playerId);
+  player.historicalTitles = (player.historicalTitles || []).filter(title => title.id !== row.titleId);
+}
 for (const row of confirmedTournaments) {
   const excluded = new Set((row.excludedRoster || []).map(key));
   for (const player of index.players.filter(player => excluded.has(player.id))) {
@@ -76,7 +82,7 @@ for (const row of confirmedTournaments) {
 }
 const nescau = index.players.find(player => player.id === 'nescau');
 nescau.hallOfFame = true;
-for (const id of ['scuba', 'fabri', 'feeh']) index.players.find(player => player.id === id).hallOfFame = true;
+for (const id of ['scuba', 'fabri', 'feeh', 'pasha']) index.players.find(player => player.id === id).hallOfFame = true;
 nescau.seasonTitles = [...events.values()]
   .filter(e => e.year === 2020 && e.sources.includes('top-1-teams-of-years') && e.winners.includes('pentaesports') && e.rosterReference?.players.includes(nescau.id))
   .map(e => ({id: e.id, title: e.title, year: e.year, team: c.window.HBSTV_TEAMS.find(team => team.id === 'pentaesports').name}));
