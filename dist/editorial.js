@@ -7,6 +7,51 @@ document.querySelector('.intro').after(banner);function sync(){banner.hidden=!!l
 window.render4i20Article=()=>`<header class="hub-header"><span class="eyebrow">HBSTV · DESTAQUE HISTÓRICO</span><h2>4i20: sete temporadas entre os melhores</h2><p>4 de novembro de 2026 · Rankings históricos</p></header><article class="hub-article editorial-article"><p>Estar entre os melhores em uma temporada é um marco. Repetir essa presença em sete edições do ranking conta uma história de permanência. Nos registros anuais do HBSTV, Leonardo “4i20” aparece no Top 20 de 2017, 2018, 2020, 2021, 2023, 2024 e 2025.</p><div class="editorial-years">${chips()}</div><h3>Do segundo lugar ao topo</h3><p>A trajetória registrada começa com o #2 em 2017, atrás de SanSey. Na edição seguinte, em 2018, 4i20 assume a primeira posição. Era o primeiro de dois anos em que seu nome terminaria no topo da lista.</p><p>Em 2020, o jogador ocupa o #3. Em 2021, volta ao #1. Esses dois primeiros lugares, em 2018 e 2021, são os pontos mais altos de seu histórico anual preservado no site.</p><h3>Presença em diferentes gerações</h3><p>A sequência de registros continua com o #6 em 2023. Em 2024, 4i20 retorna ao segundo lugar e, em 2025, fecha a lista como #3. São seis pódios nas sete edições em que aparece.</p><p>Esses resultados permitem acompanhar sua trajetória entre temporadas diferentes do competitivo de Block Strike. Cada posição retrata a classificação publicada naquele ano; as sete participações não correspondem a sete anos consecutivos.</p><h3>Confira a trajetória</h3><p>O perfil reúne os rankings anuais, as conquistas e as premiações registradas. No Top 20 histórico, você também pode consultar as listas completas e as artes usadas como fonte.</p><div class="editorial-actions"><a class="hub-button" href="${H.playerHref('4i20')}">Ver perfil de 4i20 ↗</a><a class="hub-button" href="#acervo/top-20-players">Consultar Top 20 por ano ↗</a></div><p class="hub-note">Fonte: rankings anuais do RANK S preservados no HBSTV, de 2017 a 2025. Texto editorial baseado nas sete classificações documentadas do jogador.</p></article>`;
 window.HBSTV_EDITORIAL_FEATURES = [
 {
+  "id": "block-strike-2-esta-por-vir",
+  "category": "Novidades",
+  "season": 2026,
+  "title": "Block Strike 2, está por vir?",
+  "mark": "BS2?",
+  "featured": true,
+  "image": "assets/block-strike-unreal-preview.jpeg",
+  "imageAlt": "Imagem compartilhada como prévia de um projeto de Block Strike na Unreal Engine, com cenário branco e amarelo e visão em primeira pessoa.",
+  "text": "Leakers russos compartilham imagens e informações sobre um projeto de Block Strike na Unreal Engine.",
+  "stats": [
+    [
+      "Projeto",
+      "Unreal Engine"
+    ],
+    [
+      "Situação",
+      "Em desenvolvimento"
+    ]
+  ],
+  "sections": [
+    [
+      "Um novo capítulo para Block Strike?",
+      "Imagens e informações compartilhadas por leakers russos levantaram a possibilidade de um novo projeto ligado a Block Strike. A mensagem em russo descreve uma adaptação para a Unreal Engine, desenvolvida por @alexey_leak com a ajuda de um colaborador."
+    ],
+    [
+      "O que diz o relato",
+      "Segundo a publicação, o código está sendo reescrito do zero em C++. Os autores também teriam criado um script próprio para transferir modelos e texturas sem perda de qualidade. O texto cita tela de carregamento, menu e banco de dados com vinculação de apelidos já prontos, além da migração do mapa Dust, de parte das armas e de uma atualização gráfica."
+    ],
+    [
+      "Tradução do texto em russo",
+      "“Está em desenvolvimento uma versão de Block Strike para a Unreal Engine. O desenvolvedor @alexey_leak, junto de seu assistente, está transferindo o jogo da Unity para a Unreal Engine. O código está sendo totalmente reescrito do zero em C++ e, para transferir modelos e texturas sem perda de qualidade, os autores escreveram seu próprio script. No momento, o projeto já tem tela de carregamento, menu e banco de dados com vinculação de apelidos prontos. O mapa Dust e parte das armas foram transferidos, e os gráficos foram atualizados. Nos próximos dias, os desenvolvedores planejam mostrar um pequeno vídeo de gameplay, e o lançamento está previsto para dezembro. Notícia sugerida por MILKER.”"
+    ],
+    [
+      "E a ligação com Tibers?",
+      "Entre as informações que acompanham o material enviado ao HBSTV está a alegação de que o projeto já não pertence ao antigo dono, Tibers. A captura em russo não informa quem detém a propriedade do jogo nem confirma essa mudança. A autoria do projeto é atribuída a @alexey_leak e seu colaborador."
+    ],
+    [
+      "Quando poderemos ver mais?",
+      "O relato menciona um vídeo de gameplay nos próximos dias e uma previsão de lançamento para dezembro, sem informar o ano na captura. O material enviado não traz data de publicação nem um anúncio oficial que confirme o nome Block Strike 2. O HBSTV apresenta a imagem e a tradução como informações atribuídas ao vazamento."
+    ]
+  ],
+  "links": [],
+  "sourceImage": "assets/block-strike-russian-report.png"
+},
+{
   "id": "why-is-goat",
   "category": "Debate",
   "season": "2017–2025",

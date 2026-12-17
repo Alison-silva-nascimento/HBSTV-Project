@@ -10,7 +10,8 @@ first.before(carousel);track.append(first);carousel.append(track);
 const second=document.createElement('a');second.className='editorial-banner ik-banner';second.href='#noticia/ik-legends-2025';second.innerHTML=`<div class="editorial-copy"><span class="eyebrow">DESTAQUE · EQUIPES DO ANO</span><h2>IK em 2025.<br>Sete títulos. Um ano no topo.</h2><p>Quatro conquistas na BCN, duas na LCS e uma na XMS. Conheça a campanha da equipe #1 do ano.</p><strong>Ler a matéria ↗</strong></div><div class="editorial-art ik-art" aria-hidden="true">${logoHtml}<span>#1 · EQUIPE DO ANO</span></div><div class="editorial-years"><span><small>BCN</small><b>4 títulos</b></span><span><small>LCS</small><b>2 títulos</b></span><span><small>XMS</small><b>1 título</b></span></div>`;track.append(second);
 const slides=[first,second,...window.HBSTV_EDITORIAL_FEATURES.map(feature=>{
   const slide=document.createElement('a');
-  slide.className='editorial-banner';
+  slide.className='editorial-banner'+(feature.image?' editorial-image-banner':'');
+  if(feature.image) slide.style.setProperty('--editorial-image', 'url('+feature.image+')');
   const featureTeam=H.db.teams.find(t=>t.id===feature.teamId);
   let art=`<b>${esc(feature.mark)}</b>`;
   if(featureTeam?.logo){
@@ -22,6 +23,8 @@ const slides=[first,second,...window.HBSTV_EDITORIAL_FEATURES.map(feature=>{
   track.append(slide);
   return slide;
 })];
+const featuredIndex=slides.findIndex(slide=>slide.getAttribute('href')==='#noticia/'+window.HBSTV_EDITORIAL_FEATURES.find(feature=>feature.featured)?.id);
+if(featuredIndex>0){const [featured]=slides.splice(featuredIndex,1);slides.unshift(featured);track.prepend(featured);}
 const slideButtons=slides.map((slide,i)=>`<button type="button" data-slide="${i}" aria-label="${esc(slide.querySelector('h2').textContent)}">${i+1}</button>`).join('');
 carousel.insertAdjacentHTML('beforeend',`<div class="editorial-controls"><button type="button" data-slide-prev aria-label="Matéria anterior">←</button><div role="group" aria-label="Escolher matéria">${slideButtons}</div><button type="button" data-slide-next aria-label="Próxima matéria">→</button><button type="button" data-slide-pause aria-pressed="false">Pausar</button><span class="editorial-slide-status" aria-live="off"></span></div>`);
 let current=0,paused=false,hover=false,focused=false;
