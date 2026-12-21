@@ -1460,7 +1460,9 @@ window.HBSTV_PLAYER_INDEX = {
       "aliases": [
         "Aspen"
       ],
-      "realNames": [],
+      "realNames": [
+        "Kauê"
+      ],
       "teams": [
         {
           "id": "csl",
@@ -1491,7 +1493,10 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR",
+      "active": true,
+      "retired": false
     },
     {
       "id": "astro",
@@ -4786,6 +4791,20 @@ window.HBSTV_PLAYER_INDEX = {
       "awards": []
     },
     {
+      "id": "gury",
+      "name": "Gury",
+      "aliases": [
+        "Gury"
+      ],
+      "realNames": [],
+      "teams": [],
+      "titles": [],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
       "id": "hope",
       "name": "h0pe",
       "aliases": [
@@ -6527,12 +6546,14 @@ window.HBSTV_PLAYER_INDEX = {
     },
     {
       "id": "kns",
-      "name": "Kns",
+      "name": "KNS",
       "aliases": [
         "Kns",
         "KNS"
       ],
-      "realNames": [],
+      "realNames": [
+        "Erick"
+      ],
       "teams": [
         {
           "id": "razer",
@@ -6572,7 +6593,9 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR",
+      "retired": true
     },
     {
       "id": "krein",
@@ -7838,7 +7861,8 @@ window.HBSTV_PLAYER_INDEX = {
       "id": "monster",
       "name": "MonsteR",
       "aliases": [
-        "MonsteR"
+        "MonsteR",
+        "Monster"
       ],
       "realNames": [],
       "teams": [],
@@ -9434,7 +9458,9 @@ window.HBSTV_PLAYER_INDEX = {
         "Pasha",
         "PASHA"
       ],
-      "realNames": [],
+      "realNames": [
+        "Alysson"
+      ],
       "teams": [
         {
           "id": "razer",
@@ -9513,7 +9539,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "nationality": "BR",
+      "retired": true
     },
     {
       "id": "passarin",
@@ -9554,7 +9582,9 @@ window.HBSTV_PLAYER_INDEX = {
         "Pedrin",
         "Pedrinn"
       ],
-      "realNames": [],
+      "realNames": [
+        "Pedro"
+      ],
       "teams": [
         {
           "id": "iklegends",
@@ -11989,7 +12019,9 @@ window.HBSTV_PLAYER_INDEX = {
         "ShelzZ",
         "SHELZZ"
       ],
-      "realNames": [],
+      "realNames": [
+        "Alysson"
+      ],
       "teams": [
         {
           "id": "d2w",
@@ -12227,7 +12259,8 @@ window.HBSTV_PLAYER_INDEX = {
           "sourceImage": "assets/archive/127015a4498591f58c89.png",
           "source": "ak-de-ouro-awards"
         }
-      ]
+      ],
+      "nationality": "BR"
     },
     {
       "id": "shiver",
@@ -12587,13 +12620,15 @@ window.HBSTV_PLAYER_INDEX = {
     },
     {
       "id": "strong",
-      "name": "StronG",
+      "name": "Strong",
       "aliases": [
         "StronG",
         "STRONG",
         "Strong"
       ],
-      "realNames": [],
+      "realNames": [
+        "Victor"
+      ],
       "teams": [
         {
           "id": "razer",
@@ -12694,7 +12729,8 @@ window.HBSTV_PLAYER_INDEX = {
           "sourceImage": "assets/archive/98dbd927447979b7c66e.png",
           "source": "ak-de-ouro-awards"
         }
-      ]
+      ],
+      "nationality": "BR"
     },
     {
       "id": "sudeeon",

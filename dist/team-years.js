@@ -11,7 +11,7 @@ const flag=country?`<i class="team-country" aria-label="${({BR:'Brasil',AR:'Arge
 const nick=label.match(/“([^”]+)”/)?.[1]||label,norm=s=>normalizeText(s).replace(/0/g,'o').replace(/[^a-z0-9]/g,''),aliases={tabsen:'tabsenn',conjure:'c0njure',ryota:'ry0ta',...(window.HBSTV_PLAYER_INDEX?.aliases||{})};
 const displayNick=aliases[norm(nick)]||nick,target=players.find(p=>norm(p.name)===norm(displayNick)),id=window.getRegisteredPlayerId?.(displayNick),clickable=target||id;
 const attr=target?`data-player="${players.indexOf(target)}"`:id?`data-entity-player="${id}"`:'';
-return `<${clickable?'button':'div'} class="team-player" ${attr}><span>${esc(displayNick.slice(0,2))}</span><b>${flag}${esc(window.HBSTV?.name(displayNick)||displayNick)}</b>${label!==nick?`<small>${esc(label.split('“')[0].trim())}</small>`:target?'<small>Hall of Fame ↗</small>':id?'<small>Ver perfil ↗</small>':''}</${clickable?'button':'div'}>`;
+return `<${clickable?'button':'div'} class="team-player" ${attr}>${window.renderPlayerAvatar(displayNick)}<b>${flag}${esc(window.HBSTV?.name(displayNick)||displayNick)}</b>${label!==nick?`<small>${esc(label.split('“')[0].trim())}</small>`:target?'<small>Hall of Fame ↗</small>':id?'<small>Ver perfil ↗</small>':''}</${clickable?'button':'div'}>`;
 }
 const isMajor=(t,title)=>({2018:['TSL Major Premiere 1'],2019:['GSE | Major Extreme Masters 2019'],2021:['SUVOH Major'],2023:['RANK S Major League']})[t.year]?.includes(title);
 const titleLabel=title=>title.includes('|')?title.replace(/\s*\|\s*/g,' | '):title.replace(/^(RANK S|GSC|WHL|GZ|ESC|BSTV|GSE|PNL|LCB|SUVOH|TSL|MAWARE|ACE)\s+(.+)$/,'$1 | $2');

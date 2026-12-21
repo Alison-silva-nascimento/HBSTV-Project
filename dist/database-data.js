@@ -902,7 +902,15 @@ window.HBSTV_DATABASE = {
         }
       ],
       "mvps": [],
-      "evps": [],
+      "evps": [
+        {
+          "id": "2018:tslproleague",
+          "title": "TSL | PRO LEAGUE",
+          "year": 2018,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "rankings": [
         {
           "year": 2018,
@@ -2095,7 +2103,9 @@ window.HBSTV_DATABASE = {
       "aliases": [
         "Aspen"
       ],
-      "realNames": [],
+      "realNames": [
+        "Kauê"
+      ],
       "teams": [
         {
           "id": "csl",
@@ -2127,7 +2137,10 @@ window.HBSTV_DATABASE = {
       ],
       "rankings": [],
       "awards": [],
-      "topFiveTeams": []
+      "topFiveTeams": [],
+      "nationality": "BR",
+      "active": true,
+      "retired": false
     },
     {
       "id": "astro",
@@ -6740,6 +6753,29 @@ window.HBSTV_DATABASE = {
       ]
     },
     {
+      "id": "gury",
+      "name": "Gury",
+      "aliases": [
+        "Gury"
+      ],
+      "realNames": [],
+      "teams": [],
+      "titles": [],
+      "mvps": [],
+      "evps": [
+        {
+          "id": "2018:tslproleague",
+          "title": "TSL | PRO LEAGUE",
+          "year": 2018,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
       "id": "hope",
       "name": "h0pe",
       "aliases": [
@@ -9067,12 +9103,14 @@ window.HBSTV_DATABASE = {
     },
     {
       "id": "kns",
-      "name": "Kns",
+      "name": "KNS",
       "aliases": [
         "Kns",
         "KNS"
       ],
-      "realNames": [],
+      "realNames": [
+        "Erick"
+      ],
       "teams": [
         {
           "id": "razer",
@@ -9113,6 +9151,8 @@ window.HBSTV_DATABASE = {
       "evps": [],
       "rankings": [],
       "awards": [],
+      "nationality": "BR",
+      "retired": true,
       "topFiveTeams": [
         {
           "teamId": "razer",
@@ -10634,13 +10674,22 @@ window.HBSTV_DATABASE = {
       "id": "monster",
       "name": "MonsteR",
       "aliases": [
-        "MonsteR"
+        "MonsteR",
+        "Monster"
       ],
       "realNames": [],
       "teams": [],
       "titles": [],
       "mvps": [],
-      "evps": [],
+      "evps": [
+        {
+          "id": "2018:tslproleague",
+          "title": "TSL | PRO LEAGUE",
+          "year": 2018,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "rankings": [
         {
           "year": 2017,
@@ -12805,7 +12854,9 @@ window.HBSTV_DATABASE = {
         "Pasha",
         "PASHA"
       ],
-      "realNames": [],
+      "realNames": [
+        "Alysson"
+      ],
       "teams": [
         {
           "id": "razer",
@@ -12902,6 +12953,13 @@ window.HBSTV_DATABASE = {
           "source": "major-history",
           "sourceImage": "assets/archive/188f48896736e07cbe4d.jpeg",
           "major": true
+        },
+        {
+          "id": "2018:tslproleague",
+          "title": "TSL | PRO LEAGUE",
+          "year": 2018,
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "rankings": [
@@ -12912,6 +12970,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "nationality": "BR",
+      "retired": true,
       "hallOfFame": true,
       "topFiveTeams": [
         {
@@ -12962,7 +13022,9 @@ window.HBSTV_DATABASE = {
         "Pedrin",
         "Pedrinn"
       ],
-      "realNames": [],
+      "realNames": [
+        "Pedro"
+      ],
       "teams": [
         {
           "id": "iklegends",
@@ -13994,6 +14056,78 @@ window.HBSTV_DATABASE = {
           "team": "GC 2019",
           "major": true,
           "source": "major-history"
+        },
+        {
+          "id": "2019:gsehardnessproleagues2",
+          "title": "GSE | Hardness Pro League Season 2",
+          "year": 2019,
+          "teamId": "gc2019",
+          "team": "GC 2019",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsehpls3",
+          "title": "GSE | HPL Season 3",
+          "year": 2019,
+          "teamId": "tsy2019",
+          "team": "TSY",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gseproleague",
+          "title": "GSE | Pro League 2019",
+          "year": 2019,
+          "teamId": "tsy2019",
+          "team": "TSY",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetoc",
+          "title": "GSE | TOC 2019",
+          "year": 2019,
+          "teamId": "tsy2019",
+          "team": "TSY",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetourii",
+          "title": "GSE | Tour II 2019",
+          "year": 2019,
+          "teamId": "tsy2019",
+          "team": "TSY",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetuessone",
+          "title": "GSE | TUES Season One 2019",
+          "year": 2019,
+          "teamId": "tsy2019",
+          "team": "TSY",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:tslapsleague",
+          "title": "TSL | APS League 2019",
+          "year": 2019,
+          "teamId": "tsy2019",
+          "team": "TSY",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:tslforcefield",
+          "title": "TSL | Forcefield 2019",
+          "year": 2019,
+          "teamId": "tsy2019",
+          "team": "TSY",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [
@@ -14001,9 +14135,64 @@ window.HBSTV_DATABASE = {
           "id": "major:7713f3c1b8fa50d7e849",
           "title": "GSE | Brasil Extreme Masters MAJOR",
           "year": 2019,
-          "source": "major-history",
-          "sourceImage": "assets/archive/7713f3c1b8fa50d7e849.jpeg",
-          "major": true
+          "major": true,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsehardnessproleagues2",
+          "title": "GSE | Hardness Pro League Season 2",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsehpls3",
+          "title": "GSE | HPL Season 3",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gseproleague",
+          "title": "GSE | Pro League 2019",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetoc",
+          "title": "GSE | TOC 2019",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetourii",
+          "title": "GSE | Tour II 2019",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetuessone",
+          "title": "GSE | TUES Season One 2019",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:tslapsleague",
+          "title": "TSL | APS League 2019",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:tslforcefield",
+          "title": "TSL | Forcefield 2019",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "evps": [
@@ -16394,7 +16583,9 @@ window.HBSTV_DATABASE = {
         "ShelzZ",
         "SHELZZ"
       ],
-      "realNames": [],
+      "realNames": [
+        "Alysson"
+      ],
       "teams": [
         {
           "id": "d2w",
@@ -16669,6 +16860,7 @@ window.HBSTV_DATABASE = {
           "source": "ak-de-ouro-awards"
         }
       ],
+      "nationality": "BR",
       "historicalTitles": [
         {
           "id": "2017:tslmajorcup",
@@ -17315,7 +17507,9 @@ window.HBSTV_DATABASE = {
         "STRONG",
         "Strong"
       ],
-      "realNames": [],
+      "realNames": [
+        "Victor"
+      ],
       "teams": [
         {
           "id": "razer",
@@ -17398,6 +17592,13 @@ window.HBSTV_DATABASE = {
           "source": "major-history",
           "sourceImage": "assets/archive/188f48896736e07cbe4d.jpeg",
           "major": true
+        },
+        {
+          "id": "2018:tslproleague",
+          "title": "TSL | PRO LEAGUE",
+          "year": 2018,
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "rankings": [
@@ -17417,6 +17618,7 @@ window.HBSTV_DATABASE = {
           "source": "ak-de-ouro-awards"
         }
       ],
+      "nationality": "BR",
       "historicalTitles": [
         {
           "id": "2018:tslmajorcup",
@@ -24633,12 +24835,16 @@ window.HBSTV_DATABASE = {
         "xdroid"
       ],
       "sources": [
-        "major-history"
+        "major-history",
+        "owner-confirmed"
       ],
-      "notes": [],
+      "notes": [
+        "Premiações individuais confirmadas pelo responsável pelo site."
+      ],
       "images": [
         "assets/archive/7713f3c1b8fa50d7e849.jpeg"
-      ]
+      ],
+      "mvs": []
     },
     {
       "id": "2019:gsehardnessproleagues2",
@@ -24650,13 +24856,17 @@ window.HBSTV_DATABASE = {
         "gc2019"
       ],
       "roster": [],
-      "mvps": [],
+      "mvps": [
+        "rn"
+      ],
       "evps": [],
       "sources": [
         "top-1-teams-of-years",
         "owner-confirmed"
       ],
-      "notes": [],
+      "notes": [
+        "Premiações individuais confirmadas pelo responsável pelo site."
+      ],
       "images": [],
       "mvs": [],
       "rosterReference": {
@@ -24691,13 +24901,17 @@ window.HBSTV_DATABASE = {
         "tsy2019"
       ],
       "roster": [],
-      "mvps": [],
+      "mvps": [
+        "rn"
+      ],
       "evps": [],
       "sources": [
         "top-1-teams-of-years",
         "owner-confirmed"
       ],
-      "notes": [],
+      "notes": [
+        "Premiações individuais confirmadas pelo responsável pelo site."
+      ],
       "images": [],
       "mvs": [],
       "rosterReference": {
@@ -24751,13 +24965,17 @@ window.HBSTV_DATABASE = {
         "tsy2019"
       ],
       "roster": [],
-      "mvps": [],
+      "mvps": [
+        "rn"
+      ],
       "evps": [],
       "sources": [
         "top-1-teams-of-years",
         "owner-confirmed"
       ],
-      "notes": [],
+      "notes": [
+        "Premiações individuais confirmadas pelo responsável pelo site."
+      ],
       "images": [],
       "mvs": [],
       "rosterReference": {
@@ -24790,13 +25008,17 @@ window.HBSTV_DATABASE = {
         "tsy2019"
       ],
       "roster": [],
-      "mvps": [],
+      "mvps": [
+        "rn"
+      ],
       "evps": [],
       "sources": [
         "top-1-teams-of-years",
         "owner-confirmed"
       ],
-      "notes": [],
+      "notes": [
+        "Premiações individuais confirmadas pelo responsável pelo site."
+      ],
       "images": [],
       "mvs": [],
       "rosterReference": {
@@ -24829,13 +25051,17 @@ window.HBSTV_DATABASE = {
         "tsy2019"
       ],
       "roster": [],
-      "mvps": [],
+      "mvps": [
+        "rn"
+      ],
       "evps": [],
       "sources": [
         "top-1-teams-of-years",
         "owner-confirmed"
       ],
-      "notes": [],
+      "notes": [
+        "Premiações individuais confirmadas pelo responsável pelo site."
+      ],
       "images": [],
       "mvs": [],
       "rosterReference": {
@@ -24868,13 +25094,17 @@ window.HBSTV_DATABASE = {
         "tsy2019"
       ],
       "roster": [],
-      "mvps": [],
+      "mvps": [
+        "rn"
+      ],
       "evps": [],
       "sources": [
         "top-1-teams-of-years",
         "owner-confirmed"
       ],
-      "notes": [],
+      "notes": [
+        "Premiações individuais confirmadas pelo responsável pelo site."
+      ],
       "images": [],
       "mvs": [],
       "rosterReference": {
@@ -24907,13 +25137,17 @@ window.HBSTV_DATABASE = {
         "tsy2019"
       ],
       "roster": [],
-      "mvps": [],
+      "mvps": [
+        "rn"
+      ],
       "evps": [],
       "sources": [
         "top-1-teams-of-years",
         "owner-confirmed"
       ],
-      "notes": [],
+      "notes": [
+        "Premiações individuais confirmadas pelo responsável pelo site."
+      ],
       "images": [],
       "mvs": [],
       "rosterReference": {
@@ -24946,13 +25180,17 @@ window.HBSTV_DATABASE = {
         "tsy2019"
       ],
       "roster": [],
-      "mvps": [],
+      "mvps": [
+        "rn"
+      ],
       "evps": [],
       "sources": [
         "top-1-teams-of-years",
         "owner-confirmed"
       ],
-      "notes": [],
+      "notes": [
+        "Premiações individuais confirmadas pelo responsável pelo site."
+      ],
       "images": [],
       "mvs": [],
       "rosterReference": {
@@ -25243,7 +25481,13 @@ window.HBSTV_DATABASE = {
       "mvps": [
         "shelzz"
       ],
-      "evps": [],
+      "evps": [
+        "pasha",
+        "strong",
+        "4kkp",
+        "gury",
+        "monster"
+      ],
       "sources": [
         "owner-confirmed"
       ],
@@ -27272,7 +27516,8 @@ window.HBSTV_DATABASE = {
           "sources": [
             "top-1-teams-of-years",
             "major-history",
-            "Passagem pela GC 2019 confirmada pelo responsável pelo site."
+            "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
+            "owner-confirmed"
           ]
         },
         {
@@ -32358,7 +32603,8 @@ window.HBSTV_DATABASE = {
           "sources": [
             "top-1-teams-of-years",
             "major-history",
-            "Passagem pela GC 2019 confirmada pelo responsável pelo site."
+            "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
+            "owner-confirmed"
           ]
         },
         {

@@ -42,3 +42,40 @@
   .editorial-image-banner .editorial-years b{font-size:13px;overflow-wrap:anywhere}
   .editorial-image-banner .editorial-copy h2{font-size:clamp(24px,6vw,28px)}
 }
+.editorial-top1-figure{margin:0 0 22px;display:grid;justify-items:center;overflow:hidden;background:radial-gradient(ellipse at 50% 35%,#405464,#14232e 75%);border:1px solid #526c7e}
+.editorial-top1-figure img{display:block;width:100%;max-width:330px;height:360px;object-fit:contain;object-position:center bottom}
+.editorial-top1-figure figcaption{width:100%;box-sizing:border-box;padding:10px 12px;background:#152630;color:#c3d5e2;font-size:11px;text-align:center;line-height:1.6}
+.editorial-art:has(.editorial-top1-photo){min-height:260px}
+.editorial-art .editorial-top1-photo{width:100%;height:100%;inset:0;object-fit:contain;object-position:center bottom;opacity:1}
+.editorial-art:has(.editorial-top1-photo)>b{position:absolute;right:8px;bottom:8px;margin:0;font-size:27px;text-shadow:0 2px 8px #000}
+.editorial-art:has(.editorial-top1-photo)>span{display:none}
+@media(max-width:700px){.editorial-top1-figure img{height:300px;max-width:100%}.editorial-top1-figure figcaption{font-size:10px}.editorial-art:has(.editorial-top1-photo){min-height:240px}.editorial-art .editorial-top1-photo{right:0;bottom:0;width:100%;height:100%}}
+.rn-season-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:#1c303e;border:1px solid #547083;margin:20px 0}
+.rn-season-summary>div{display:grid;gap:5px;padding:15px 8px;text-align:center;border-right:1px solid #547083}
+.rn-season-summary>div:last-child{border:0}
+.rn-season-summary b{font-size:27px;color:#e8cf96}
+.rn-season-summary span{font-size:10px;color:#bdd0dd;line-height:1.5}
+.rn-season-titles{list-style:none;padding:0;margin:14px 0 22px;display:grid;gap:6px}
+.rn-season-titles li{display:flex;align-items:center;gap:10px;padding:10px;background:#263e4e;border:1px solid #4e6b7e;min-width:0}
+.rn-season-titles li>a{display:flex;align-items:center;gap:10px;flex:1;min-width:0;font-size:12px;line-height:1.5}
+.rn-season-titles li>a>span:last-child{min-width:0;overflow-wrap:anywhere}
+.rn-season-titles .hof-org-logo,.rn-season-titles .hof-org-initials{width:30px;height:30px}
+.rn-season-titles small{display:block;font-size:9px;color:#e6cf9d}
+.rn-season-titles li>b{font-size:9px;color:#e6cf9d;white-space:nowrap}
+@media(max-width:500px){.rn-season-titles li{flex-wrap:wrap;gap:5px}.rn-season-titles li>a{flex-basis:100%}.rn-season-titles li>b{padding-left:40px}.rn-season-summary b{font-size:23px}.rn-season-summary span{font-size:9px}}
+/* Give portrait stories a balanced split on phones instead of a narrow image column. */
+@media(max-width:700px){
+ .editorial-banner:has(.editorial-top1-photo){grid-template-columns:minmax(0,54%) minmax(0,46%);grid-template-rows:minmax(0,1fr) auto;min-height:0}
+ .editorial-banner:has(.editorial-top1-photo) .editorial-copy{padding:17px 0 14px 14px;min-width:0}
+ .editorial-banner:has(.editorial-top1-photo) .editorial-copy .eyebrow{font-size:7px;letter-spacing:1px;line-height:1.5;display:block}
+ .editorial-banner:has(.editorial-top1-photo) .editorial-copy h2{font-size:clamp(19px,5.2vw,23px);line-height:1.12;letter-spacing:-.35px;margin:9px 0}
+ .editorial-banner:has(.editorial-top1-photo) .editorial-copy p{font-size:11px;line-height:1.5;margin:0;max-width:100%}
+ .editorial-banner:has(.editorial-top1-photo) .editorial-copy>strong{font-size:10px;margin-top:11px}
+ .editorial-banner .editorial-art:has(.editorial-top1-photo){min-height:215px;align-self:stretch;overflow:hidden;background:radial-gradient(ellipse at 50% 65%,#6398b72b,transparent 75%)}
+ .editorial-banner .editorial-art .editorial-top1-photo{inset:0;width:100%;height:100%;max-width:none;object-fit:contain;object-position:center bottom;opacity:1}
+ .editorial-banner .editorial-art:has(.editorial-top1-photo)>b{font-size:21px;right:6px;bottom:5px;letter-spacing:-1px}
+ .editorial-banner:has(.editorial-top1-photo) .editorial-years>span{padding:8px 2px;gap:3px;min-width:0}
+ .editorial-banner:has(.editorial-top1-photo) .editorial-years small{font-size:8px}
+ .editorial-banner:has(.editorial-top1-photo) .editorial-years b{font-size:14px}
+ .editorial-top1-figure{margin-bottom:16px}
+}

@@ -1,0 +1,45 @@
+{
+  "playerId": "4i2o",
+  "scope": "Championship MVP panels only",
+  "historicalTotal": 22,
+  "linkedEditions": 6,
+  "unidentifiedEditions": 16,
+  "events": [
+    {
+      "id": "2025:bsgbpl",
+      "title": "BSG | BPL",
+      "year": 2025,
+      "major": false
+    },
+    {
+      "id": "2025:whlleagues2",
+      "title": "WHL | LEAGUE S2",
+      "year": 2025,
+      "major": false
+    },
+    {
+      "id": "2024:bsgchallengersprotour",
+      "title": "BS:G | CHALLENGERS PRO TOUR",
+      "year": 2024,
+      "major": false
+    },
+    {
+      "id": "major:007759b02a7d7543b0a1",
+      "title": "SUVOH | MAJOR",
+      "year": 2021,
+      "major": true
+    },
+    {
+      "id": "major:86ed67893904be137a59",
+      "title": "TSL | MAJOR",
+      "year": 2021,
+      "major": true
+    },
+    {
+      "id": "major:4ed7f41456f8697e77c6",
+      "title": "GSE | MAJOR Adrenaline",
+      "year": 2020,
+      "major": true
+    }
+  ]
+}

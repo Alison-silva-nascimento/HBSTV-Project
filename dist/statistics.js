@@ -162,7 +162,7 @@ function rowHtml({row, value, rank, years}) {
   const icon = category === 'teams' && row.logo
     ? `<span class="club-logo stats-team-logo"><img src="${esc(row.logo.src)}" alt="" style="width:${100/row.logo.crop.w}%;height:${100/row.logo.crop.h}%;left:${-100*row.logo.crop.x/row.logo.crop.w}%;top:${-100*row.logo.crop.y/row.logo.crop.h}%"></span>`
     : category === 'teams' ? `<span class="stats-team-initials" aria-hidden="true">${esc(row.name.slice(0,2))}</span>`
-    : '<span class="stats-player-avatar" aria-hidden="true"></span>';
+    : window.renderPlayerAvatar(row.name,'stats-player-avatar');
   const contents = `<span class="stats-position">${rank}</span>${icon}<span class="stats-player-name"><strong>${esc(row.name)}</strong><small>${esc(rowDetail(row, years))}</small></span><b>${value}</b>`;
   if (metric === 'records') return `<button class="stats-rank-row" data-stats-record-player="${esc(row.id)}" aria-haspopup="dialog">${contents}</button>`;
   if (category === 'players' && (metric === 'titles' || metric === 'majors')) {

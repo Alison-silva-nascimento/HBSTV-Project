@@ -1,0 +1,58 @@
+#hub-screen[data-view=championship] .hub-header{padding:18px 20px;margin-bottom:12px;border-radius:3px}
+#hub-screen[data-view=championship] .hub-header h2{font-size:26px;line-height:1.2;margin:7px 0}
+#hub-screen[data-view=championship] .hub-header p{font-size:12px;margin:0;line-height:1.5}
+#hub-screen[data-view=championship] .hub-breadcrumb{margin:8px 0 12px}
+#hub-screen[data-view=championship] .hub-event-summary{padding:12px 15px;gap:12px}
+#hub-screen[data-view=championship] .hub-event-summary a{font-size:18px;margin-top:4px}
+#hub-screen[data-view=championship] .hub-event-summary .eyebrow{font-size:8px}
+.championship-awards{display:grid;gap:14px;margin:16px 0}
+.championship-award-section{min-width:0}
+.championship-award-section h3{display:flex;align-items:center;justify-content:space-between;margin:0 0 7px;font-size:12px;color:#b8cddc}
+.championship-award-section h3 small{font-size:10px;font-weight:400;color:#9bb2c2}
+.championship-mvp-list{display:grid;gap:8px}
+.championship-mvp{display:flex;align-items:center;gap:15px;min-height:112px;background:linear-gradient(115deg,#263c4b,#304351);border:1px solid #526e81;padding-right:14px;min-width:0}
+.championship-mvp .championship-mvp-photo{width:96px;height:112px;border-radius:0;align-self:stretch;background-color:#1e303c!important}
+.championship-mvp .player-avatar.has-player-photo>img{object-fit:contain;object-position:center bottom}
+.championship-award-copy{display:flex;flex-direction:column;gap:5px;flex:1;min-width:0}
+.championship-award-copy strong{font-size:20px;line-height:1.2;color:#e6f0f7;overflow-wrap:anywhere}
+.championship-award-copy small{display:flex;gap:5px;align-items:center;font-size:11px;color:#b1c5d3;line-height:1.3}
+.championship-country{font-size:12px}
+.championship-mvp-edition{font-size:10px;color:#9db6c8;margin-top:7px}
+.championship-award-badge{font-size:9px;font-weight:700;letter-spacing:.5px;color:#d8bd7a;border:1px solid #8e7952;padding:4px 5px;align-self:flex-start;margin-top:10px;flex-shrink:0}
+.championship-evp-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px 8px;padding:8px;background:#2b3d4b;border:1px solid #4e6779}
+.championship-award-player{display:flex;align-items:center;gap:7px;min-width:0;min-height:44px;padding:3px 6px 3px 3px;background:#344956}
+.championship-award-player:nth-child(4n+3),.championship-award-player:nth-child(4n+4){background:#2e414e}
+.championship-award-player .championship-award-avatar{width:31px;height:38px;flex:0 0 31px}
+.championship-award-player .championship-award-copy{gap:3px}
+.championship-award-player .championship-award-copy strong{font-size:12px}
+.championship-award-player .championship-award-copy small{font-size:9px}
+.championship-award-player .championship-award-badge{font-size:7px;border:0;padding:0;margin:0;align-self:center;color:#a8bece}
+.championship-award-empty{grid-column:1/-1;margin:0;padding:10px 12px;font-size:12px;line-height:1.5;color:#a8bfce;background:#273b49}
+.championship-mvp:hover,.championship-award-player:hover{background:#3c576b}
+.championship-mvp:focus-visible,.championship-award-player:focus-visible{outline:2px solid #b8dcf4;outline-offset:2px}
+#hub-screen[data-view=championship] .hub-section{margin:14px 0;padding:14px}
+#hub-screen[data-view=championship] .hub-section h3{font-size:15px;margin:0 0 10px}
+#hub-screen[data-view=championship] .hub-section p{font-size:12px;line-height:1.6}
+#hub-screen[data-view=championship] .hub-player-grid{gap:6px;margin:8px 0 0}
+#hub-screen[data-view=championship] .hub-player-grid .hub-person{min-height:44px;padding:5px 7px;gap:7px;flex-wrap:nowrap}
+#hub-screen[data-view=championship] .hub-player-grid .hub-person strong{font-size:12px}
+#hub-screen[data-view=championship] .hub-player-grid .hub-person .hub-silhouette{width:28px;height:34px}
+@media(max-width:700px){
+ #hub-screen[data-view=championship] .hub-header{padding:14px 15px}
+ #hub-screen[data-view=championship] .hub-header h2{font-size:22px}
+ #hub-screen[data-view=championship] .hub-event-summary{padding:10px 12px;gap:9px}
+ #hub-screen[data-view=championship] .hub-event-summary a{font-size:16px}
+ .championship-mvp{min-height:94px;gap:12px;padding-right:10px}
+ .championship-mvp .championship-mvp-photo{width:78px;height:94px}
+ .championship-award-copy strong{font-size:19px}
+ .championship-award-copy small{font-size:10px}
+ .championship-mvp-edition{margin-top:4px}
+ .championship-evp-list{gap:4px;padding:6px}
+ .championship-award-player{gap:5px;padding-right:4px}
+ .championship-award-player .championship-award-badge{display:none}
+ .championship-award-player .championship-award-copy strong{font-size:11px}
+}
+@media(max-width:350px){.championship-evp-list{grid-template-columns:minmax(0,1fr)}}
+.championship-mvp:has(.championship-mvp-medal){min-height:140px}
+.championship-mvp .championship-mvp-medal{width:116px;height:140px}
+@media(max-width:700px){.championship-mvp:has(.championship-mvp-medal){min-height:124px}.championship-mvp .championship-mvp-medal{width:104px;height:124px}}

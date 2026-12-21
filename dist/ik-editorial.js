@@ -14,6 +14,7 @@ const slides=[first,second,...window.HBSTV_EDITORIAL_FEATURES.map(feature=>{
   if(feature.image) slide.style.setProperty('--editorial-image', 'url('+feature.image+')');
   const featureTeam=H.db.teams.find(t=>t.id===feature.teamId);
   let art=`<b>${esc(feature.mark)}</b>`;
+  if(feature.portrait)art=`<img class="editorial-top1-photo" src="${esc(feature.portrait)}" alt="" decoding="async"><b>${esc(feature.mark)}</b>`;
   if(featureTeam?.logo){
     const {src,crop}=featureTeam.logo;
     art=`<span class="ik-cropped-logo"><img src="${esc(src)}" alt="" style="width:${100/crop.w}%;height:${100/crop.h}%;left:${-100*crop.x/crop.w}%;top:${-100*crop.y/crop.h}%"></span>`;

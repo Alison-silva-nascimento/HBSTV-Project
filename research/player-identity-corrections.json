@@ -33,5 +33,38 @@
   "fway": {
     "name": "Fway",
     "realName": "Emerson"
+  },
+  "pedrin": {
+    "name": "Pedrin",
+    "realName": "Pedro"
+  },
+  "strong": {
+    "name": "Strong",
+    "realName": "Victor",
+    "nationality": "BR"
+  },
+  "pasha": {
+    "name": "Pasha",
+    "realName": "Alysson",
+    "retired": true,
+    "nationality": "BR"
+  },
+  "kns": {
+    "name": "KNS",
+    "realName": "Erick",
+    "retired": true,
+    "nationality": "BR"
+  },
+  "shelzz": {
+    "name": "ShelzZ",
+    "realName": "Alysson",
+    "nationality": "BR"
+  },
+  "aspen": {
+    "name": "Aspen",
+    "realName": "Kauê",
+    "nationality": "BR",
+    "active": true,
+    "retired": false
   }
 }
