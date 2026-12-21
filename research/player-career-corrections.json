@@ -495,5 +495,17 @@
     "player": "zenn",
     "team": "REAL",
     "source": "Passagem registrada no Hall of Fame. Temporada não informada."
+  },
+  {
+    "player": "SanSey",
+    "team": "REAL",
+    "year": 2017,
+    "source": "Passagem pela REAL em 2017 confirmada pelo responsável pelo site."
+  },
+  {
+    "player": "SanSey",
+    "team": "wA",
+    "year": 2017,
+    "source": "Passagem pela wA em 2017 confirmada pelo responsável pelo site."
   }
 ]

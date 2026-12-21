@@ -1393,6 +1393,13 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
+          "id": "fnx",
+          "name": "FNX",
+          "years": [
+            2023
+          ]
+        },
+        {
           "id": "fenix",
           "name": "FENIX",
           "years": []
@@ -1439,6 +1446,33 @@ window.HBSTV_DATABASE = {
           "team": "IK",
           "major": false,
           "source": "events-2025"
+        },
+        {
+          "id": "2023:gtrsuperleague",
+          "title": "GTR | SUPER LEAGUE 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:lcbchampionship",
+          "title": "LCB | CHAMPIONSHIP 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:lnelancup",
+          "title": "LNE | LAN CUP 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -2137,10 +2171,10 @@ window.HBSTV_DATABASE = {
       ],
       "rankings": [],
       "awards": [],
-      "topFiveTeams": [],
       "nationality": "BR",
+      "retired": false,
       "active": true,
-      "retired": false
+      "topFiveTeams": []
     },
     {
       "id": "astro",
@@ -4517,6 +4551,13 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
+          "id": "fnx",
+          "name": "FNX",
+          "years": [
+            2023
+          ]
+        },
+        {
           "id": "gt2023",
           "name": "GT 2023",
           "years": [
@@ -4533,6 +4574,33 @@ window.HBSTV_DATABASE = {
           "team": "SDP Interlude",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2023:gtrsuperleague",
+          "title": "GTR | SUPER LEAGUE 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:lcbchampionship",
+          "title": "LCB | CHAMPIONSHIP 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:lnelancup",
+          "title": "LNE | LAN CUP 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2023:tslblaststrikeleague",
@@ -6386,6 +6454,13 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
+          "id": "fnx",
+          "name": "FNX",
+          "years": [
+            2023
+          ]
+        },
+        {
           "id": "ntc",
           "name": "NTC",
           "years": [
@@ -6456,6 +6531,33 @@ window.HBSTV_DATABASE = {
           "team": "SDP Interlude",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2023:gtrsuperleague",
+          "title": "GTR | SUPER LEAGUE 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:lcbchampionship",
+          "title": "LCB | CHAMPIONSHIP 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:lnelancup",
+          "title": "LNE | LAN CUP 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [
@@ -6681,6 +6783,13 @@ window.HBSTV_DATABASE = {
             2025,
             2024
           ]
+        },
+        {
+          "id": "fnx",
+          "name": "FNX",
+          "years": [
+            2023
+          ]
         }
       ],
       "titles": [
@@ -6701,6 +6810,33 @@ window.HBSTV_DATABASE = {
           "team": "SDP Interlude",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2023:gtrsuperleague",
+          "title": "GTR | SUPER LEAGUE 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:lcbchampionship",
+          "title": "LCB | CHAMPIONSHIP 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:lnelancup",
+          "title": "LNE | LAN CUP 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -8656,6 +8792,13 @@ window.HBSTV_DATABASE = {
             2025,
             2024
           ]
+        },
+        {
+          "id": "fnx",
+          "name": "FNX",
+          "years": [
+            2023
+          ]
         }
       ],
       "titles": [
@@ -8694,6 +8837,33 @@ window.HBSTV_DATABASE = {
           "team": "SDP Interlude",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2023:gtrsuperleague",
+          "title": "GTR | SUPER LEAGUE 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:lcbchampionship",
+          "title": "LCB | CHAMPIONSHIP 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:lnelancup",
+          "title": "LNE | LAN CUP 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -10301,6 +10471,7 @@ window.HBSTV_DATABASE = {
         "Misuuta",
         "misutaa",
         "Misutaa",
+        "Misuutaa",
         "Misutaaa",
         "misuuta",
         "MISUUTA"
@@ -10327,6 +10498,13 @@ window.HBSTV_DATABASE = {
           "name": "SX",
           "years": [
             2025,
+            2023
+          ]
+        },
+        {
+          "id": "fnx",
+          "name": "FNX",
+          "years": [
             2023
           ]
         },
@@ -10401,6 +10579,33 @@ window.HBSTV_DATABASE = {
           "team": "SDP Interlude",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2023:gtrsuperleague",
+          "title": "GTR | SUPER LEAGUE 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:lcbchampionship",
+          "title": "LCB | CHAMPIONSHIP 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:lnelancup",
+          "title": "LNE | LAN CUP 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2023:tslblaststrikeleague",
@@ -13489,6 +13694,57 @@ window.HBSTV_DATABASE = {
       ]
     },
     {
+      "id": "raku",
+      "name": "Raku",
+      "aliases": [
+        "Raku"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "fnx",
+          "name": "FNX",
+          "years": [
+            2023
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2023:gtrsuperleague",
+          "title": "GTR | SUPER LEAGUE 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:lcbchampionship",
+          "title": "LCB | CHAMPIONSHIP 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:lnelancup",
+          "title": "LNE | LAN CUP 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
       "id": "ralent1r",
       "name": "Ralent1r",
       "aliases": [
@@ -15300,12 +15556,14 @@ window.HBSTV_DATABASE = {
     },
     {
       "id": "sansey",
-      "name": "Sansey",
+      "name": "SanSey",
       "aliases": [
         "Sansey",
         "SanSey"
       ],
-      "realNames": [],
+      "realNames": [
+        "Alisson"
+      ],
       "teams": [
         {
           "id": "gc2019",
@@ -15317,6 +15575,20 @@ window.HBSTV_DATABASE = {
         {
           "id": "pir4tas",
           "name": "PIR4TAS",
+          "years": [
+            2017
+          ]
+        },
+        {
+          "id": "real",
+          "name": "REAL",
+          "years": [
+            2017
+          ]
+        },
+        {
+          "id": "wa",
+          "name": "wA",
           "years": [
             2017
           ]
@@ -15366,15 +15638,24 @@ window.HBSTV_DATABASE = {
           "source": "awards"
         }
       ],
+      "nationality": "BR",
+      "retired": true,
+      "hallOfFame": true,
+      "epithet": "The Sniper Demo",
       "topFiveTeams": [
         {
           "teamId": "pir4tas",
           "name": "PIR4TAS",
           "year": 2017,
           "rank": 2
+        },
+        {
+          "teamId": "real",
+          "name": "REAL",
+          "year": 2017,
+          "rank": 3
         }
-      ],
-      "retired": true
+      ]
     },
     {
       "id": "sawpai",
@@ -16197,6 +16478,13 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
+          "id": "fnx",
+          "name": "FNX",
+          "years": [
+            2023
+          ]
+        },
+        {
           "id": "gt2023",
           "name": "GT 2023",
           "years": [
@@ -16222,6 +16510,33 @@ window.HBSTV_DATABASE = {
           "team": "SDP Interlude",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2023:gtrsuperleague",
+          "title": "GTR | SUPER LEAGUE 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:lcbchampionship",
+          "title": "LCB | CHAMPIONSHIP 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:lnelancup",
+          "title": "LNE | LAN CUP 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2023:tslblaststrikeleague",
@@ -17501,7 +17816,7 @@ window.HBSTV_DATABASE = {
     },
     {
       "id": "strong",
-      "name": "StronG",
+      "name": "Strong",
       "aliases": [
         "StronG",
         "STRONG",
@@ -20169,12 +20484,14 @@ window.HBSTV_DATABASE = {
     },
     {
       "id": "whezz",
-      "name": "Whezz",
+      "name": "WhezZ",
       "aliases": [
         "Whezz",
         "WhezZ"
       ],
-      "realNames": [],
+      "realNames": [
+        "Fabricio"
+      ],
       "teams": [
         {
           "id": "luvv",
@@ -20265,6 +20582,9 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "nationality": "BR",
+      "retired": true,
+      "hallOfFame": true,
       "historicalTitles": [
         {
           "id": "2019:tslapsleague",
@@ -20336,8 +20656,7 @@ window.HBSTV_DATABASE = {
           "year": 2019,
           "rank": 1
         }
-      ],
-      "retired": true
+      ]
     },
     {
       "id": "whitday",
@@ -21574,6 +21893,7 @@ window.HBSTV_DATABASE = {
     "biond": "Biondi",
     "robertinha": "Michel",
     "misutaa": "misuuta",
+    "misuutaa": "misuuta",
     "benzin": "BENZ1N",
     "kauan": "Nescau",
     "kscerato": "ScreaM",
@@ -23123,6 +23443,35 @@ window.HBSTV_DATABASE = {
       "images": []
     },
     {
+      "id": "2023:gtrsuperleague",
+      "title": "GTR | SUPER LEAGUE 2023",
+      "year": 2023,
+      "organizer": "GTR",
+      "major": false,
+      "winners": [
+        "fnx"
+      ],
+      "roster": [
+        "almeida",
+        "jhou",
+        "gah",
+        "misuuta",
+        "seven",
+        "ghost",
+        "doria",
+        "raku"
+      ],
+      "mvps": [],
+      "evps": [],
+      "sources": [
+        "owner-confirmed"
+      ],
+      "notes": [
+        "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site."
+      ],
+      "images": []
+    },
+    {
       "id": "2023:gzsanitycup",
       "title": "GZ | Sanity Cup",
       "year": 2023,
@@ -23159,6 +23508,35 @@ window.HBSTV_DATABASE = {
         "source": "Elenco anual da equipe em 2023",
         "kind": "annual-team"
       }
+    },
+    {
+      "id": "2023:lcbchampionship",
+      "title": "LCB | CHAMPIONSHIP 2023",
+      "year": 2023,
+      "organizer": "LCB",
+      "major": false,
+      "winners": [
+        "fnx"
+      ],
+      "roster": [
+        "almeida",
+        "jhou",
+        "gah",
+        "misuuta",
+        "seven",
+        "ghost",
+        "doria",
+        "raku"
+      ],
+      "mvps": [],
+      "evps": [],
+      "sources": [
+        "owner-confirmed"
+      ],
+      "notes": [
+        "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site."
+      ],
+      "images": []
     },
     {
       "id": "2023:lhaworldcupofclans",
@@ -23199,6 +23577,35 @@ window.HBSTV_DATABASE = {
       "images": [
         "assets/archive/b7d8bc3f77abf604358a.jpeg"
       ]
+    },
+    {
+      "id": "2023:lnelancup",
+      "title": "LNE | LAN CUP 2023",
+      "year": 2023,
+      "organizer": "LNE",
+      "major": false,
+      "winners": [
+        "fnx"
+      ],
+      "roster": [
+        "almeida",
+        "jhou",
+        "gah",
+        "misuuta",
+        "seven",
+        "ghost",
+        "doria",
+        "raku"
+      ],
+      "mvps": [],
+      "evps": [],
+      "sources": [
+        "owner-confirmed"
+      ],
+      "notes": [
+        "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site."
+      ],
+      "images": []
     },
     {
       "id": "2023:ranksdreamhack",
@@ -30894,6 +31301,156 @@ window.HBSTV_DATABASE = {
       ]
     },
     {
+      "id": "fnx",
+      "name": "FNX",
+      "aliases": [
+        "FNX"
+      ],
+      "titles": [
+        {
+          "id": "2023:gtrsuperleague",
+          "title": "GTR | SUPER LEAGUE 2023",
+          "year": 2023,
+          "source": "owner-confirmed",
+          "sourceNote": "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": [
+            "Almeida",
+            "Jhou",
+            "Gah",
+            "Misuutaa",
+            "Seven",
+            "Ghost",
+            "Doria",
+            "Raku"
+          ]
+        },
+        {
+          "id": "2023:lcbchampionship",
+          "title": "LCB | CHAMPIONSHIP 2023",
+          "year": 2023,
+          "source": "owner-confirmed",
+          "sourceNote": "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": [
+            "Almeida",
+            "Jhou",
+            "Gah",
+            "Misuutaa",
+            "Seven",
+            "Ghost",
+            "Doria",
+            "Raku"
+          ]
+        },
+        {
+          "id": "2023:lnelancup",
+          "title": "LNE | LAN CUP 2023",
+          "year": 2023,
+          "source": "owner-confirmed",
+          "sourceNote": "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": [
+            "Almeida",
+            "Jhou",
+            "Gah",
+            "Misuutaa",
+            "Seven",
+            "Ghost",
+            "Doria",
+            "Raku"
+          ]
+        }
+      ],
+      "members": [
+        {
+          "id": "almeida",
+          "name": "Almeida",
+          "years": [
+            2023
+          ],
+          "sources": [
+            "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "doria",
+          "name": "Doria",
+          "years": [
+            2023
+          ],
+          "sources": [
+            "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "gah",
+          "name": "Gah",
+          "years": [
+            2023
+          ],
+          "sources": [
+            "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "ghost",
+          "name": "Ghost",
+          "years": [
+            2023
+          ],
+          "sources": [
+            "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "jhou",
+          "name": "Jhou",
+          "years": [
+            2023
+          ],
+          "sources": [
+            "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "misuuta",
+          "name": "misuuta",
+          "years": [
+            2023
+          ],
+          "sources": [
+            "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "raku",
+          "name": "Raku",
+          "years": [
+            2023
+          ],
+          "sources": [
+            "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "seven",
+          "name": "Seven",
+          "years": [
+            2023
+          ],
+          "sources": [
+            "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site."
+          ]
+        }
+      ],
+      "rankings": [],
+      "searchAliases": []
+    },
+    {
       "id": "vissionary",
       "name": "Vissionary",
       "aliases": [
@@ -32088,8 +32645,7 @@ window.HBSTV_DATABASE = {
       "id": "fenix",
       "name": "FENIX",
       "aliases": [
-        "FENIX",
-        "fnx"
+        "FENIX"
       ],
       "titles": [
         {
@@ -32449,9 +33005,7 @@ window.HBSTV_DATABASE = {
           "h": 0.16017316017316016
         }
       },
-      "searchAliases": [
-        "fnx"
-      ]
+      "searchAliases": []
     },
     {
       "id": "gc2019",
@@ -36805,6 +37359,16 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
+          "id": "sansey",
+          "name": "SanSey",
+          "years": [
+            2017
+          ],
+          "sources": [
+            "Passagem pela REAL em 2017 confirmada pelo responsável pelo site."
+          ]
+        },
+        {
           "id": "zenn",
           "name": "zenn",
           "years": [],
@@ -37191,6 +37755,16 @@ window.HBSTV_DATABASE = {
           ],
           "sources": [
             "Passagem registrada no Hall of Fame. Temporada de 2017 confirmada pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "sansey",
+          "name": "SanSey",
+          "years": [
+            2017
+          ],
+          "sources": [
+            "Passagem pela wA em 2017 confirmada pelo responsável pelo site."
           ]
         },
         {

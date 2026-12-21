@@ -37,6 +37,7 @@ window.HBSTV_PLAYER_INDEX = {
     "biond": "Biondi",
     "robertinha": "Michel",
     "misutaa": "misuuta",
+    "misuutaa": "misuuta",
     "benzin": "BENZ1N",
     "kauan": "Nescau",
     "kscerato": "ScreaM",
@@ -902,6 +903,13 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "fnx",
+          "name": "FNX",
+          "years": [
+            2023
+          ]
+        },
+        {
           "id": "fenix",
           "name": "FENIX",
           "years": []
@@ -948,6 +956,33 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "SX",
           "major": false,
           "source": "events-2025"
+        },
+        {
+          "id": "2023:gtrsuperleague",
+          "title": "GTR | SUPER LEAGUE 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:lcbchampionship",
+          "title": "LCB | CHAMPIONSHIP 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:lnelancup",
+          "title": "LNE | LAN CUP 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -1495,8 +1530,8 @@ window.HBSTV_PLAYER_INDEX = {
       "rankings": [],
       "awards": [],
       "nationality": "BR",
-      "active": true,
-      "retired": false
+      "retired": false,
+      "active": true
     },
     {
       "id": "astro",
@@ -3297,6 +3332,13 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "fnx",
+          "name": "FNX",
+          "years": [
+            2023
+          ]
+        },
+        {
           "id": "gt2023",
           "name": "GT 2023",
           "years": [
@@ -3313,6 +3355,33 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "SDP Interlude",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2023:gtrsuperleague",
+          "title": "GTR | SUPER LEAGUE 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:lcbchampionship",
+          "title": "LCB | CHAMPIONSHIP 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:lnelancup",
+          "title": "LNE | LAN CUP 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2023:tslblaststrikeleague",
@@ -4578,6 +4647,13 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "fnx",
+          "name": "FNX",
+          "years": [
+            2023
+          ]
+        },
+        {
           "id": "ntc",
           "name": "NTC",
           "years": [
@@ -4648,6 +4724,33 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "SDP Interlude",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2023:gtrsuperleague",
+          "title": "GTR | SUPER LEAGUE 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:lcbchampionship",
+          "title": "LCB | CHAMPIONSHIP 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:lnelancup",
+          "title": "LNE | LAN CUP 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [
@@ -4741,6 +4844,13 @@ window.HBSTV_PLAYER_INDEX = {
             2025,
             2024
           ]
+        },
+        {
+          "id": "fnx",
+          "name": "FNX",
+          "years": [
+            2023
+          ]
         }
       ],
       "titles": [
@@ -4761,6 +4871,33 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "SDP Interlude",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2023:gtrsuperleague",
+          "title": "GTR | SUPER LEAGUE 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:lcbchampionship",
+          "title": "LCB | CHAMPIONSHIP 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:lnelancup",
+          "title": "LNE | LAN CUP 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -6182,6 +6319,13 @@ window.HBSTV_PLAYER_INDEX = {
             2025,
             2024
           ]
+        },
+        {
+          "id": "fnx",
+          "name": "FNX",
+          "years": [
+            2023
+          ]
         }
       ],
       "titles": [
@@ -6220,6 +6364,33 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "SDP Interlude",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2023:gtrsuperleague",
+          "title": "GTR | SUPER LEAGUE 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:lcbchampionship",
+          "title": "LCB | CHAMPIONSHIP 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:lnelancup",
+          "title": "LNE | LAN CUP 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -7629,6 +7800,7 @@ window.HBSTV_PLAYER_INDEX = {
         "Misuuta",
         "misutaa",
         "Misutaa",
+        "Misuutaa",
         "Misutaaa",
         "misuuta",
         "MISUUTA"
@@ -7655,6 +7827,13 @@ window.HBSTV_PLAYER_INDEX = {
           "name": "SX",
           "years": [
             2025,
+            2023
+          ]
+        },
+        {
+          "id": "fnx",
+          "name": "FNX",
+          "years": [
             2023
           ]
         },
@@ -7729,6 +7908,33 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "SDP Interlude",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2023:gtrsuperleague",
+          "title": "GTR | SUPER LEAGUE 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:lcbchampionship",
+          "title": "LCB | CHAMPIONSHIP 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:lnelancup",
+          "title": "LNE | LAN CUP 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2023:tslblaststrikeleague",
@@ -9986,6 +10192,56 @@ window.HBSTV_PLAYER_INDEX = {
       "awards": []
     },
     {
+      "id": "raku",
+      "name": "Raku",
+      "aliases": [
+        "Raku"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "fnx",
+          "name": "FNX",
+          "years": [
+            2023
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2023:gtrsuperleague",
+          "title": "GTR | SUPER LEAGUE 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:lcbchampionship",
+          "title": "LCB | CHAMPIONSHIP 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:lnelancup",
+          "title": "LNE | LAN CUP 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
       "id": "ralent1r",
       "name": "Ralent1r",
       "aliases": [
@@ -11181,12 +11437,14 @@ window.HBSTV_PLAYER_INDEX = {
     },
     {
       "id": "sansey",
-      "name": "Sansey",
+      "name": "SanSey",
       "aliases": [
         "Sansey",
         "SanSey"
       ],
-      "realNames": [],
+      "realNames": [
+        "Alisson"
+      ],
       "teams": [
         {
           "id": "gc2019",
@@ -11198,6 +11456,20 @@ window.HBSTV_PLAYER_INDEX = {
         {
           "id": "pir4tas",
           "name": "PIR4TAS",
+          "years": [
+            2017
+          ]
+        },
+        {
+          "id": "real",
+          "name": "REAL",
+          "years": [
+            2017
+          ]
+        },
+        {
+          "id": "wa",
+          "name": "wA",
           "years": [
             2017
           ]
@@ -11246,7 +11518,11 @@ window.HBSTV_PLAYER_INDEX = {
           "sourceImage": null,
           "source": "awards"
         }
-      ]
+      ],
+      "nationality": "BR",
+      "retired": true,
+      "hallOfFame": true,
+      "epithet": "The Sniper Demo"
     },
     {
       "id": "sawpai",
@@ -11816,6 +12092,13 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "fnx",
+          "name": "FNX",
+          "years": [
+            2023
+          ]
+        },
+        {
           "id": "gt2023",
           "name": "GT 2023",
           "years": [
@@ -11841,6 +12124,33 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "SDP Interlude",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2023:gtrsuperleague",
+          "title": "GTR | SUPER LEAGUE 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:lcbchampionship",
+          "title": "LCB | CHAMPIONSHIP 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:lnelancup",
+          "title": "LNE | LAN CUP 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2023:tslblaststrikeleague",
@@ -14658,12 +14968,14 @@ window.HBSTV_PLAYER_INDEX = {
     },
     {
       "id": "whezz",
-      "name": "Whezz",
+      "name": "WhezZ",
       "aliases": [
         "Whezz",
         "WhezZ"
       ],
-      "realNames": [],
+      "realNames": [
+        "Fabricio"
+      ],
       "teams": [
         {
           "id": "luvv",
@@ -14753,7 +15065,10 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "nationality": "BR",
+      "retired": true,
+      "hallOfFame": true
     },
     {
       "id": "whitday",

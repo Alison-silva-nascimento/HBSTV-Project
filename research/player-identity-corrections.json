@@ -66,5 +66,20 @@
     "nationality": "BR",
     "active": true,
     "retired": false
+  },
+  "sansey": {
+    "name": "SanSey",
+    "realName": "Alisson",
+    "nationality": "BR",
+    "retired": true,
+    "hallOfFame": true,
+    "epithet": "The Sniper Demo"
+  },
+  "whezz": {
+    "name": "WhezZ",
+    "realName": "Fabricio",
+    "nationality": "BR",
+    "retired": true,
+    "hallOfFame": true
   }
 }

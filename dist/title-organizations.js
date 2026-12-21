@@ -10,7 +10,7 @@
    const organization=window.RANKS_ORGANIZATIONS?.[key];
    const parts=key.split(/\s+[X×&]\s+/).filter(Boolean);
    if(!organization?.src && parts.length>1)return {key,label:parts.join(' × '),short:parts.join('/'),parts,logo:null};
-   return {key,label:organization?.name||key||'Organização não informada',short:key||'—',logo:organization?.src?organization:null};
+   return {key,label:organization?.name||key||'Organização não informada',short:key||'CAMPEONATO',logo:organization?.src?organization:{src:'assets/generic-trophy.svg',name:'Troféu genérico'}};
  };
  window.renderOrganizationEmblem=title=>{
    const org=window.getTitleOrganization(title),logo=org.logo;

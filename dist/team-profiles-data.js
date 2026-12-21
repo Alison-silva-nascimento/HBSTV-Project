@@ -5314,6 +5314,156 @@ window.HBSTV_TEAMS = [
     ]
   },
   {
+    "id": "fnx",
+    "name": "FNX",
+    "aliases": [
+      "FNX"
+    ],
+    "titles": [
+      {
+        "id": "2023:gtrsuperleague",
+        "title": "GTR | SUPER LEAGUE 2023",
+        "year": 2023,
+        "source": "owner-confirmed",
+        "sourceNote": "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "Almeida",
+          "Jhou",
+          "Gah",
+          "Misuutaa",
+          "Seven",
+          "Ghost",
+          "Doria",
+          "Raku"
+        ]
+      },
+      {
+        "id": "2023:lcbchampionship",
+        "title": "LCB | CHAMPIONSHIP 2023",
+        "year": 2023,
+        "source": "owner-confirmed",
+        "sourceNote": "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "Almeida",
+          "Jhou",
+          "Gah",
+          "Misuutaa",
+          "Seven",
+          "Ghost",
+          "Doria",
+          "Raku"
+        ]
+      },
+      {
+        "id": "2023:lnelancup",
+        "title": "LNE | LAN CUP 2023",
+        "year": 2023,
+        "source": "owner-confirmed",
+        "sourceNote": "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "Almeida",
+          "Jhou",
+          "Gah",
+          "Misuutaa",
+          "Seven",
+          "Ghost",
+          "Doria",
+          "Raku"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "id": "almeida",
+        "name": "Almeida",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "doria",
+        "name": "Doria",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "gah",
+        "name": "Gah",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "ghost",
+        "name": "Ghost",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "jhou",
+        "name": "Jhou",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "misuuta",
+        "name": "misuuta",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "raku",
+        "name": "Raku",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "seven",
+        "name": "Seven",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site."
+        ]
+      }
+    ],
+    "rankings": [],
+    "searchAliases": []
+  },
+  {
     "id": "vissionary",
     "name": "Vissionary",
     "aliases": [
@@ -6863,9 +7013,7 @@ window.HBSTV_TEAMS = [
         "h": 0.16017316017316016
       }
     },
-    "searchAliases": [
-      "fnx"
-    ]
+    "searchAliases": []
   },
   {
     "id": "gc2019",
@@ -11187,6 +11335,16 @@ window.HBSTV_TEAMS = [
         ]
       },
       {
+        "id": "sansey",
+        "name": "SanSey",
+        "years": [
+          2017
+        ],
+        "sources": [
+          "Passagem pela REAL em 2017 confirmada pelo responsável pelo site."
+        ]
+      },
+      {
         "id": "zenn",
         "name": "zenn",
         "years": [],
@@ -11569,6 +11727,16 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "Passagem registrada no Hall of Fame. Temporada de 2017 confirmada pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "sansey",
+        "name": "SanSey",
+        "years": [
+          2017
+        ],
+        "sources": [
+          "Passagem pela wA em 2017 confirmada pelo responsável pelo site."
         ]
       },
       {

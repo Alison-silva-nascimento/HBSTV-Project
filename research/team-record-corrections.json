@@ -293,5 +293,26 @@
     ],
     "rosterConfirmed": true,
     "source": "Nome corrigido, campeã e elenco da TSL Mundial Clubs 2020 confirmados pelo responsável pelo site."
+  },
+  {
+    "team": "FNX",
+    "year": 2023,
+    "titles": [
+      "LCB | CHAMPIONSHIP 2023",
+      "GTR | SUPER LEAGUE 2023",
+      "LNE | LAN CUP 2023"
+    ],
+    "players": [
+      "Almeida",
+      "Jhou",
+      "Gah",
+      "Misuutaa",
+      "Seven",
+      "Ghost",
+      "Doria",
+      "Raku"
+    ],
+    "rosterConfirmed": true,
+    "source": "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site."
   }
 ]
