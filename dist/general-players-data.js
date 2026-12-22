@@ -6326,7 +6326,10 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "retired": true,
+      "active": false,
+      "nationality": "UY"
     },
     {
       "id": "jhou",

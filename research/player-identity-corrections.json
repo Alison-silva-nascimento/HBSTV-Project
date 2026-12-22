@@ -99,6 +99,9 @@
   },
   "jest": {
     "name": "Jest",
-    "realName": "Eduardo"
+    "realName": "Eduardo",
+    "retired": true,
+    "active": false,
+    "nationality": "UY"
   }
 }

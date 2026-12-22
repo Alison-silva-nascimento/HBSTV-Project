@@ -8800,7 +8800,10 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "rank": 2
         }
-      ]
+      ],
+      "retired": true,
+      "active": false,
+      "nationality": "UY"
     },
     {
       "id": "jhou",
