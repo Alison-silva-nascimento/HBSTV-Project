@@ -56,3 +56,21 @@
 .championship-mvp:has(.championship-mvp-medal){min-height:140px}
 .championship-mvp .championship-mvp-medal{width:116px;height:140px}
 @media(max-width:700px){.championship-mvp:has(.championship-mvp-medal){min-height:124px}.championship-mvp .championship-mvp-medal{width:104px;height:124px}}
+#hub-screen[data-view=championship] .championship-heading{display:flex;align-items:center;gap:14px}
+.championship-heading>div:last-child{min-width:0}
+.championship-heading-logo{flex:0 0 56px;display:flex;align-items:center;justify-content:center}
+.championship-heading-logo .hof-org-logo,.championship-heading-logo .hof-org-initials{width:56px;height:56px}
+#hub-screen[data-view=championship] .championship-heading h2{overflow-wrap:anywhere}
+.championship-title-divider{color:#85a5ba;font-weight:400}
+#hub-screen[data-view=championship] .hub-event-summary{flex-wrap:wrap}
+#hub-screen[data-view=championship] .hub-event-summary .championship-winner{display:flex;align-items:center;gap:12px;min-width:0;flex:1 1 220px;margin:0}
+.championship-winner>span:last-child{display:flex;flex-direction:column;gap:5px;min-width:0}
+.championship-winner strong{overflow-wrap:anywhere}
+.championship-winner .club-logos{flex:0 0 auto;display:flex;gap:4px}
+.championship-winner .club-logo{width:44px;height:44px;flex:0 0 44px}
+@media(max-width:700px){
+ #hub-screen[data-view=championship] .championship-heading{gap:10px;padding:12px}
+ #hub-screen[data-view=championship] .championship-heading h2{font-size:19px;margin:5px 0}
+ .championship-heading-logo{flex-basis:44px}
+ .championship-heading-logo .hof-org-logo,.championship-heading-logo .hof-org-initials{width:44px;height:44px}
+}

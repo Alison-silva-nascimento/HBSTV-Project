@@ -13,6 +13,7 @@ const findTeam=(name,year)=>{if(/^(gt|legendaryteam)$/.test(norm(name)))return y
 window.getTeamProfileHref=(name,year)=>{const t=findTeam(name,year);return t?'#time/'+t.id:'#times';};
 function oneLogo(logo,name,size=''){if(!logo)return `<span class="club-logo club-initials ${size}" aria-label="${esc(name)}">${esc(name.slice(0,2))}</span>`;const c=logo.crop;return `<span class="club-logo ${size}"><img src="${esc(logo.src)}" alt="Logo ${esc(name)}" style="width:${100/c.w}%;height:${100/c.h}%;left:${-100*c.x/c.w}%;top:${-100*c.y/c.h}%"></span>`;}
 function logo(t,size=''){return `<span class="club-logos">${oneLogo(t.logo,t.name,size)}${t.extraLogo?oneLogo(t.extraLogo,'Goblins Cheating',size):''}</span>`;}
+window.renderTeamEmblem=(team,size='')=>logo(team,size);
 const screen=document.createElement('section');screen.id='team-profile-screen';screen.hidden=true;document.querySelector('.content').append(screen);
 let clubYear='',memberQuery='',directoryQuery='';
 const niceTitle=s=>s.replace(/\s*\[TIER[^\]]*\]/gi,'').replace(/\s*\|\s*/g,' | ').replace(/^(GSC|GSE|LCB|PNL|WHL|ESC|TSL|SUVOH|ACE|MAWARE|RANK S|GZ)\s+(?!\|)(.+)$/i,'$1 | $2');
