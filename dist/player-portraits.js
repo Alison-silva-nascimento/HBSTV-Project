@@ -4,6 +4,7 @@
   window.getPlayerPortrait=name=>portraits[window.HBSTV?.key(name)||key(name)]||null;
   window.getPlayerRankingPortrait=(name,year,rank)=>{
     const id=window.HBSTV?.key(name)||key(name);
+    if(id==='sharp'&&Number(year)===2020&&Number(rank)===1)return {src:'assets/players/sharp-top1.png',alt:'Gabriel SharP segurando a medalha de Top 1 de 2020'};
     if(id==='sansey'&&Number(year)===2017&&Number(rank)===1)return {src:'assets/players/sansey-top1.png',alt:'Alisson SanSey segurando a medalha de Top 1 de 2017'};
     if(id==='rn'&&Number(year)===2019&&Number(rank)===1)return {src:'assets/players/rn-top1.png',alt:'Kauan RN segurando a medalha de Top 1 de 2019'};
     return id==='4i2o'&&Number(rank)===1&&[2018,2021].includes(Number(year))
