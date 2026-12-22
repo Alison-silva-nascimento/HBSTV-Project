@@ -1,5 +1,5 @@
 (()=>{
-  const mvpPortraits={insani:{src:'assets/players/insani-mvp.png',alt:'Roberto Insani segurando a medalha de MVP'},strong:{src:'assets/players/strong-mvp.png',alt:'Victor StronG segurando a medalha de MVP'},rn:{src:'assets/players/rn-mvp.png',alt:'Kauan RN segurando a medalha de MVP'},'4i2o':{src:'assets/players/4i20-mvp.png',alt:'Leonardo 4i20 segurando a medalha de MVP'},shelzz:{src:'assets/players/shelzz-mvp.png',alt:'Alysson ShelzZ segurando a medalha de MVP'}};
+  const mvpPortraits={insani:{src:'assets/players/insani-mvp.png',alt:'Roberto Insani segurando a medalha de MVP'},strong:{src:'assets/players/strong-mvp.png',alt:'Victor StronG segurando a medalha de MVP'},rn:{src:'assets/players/rn-mvp.png',alt:'Kauan RN segurando a medalha de MVP'},'4i2o':{src:'assets/players/4i20-mvp.png',alt:'Leonardo 4i20 segurando a medalha de MVP'},shelzz:{src:'assets/players/shelzz-mvp-2026.png',alt:'Alysson ShelzZ segurando a medalha de MVP'}};
   window.renderChampionshipAwards=event=>{
     const H=window.HBSTV,esc=escapeHtml;
     function player(id,kind,featured=false){
