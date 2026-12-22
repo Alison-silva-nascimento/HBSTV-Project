@@ -2312,7 +2312,9 @@ window.HBSTV_DATABASE = {
       "aliases": [
         "Balboa"
       ],
-      "realNames": [],
+      "realNames": [
+        "Gustavo"
+      ],
       "teams": [
         {
           "id": "astralis",
@@ -2337,6 +2339,9 @@ window.HBSTV_DATABASE = {
       "evps": [],
       "rankings": [],
       "awards": [],
+      "nationality": "BR",
+      "retired": true,
+      "active": false,
       "topFiveTeams": [
         {
           "teamId": "astralis",
@@ -4721,6 +4726,26 @@ window.HBSTV_DATABASE = {
           "source": "ak-de-ouro-awards"
         }
       ],
+      "topFiveTeams": []
+    },
+    {
+      "id": "embra",
+      "name": "Embra",
+      "aliases": [
+        "Embra"
+      ],
+      "realNames": [
+        "Luis"
+      ],
+      "teams": [],
+      "titles": [],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": [],
+      "nationality": "BR",
+      "retired": true,
+      "active": false,
       "topFiveTeams": []
     },
     {
@@ -8716,7 +8741,9 @@ window.HBSTV_DATABASE = {
       "aliases": [
         "Jest"
       ],
-      "realNames": [],
+      "realNames": [
+        "Eduardo"
+      ],
       "teams": [
         {
           "id": "exeteam",

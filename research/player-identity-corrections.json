@@ -81,5 +81,24 @@
     "nationality": "BR",
     "retired": true,
     "hallOfFame": true
+  },
+  "balboa": {
+    "name": "Balboa",
+    "realName": "Gustavo",
+    "retired": true,
+    "active": false,
+    "nationality": "BR"
+  },
+  "embra": {
+    "name": "Embra",
+    "realName": "Luis",
+    "retired": true,
+    "active": false,
+    "nationality": "BR",
+    "registered": true
+  },
+  "jest": {
+    "name": "Jest",
+    "realName": "Eduardo"
   }
 }
