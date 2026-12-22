@@ -352,6 +352,13 @@ window.HBSTV_DATABASE = {
           "source": "major-history",
           "sourceImage": "assets/archive/4ed7f41456f8697e77c6.jpg",
           "major": true
+        },
+        {
+          "id": "2020:tslrenovatedgameleague",
+          "title": "TSL | Renovated Game League",
+          "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "evps": [
@@ -11358,7 +11365,15 @@ window.HBSTV_DATABASE = {
         }
       ],
       "mvps": [],
-      "evps": [],
+      "evps": [
+        {
+          "id": "2020:tslrenovatedgameleague",
+          "title": "TSL | Renovated Game League",
+          "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "rankings": [
         {
           "year": 2020,
@@ -14559,6 +14574,13 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "major": false,
           "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:tslrenovatedgameleague",
+          "title": "TSL | Renovated Game League",
+          "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "rankings": [
@@ -15101,6 +15123,13 @@ window.HBSTV_DATABASE = {
           "title": "GSE | MAJOR Adrenaline",
           "year": 2020,
           "major": true,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:tslrenovatedgameleague",
+          "title": "TSL | Renovated Game League",
+          "year": 2020,
+          "major": false,
           "source": "owner-confirmed"
         }
       ],
@@ -21581,6 +21610,13 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "major": false,
           "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:tslrenovatedgameleague",
+          "title": "TSL | Renovated Game League",
+          "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "rankings": [
@@ -25226,9 +25262,15 @@ window.HBSTV_DATABASE = {
         "pentaesports"
       ],
       "roster": [],
-      "mvps": [],
+      "mvps": [
+        "4i2o"
+      ],
       "evps": [
-        "sharp"
+        "sharp",
+        "rn",
+        "ryota",
+        "nescau",
+        "zenn"
       ],
       "sources": [
         "top-1-teams-of-years",
