@@ -16,7 +16,10 @@
   },
   "ezeq": {
     "name": "Ezeq",
-    "realName": "Ezequiel"
+    "realName": "Ezequiel",
+    "retired": true,
+    "active": false,
+    "nationality": "BR"
   },
   "cheaprain": {
     "name": "CheapRain",
@@ -103,5 +106,23 @@
     "retired": true,
     "active": false,
     "nationality": "UY"
+  },
+  "zdr": {
+    "name": "ZDR",
+    "realName": "Alyson"
+  },
+  "helix": {
+    "name": "Helix",
+    "realName": "Gabriel",
+    "retired": false,
+    "active": true,
+    "nationality": "BR"
+  },
+  "sharp": {
+    "name": "SharP",
+    "realName": "Gabriel",
+    "retired": true,
+    "active": false,
+    "nationality": "BR"
   }
 }

@@ -3804,7 +3804,10 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": true,
+      "active": false,
+      "nationality": "BR"
     },
     {
       "id": "fabri",
@@ -5575,7 +5578,10 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": false,
+      "active": true,
+      "nationality": "BR"
     },
     {
       "id": "henzo",
@@ -12220,7 +12226,9 @@ window.HBSTV_PLAYER_INDEX = {
         "SHARP",
         "Sharp"
       ],
-      "realNames": [],
+      "realNames": [
+        "Gabriel"
+      ],
       "teams": [
         {
           "id": "sx",
@@ -12349,7 +12357,10 @@ window.HBSTV_PLAYER_INDEX = {
           "sourceImage": "assets/archive/127015a4498591f58c89.png",
           "source": "ak-de-ouro-awards"
         }
-      ]
+      ],
+      "retired": true,
+      "active": false,
+      "nationality": "BR"
     },
     {
       "id": "shelzz",
@@ -15400,8 +15411,8 @@ window.HBSTV_PLAYER_INDEX = {
         "ZELDRIS"
       ],
       "realNames": [
-        "Alyson",
-        "Allysson"
+        "Allysson",
+        "Alyson"
       ],
       "teams": [
         {

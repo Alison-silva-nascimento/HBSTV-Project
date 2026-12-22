@@ -11,7 +11,7 @@
     if(typeof code==='string'&&code.trim()){
       try{nationality=/^[a-z]{2}$/i.test(code)?new Intl.DisplayNames(['pt-BR'],{type:'region'}).of(code.toUpperCase()):code;}catch{nationality=unknown;}
     }
-    const retired=player?.retired===true||summary.retired===true;
+    const retired=player?.active!==true&&(player?.retired===true||summary.retired===true);
     const status=retired?'Aposentado':player?.active===true?'Em atividade':unknown;
     const major=Number(summary.major??titles.filter(r=>window.isPlayerMajorTitle?.(r)).length)||0;
     const majorLabel=major?`<span class="hof-major-badge">${major} ${major===1?'Major conquistado':'Majors conquistados'}</span>`:'<span class="hof-no-major">Nenhum registrado</span>';

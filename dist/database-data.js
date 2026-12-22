@@ -5153,7 +5153,9 @@ window.HBSTV_DATABASE = {
           "rank": 4
         }
       ],
-      "retired": true
+      "retired": true,
+      "active": false,
+      "nationality": "BR"
     },
     {
       "id": "fabri",
@@ -7836,7 +7838,9 @@ window.HBSTV_DATABASE = {
           "rank": 4
         }
       ],
-      "retired": true
+      "retired": false,
+      "active": true,
+      "nationality": "BR"
     },
     {
       "id": "henzo",
@@ -16621,7 +16625,9 @@ window.HBSTV_DATABASE = {
         "SHARP",
         "Sharp"
       ],
-      "realNames": [],
+      "realNames": [
+        "Gabriel"
+      ],
       "teams": [
         {
           "id": "sx",
@@ -16919,7 +16925,9 @@ window.HBSTV_DATABASE = {
           "rank": 4
         }
       ],
-      "retired": true
+      "retired": true,
+      "active": false,
+      "nationality": "BR"
     },
     {
       "id": "shelzz",
@@ -21020,8 +21028,8 @@ window.HBSTV_DATABASE = {
         "ZELDRIS"
       ],
       "realNames": [
-        "Alyson",
-        "Allysson"
+        "Allysson",
+        "Alyson"
       ],
       "teams": [
         {

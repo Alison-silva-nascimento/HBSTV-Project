@@ -110,7 +110,7 @@ for (const player of index.players) {
 }
 const retiredTeamIds = new Set(['luvv', 'gc2018', 'gc2019']);
 for (const player of index.players) {
-  if (player.id === 'fabri' || player.teams.some(team => retiredTeamIds.has(team.id))) {
+  if (player.active !== true && (player.id === 'fabri' || player.teams.some(team => retiredTeamIds.has(team.id)))) {
     player.retired = true;
   }
 }
