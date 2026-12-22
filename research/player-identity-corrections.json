@@ -124,5 +124,19 @@
     "retired": true,
     "active": false,
     "nationality": "BR"
+  },
+  "lucky": {
+    "name": "Lucky",
+    "realName": "Lucas",
+    "nationality": "BR",
+    "active": true,
+    "retired": false
+  },
+  "hardzera": {
+    "name": "Hardzera",
+    "realName": "Matheus",
+    "nationality": "BR",
+    "active": false,
+    "retired": true
   }
 }

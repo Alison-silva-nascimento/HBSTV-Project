@@ -7147,7 +7147,9 @@ window.HBSTV_DATABASE = {
         "HARDZERA",
         "hard"
       ],
-      "realNames": [],
+      "realNames": [
+        "Matheus"
+      ],
       "teams": [
         {
           "id": "iklegends",
@@ -7343,6 +7345,9 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "nationality": "BR",
+      "retired": true,
+      "active": false,
       "historicalTitles": [
         {
           "id": "2018:tslcbbs20",
@@ -7478,8 +7483,7 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "rank": 4
         }
-      ],
-      "retired": true
+      ]
     },
     {
       "id": "helix",
@@ -9716,7 +9720,9 @@ window.HBSTV_DATABASE = {
       "aliases": [
         "Lucky"
       ],
-      "realNames": [],
+      "realNames": [
+        "Lucas"
+      ],
       "teams": [
         {
           "id": "iklegends",
@@ -9856,6 +9862,9 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "nationality": "BR",
+      "retired": false,
+      "active": true,
       "topFiveTeams": [
         {
           "teamId": "iklegends",

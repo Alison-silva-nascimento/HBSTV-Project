@@ -5155,7 +5155,9 @@ window.HBSTV_PLAYER_INDEX = {
         "HARDZERA",
         "hard"
       ],
-      "realNames": [],
+      "realNames": [
+        "Matheus"
+      ],
       "teams": [
         {
           "id": "iklegends",
@@ -5343,7 +5345,10 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "nationality": "BR",
+      "retired": true,
+      "active": false
     },
     {
       "id": "helix",
@@ -7123,7 +7128,9 @@ window.HBSTV_PLAYER_INDEX = {
       "aliases": [
         "Lucky"
       ],
-      "realNames": [],
+      "realNames": [
+        "Lucas"
+      ],
       "teams": [
         {
           "id": "iklegends",
@@ -7262,7 +7269,10 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "nationality": "BR",
+      "retired": false,
+      "active": true
     },
     {
       "id": "madara",
