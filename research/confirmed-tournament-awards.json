@@ -267,14 +267,14 @@
     "title": "TSL | Hardness Pro League Season 2",
     "year": 2018,
     "mvp": [
-      "Kmblack"
+      "Hardzera"
     ],
     "evps": [
       "Thyago",
-      "Whartog",
-      "Hardzera",
+      "Teco",
+      "SoulZuhn",
       "Andr3",
-      "4i20"
+      "Astr0"
     ]
   },
   {
@@ -454,6 +454,36 @@
       "Zunhn",
       "ArroW",
       "Carp3dieM"
+    ]
+  },
+  {
+    "id": "2019:tslnodusleague",
+    "title": "TSL | NODUS LEAGUE",
+    "year": 2019,
+    "mvp": [
+      "Sk4rpier"
+    ],
+    "evps": [
+      "PoweR",
+      "Carp3dieM",
+      "TEC",
+      "ErickNTC",
+      "Knustjex"
+    ]
+  },
+  {
+    "id": "2018:tslmajorcupoctober",
+    "title": "TSL | MAJOR CUP OCTOBER",
+    "year": 2018,
+    "mvp": [
+      "VamP"
+    ],
+    "evps": [
+      "FooXy",
+      "FELPS",
+      "Briza",
+      "MonsteR",
+      "LaN"
     ]
   }
 ]

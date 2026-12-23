@@ -401,5 +401,57 @@
     ],
     "rosterConfirmed": true,
     "source": "Campeão e elenco confirmados pelo responsável pelo site."
+  },
+  {
+    "team": "PC",
+    "year": 2019,
+    "titles": [
+      "TSL | NODUS LEAGUE 2019"
+    ],
+    "players": [
+      "Sk4rpier",
+      "PoweR",
+      "Carp3dieM",
+      "Knustjex",
+      "Mambo"
+    ],
+    "rosterConfirmed": true,
+    "source": "Campeão e elenco confirmados pelo responsável pelo site."
+  },
+  {
+    "team": "CSR",
+    "year": 2018,
+    "titles": [
+      "TSL | MAJOR CUP OCTOBER 2018"
+    ],
+    "players": [
+      "VamP",
+      "FooXy",
+      "Andr3",
+      "Fomezero",
+      "COOKIE",
+      "Kmblack",
+      "s1mple",
+      "Hardzera",
+      "Whartog"
+    ],
+    "rosterConfirmed": true,
+    "source": "Campeão e elenco da edição October confirmados pelo responsável pelo site."
+  },
+  {
+    "team": "C9",
+    "year": 2018,
+    "titles": [
+      "TSL | Hardness Pro League Season 2 2018"
+    ],
+    "players": [
+      "SoulZuhn",
+      "Thyago",
+      "B1eL",
+      "W1nzZ",
+      "Elige"
+    ],
+    "rosterConfirmed": true,
+    "source": "Campeão e elenco da Season 2 corrigidos pelo responsável pelo site."
   }
 ]

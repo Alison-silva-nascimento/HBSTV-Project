@@ -51,7 +51,8 @@ window.HBSTV_PLAYER_INDEX = {
     "and3": "Andr3",
     "hd2": "H2D",
     "djeni": "COOKIE",
-    "zuhn": "Zunhn"
+    "zuhn": "Zunhn",
+    "sk4pier": "Sk4rpier"
   },
   "players": [
     {
@@ -1457,8 +1458,8 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2018:tslhardnessproleagues2",
-          "title": "TSL | Hardness Pro League Season 2",
+          "id": "2018:tslmajorcupoctober",
+          "title": "TSL | MAJOR CUP OCTOBER 2018",
           "year": 2018,
           "teamId": "crazyshadows",
           "team": "CRAZY SHADOWS",
@@ -1722,6 +1723,38 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "D2W",
           "major": false,
           "source": "events-2024"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
+      "id": "b1el",
+      "name": "B1eL",
+      "aliases": [
+        "B1eL"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "c9",
+          "name": "C9",
+          "years": [
+            2018
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2018:tslhardnessproleagues2",
+          "title": "TSL | Hardness Pro League Season 2",
+          "year": 2018,
+          "teamId": "c9",
+          "team": "C9",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -2871,6 +2904,13 @@ window.HBSTV_PLAYER_INDEX = {
           "years": [
             2020
           ]
+        },
+        {
+          "id": "primeirocomando",
+          "name": "PRIMEIRO COMANDO",
+          "years": [
+            2019
+          ]
         }
       ],
       "titles": [
@@ -2880,6 +2920,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2020,
           "teamId": "v7",
           "team": "V7",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:tslnodusleague",
+          "title": "TSL | NODUS LEAGUE 2019",
+          "year": 2019,
+          "teamId": "primeirocomando",
+          "team": "PRIMEIRO COMANDO",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -3177,8 +3226,8 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2018:tslhardnessproleagues2",
-          "title": "TSL | Hardness Pro League Season 2",
+          "id": "2018:tslmajorcupoctober",
+          "title": "TSL | MAJOR CUP OCTOBER 2018",
           "year": 2018,
           "teamId": "crazyshadows",
           "team": "CRAZY SHADOWS",
@@ -3300,38 +3349,6 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "FENIX",
           "major": false,
           "source": "events-2024"
-        }
-      ],
-      "mvps": [],
-      "evps": [],
-      "rankings": [],
-      "awards": []
-    },
-    {
-      "id": "daddy",
-      "name": "Daddy",
-      "aliases": [
-        "Daddy"
-      ],
-      "realNames": [],
-      "teams": [
-        {
-          "id": "crazyshadows",
-          "name": "CRAZY SHADOWS",
-          "years": [
-            2018
-          ]
-        }
-      ],
-      "titles": [
-        {
-          "id": "2018:tslhardnessproleagues2",
-          "title": "TSL | Hardness Pro League Season 2",
-          "year": 2018,
-          "teamId": "crazyshadows",
-          "team": "CRAZY SHADOWS",
-          "major": false,
-          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -3850,6 +3867,38 @@ window.HBSTV_PLAYER_INDEX = {
       ]
     },
     {
+      "id": "elige",
+      "name": "Elige",
+      "aliases": [
+        "Elige"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "c9",
+          "name": "C9",
+          "years": [
+            2018
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2018:tslhardnessproleagues2",
+          "title": "TSL | Hardness Pro League Season 2",
+          "year": 2018,
+          "teamId": "c9",
+          "team": "C9",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
       "id": "embra",
       "name": "Embra",
       "aliases": [
@@ -3965,6 +4014,20 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "events-2023"
         }
       ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
+      "id": "erickntc",
+      "name": "ErickNTC",
+      "aliases": [
+        "ErickNTC"
+      ],
+      "realNames": [],
+      "teams": [],
+      "titles": [],
       "mvps": [],
       "evps": [],
       "rankings": [],
@@ -4691,8 +4754,8 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "titles": [
         {
-          "id": "2018:tslhardnessproleagues2",
-          "title": "TSL | Hardness Pro League Season 2",
+          "id": "2018:tslmajorcupoctober",
+          "title": "TSL | MAJOR CUP OCTOBER 2018",
           "year": 2018,
           "teamId": "crazyshadows",
           "team": "CRAZY SHADOWS",
@@ -4740,8 +4803,8 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2018:tslhardnessproleagues2",
-          "title": "TSL | Hardness Pro League Season 2",
+          "id": "2018:tslmajorcupoctober",
+          "title": "TSL | MAJOR CUP OCTOBER 2018",
           "year": 2018,
           "teamId": "crazyshadows",
           "team": "CRAZY SHADOWS",
@@ -5802,8 +5865,8 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "events-2024"
         },
         {
-          "id": "2018:tslhardnessproleagues2",
-          "title": "TSL | Hardness Pro League Season 2",
+          "id": "2018:tslmajorcupoctober",
+          "title": "TSL | MAJOR CUP OCTOBER 2018",
           "year": 2018,
           "teamId": "crazyshadows",
           "team": "CRAZY SHADOWS",
@@ -7246,6 +7309,15 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         },
         {
+          "id": "2018:tslmajorcupoctober",
+          "title": "TSL | MAJOR CUP OCTOBER 2018",
+          "year": 2018,
+          "teamId": "crazyshadows",
+          "team": "CRAZY SHADOWS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2018:tslmundial",
           "title": "TSL | MUNDIAL 2018",
           "year": 2018,
@@ -7442,6 +7514,38 @@ window.HBSTV_PLAYER_INDEX = {
       "retired": true
     },
     {
+      "id": "knustjex",
+      "name": "Knustjex",
+      "aliases": [
+        "Knustjex"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "primeirocomando",
+          "name": "PRIMEIRO COMANDO",
+          "years": [
+            2019
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2019:tslnodusleague",
+          "title": "TSL | NODUS LEAGUE 2019",
+          "year": 2019,
+          "teamId": "primeirocomando",
+          "team": "PRIMEIRO COMANDO",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
       "id": "krein",
       "name": "KreiN",
       "aliases": [
@@ -7618,6 +7722,20 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "events-2023"
         }
       ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
+      "id": "lan",
+      "name": "LaN",
+      "aliases": [
+        "LaN"
+      ],
+      "realNames": [],
+      "teams": [],
+      "titles": [],
       "mvps": [],
       "evps": [],
       "rankings": [],
@@ -7985,6 +8103,38 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "Svicious",
           "major": false,
           "source": "events-2023"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
+      "id": "mambo",
+      "name": "Mambo",
+      "aliases": [
+        "Mambo"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "primeirocomando",
+          "name": "PRIMEIRO COMANDO",
+          "years": [
+            2019
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2019:tslnodusleague",
+          "title": "TSL | NODUS LEAGUE 2019",
+          "year": 2019,
+          "teamId": "primeirocomando",
+          "team": "PRIMEIRO COMANDO",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -10777,6 +10927,13 @@ window.HBSTV_PLAYER_INDEX = {
       "realNames": [],
       "teams": [
         {
+          "id": "primeirocomando",
+          "name": "PRIMEIRO COMANDO",
+          "years": [
+            2019
+          ]
+        },
+        {
           "id": "razer",
           "name": "RAZER",
           "years": [
@@ -10784,7 +10941,17 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         }
       ],
-      "titles": [],
+      "titles": [
+        {
+          "id": "2019:tslnodusleague",
+          "title": "TSL | NODUS LEAGUE 2019",
+          "year": 2019,
+          "teamId": "primeirocomando",
+          "team": "PRIMEIRO COMANDO",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "mvps": [],
       "evps": [
         {
@@ -11981,8 +12148,8 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2018:tslhardnessproleagues2",
-          "title": "TSL | Hardness Pro League Season 2",
+          "id": "2018:tslmajorcupoctober",
+          "title": "TSL | MAJOR CUP OCTOBER 2018",
           "year": 2018,
           "teamId": "crazyshadows",
           "team": "CRAZY SHADOWS",
@@ -13567,6 +13734,38 @@ window.HBSTV_PLAYER_INDEX = {
       "awards": []
     },
     {
+      "id": "sk4rpier",
+      "name": "Sk4rpier",
+      "aliases": [
+        "Sk4rpier"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "primeirocomando",
+          "name": "PRIMEIRO COMANDO",
+          "years": [
+            2019
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2019:tslnodusleague",
+          "title": "TSL | NODUS LEAGUE 2019",
+          "year": 2019,
+          "teamId": "primeirocomando",
+          "team": "PRIMEIRO COMANDO",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
       "id": "skillzes",
       "name": "Skillzes",
       "aliases": [
@@ -13661,6 +13860,38 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2018,
           "teamId": "pentaesports2018",
           "team": "PENTA eSports 2018",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
+      "id": "soulzuhn",
+      "name": "SoulZuhn",
+      "aliases": [
+        "SoulZuhn"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "c9",
+          "name": "C9",
+          "years": [
+            2018
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2018:tslhardnessproleagues2",
+          "title": "TSL | Hardness Pro League Season 2",
+          "year": 2018,
+          "teamId": "c9",
+          "team": "C9",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -15019,6 +15250,34 @@ window.HBSTV_PLAYER_INDEX = {
       "awards": []
     },
     {
+      "id": "tec",
+      "name": "TEC",
+      "aliases": [
+        "TEC"
+      ],
+      "realNames": [],
+      "teams": [],
+      "titles": [],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
+      "id": "teco",
+      "name": "Teco",
+      "aliases": [
+        "Teco"
+      ],
+      "realNames": [],
+      "teams": [],
+      "titles": [],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
       "id": "tenz",
       "name": "TENZ",
       "aliases": [
@@ -15171,8 +15430,26 @@ window.HBSTV_PLAYER_INDEX = {
         "Thyago"
       ],
       "realNames": [],
-      "teams": [],
-      "titles": [],
+      "teams": [
+        {
+          "id": "c9",
+          "name": "C9",
+          "years": [
+            2018
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2018:tslhardnessproleagues2",
+          "title": "TSL | Hardness Pro League Season 2",
+          "year": 2018,
+          "teamId": "c9",
+          "team": "C9",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "mvps": [],
       "evps": [],
       "rankings": [],
@@ -15523,6 +15800,13 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "crazyshadows",
+          "name": "CRAZY SHADOWS",
+          "years": [
+            2018
+          ]
+        },
+        {
           "id": "gc2018",
           "name": "GC 2018",
           "years": [
@@ -15531,6 +15815,15 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "titles": [
+        {
+          "id": "2018:tslmajorcupoctober",
+          "title": "TSL | MAJOR CUP OCTOBER 2018",
+          "year": 2018,
+          "teamId": "crazyshadows",
+          "team": "CRAZY SHADOWS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "major:188f48896736e07cbe4d",
           "title": "TSL | MAJOR PREMIERE 2.0",
@@ -15719,6 +16012,38 @@ window.HBSTV_PLAYER_INDEX = {
       "awards": []
     },
     {
+      "id": "w1nzz",
+      "name": "W1nzZ",
+      "aliases": [
+        "W1nzZ"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "c9",
+          "name": "C9",
+          "years": [
+            2018
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2018:tslhardnessproleagues2",
+          "title": "TSL | Hardness Pro League Season 2",
+          "year": 2018,
+          "teamId": "c9",
+          "team": "C9",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
       "id": "warthog",
       "name": "WARTHOG",
       "aliases": [
@@ -15807,8 +16132,8 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "titles": [
         {
-          "id": "2018:tslhardnessproleagues2",
-          "title": "TSL | Hardness Pro League Season 2",
+          "id": "2018:tslmajorcupoctober",
+          "title": "TSL | MAJOR CUP OCTOBER 2018",
           "year": 2018,
           "teamId": "crazyshadows",
           "team": "CRAZY SHADOWS",

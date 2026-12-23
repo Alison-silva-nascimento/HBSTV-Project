@@ -6343,22 +6343,23 @@ window.HBSTV_TEAMS = [
         ]
       },
       {
-        "id": "2018:tslhardnessproleagues2",
-        "title": "TSL | Hardness Pro League Season 2",
+        "id": "2018:tslmajorcupoctober",
+        "title": "TSL | MAJOR CUP OCTOBER 2018",
         "year": 2018,
         "source": "owner-confirmed",
-        "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+        "sourceNote": "Campeão e elenco da edição October confirmados pelo responsável pelo site.",
         "manual": true,
         "major": false,
         "roster": [
-          "COOKIE",
-          "Whartog",
+          "VamP",
           "FooXy",
-          "Hardzera",
-          "s1mple",
-          "Daddy",
+          "Andr3",
           "Fomezero",
-          "Andr3"
+          "COOKIE",
+          "Kmblack",
+          "s1mple",
+          "Hardzera",
+          "Whartog"
         ]
       }
     ],
@@ -6383,7 +6384,7 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "Campeão e elenco corrigidos pelo responsável pelo site.",
-          "owner-confirmed"
+          "Campeão e elenco da edição October confirmados pelo responsável pelo site."
         ]
       },
       {
@@ -6404,7 +6405,17 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "Campeão e elenco corrigidos pelo responsável pelo site.",
-          "owner-confirmed"
+          "Campeão e elenco da edição October confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "fomezero",
+        "name": "Fomezero",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Campeão e elenco da edição October confirmados pelo responsável pelo site."
         ]
       },
       {
@@ -6415,7 +6426,7 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "Campeão e elenco corrigidos pelo responsável pelo site.",
-          "owner-confirmed"
+          "Campeão e elenco da edição October confirmados pelo responsável pelo site."
         ]
       },
       {
@@ -6429,13 +6440,25 @@ window.HBSTV_TEAMS = [
         ]
       },
       {
+        "id": "hardzera",
+        "name": "Hardzera",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Passagem registrada no Hall of Fame. Temporada não informada.",
+          "Campeão e elenco da edição October confirmados pelo responsável pelo site."
+        ]
+      },
+      {
         "id": "kmblack",
         "name": "Kmblack",
         "years": [
           2018
         ],
         "sources": [
-          "Campeão e elenco corrigidos pelo responsável pelo site."
+          "Campeão e elenco corrigidos pelo responsável pelo site.",
+          "Campeão e elenco da edição October confirmados pelo responsável pelo site."
         ]
       },
       {
@@ -6446,26 +6469,17 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "Campeão e elenco corrigidos pelo responsável pelo site.",
-          "owner-confirmed"
+          "Campeão e elenco da edição October confirmados pelo responsável pelo site."
         ]
       },
       {
-        "id": "hardzera",
-        "name": "Hardzera",
+        "id": "vamp",
+        "name": "VamP",
         "years": [
           2018
         ],
         "sources": [
-          "Passagem registrada no Hall of Fame. Temporada não informada.",
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "strong",
-        "name": "StronG",
-        "years": [],
-        "sources": [
-          "Passagem registrada no Hall of Fame. Temporada não informada."
+          "Campeão e elenco da edição October confirmados pelo responsável pelo site."
         ]
       },
       {
@@ -6475,27 +6489,15 @@ window.HBSTV_TEAMS = [
           2018
         ],
         "sources": [
-          "owner-confirmed"
+          "Campeão e elenco da edição October confirmados pelo responsável pelo site."
         ]
       },
       {
-        "id": "daddy",
-        "name": "Daddy",
-        "years": [
-          2018
-        ],
+        "id": "strong",
+        "name": "StronG",
+        "years": [],
         "sources": [
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "fomezero",
-        "name": "Fomezero",
-        "years": [
-          2018
-        ],
-        "sources": [
-          "owner-confirmed"
+          "Passagem registrada no Hall of Fame. Temporada não informada."
         ]
       }
     ],
@@ -8654,6 +8656,90 @@ window.HBSTV_TEAMS = [
     "searchAliases": []
   },
   {
+    "id": "c9",
+    "name": "C9",
+    "aliases": [
+      "C9"
+    ],
+    "titles": [
+      {
+        "id": "2018:tslhardnessproleagues2",
+        "title": "TSL | Hardness Pro League Season 2",
+        "year": 2018,
+        "source": "owner-confirmed",
+        "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "SoulZuhn",
+          "Thyago",
+          "B1eL",
+          "W1nzZ",
+          "Elige"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "id": "b1el",
+        "name": "B1eL",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Campeão e elenco da Season 2 corrigidos pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "elige",
+        "name": "Elige",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Campeão e elenco da Season 2 corrigidos pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "soulzuhn",
+        "name": "SoulZuhn",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Campeão e elenco da Season 2 corrigidos pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "thyago",
+        "name": "Thyago",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Campeão e elenco da Season 2 corrigidos pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "w1nzz",
+        "name": "W1nzZ",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Campeão e elenco da Season 2 corrigidos pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      }
+    ],
+    "rankings": [],
+    "searchAliases": []
+  },
+  {
     "id": "chaos2020",
     "name": "CHAOS 2020",
     "aliases": [
@@ -10007,6 +10093,102 @@ window.HBSTV_TEAMS = [
     },
     "searchAliases": [
       "p4"
+    ]
+  },
+  {
+    "id": "primeirocomando",
+    "name": "PRIMEIRO COMANDO",
+    "aliases": [
+      "PRIMEIRO COMANDO",
+      "PC"
+    ],
+    "titles": [
+      {
+        "id": "2019:tslnodusleague",
+        "title": "TSL | NODUS LEAGUE 2019",
+        "year": 2019,
+        "source": "owner-confirmed",
+        "sourceNote": "Campeão e elenco confirmados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "Sk4rpier",
+          "PoweR",
+          "Carp3dieM",
+          "Knustjex",
+          "Mambo"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "id": "carp3diem",
+        "name": "Carp3dieM",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "Campeão e elenco confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "knustjex",
+        "name": "Knustjex",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "Campeão e elenco confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "mambo",
+        "name": "Mambo",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "Campeão e elenco confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "power",
+        "name": "PoweR",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "Campeão e elenco confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "sk4rpier",
+        "name": "Sk4rpier",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "Campeão e elenco confirmados pelo responsável pelo site."
+        ]
+      }
+    ],
+    "rankings": [
+      {
+        "year": 2019,
+        "rank": 3
+      }
+    ],
+    "logo": {
+      "src": "assets/archive/11cb7cafd00935923831.jpg",
+      "crop": {
+        "x": 0.16401273885350318,
+        "y": 0.4231311706629055,
+        "w": 0.17834394904458598,
+        "h": 0.15796897038081806
+      }
+    },
+    "searchAliases": [
+      "pc"
     ]
   },
   {
@@ -11661,33 +11843,6 @@ window.HBSTV_TEAMS = [
         "h": 1
       }
     }
-  },
-  {
-    "id": "primeirocomando",
-    "name": "PRIMEIRO COMANDO",
-    "aliases": [
-      "PRIMEIRO COMANDO"
-    ],
-    "titles": [],
-    "members": [],
-    "rankings": [
-      {
-        "year": 2019,
-        "rank": 3
-      }
-    ],
-    "logo": {
-      "src": "assets/archive/11cb7cafd00935923831.jpg",
-      "crop": {
-        "x": 0.16401273885350318,
-        "y": 0.4231311706629055,
-        "w": 0.17834394904458598,
-        "h": 0.15796897038081806
-      }
-    },
-    "searchAliases": [
-      "pc"
-    ]
   },
   {
     "id": "pyro",
