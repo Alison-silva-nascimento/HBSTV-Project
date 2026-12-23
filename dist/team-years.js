@@ -4,7 +4,7 @@ if(!data)return;
 const years=data.rankings.map(r=>r.year).sort((a,b)=>b-a);
 let year=years[0],mode='top5',query='';
 window.selectTeamRankingYear=value=>{if(years.includes(Number(value)))year=Number(value);};
-function singleEmblem(team,src){const c=team.logoCrop;if(!c)return `<span class="team-emblem team-initials">${esc(team.name.split(/\s+/).map(n=>n[0]).join('').slice(0,3))}</span>`;return `<span class="team-emblem"><img alt="Logo ${esc(team.name)}" src="${esc(src)}" style="width:${100/c.w}%;height:${100/c.h}%;left:${-100*c.x/c.w}%;top:${-100*c.y/c.h}%"></span>`;}
+function singleEmblem(team,src){src=team.logoSrc||src;const c=team.logoCrop;if(!c)return `<span class="team-emblem team-initials">${esc(team.name.split(/\s+/).map(n=>n[0]).join('').slice(0,3))}</span>`;return `<span class="team-emblem"><img alt="Logo ${esc(team.name)}" src="${esc(src)}" style="width:${100/c.w}%;height:${100/c.h}%;left:${-100*c.x/c.w}%;top:${-100*c.y/c.h}%"></span>`;}
 function emblem(team,src){if(!/Temp Stormy.*(?:GC|Goblins Cheating)/i.test(team.name))return singleEmblem(team,src);const gcRanking=data.rankings.find(r=>r.year===2018),gc=gcRanking.teams.find(t=>/GC 2018|GOBLINS CHEATING/i.test(t.name));return `<span class="team-emblem-pair">${singleEmblem({...team,name:'Temp Stormy'},src)}${singleEmblem({...gc,name:'Goblins Cheating'},gcRanking.sourceImage)}</span>`;}
 function player(label,country){
 const flag=country?`<i class="team-country" aria-label="${({BR:'Brasil',AR:'Argentina',LT:'Lituânia',DE:'Alemanha',ES:'Espanha',FR:'França',PL:'Polônia'})[country]||country}">${country}</i>`:'';

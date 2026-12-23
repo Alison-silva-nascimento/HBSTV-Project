@@ -471,6 +471,27 @@
       "ATK"
     ],
     "rosterConfirmed": true,
-    "source": "Campeão e elenco da edição December confirmados pelo responsável pelo site."
+    "source": "Campeão e elenco da edição December confirmados pelo responsável pelo site.",
+    "displayName": "AST 2018"
+  },
+  {
+    "team": "TECZ",
+    "displayName": "TECZ 2018",
+    "year": 2018,
+    "titles": [
+      "TSL | CBBS 1.0 2018"
+    ],
+    "players": [
+      "4kkp",
+      "Strong",
+      "KNS",
+      "Pasha",
+      "Kurt",
+      "TerroR",
+      "Brizado",
+      "Wash6K"
+    ],
+    "rosterConfirmed": true,
+    "source": "Campeão e elenco confirmados pelo responsável pelo site. Sem MVP ou EVPs registrados nesta edição."
   }
 ]

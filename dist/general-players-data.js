@@ -177,6 +177,13 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "sp3t",
+          "name": "SP3T",
+          "years": [
+            2020
+          ]
+        },
+        {
           "id": "razer",
           "name": "RAZER",
           "years": [
@@ -630,7 +637,7 @@ window.HBSTV_PLAYER_INDEX = {
         },
         {
           "id": "tecz",
-          "name": "TECZ",
+          "name": "TECZ 2018",
           "years": [
             2018
           ]
@@ -666,6 +673,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2018,
           "teamId": "pentaesports2018",
           "team": "PENTA eSports 2018",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2018:tslcbbs10",
+          "title": "TSL | CBBS 1.0 2018",
+          "year": 2018,
+          "teamId": "tecz",
+          "team": "TECZ 2018",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -1549,6 +1565,13 @@ window.HBSTV_PLAYER_INDEX = {
           "years": [
             2020
           ]
+        },
+        {
+          "id": "sp3t",
+          "name": "SP3T",
+          "years": [
+            2020
+          ]
         }
       ],
       "titles": [
@@ -1710,7 +1733,7 @@ window.HBSTV_PLAYER_INDEX = {
       "teams": [
         {
           "id": "astralis2018",
-          "name": "Astralis 2018",
+          "name": "AST 2018",
           "years": [
             2018
           ]
@@ -1722,7 +1745,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "TSL | MAJOR CUP DECEMBER 2018",
           "year": 2018,
           "teamId": "astralis2018",
-          "team": "Astralis 2018",
+          "team": "AST 2018",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -2470,6 +2493,13 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "tecz",
+          "name": "TECZ 2018",
+          "years": [
+            2018
+          ]
+        },
+        {
           "id": "shadowwarrior",
           "name": "SHADOW WARRIOR",
           "years": [
@@ -2513,6 +2543,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "GC 2018",
           "major": true,
           "source": "major-history"
+        },
+        {
+          "id": "2018:tslcbbs10",
+          "title": "TSL | CBBS 1.0 2018",
+          "year": 2018,
+          "teamId": "tecz",
+          "team": "TECZ 2018",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -5567,7 +5606,7 @@ window.HBSTV_PLAYER_INDEX = {
       "teams": [
         {
           "id": "astralis2018",
-          "name": "Astralis 2018",
+          "name": "AST 2018",
           "years": [
             2018
           ]
@@ -5579,7 +5618,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "TSL | MAJOR CUP DECEMBER 2018",
           "year": 2018,
           "teamId": "astralis2018",
-          "team": "Astralis 2018",
+          "team": "AST 2018",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -7352,7 +7391,7 @@ window.HBSTV_PLAYER_INDEX = {
         },
         {
           "id": "astralis2018",
-          "name": "Astralis 2018",
+          "name": "AST 2018",
           "years": [
             2018
           ]
@@ -7389,7 +7428,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "TSL | MAJOR CUP DECEMBER 2018",
           "year": 2018,
           "teamId": "astralis2018",
-          "team": "Astralis 2018",
+          "team": "AST 2018",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -7561,6 +7600,13 @@ window.HBSTV_PLAYER_INDEX = {
           "years": [
             2018
           ]
+        },
+        {
+          "id": "tecz",
+          "name": "TECZ 2018",
+          "years": [
+            2018
+          ]
         }
       ],
       "titles": [
@@ -7579,6 +7625,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2018,
           "teamId": "pentaesports2018",
           "team": "PENTA eSports 2018",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2018:tslcbbs10",
+          "title": "TSL | CBBS 1.0 2018",
+          "year": 2018,
+          "teamId": "tecz",
+          "team": "TECZ 2018",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -7703,8 +7758,26 @@ window.HBSTV_PLAYER_INDEX = {
         "Kurt"
       ],
       "realNames": [],
-      "teams": [],
-      "titles": [],
+      "teams": [
+        {
+          "id": "tecz",
+          "name": "TECZ 2018",
+          "years": [
+            2018
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2018:tslcbbs10",
+          "title": "TSL | CBBS 1.0 2018",
+          "year": 2018,
+          "teamId": "tecz",
+          "team": "TECZ 2018",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "mvps": [],
       "evps": [],
       "rankings": [],
@@ -9400,6 +9473,13 @@ window.HBSTV_PLAYER_INDEX = {
           "years": [
             2020
           ]
+        },
+        {
+          "id": "sp3t",
+          "name": "SP3T",
+          "years": [
+            2020
+          ]
         }
       ],
       "titles": [
@@ -10491,10 +10571,18 @@ window.HBSTV_PLAYER_INDEX = {
       "id": "page",
       "name": "Page",
       "aliases": [
-        "Page"
+        "Page",
+        "PaGe"
       ],
       "realNames": [],
       "teams": [
+        {
+          "id": "sp3t",
+          "name": "SP3T",
+          "years": [
+            2020
+          ]
+        },
         {
           "id": "pir4tas",
           "name": "PIR4TAS",
@@ -10667,6 +10755,13 @@ window.HBSTV_PLAYER_INDEX = {
           "years": [
             2018
           ]
+        },
+        {
+          "id": "tecz",
+          "name": "TECZ 2018",
+          "years": [
+            2018
+          ]
         }
       ],
       "titles": [
@@ -10694,6 +10789,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2018,
           "teamId": "selecaobr2018",
           "team": "SELEÇÃO BR 2018",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2018:tslcbbs10",
+          "title": "TSL | CBBS 1.0 2018",
+          "year": 2018,
+          "teamId": "tecz",
+          "team": "TECZ 2018",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -10755,6 +10859,28 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         }
       ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
+      "id": "passaro",
+      "name": "Passaro",
+      "aliases": [
+        "Passaro"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "sp3t",
+          "name": "SP3T",
+          "years": [
+            2020
+          ]
+        }
+      ],
+      "titles": [],
       "mvps": [],
       "evps": [],
       "rankings": [],
@@ -13678,7 +13804,7 @@ window.HBSTV_PLAYER_INDEX = {
       "teams": [
         {
           "id": "astralis2018",
-          "name": "Astralis 2018",
+          "name": "AST 2018",
           "years": [
             2018
           ]
@@ -13690,7 +13816,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "TSL | MAJOR CUP DECEMBER 2018",
           "year": 2018,
           "teamId": "astralis2018",
-          "team": "Astralis 2018",
+          "team": "AST 2018",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -14141,8 +14267,8 @@ window.HBSTV_PLAYER_INDEX = {
       "name": "Strong",
       "aliases": [
         "StronG",
-        "STRONG",
-        "Strong"
+        "Strong",
+        "STRONG"
       ],
       "realNames": [
         "Victor"
@@ -14165,6 +14291,13 @@ window.HBSTV_PLAYER_INDEX = {
         {
           "id": "selecaobr2018",
           "name": "SELEÇÃO BR 2018",
+          "years": [
+            2018
+          ]
+        },
+        {
+          "id": "tecz",
+          "name": "TECZ 2018",
           "years": [
             2018
           ]
@@ -14207,6 +14340,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2018,
           "teamId": "selecaobr2018",
           "team": "SELEÇÃO BR 2018",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2018:tslcbbs10",
+          "title": "TSL | CBBS 1.0 2018",
+          "year": 2018,
+          "teamId": "tecz",
+          "team": "TECZ 2018",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -15485,7 +15627,7 @@ window.HBSTV_PLAYER_INDEX = {
       "teams": [
         {
           "id": "astralis2018",
-          "name": "Astralis 2018",
+          "name": "AST 2018",
           "years": [
             2018
           ]
@@ -15493,6 +15635,13 @@ window.HBSTV_PLAYER_INDEX = {
         {
           "id": "stompatopteam",
           "name": "STOMPA TOP TEAM",
+          "years": [
+            2018
+          ]
+        },
+        {
+          "id": "tecz",
+          "name": "TECZ 2018",
           "years": [
             2018
           ]
@@ -15511,7 +15660,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "TSL | MAJOR CUP DECEMBER 2018",
           "year": 2018,
           "teamId": "astralis2018",
-          "team": "Astralis 2018",
+          "team": "AST 2018",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -15521,6 +15670,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2018,
           "teamId": "stompatopteam",
           "team": "STOMPA TOP TEAM",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2018:tslcbbs10",
+          "title": "TSL | CBBS 1.0 2018",
+          "year": 2018,
+          "teamId": "tecz",
+          "team": "TECZ 2018",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -15702,7 +15860,7 @@ window.HBSTV_PLAYER_INDEX = {
       "teams": [
         {
           "id": "astralis2018",
-          "name": "Astralis 2018",
+          "name": "AST 2018",
           "years": [
             2018
           ]
@@ -15714,7 +15872,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "TSL | MAJOR CUP DECEMBER 2018",
           "year": 2018,
           "teamId": "astralis2018",
-          "team": "Astralis 2018",
+          "team": "AST 2018",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -16260,6 +16418,38 @@ window.HBSTV_PLAYER_INDEX = {
       "awards": []
     },
     {
+      "id": "wash6k",
+      "name": "Wash6K",
+      "aliases": [
+        "Wash6K"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "tecz",
+          "name": "TECZ 2018",
+          "years": [
+            2018
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2018:tslcbbs10",
+          "title": "TSL | CBBS 1.0 2018",
+          "year": 2018,
+          "teamId": "tecz",
+          "team": "TECZ 2018",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
       "id": "wentyl",
       "name": "Wentyl",
       "aliases": [
@@ -16317,7 +16507,7 @@ window.HBSTV_PLAYER_INDEX = {
       "teams": [
         {
           "id": "astralis2018",
-          "name": "Astralis 2018",
+          "name": "AST 2018",
           "years": [
             2018
           ]
@@ -16329,7 +16519,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "TSL | MAJOR CUP DECEMBER 2018",
           "year": 2018,
           "teamId": "astralis2018",
-          "team": "Astralis 2018",
+          "team": "AST 2018",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -17244,7 +17434,7 @@ window.HBSTV_PLAYER_INDEX = {
       "teams": [
         {
           "id": "astralis2018",
-          "name": "Astralis 2018",
+          "name": "AST 2018",
           "years": [
             2018
           ]
@@ -17256,7 +17446,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "TSL | MAJOR CUP DECEMBER 2018",
           "year": 2018,
           "teamId": "astralis2018",
-          "team": "Astralis 2018",
+          "team": "AST 2018",
           "major": false,
           "source": "owner-confirmed"
         }

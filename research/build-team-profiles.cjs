@@ -94,4 +94,8 @@ for(const row of JSON.parse(fs.readFileSync('research/tournament-edition-correct
  t.titles.sort((a,b)=>b.year-a.year||a.title.localeCompare(b.title));
 }
 if(teams.has('st')&&teams.get('saintsteam')?.logo)teams.get('st').logo=teams.get('saintsteam').logo;
+for(const row of JSON.parse(fs.readFileSync('research/team-record-corrections.json','utf8'))){if(!row.displayName)continue;const t=team(row.team,row.year);t.name=row.displayName;if(!t.aliases.includes(row.displayName))t.aliases.push(row.displayName);if(!t.searchAliases.includes(norm(row.displayName)))t.searchAliases.push(norm(row.displayName));}
+for(const id of ['tecz','tecz2019'])if(teams.has(id))teams.get(id).logo={src:'assets/tecz-logo.png',crop:{x:0,y:0,w:1,h:1}};
+if(teams.has('v7'))teams.get('v7').logo={src:'assets/v7-logo.png',crop:{x:0,y:0,w:1,h:1}};
+if(teams.has('sp3t'))teams.get('sp3t').logo={src:'assets/sp3t-logo.png',crop:{x:0,y:0,w:1,h:1}};
 const list=[...teams.values()].sort((a,b)=>b.titles.length-a.titles.length||a.name.localeCompare(b.name));fs.writeFileSync('dist/team-profiles-data.js','window.HBSTV_TEAMS = '+JSON.stringify(list,null,2)+';\n');console.log(JSON.stringify({teams:list.length,titles:list.reduce((s,t)=>s+t.titles.length,0),memberships:list.reduce((s,t)=>s+t.members.length,0),championshipsWithRoster:list.flatMap(t=>t.titles).filter(r=>r.roster.length).length}));

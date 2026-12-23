@@ -715,15 +715,30 @@ window.RANKS_TEAM_YEARS = {
         },
         {
           "rank": 5,
-          "name": "VANGUARD ELITE",
-          "roster": [],
+          "name": "SP3T",
+          "roster": [
+            "4i20",
+            "4kkp",
+            "ArroW",
+            "Passaro",
+            "Nescau",
+            "PaGe"
+          ],
           "logoCrop": {
-            "x": 0.16185897435897437,
-            "y": 0.8198581560283688,
-            "w": 0.1794871794871795,
-            "h": 0.15886524822695036
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
           },
-          "countries": []
+          "countries": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "logoSrc": "assets/sp3t-logo.png"
         }
       ]
     },
