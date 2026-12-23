@@ -52,7 +52,8 @@ window.HBSTV_PLAYER_INDEX = {
     "hd2": "H2D",
     "djeni": "COOKIE",
     "zuhn": "Zunhn",
-    "sk4pier": "Sk4rpier"
+    "sk4pier": "Sk4rpier",
+    "jrg": "s1mple"
   },
   "players": [
     {
@@ -1485,7 +1486,8 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "hallOfFame": true
     },
     {
       "id": "anju",
@@ -1696,6 +1698,38 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
+      "awards": []
+    },
+    {
+      "id": "atk",
+      "name": "ATK",
+      "aliases": [
+        "ATK"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "astralis2018",
+          "name": "Astralis 2018",
+          "years": [
+            2018
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2018:tslmajorcupdecember",
+          "title": "TSL | MAJOR CUP DECEMBER 2018",
+          "year": 2018,
+          "teamId": "astralis2018",
+          "team": "Astralis 2018",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
       "awards": []
     },
     {
@@ -3256,6 +3290,20 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "ak-de-ouro-awards"
         }
       ]
+    },
+    {
+      "id": "coringa",
+      "name": "Coringa",
+      "aliases": [
+        "Coringa"
+      ],
+      "realNames": [],
+      "teams": [],
+      "titles": [],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
     },
     {
       "id": "covisk",
@@ -5510,6 +5558,38 @@ window.HBSTV_PLAYER_INDEX = {
       "awards": []
     },
     {
+      "id": "guiofc",
+      "name": "GuiOFC",
+      "aliases": [
+        "GuiOFC"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "astralis2018",
+          "name": "Astralis 2018",
+          "years": [
+            2018
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2018:tslmajorcupdecember",
+          "title": "TSL | MAJOR CUP DECEMBER 2018",
+          "year": 2018,
+          "teamId": "astralis2018",
+          "team": "Astralis 2018",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
       "id": "gury",
       "name": "Gury",
       "aliases": [
@@ -7189,26 +7269,6 @@ window.HBSTV_PLAYER_INDEX = {
       "awards": []
     },
     {
-      "id": "jrg",
-      "name": "JrG",
-      "aliases": [
-        "JrG"
-      ],
-      "realNames": [],
-      "teams": [],
-      "titles": [],
-      "mvps": [],
-      "evps": [],
-      "rankings": [
-        {
-          "year": 2017,
-          "rank": 19,
-          "country": "BR"
-        }
-      ],
-      "awards": []
-    },
-    {
       "id": "kento",
       "name": "kento",
       "aliases": [
@@ -7291,6 +7351,13 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "astralis2018",
+          "name": "Astralis 2018",
+          "years": [
+            2018
+          ]
+        },
+        {
           "id": "selecaobr2018",
           "name": "SELEÇÃO BR 2018",
           "years": [
@@ -7314,6 +7381,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2018,
           "teamId": "crazyshadows",
           "team": "CRAZY SHADOWS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2018:tslmajorcupdecember",
+          "title": "TSL | MAJOR CUP DECEMBER 2018",
+          "year": 2018,
+          "teamId": "astralis2018",
+          "team": "Astralis 2018",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -7362,7 +7438,8 @@ window.HBSTV_PLAYER_INDEX = {
           "sourceImage": "assets/archive/98dbd927447979b7c66e.png",
           "source": "ak-de-ouro-awards"
         }
-      ]
+      ],
+      "hallOfFame": true
     },
     {
       "id": "kmx",
@@ -9167,6 +9244,20 @@ window.HBSTV_PLAYER_INDEX = {
       "awards": []
     },
     {
+      "id": "n3xd",
+      "name": "N3XD",
+      "aliases": [
+        "N3XD"
+      ],
+      "realNames": [],
+      "teams": [],
+      "titles": [],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
       "id": "nathan",
       "name": "NathaN",
       "aliases": [
@@ -9947,6 +10038,20 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "events-2024"
         }
       ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
+      "id": "orichamaro",
+      "name": "Orichamaro",
+      "aliases": [
+        "Orichamaro"
+      ],
+      "realNames": [],
+      "teams": [],
+      "titles": [],
       "mvps": [],
       "evps": [],
       "rankings": [],
@@ -12178,9 +12283,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2018,
           "rank": 16,
           "country": "BR"
+        },
+        {
+          "year": 2017,
+          "rank": 19,
+          "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "hallOfFame": true
     },
     {
       "id": "sacrilege",
@@ -13556,6 +13667,38 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "nationality": "BR"
+    },
+    {
+      "id": "shenny",
+      "name": "Shenny",
+      "aliases": [
+        "Shenny"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "astralis2018",
+          "name": "Astralis 2018",
+          "years": [
+            2018
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2018:tslmajorcupdecember",
+          "title": "TSL | MAJOR CUP DECEMBER 2018",
+          "year": 2018,
+          "teamId": "astralis2018",
+          "team": "Astralis 2018",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
     },
     {
       "id": "shiver",
@@ -15341,6 +15484,13 @@ window.HBSTV_PLAYER_INDEX = {
       "realNames": [],
       "teams": [
         {
+          "id": "astralis2018",
+          "name": "Astralis 2018",
+          "years": [
+            2018
+          ]
+        },
+        {
           "id": "stompatopteam",
           "name": "STOMPA TOP TEAM",
           "years": [
@@ -15356,6 +15506,15 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "titles": [
+        {
+          "id": "2018:tslmajorcupdecember",
+          "title": "TSL | MAJOR CUP DECEMBER 2018",
+          "year": 2018,
+          "teamId": "astralis2018",
+          "team": "Astralis 2018",
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2018:tslcbbs20",
           "title": "TSL | CBBS 2.0",
@@ -15380,7 +15539,8 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "hallOfFame": true
     },
     {
       "id": "theuzz",
@@ -15527,6 +15687,38 @@ window.HBSTV_PLAYER_INDEX = {
       "realNames": [],
       "teams": [],
       "titles": [],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
+      "id": "truxx",
+      "name": "Truxx",
+      "aliases": [
+        "Truxx"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "astralis2018",
+          "name": "Astralis 2018",
+          "years": [
+            2018
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2018:tslmajorcupdecember",
+          "title": "TSL | MAJOR CUP DECEMBER 2018",
+          "year": 2018,
+          "teamId": "astralis2018",
+          "team": "Astralis 2018",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "mvps": [],
       "evps": [],
       "rankings": [],
@@ -15846,7 +16038,8 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "hallOfFame": true
     },
     {
       "id": "vat",
@@ -16107,6 +16300,38 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "Miracle",
           "major": false,
           "source": "events-2024"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
+      "id": "wenzz",
+      "name": "WenzZ",
+      "aliases": [
+        "WenzZ"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "astralis2018",
+          "name": "Astralis 2018",
+          "years": [
+            2018
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2018:tslmajorcupdecember",
+          "title": "TSL | MAJOR CUP DECEMBER 2018",
+          "year": 2018,
+          "teamId": "astralis2018",
+          "team": "Astralis 2018",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -17007,6 +17232,38 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
+      "awards": []
+    },
+    {
+      "id": "zkill",
+      "name": "zKill",
+      "aliases": [
+        "zKill"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "astralis2018",
+          "name": "Astralis 2018",
+          "years": [
+            2018
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2018:tslmajorcupdecember",
+          "title": "TSL | MAJOR CUP DECEMBER 2018",
+          "year": 2018,
+          "teamId": "astralis2018",
+          "team": "Astralis 2018",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
       "awards": []
     },
     {

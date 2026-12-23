@@ -453,5 +453,24 @@
     ],
     "rosterConfirmed": true,
     "source": "Campeão e elenco da Season 2 corrigidos pelo responsável pelo site."
+  },
+  {
+    "team": "Astralis 2018",
+    "year": 2018,
+    "titles": [
+      "TSL | MAJOR CUP DECEMBER 2018"
+    ],
+    "players": [
+      "TerroR",
+      "GuiOFC",
+      "Truxx",
+      "Shenny",
+      "zKill",
+      "Kmblack",
+      "WenzZ",
+      "ATK"
+    ],
+    "rosterConfirmed": true,
+    "source": "Campeão e elenco da edição December confirmados pelo responsável pelo site."
   }
 ]

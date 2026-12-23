@@ -8459,6 +8459,118 @@ window.HBSTV_TEAMS = [
     ]
   },
   {
+    "id": "astralis2018",
+    "name": "Astralis 2018",
+    "aliases": [
+      "Astralis 2018"
+    ],
+    "titles": [
+      {
+        "id": "2018:tslmajorcupdecember",
+        "title": "TSL | MAJOR CUP DECEMBER 2018",
+        "year": 2018,
+        "source": "owner-confirmed",
+        "sourceNote": "Campeão e elenco da edição December confirmados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "TerroR",
+          "GuiOFC",
+          "Truxx",
+          "Shenny",
+          "zKill",
+          "Kmblack",
+          "WenzZ",
+          "ATK"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "id": "atk",
+        "name": "ATK",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Campeão e elenco da edição December confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "guiofc",
+        "name": "GuiOFC",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Campeão e elenco da edição December confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "kmblack",
+        "name": "Kmblack",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Campeão e elenco da edição December confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "shenny",
+        "name": "Shenny",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Campeão e elenco da edição December confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "terror",
+        "name": "TerroR",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Campeão e elenco da edição December confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "truxx",
+        "name": "Truxx",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Campeão e elenco da edição December confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "wenzz",
+        "name": "WenzZ",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Campeão e elenco da edição December confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "zkill",
+        "name": "zKill",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Campeão e elenco da edição December confirmados pelo responsável pelo site."
+        ]
+      }
+    ],
+    "rankings": [],
+    "searchAliases": []
+  },
+  {
     "id": "bm",
     "name": "BM",
     "aliases": [

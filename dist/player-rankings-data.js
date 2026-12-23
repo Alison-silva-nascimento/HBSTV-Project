@@ -110,7 +110,7 @@ window.RANKS_PLAYER_RANKINGS = {
     },
     {
       "rank": 19,
-      "name": "JrG",
+      "name": "s1mple",
       "country": "BR",
       "team": "P4"
     },

@@ -145,10 +145,24 @@
   },
   "andr3": {
     "name": "Andr3",
-    "realName": "Andre"
+    "realName": "Andre",
+    "hallOfFame": true
   },
   "kmblack": {
     "name": "Kmblack",
-    "realName": "Kaio"
+    "realName": "Kaio",
+    "hallOfFame": true
+  },
+  "terror": {
+    "name": "TerroR",
+    "hallOfFame": true
+  },
+  "s1mple": {
+    "name": "s1mple",
+    "hallOfFame": true
+  },
+  "vamp": {
+    "name": "VamP",
+    "hallOfFame": true
   }
 }

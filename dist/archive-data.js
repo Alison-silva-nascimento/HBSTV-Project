@@ -15833,7 +15833,7 @@ window.RANKS_ARCHIVE = {
             },
             {
               "rank": 19,
-              "name": "JrG",
+              "name": "s1mple",
               "country": "BR",
               "team": "P4"
             },
@@ -16096,7 +16096,7 @@ window.RANKS_ARCHIVE = {
                 },
                 {
                   "rank": 19,
-                  "name": "JrG",
+                  "name": "s1mple",
                   "country": "BR",
                   "team": "P4"
                 },
