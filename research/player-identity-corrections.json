@@ -138,5 +138,13 @@
     "nationality": "BR",
     "active": false,
     "retired": true
+  },
+  "cookie": {
+    "name": "COOKIE",
+    "realName": "Djeni"
+  },
+  "andr3": {
+    "name": "Andr3",
+    "realName": "Andre"
   }
 }

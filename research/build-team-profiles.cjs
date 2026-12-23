@@ -19,6 +19,7 @@ const majorRosters=JSON.parse(fs.readFileSync('research/major-winning-rosters.js
 for(const row of majorRosters){const t=team(row.winner,row.year),candidates=t.titles.filter(r=>r.year===row.year&&r.major),r=candidates.find(r=>r.id===titleKey(row.title,row.year))||(candidates.length===1?candidates[0]:null);if(!r)throw new Error('Major roster could not be matched: '+row.title);r.legacyEventId=r.id;r.id='major:'+row.sourceImage.split('/').pop().replace(/\.[^.]+$/,'');r.roster=[...new Map([...r.roster,...row.roster].map(name=>[nickKey(name),name])).values()];r.rosterSourceImage=row.sourceImage;for(const name of row.roster)member(t,name,row.year,'major-history');}
 for(const row of JSON.parse(fs.readFileSync('research/player-career-corrections.json','utf8')))member(team(row.team,row.year),row.player,row.year,row.source);
 for (const row of JSON.parse(fs.readFileSync('research/team-record-corrections.json','utf8'))) {
+  if(row.exclusiveWinner)for(const existingTeam of teams.values())existingTeam.titles=existingTeam.titles.filter(record=>!row.titles.some(title=>record.id===titleKey(title,row.year)));
   const t = team(row.team,row.year);
   for (const name of row.players) member(t,name,row.year,row.source);
   for (const title of row.titles) {

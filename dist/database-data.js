@@ -359,13 +359,6 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "major": false,
           "source": "owner-confirmed"
-        },
-        {
-          "id": "2018:tslextrememasters",
-          "title": "TSL | Brasil extreme Masters",
-          "year": 2018,
-          "major": false,
-          "source": "owner-confirmed"
         }
       ],
       "evps": [
@@ -472,6 +465,13 @@ window.HBSTV_DATABASE = {
           "source": "events-2023"
         },
         {
+          "id": "2018:tslcbbs20",
+          "title": "TSL | CBBS 2.0",
+          "year": 2018,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "major:ba4b48dba7cb6e5526a7",
           "title": "TSL | MAJOR PREMIERE",
           "year": 2018,
@@ -563,14 +563,6 @@ window.HBSTV_DATABASE = {
         {
           "id": "2018:tslhardnesleague",
           "title": "TSL | Hardness Pro League",
-          "year": 2018,
-          "organizer": "TSL",
-          "major": false,
-          "source": "hall-of-fame"
-        },
-        {
-          "id": "2018:tslextrememasters",
-          "title": "TSL | Brasil extreme Masters",
           "year": 2018,
           "organizer": "TSL",
           "major": false,
@@ -2032,8 +2024,17 @@ window.HBSTV_DATABASE = {
       "aliases": [
         "Andr3"
       ],
-      "realNames": [],
+      "realNames": [
+        "Andre"
+      ],
       "teams": [
+        {
+          "id": "crazyshadows",
+          "name": "CRAZY SHADOWS",
+          "years": [
+            2018
+          ]
+        },
         {
           "id": "selecaobr2018",
           "name": "SELEÇÃO BR 2018",
@@ -2044,6 +2045,15 @@ window.HBSTV_DATABASE = {
       ],
       "titles": [
         {
+          "id": "2018:tslextrememasters",
+          "title": "TSL | Brasil extreme Masters 2018",
+          "year": 2018,
+          "teamId": "crazyshadows",
+          "team": "CRAZY SHADOWS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2018:tslmundial",
           "title": "TSL | MUNDIAL 2018",
           "year": 2018,
@@ -2053,16 +2063,16 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         }
       ],
-      "mvps": [],
-      "evps": [
+      "mvps": [
         {
           "id": "2018:tslextrememasters",
-          "title": "TSL | Brasil extreme Masters",
+          "title": "TSL | Brasil extreme Masters 2018",
           "year": 2018,
           "major": false,
           "source": "owner-confirmed"
         }
       ],
+      "evps": [],
       "rankings": [
         {
           "year": 2018,
@@ -2071,7 +2081,14 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
-      "topFiveTeams": []
+      "topFiveTeams": [
+        {
+          "teamId": "crazyshadows",
+          "name": "CRAZY SHADOWS",
+          "year": 2018,
+          "rank": 2
+        }
+      ]
     },
     {
       "id": "anxiety",
@@ -2233,7 +2250,15 @@ window.HBSTV_DATABASE = {
         }
       ],
       "mvps": [],
-      "evps": [],
+      "evps": [
+        {
+          "id": "2018:tslcbbs20",
+          "title": "TSL | CBBS 2.0",
+          "year": 2018,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "rankings": [
         {
           "year": 2018,
@@ -4104,14 +4129,74 @@ window.HBSTV_DATABASE = {
       ]
     },
     {
+      "id": "coldzeragod",
+      "name": "ColdzeraGOD",
+      "aliases": [
+        "ColdzeraGOD"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "crazyshadows",
+          "name": "CRAZY SHADOWS",
+          "years": [
+            2018
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2018:tslextrememasters",
+          "title": "TSL | Brasil extreme Masters 2018",
+          "year": 2018,
+          "teamId": "crazyshadows",
+          "team": "CRAZY SHADOWS",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": [
+        {
+          "teamId": "crazyshadows",
+          "name": "CRAZY SHADOWS",
+          "year": 2018,
+          "rank": 2
+        }
+      ]
+    },
+    {
       "id": "cookie",
       "name": "COOKIE",
       "aliases": [
         "COOKIE"
       ],
-      "realNames": [],
-      "teams": [],
-      "titles": [],
+      "realNames": [
+        "Djeni"
+      ],
+      "teams": [
+        {
+          "id": "crazyshadows",
+          "name": "CRAZY SHADOWS",
+          "years": [
+            2018
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2018:tslextrememasters",
+          "title": "TSL | Brasil extreme Masters 2018",
+          "year": 2018,
+          "teamId": "crazyshadows",
+          "team": "CRAZY SHADOWS",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "mvps": [],
       "evps": [],
       "rankings": [],
@@ -4133,7 +4218,14 @@ window.HBSTV_DATABASE = {
           "source": "ak-de-ouro-awards"
         }
       ],
-      "topFiveTeams": []
+      "topFiveTeams": [
+        {
+          "teamId": "crazyshadows",
+          "name": "CRAZY SHADOWS",
+          "year": 2018,
+          "rank": 2
+        }
+      ]
     },
     {
       "id": "covisk",
@@ -5089,6 +5181,9 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "nationality": "BR",
+      "retired": true,
+      "active": false,
       "historicalTitles": [
         {
           "id": "hof:2021:ACE:leaguecup",
@@ -5174,10 +5269,7 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "rank": 4
         }
-      ],
-      "retired": true,
-      "active": false,
-      "nationality": "BR"
+      ]
     },
     {
       "id": "fabri",
@@ -5192,18 +5284,18 @@ window.HBSTV_DATABASE = {
       ],
       "teams": [
         {
-          "id": "tsy2019",
-          "name": "TSY",
-          "years": [
-            2019
-          ]
-        },
-        {
           "id": "crazyshadows",
           "name": "CRAZY SHADOWS",
           "years": [
             2019,
             2018
+          ]
+        },
+        {
+          "id": "tsy2019",
+          "name": "TSY",
+          "years": [
+            2019
           ]
         },
         {
@@ -5287,10 +5379,10 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2018:tslextrememasters",
-          "title": "TSL | Brasil extreme Masters",
+          "title": "TSL | Brasil extreme Masters 2018",
           "year": 2018,
-          "teamId": "razer",
-          "team": "RAZER",
+          "teamId": "crazyshadows",
+          "team": "CRAZY SHADOWS",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -5333,13 +5425,6 @@ window.HBSTV_DATABASE = {
       ],
       "mvps": [],
       "evps": [
-        {
-          "id": "2018:tslextrememasters",
-          "title": "TSL | Brasil extreme Masters",
-          "year": 2018,
-          "major": false,
-          "source": "owner-confirmed"
-        },
         {
           "id": "major:ba4b48dba7cb6e5526a7",
           "title": "TSL | MAJOR PREMIERE",
@@ -5943,23 +6028,35 @@ window.HBSTV_DATABASE = {
     },
     {
       "id": "fooxy",
-      "name": "FOOXY",
+      "name": "FooXy",
       "aliases": [
+        "FooXy",
         "FOOXY",
         "Fooxy"
       ],
       "realNames": [],
-      "teams": [],
-      "titles": [],
-      "mvps": [],
-      "evps": [
+      "teams": [
+        {
+          "id": "crazyshadows",
+          "name": "CRAZY SHADOWS",
+          "years": [
+            2018
+          ]
+        }
+      ],
+      "titles": [
         {
           "id": "2018:tslextrememasters",
-          "title": "TSL | Brasil extreme Masters",
+          "title": "TSL | Brasil extreme Masters 2018",
           "year": 2018,
+          "teamId": "crazyshadows",
+          "team": "CRAZY SHADOWS",
           "major": false,
           "source": "owner-confirmed"
-        },
+        }
+      ],
+      "mvps": [],
+      "evps": [
         {
           "id": "major:ba4b48dba7cb6e5526a7",
           "title": "TSL | MAJOR PREMIERE",
@@ -5982,7 +6079,14 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
-      "topFiveTeams": []
+      "topFiveTeams": [
+        {
+          "teamId": "crazyshadows",
+          "name": "CRAZY SHADOWS",
+          "year": 2018,
+          "rank": 2
+        }
+      ]
     },
     {
       "id": "force",
@@ -6807,7 +6911,15 @@ window.HBSTV_DATABASE = {
         }
       ],
       "mvps": [],
-      "evps": [],
+      "evps": [
+        {
+          "id": "2018:tslcbbs20",
+          "title": "TSL | CBBS 2.0",
+          "year": 2018,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "rankings": [
         {
           "year": 2017,
@@ -7175,6 +7287,54 @@ window.HBSTV_DATABASE = {
       ]
     },
     {
+      "id": "h2d",
+      "name": "H2D",
+      "aliases": [
+        "H2D"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "crazyshadows",
+          "name": "CRAZY SHADOWS",
+          "years": [
+            2018
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2018:tslextrememasters",
+          "title": "TSL | Brasil extreme Masters 2018",
+          "year": 2018,
+          "teamId": "crazyshadows",
+          "team": "CRAZY SHADOWS",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [
+        {
+          "id": "2018:tslextrememasters",
+          "title": "TSL | Brasil extreme Masters 2018",
+          "year": 2018,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": [
+        {
+          "teamId": "crazyshadows",
+          "name": "CRAZY SHADOWS",
+          "year": 2018,
+          "rank": 2
+        }
+      ]
+    },
+    {
       "id": "hardzera",
       "name": "Hardzera",
       "aliases": [
@@ -7366,6 +7526,13 @@ window.HBSTV_DATABASE = {
           "title": "WHL | Major",
           "year": 2023,
           "source": "events-2023"
+        },
+        {
+          "id": "2018:tslcbbs20",
+          "title": "TSL | CBBS 2.0",
+          "year": 2018,
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "rankings": [
@@ -7762,6 +7929,9 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "nationality": "BR",
+      "retired": false,
+      "active": true,
       "historicalTitles": [
         {
           "id": "2021:glbsgameleague",
@@ -7877,10 +8047,7 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "rank": 4
         }
-      ],
-      "retired": false,
-      "active": true,
-      "nationality": "BR"
+      ]
     },
     {
       "id": "henzo",
@@ -8837,6 +9004,9 @@ window.HBSTV_DATABASE = {
       "evps": [],
       "rankings": [],
       "awards": [],
+      "nationality": "UY",
+      "retired": true,
+      "active": false,
       "topFiveTeams": [
         {
           "teamId": "exeteam",
@@ -8844,10 +9014,7 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "rank": 2
         }
-      ],
-      "retired": true,
-      "active": false,
-      "nationality": "UY"
+      ]
     },
     {
       "id": "jhou",
@@ -9179,6 +9346,13 @@ window.HBSTV_DATABASE = {
       "realNames": [],
       "teams": [
         {
+          "id": "crazyshadows",
+          "name": "CRAZY SHADOWS",
+          "years": [
+            2018
+          ]
+        },
+        {
           "id": "selecaobr2018",
           "name": "SELEÇÃO BR 2018",
           "years": [
@@ -9187,6 +9361,15 @@ window.HBSTV_DATABASE = {
         }
       ],
       "titles": [
+        {
+          "id": "2018:tslextrememasters",
+          "title": "TSL | Brasil extreme Masters 2018",
+          "year": 2018,
+          "teamId": "crazyshadows",
+          "team": "CRAZY SHADOWS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2018:tslmundial",
           "title": "TSL | MUNDIAL 2018",
@@ -9201,7 +9384,14 @@ window.HBSTV_DATABASE = {
       "evps": [
         {
           "id": "2018:tslextrememasters",
-          "title": "TSL | Brasil extreme Masters",
+          "title": "TSL | Brasil extreme Masters 2018",
+          "year": 2018,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2018:tslcbbs20",
+          "title": "TSL | CBBS 2.0",
           "year": 2018,
           "major": false,
           "source": "owner-confirmed"
@@ -9240,7 +9430,14 @@ window.HBSTV_DATABASE = {
           "source": "ak-de-ouro-awards"
         }
       ],
-      "topFiveTeams": []
+      "topFiveTeams": [
+        {
+          "teamId": "crazyshadows",
+          "name": "CRAZY SHADOWS",
+          "year": 2018,
+          "rank": 2
+        }
+      ]
     },
     {
       "id": "kmx",
@@ -9494,6 +9691,29 @@ window.HBSTV_DATABASE = {
           "rank": 3
         }
       ]
+    },
+    {
+      "id": "kurt",
+      "name": "Kurt",
+      "aliases": [
+        "Kurt"
+      ],
+      "realNames": [],
+      "teams": [],
+      "titles": [],
+      "mvps": [],
+      "evps": [
+        {
+          "id": "2018:tslextrememasters",
+          "title": "TSL | Brasil extreme Masters 2018",
+          "year": 2018,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
     },
     {
       "id": "kzl",
@@ -12931,6 +13151,13 @@ window.HBSTV_DATABASE = {
       ],
       "mvps": [
         {
+          "id": "2018:tslcbbs20",
+          "title": "TSL | CBBS 2.0",
+          "year": 2018,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2017:tslmajorcup",
           "title": "TSL | MAJOR CUP",
           "year": 2017,
@@ -12938,7 +13165,15 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         }
       ],
-      "evps": [],
+      "evps": [
+        {
+          "id": "2018:tslextrememasters",
+          "title": "TSL | Brasil extreme Masters 2018",
+          "year": 2018,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "rankings": [
         {
           "year": 2018,
@@ -13181,15 +13416,6 @@ window.HBSTV_DATABASE = {
       ],
       "titles": [
         {
-          "id": "2018:tslextrememasters",
-          "title": "TSL | Brasil extreme Masters",
-          "year": 2018,
-          "teamId": "razer",
-          "team": "RAZER",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "2018:tslhardnesleague",
           "title": "TSL | Hardness Pro League",
           "year": 2018,
@@ -13237,13 +13463,6 @@ window.HBSTV_DATABASE = {
       ],
       "mvps": [],
       "evps": [
-        {
-          "id": "2018:tslextrememasters",
-          "title": "TSL | Brasil extreme Masters",
-          "year": 2018,
-          "major": false,
-          "source": "owner-confirmed"
-        },
         {
           "id": "major:ba4b48dba7cb6e5526a7",
           "title": "TSL | MAJOR PREMIERE",
@@ -15380,6 +15599,13 @@ window.HBSTV_DATABASE = {
       "realNames": [],
       "teams": [
         {
+          "id": "crazyshadows",
+          "name": "CRAZY SHADOWS",
+          "years": [
+            2018
+          ]
+        },
+        {
           "id": "pir4tas",
           "name": "PIR4TAS",
           "years": [
@@ -15388,6 +15614,15 @@ window.HBSTV_DATABASE = {
         }
       ],
       "titles": [
+        {
+          "id": "2018:tslextrememasters",
+          "title": "TSL | Brasil extreme Masters 2018",
+          "year": 2018,
+          "teamId": "crazyshadows",
+          "team": "CRAZY SHADOWS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2017:tslmajorcup",
           "title": "TSL | MAJOR CUP",
@@ -15399,7 +15634,15 @@ window.HBSTV_DATABASE = {
         }
       ],
       "mvps": [],
-      "evps": [],
+      "evps": [
+        {
+          "id": "2018:tslextrememasters",
+          "title": "TSL | Brasil extreme Masters 2018",
+          "year": 2018,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "rankings": [
         {
           "year": 2019,
@@ -15414,6 +15657,12 @@ window.HBSTV_DATABASE = {
       ],
       "awards": [],
       "topFiveTeams": [
+        {
+          "teamId": "crazyshadows",
+          "name": "CRAZY SHADOWS",
+          "year": 2018,
+          "rank": 2
+        },
         {
           "teamId": "pir4tas",
           "name": "PIR4TAS",
@@ -16916,6 +17165,9 @@ window.HBSTV_DATABASE = {
           "source": "ak-de-ouro-awards"
         }
       ],
+      "nationality": "BR",
+      "retired": true,
+      "active": false,
       "historicalTitles": [
         {
           "id": "2019:gseminor",
@@ -17005,10 +17257,7 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "rank": 4
         }
-      ],
-      "retired": true,
-      "active": false,
-      "nationality": "BR"
+      ]
     },
     {
       "id": "shelzz",
@@ -17243,13 +17492,6 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2018:tslextrememasters",
-          "title": "TSL | Brasil extreme Masters",
-          "year": 2018,
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "major:ba4b48dba7cb6e5526a7",
           "title": "TSL | MAJOR PREMIERE",
           "year": 2018,
@@ -17314,14 +17556,6 @@ window.HBSTV_DATABASE = {
         {
           "id": "2018:tslhardnesleague",
           "title": "TSL | Hardness Pro League",
-          "year": 2018,
-          "organizer": "TSL",
-          "major": false,
-          "source": "hall-of-fame"
-        },
-        {
-          "id": "2018:tslextrememasters",
-          "title": "TSL | Brasil extreme Masters",
           "year": 2018,
           "organizer": "TSL",
           "major": false,
@@ -17680,6 +17914,13 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
+          "id": "stompatopteam",
+          "name": "STOMPA TOP TEAM",
+          "years": [
+            2018
+          ]
+        },
+        {
           "id": "shadowwarrior",
           "name": "SHADOW WARRIOR",
           "years": [
@@ -17688,6 +17929,15 @@ window.HBSTV_DATABASE = {
         }
       ],
       "titles": [
+        {
+          "id": "2018:tslcbbs20",
+          "title": "TSL | CBBS 2.0",
+          "year": 2018,
+          "teamId": "stompatopteam",
+          "team": "STOMPA TOP TEAM",
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "major:188f48896736e07cbe4d",
           "title": "TSL | MAJOR PREMIERE 2.0",
@@ -17708,7 +17958,15 @@ window.HBSTV_DATABASE = {
           "major": true
         }
       ],
-      "evps": [],
+      "evps": [
+        {
+          "id": "2018:tslcbbs20",
+          "title": "TSL | CBBS 2.0",
+          "year": 2018,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "rankings": [
         {
           "year": 2018,
@@ -17723,6 +17981,12 @@ window.HBSTV_DATABASE = {
           "name": "GC 2018",
           "year": 2018,
           "rank": 3
+        },
+        {
+          "teamId": "stompatopteam",
+          "name": "STOMPA TOP TEAM",
+          "year": 2018,
+          "rank": 4
         },
         {
           "teamId": "shadowwarrior",
@@ -18027,8 +18291,8 @@ window.HBSTV_DATABASE = {
       ],
       "evps": [
         {
-          "id": "2018:tslextrememasters",
-          "title": "TSL | Brasil extreme Masters",
+          "id": "2018:tslcbbs20",
+          "title": "TSL | CBBS 2.0",
           "year": 2018,
           "major": false,
           "source": "owner-confirmed"
@@ -18079,14 +18343,6 @@ window.HBSTV_DATABASE = {
         {
           "id": "2018:tslhardnesleague",
           "title": "TSL | Hardness Pro League",
-          "year": 2018,
-          "organizer": "TSL",
-          "major": false,
-          "source": "hall-of-fame"
-        },
-        {
-          "id": "2018:tslextrememasters",
-          "title": "TSL | Brasil extreme Masters",
           "year": 2018,
           "organizer": "TSL",
           "major": false,
@@ -19700,8 +19956,8 @@ window.HBSTV_DATABASE = {
       "mvps": [],
       "evps": [
         {
-          "id": "2018:tslextrememasters",
-          "title": "TSL | Brasil extreme Masters",
+          "id": "2018:tslcbbs20",
+          "title": "TSL | CBBS 2.0",
           "year": 2018,
           "major": false,
           "source": "owner-confirmed"
@@ -19761,15 +20017,6 @@ window.HBSTV_DATABASE = {
         }
       ],
       "titles": [
-        {
-          "id": "2018:tslextrememasters",
-          "title": "TSL | Brasil extreme Masters",
-          "year": 2018,
-          "teamId": "razer",
-          "team": "RAZER",
-          "major": false,
-          "source": "owner-confirmed"
-        },
         {
           "id": "2018:tslhardnesleague",
           "title": "TSL | Hardness Pro League",
@@ -22051,7 +22298,10 @@ window.HBSTV_DATABASE = {
     "downbad": "TENZ",
     "pedrinn": "Pedrin",
     "fwa": "Fway",
-    "sharp1": "SharP"
+    "sharp1": "SharP",
+    "and3": "Andr3",
+    "hd2": "H2D",
+    "djeni": "COOKIE"
   },
   "events": [
     {
@@ -25776,52 +26026,42 @@ window.HBSTV_DATABASE = {
     },
     {
       "id": "2018:tslextrememasters",
-      "title": "TSL | Brasil extreme Masters",
+      "title": "TSL | Brasil extreme Masters 2018",
       "year": 2018,
       "organizer": "TSL",
       "major": false,
       "winners": [
-        "razer"
+        "crazyshadows"
       ],
-      "roster": [],
-      "mvps": [
-        "4i2o"
-      ],
-      "evps": [
-        "strong",
-        "pasha",
-        "shelzz",
+      "roster": [
+        "cookie",
+        "h2d",
+        "andr3",
+        "fabri",
         "kmblack",
         "fooxy",
-        "terror",
-        "andr3",
-        "fabri"
+        "s1mple",
+        "coldzeragod"
+      ],
+      "mvps": [
+        "andr3"
+      ],
+      "evps": [
+        "kurt",
+        "kmblack",
+        "s1mple",
+        "h2d",
+        "over"
       ],
       "sources": [
-        "top-1-teams-of-years",
         "owner-confirmed"
       ],
       "notes": [
+        "Campeão e elenco corrigidos pelo responsável pelo site.",
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": [],
-      "rosterReference": {
-        "players": [
-          "strong",
-          "4i2o",
-          "pasha",
-          "shelzz",
-          "casta",
-          "theuzz",
-          "kns",
-          "power",
-          "fabri"
-        ],
-        "year": 2018,
-        "source": "Elenco anual da equipe em 2018",
-        "kind": "annual-team"
-      }
+      "mvs": []
     },
     {
       "id": "2018:tslcbbs20",
@@ -25838,17 +26078,31 @@ window.HBSTV_DATABASE = {
         "terror",
         "biondi",
         "galaxy",
-        "astro"
+        "astro",
+        "sink"
       ],
-      "mvps": [],
-      "evps": [],
+      "mvps": [
+        "over"
+      ],
+      "evps": [
+        "terror",
+        "4i2o",
+        "hardzera",
+        "kmblack",
+        "strong",
+        "galaxy",
+        "astro",
+        "sink"
+      ],
       "sources": [
         "owner-confirmed"
       ],
       "notes": [
-        "Título e jogadores confirmados pelo proprietário do site."
+        "Título e jogadores confirmados pelo proprietário do site.",
+        "Premiações individuais confirmadas pelo responsável pelo site."
       ],
-      "images": []
+      "images": [],
+      "mvs": []
     },
     {
       "id": "2018:tslhardnesleague",
@@ -29938,232 +30192,6 @@ window.HBSTV_DATABASE = {
       ]
     },
     {
-      "id": "razer",
-      "name": "RAZER",
-      "aliases": [
-        "RAZER",
-        "razer",
-        "raz3r",
-        "raz3rteam",
-        "rz3r"
-      ],
-      "titles": [
-        {
-          "id": "major:ba4b48dba7cb6e5526a7",
-          "title": "TSL | MAJOR PREMIERE",
-          "year": 2018,
-          "source": "major-history",
-          "major": true,
-          "roster": [
-            "StronG",
-            "4i20",
-            "Pasha",
-            "ShelzZ",
-            "4kkp",
-            "Casta",
-            "theuzz",
-            "Kns",
-            "YonK"
-          ],
-          "summary": true,
-          "blocks": [
-            {
-              "type": "heading",
-              "text": "TSL | MAJOR PREMIERE [2018]",
-              "level": 4
-            },
-            {
-              "type": "image",
-              "src": "assets/archive/ba4b48dba7cb6e5526a7.jpeg",
-              "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-03-01%20at%2012.18.57%20(1).jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:388,cg:true",
-              "alt": ""
-            },
-            {
-              "type": "text",
-              "text": "CAMPEÃO [RazeR]"
-            },
-            {
-              "type": "text",
-              "text": "FINAL [RazeR Vs HeaD]"
-            }
-          ],
-          "legacyEventId": "2018:tslmajorpremiere",
-          "rosterSourceImage": "assets/archive/ba4b48dba7cb6e5526a7.jpeg"
-        },
-        {
-          "id": "2018:tslextrememasters",
-          "title": "TSL | Brasil extreme Masters",
-          "year": 2018,
-          "source": "top-1-teams-of-years",
-          "major": false,
-          "roster": [],
-          "summary": true
-        },
-        {
-          "id": "2018:tslhardnesleague",
-          "title": "TSL | Hardness Pro League",
-          "year": 2018,
-          "source": "top-1-teams-of-years",
-          "major": false,
-          "roster": [],
-          "summary": true
-        },
-        {
-          "id": "2018:tslmajorcup",
-          "title": "TSL | MAJOR CUP",
-          "year": 2018,
-          "source": "top-1-teams-of-years",
-          "major": false,
-          "roster": [],
-          "summary": true
-        }
-      ],
-      "members": [
-        {
-          "id": "4i2o",
-          "name": "4i20",
-          "years": [
-            2018
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "major-history"
-          ]
-        },
-        {
-          "id": "4kkp",
-          "name": "4kkp",
-          "years": [
-            2018
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "major-history"
-          ]
-        },
-        {
-          "id": "casta",
-          "name": "Casta",
-          "years": [
-            2018
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "major-history"
-          ]
-        },
-        {
-          "id": "fabri",
-          "name": "Fabri",
-          "years": [
-            2018
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "owner-confirmed"
-          ]
-        },
-        {
-          "id": "kns",
-          "name": "KNS",
-          "years": [
-            2018
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "major-history"
-          ]
-        },
-        {
-          "id": "pasha",
-          "name": "Pasha",
-          "years": [
-            2018
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "major-history",
-            "owner-confirmed"
-          ]
-        },
-        {
-          "id": "power",
-          "name": "PoweR",
-          "years": [
-            2018
-          ],
-          "sources": [
-            "top-1-teams-of-years"
-          ]
-        },
-        {
-          "id": "shelzz",
-          "name": "ShelzZ",
-          "years": [
-            2018
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "major-history"
-          ]
-        },
-        {
-          "id": "strong",
-          "name": "StronG",
-          "years": [
-            2018
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "major-history"
-          ]
-        },
-        {
-          "id": "theuzz",
-          "name": "Theuzz",
-          "years": [
-            2018
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "major-history",
-            "owner-confirmed"
-          ]
-        },
-        {
-          "id": "yonk",
-          "name": "YonK",
-          "years": [
-            2018
-          ],
-          "sources": [
-            "major-history"
-          ]
-        }
-      ],
-      "rankings": [
-        {
-          "year": 2018,
-          "rank": 1
-        }
-      ],
-      "logo": {
-        "src": "assets/archive/450cbb3f1a617981795b.jpg",
-        "crop": {
-          "x": 0.030254777070063694,
-          "y": 0.03253182461103253,
-          "w": 0.17834394904458598,
-          "h": 0.15841584158415842
-        }
-      },
-      "searchAliases": [
-        "razer",
-        "raz3r",
-        "raz3rteam",
-        "rz3r"
-      ]
-    },
-    {
       "id": "sdpinterlude",
       "name": "SDP Interlude",
       "aliases": [
@@ -31616,6 +31644,223 @@ window.HBSTV_DATABASE = {
       ],
       "rankings": [],
       "searchAliases": []
+    },
+    {
+      "id": "razer",
+      "name": "RAZER",
+      "aliases": [
+        "RAZER",
+        "razer",
+        "raz3r",
+        "raz3rteam",
+        "rz3r"
+      ],
+      "titles": [
+        {
+          "id": "major:ba4b48dba7cb6e5526a7",
+          "title": "TSL | MAJOR PREMIERE",
+          "year": 2018,
+          "source": "major-history",
+          "major": true,
+          "roster": [
+            "StronG",
+            "4i20",
+            "Pasha",
+            "ShelzZ",
+            "4kkp",
+            "Casta",
+            "theuzz",
+            "Kns",
+            "YonK"
+          ],
+          "summary": true,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "TSL | MAJOR PREMIERE [2018]",
+              "level": 4
+            },
+            {
+              "type": "image",
+              "src": "assets/archive/ba4b48dba7cb6e5526a7.jpeg",
+              "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-03-01%20at%2012.18.57%20(1).jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:388,cg:true",
+              "alt": ""
+            },
+            {
+              "type": "text",
+              "text": "CAMPEÃO [RazeR]"
+            },
+            {
+              "type": "text",
+              "text": "FINAL [RazeR Vs HeaD]"
+            }
+          ],
+          "legacyEventId": "2018:tslmajorpremiere",
+          "rosterSourceImage": "assets/archive/ba4b48dba7cb6e5526a7.jpeg"
+        },
+        {
+          "id": "2018:tslhardnesleague",
+          "title": "TSL | Hardness Pro League",
+          "year": 2018,
+          "source": "top-1-teams-of-years",
+          "major": false,
+          "roster": [],
+          "summary": true
+        },
+        {
+          "id": "2018:tslmajorcup",
+          "title": "TSL | MAJOR CUP",
+          "year": 2018,
+          "source": "top-1-teams-of-years",
+          "major": false,
+          "roster": [],
+          "summary": true
+        }
+      ],
+      "members": [
+        {
+          "id": "4i2o",
+          "name": "4i20",
+          "years": [
+            2018
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "major-history"
+          ]
+        },
+        {
+          "id": "4kkp",
+          "name": "4kkp",
+          "years": [
+            2018
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "major-history"
+          ]
+        },
+        {
+          "id": "casta",
+          "name": "Casta",
+          "years": [
+            2018
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "major-history"
+          ]
+        },
+        {
+          "id": "fabri",
+          "name": "Fabri",
+          "years": [
+            2018
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "kns",
+          "name": "KNS",
+          "years": [
+            2018
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "major-history"
+          ]
+        },
+        {
+          "id": "pasha",
+          "name": "Pasha",
+          "years": [
+            2018
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "major-history",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "power",
+          "name": "PoweR",
+          "years": [
+            2018
+          ],
+          "sources": [
+            "top-1-teams-of-years"
+          ]
+        },
+        {
+          "id": "shelzz",
+          "name": "ShelzZ",
+          "years": [
+            2018
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "major-history"
+          ]
+        },
+        {
+          "id": "strong",
+          "name": "StronG",
+          "years": [
+            2018
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "major-history"
+          ]
+        },
+        {
+          "id": "theuzz",
+          "name": "Theuzz",
+          "years": [
+            2018
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "major-history",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "yonk",
+          "name": "YonK",
+          "years": [
+            2018
+          ],
+          "sources": [
+            "major-history"
+          ]
+        }
+      ],
+      "rankings": [
+        {
+          "year": 2018,
+          "rank": 1
+        }
+      ],
+      "logo": {
+        "src": "assets/archive/450cbb3f1a617981795b.jpg",
+        "crop": {
+          "x": 0.030254777070063694,
+          "y": 0.03253182461103253,
+          "w": 0.17834394904458598,
+          "h": 0.15841584158415842
+        }
+      },
+      "searchAliases": [
+        "razer",
+        "raz3r",
+        "raz3rteam",
+        "rz3r"
+      ]
     },
     {
       "id": "vissionary",
@@ -34675,6 +34920,158 @@ window.HBSTV_DATABASE = {
       }
     },
     {
+      "id": "crazyshadows",
+      "name": "CRAZY SHADOWS",
+      "aliases": [
+        "CRAZY SHADOWS",
+        "CSR",
+        "csr"
+      ],
+      "titles": [
+        {
+          "id": "2018:tslextrememasters",
+          "title": "TSL | Brasil extreme Masters 2018",
+          "year": 2018,
+          "source": "owner-confirmed",
+          "sourceNote": "Campeão e elenco corrigidos pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": [
+            "COOKIE",
+            "H2D",
+            "Andr3",
+            "Fabri",
+            "Kmblack",
+            "FooXy",
+            "s1mple",
+            "ColdzeraGOD"
+          ]
+        }
+      ],
+      "members": [
+        {
+          "id": "fabri",
+          "name": "Fabri",
+          "years": [
+            2019,
+            2018
+          ],
+          "sources": [
+            "Passagem pela CSR em 2018 e 2019 confirmada pelo responsável pelo site.",
+            "Campeão e elenco corrigidos pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "andr3",
+          "name": "Andr3",
+          "years": [
+            2018
+          ],
+          "sources": [
+            "Campeão e elenco corrigidos pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "coldzeragod",
+          "name": "ColdzeraGOD",
+          "years": [
+            2018
+          ],
+          "sources": [
+            "Campeão e elenco corrigidos pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "cookie",
+          "name": "COOKIE",
+          "years": [
+            2018
+          ],
+          "sources": [
+            "Campeão e elenco corrigidos pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "fooxy",
+          "name": "FooXy",
+          "years": [
+            2018
+          ],
+          "sources": [
+            "Campeão e elenco corrigidos pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "h2d",
+          "name": "H2D",
+          "years": [
+            2018
+          ],
+          "sources": [
+            "Campeão e elenco corrigidos pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "kmblack",
+          "name": "Kmblack",
+          "years": [
+            2018
+          ],
+          "sources": [
+            "Campeão e elenco corrigidos pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "s1mple",
+          "name": "s1mple",
+          "years": [
+            2018
+          ],
+          "sources": [
+            "Campeão e elenco corrigidos pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "hardzera",
+          "name": "Hardzera",
+          "years": [],
+          "sources": [
+            "Passagem registrada no Hall of Fame. Temporada não informada."
+          ]
+        },
+        {
+          "id": "strong",
+          "name": "StronG",
+          "years": [],
+          "sources": [
+            "Passagem registrada no Hall of Fame. Temporada não informada."
+          ]
+        }
+      ],
+      "rankings": [
+        {
+          "year": 2019,
+          "rank": 2
+        },
+        {
+          "year": 2018,
+          "rank": 2
+        }
+      ],
+      "logo": {
+        "src": "assets/archive/11cb7cafd00935923831.jpg",
+        "crop": {
+          "x": 0.16401273885350318,
+          "y": 0.22849083215796898,
+          "w": 0.17834394904458598,
+          "h": 0.15796897038081806
+        }
+      },
+      "searchAliases": [
+        "csr"
+      ]
+    },
+    {
       "id": "csl",
       "name": "CSL",
       "aliases": [
@@ -36440,7 +36837,8 @@ window.HBSTV_DATABASE = {
             "TerroR",
             "Biondi",
             "Galaxy",
-            "Astr0"
+            "Astr0",
+            "SinK"
           ]
         }
       ],
@@ -36493,6 +36891,17 @@ window.HBSTV_DATABASE = {
           ],
           "sources": [
             "Título e jogadores confirmados pelo proprietário do site."
+          ]
+        },
+        {
+          "id": "sink",
+          "name": "SinK",
+          "years": [
+            2018
+          ],
+          "sources": [
+            "Título e jogadores confirmados pelo proprietário do site.",
+            "owner-confirmed"
           ]
         },
         {
@@ -37006,67 +37415,6 @@ window.HBSTV_DATABASE = {
       ],
       "rankings": [],
       "searchAliases": []
-    },
-    {
-      "id": "crazyshadows",
-      "name": "CRAZY SHADOWS",
-      "aliases": [
-        "CRAZY SHADOWS",
-        "CSR",
-        "csr"
-      ],
-      "titles": [],
-      "members": [
-        {
-          "id": "fabri",
-          "name": "Fabri",
-          "years": [
-            2019,
-            2018
-          ],
-          "sources": [
-            "Passagem pela CSR em 2018 e 2019 confirmada pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "hardzera",
-          "name": "Hardzera",
-          "years": [],
-          "sources": [
-            "Passagem registrada no Hall of Fame. Temporada não informada."
-          ]
-        },
-        {
-          "id": "strong",
-          "name": "StronG",
-          "years": [],
-          "sources": [
-            "Passagem registrada no Hall of Fame. Temporada não informada."
-          ]
-        }
-      ],
-      "rankings": [
-        {
-          "year": 2019,
-          "rank": 2
-        },
-        {
-          "year": 2018,
-          "rank": 2
-        }
-      ],
-      "logo": {
-        "src": "assets/archive/11cb7cafd00935923831.jpg",
-        "crop": {
-          "x": 0.16401273885350318,
-          "y": 0.22849083215796898,
-          "w": 0.17834394904458598,
-          "h": 0.15796897038081806
-        }
-      },
-      "searchAliases": [
-        "csr"
-      ]
     },
     {
       "id": "ence",

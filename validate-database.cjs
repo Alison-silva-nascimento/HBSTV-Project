@@ -5,7 +5,7 @@ const mundial=d.events.find(e=>e.id==='2020:tslmundial'),clubs=d.events.find(e=>
 const mundial2018=d.events.find(e=>e.id==='2018:tslmundial');assert.equal(mundial2018.title,'TSL | MUNDIAL 2018');assert.equal(mundial2018.winners.join(','),'selecaobr2018');assert.equal(mundial2018.roster.join(','),'shelzz,4i2o,strong,pasha,fabri,hardzera,kmblack,andr3');
 const mundial2021=d.events.find(e=>e.id==='2021:mundial');assert.equal(mundial2021.title,'MUNDIAL 2021');assert.equal(mundial2021.winners.join(','),'selecaobr2021');assert.equal(mundial2021.roster.join(','),'rn,mary,roggers,scream,ryota');
 const sharp=d.players.find(p=>p.id==='sharp');assert.equal(sharp.mvps.map(r=>r.id).sort().join(','),['2019:gseminor','2020:gse2proleague','2020:gseproleague','2020:gsetour','2020:tslmundial','2020:tslmundialclubs','2020:tslnodus','2021:mundial'].sort().join(','));for(const id of ['2020:acecup','2020:mawares','2020:tslrenovatedgameleague'])assert(sharp.evps.some(r=>r.id===id));for(const id of ['2020:gseproleague','2020:gse2proleague'])assert(!sharp.titles.some(r=>r.id===id));
-const pasha=d.players.find(p=>p.id==='pasha');assert.equal(pasha.hallOfFame,true);assert.equal(pasha.titles.filter(r=>r.teamId==='razer').map(r=>r.id).sort().join(','),['major:ba4b48dba7cb6e5526a7','2018:tslextrememasters','2018:tslhardnesleague','2018:tslmajorcup'].sort().join(','));
+const pasha=d.players.find(p=>p.id==='pasha');assert.equal(pasha.hallOfFame,true);assert.equal(pasha.titles.filter(r=>r.teamId==='razer').map(r=>r.id).sort().join(','),['major:ba4b48dba7cb6e5526a7','2018:tslhardnesleague','2018:tslmajorcup'].sort().join(','));
 const rn=d.players.find(p=>p.id==='rn');assert(rn.titles.some(r=>r.id==='2022:llpstrikeonesfive'));assert(!(rn.historicalTitles||[]).some(r=>r.year===2021&&/LLP|STRIKE ONE/i.test(r.title)));
 for(const id of ['2023:lcbchampionship','2023:gtrsuperleague','2023:lnelancup']){const event=d.events.find(e=>e.id===id);assert.equal(event.winners.join(','),'fnx');assert.equal(event.roster.join(','),'almeida,jhou,gah,misuuta,seven,ghost,doria,raku');}assert(d.teams.some(t=>t.id==='fnx'));assert(d.teams.some(t=>t.id==='fenix'));assert(!d.players.some(p=>p.id==='misuutaa'||p.id==='misutaa'));
 const sansey=d.players.find(p=>p.id==='sansey');assert.equal(sansey.name,'SanSey');assert(sansey.realNames.includes('Alisson'));assert.equal(sansey.nationality,'BR');assert.equal(sansey.retired,true);assert.equal(sansey.hallOfFame,true);assert.equal(sansey.epithet,'The Sniper Demo');assert(sansey.rankings.some(r=>r.year===2017&&r.rank===1));for(const id of ['real','wa'])assert(sansey.teams.some(t=>t.id===id&&t.years.includes(2017)));
@@ -37,3 +37,12 @@ for (const player of d.players) for (const field of ['mvps', 'evps']) {
     editions.add(edition);
   }
 }
+
+const extreme2018=d.events.find(e=>e.id==='2018:tslextrememasters');
+assert.equal(extreme2018.winners.join(','),'crazyshadows');
+assert.equal(extreme2018.roster.join(','),'cookie,h2d,andr3,fabri,kmblack,fooxy,s1mple,coldzeragod');
+assert.equal(extreme2018.mvps.join(','),'andr3');
+assert.equal(extreme2018.evps.join(','),'kurt,kmblack,s1mple,h2d,over');
+assert(!d.players.find(p=>p.id==='4i2o').mvps.some(r=>r.id===extreme2018.id));
+assert.equal(d.players.find(p=>p.id==='cookie').realNames.at(-1),'Djeni');
+for(const id of extreme2018.roster)assert(d.players.find(p=>p.id===id).titles.some(r=>r.id===extreme2018.id&&r.teamId==='crazyshadows'));

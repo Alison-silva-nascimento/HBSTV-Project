@@ -117,26 +117,15 @@
   {
     "id": "2018:tslextrememasters",
     "year": 2018,
-    "excludedRoster": [
-      "4KKp"
-    ],
-    "confirmedRoster": [
-      "Fabri",
-      "theuzz",
-      "Pasha"
-    ],
     "mvp": [
-      "4i20"
+      "Andr3"
     ],
     "evps": [
-      "Strong",
-      "Pasha",
-      "ShelzZ",
+      "Kurt",
       "Kmblack",
-      "FooXy",
-      "TerroR",
-      "Andr3",
-      "Fabri"
+      "s1mple",
+      "H2D",
+      "OveR"
     ]
   },
   {
@@ -385,6 +374,27 @@
     ],
     "confirmedRoster": [
       "RN"
+    ]
+  },
+  {
+    "id": "2018:tslcbbs20",
+    "title": "TSL | CBBS 2.0",
+    "year": 2018,
+    "mvp": [
+      "OveR"
+    ],
+    "evps": [
+      "TerroR",
+      "4i20",
+      "Hardzera",
+      "Kmblack",
+      "Strong",
+      "Galaxy",
+      "Astr0",
+      "SinK"
+    ],
+    "confirmedRoster": [
+      "SinK"
     ]
   }
 ]

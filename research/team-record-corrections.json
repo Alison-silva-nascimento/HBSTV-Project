@@ -50,7 +50,8 @@
       "TerroR",
       "Biondi",
       "Galaxy",
-      "Astr0"
+      "Astr0",
+      "SinK"
     ],
     "rosterConfirmed": true,
     "source": "Título e jogadores confirmados pelo proprietário do site."
@@ -314,5 +315,25 @@
     ],
     "rosterConfirmed": true,
     "source": "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site."
+  },
+  {
+    "team": "CSR",
+    "year": 2018,
+    "titles": [
+      "TSL | Brasil extreme Masters 2018"
+    ],
+    "players": [
+      "COOKIE",
+      "H2D",
+      "Andr3",
+      "Fabri",
+      "Kmblack",
+      "FooXy",
+      "s1mple",
+      "ColdzeraGOD"
+    ],
+    "exclusiveWinner": true,
+    "rosterConfirmed": true,
+    "source": "Campeão e elenco corrigidos pelo responsável pelo site."
   }
 ]
