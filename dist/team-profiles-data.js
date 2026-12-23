@@ -3217,12 +3217,22 @@ window.HBSTV_TEAMS = [
     "titles": [
       {
         "id": "2019:gsehpls3",
-        "title": "GSE | HPL Season 3",
+        "title": "GSE | Hardness Pro League Season 3",
         "year": 2019,
-        "source": "top-1-teams-of-years",
+        "source": "owner-confirmed",
+        "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+        "manual": true,
         "major": false,
-        "roster": [],
-        "summary": true
+        "roster": [
+          "RN",
+          "amz",
+          "WhezZ",
+          "SanSey",
+          "Draken",
+          "ry0ta",
+          "AdreN",
+          "FeeH"
+        ]
       },
       {
         "id": "2019:gseproleague",
@@ -3269,7 +3279,8 @@ window.HBSTV_TEAMS = [
           2019
         ],
         "sources": [
-          "top-1-teams-of-years"
+          "top-1-teams-of-years",
+          "owner-confirmed"
         ]
       },
       {
@@ -3281,7 +3292,8 @@ window.HBSTV_TEAMS = [
         "sources": [
           "top-1-teams-of-years",
           "major-history",
-          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
+          "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
+          "owner-confirmed"
         ]
       },
       {
@@ -3291,7 +3303,8 @@ window.HBSTV_TEAMS = [
           2019
         ],
         "sources": [
-          "top-1-teams-of-years"
+          "top-1-teams-of-years",
+          "owner-confirmed"
         ]
       },
       {
@@ -3312,7 +3325,8 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "top-1-teams-of-years",
-          "major-history"
+          "major-history",
+          "owner-confirmed"
         ]
       },
       {
@@ -3336,7 +3350,8 @@ window.HBSTV_TEAMS = [
         "sources": [
           "top-1-teams-of-years",
           "major-history",
-          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
+          "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
+          "owner-confirmed"
         ]
       },
       {
@@ -3346,7 +3361,8 @@ window.HBSTV_TEAMS = [
           2019
         ],
         "sources": [
-          "top-1-teams-of-years"
+          "top-1-teams-of-years",
+          "owner-confirmed"
         ]
       },
       {
@@ -3378,7 +3394,8 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "top-1-teams-of-years",
-          "major-history"
+          "major-history",
+          "owner-confirmed"
         ]
       },
       {
@@ -3390,6 +3407,16 @@ window.HBSTV_TEAMS = [
         "sources": [
           "top-1-teams-of-years",
           "major-history"
+        ]
+      },
+      {
+        "id": "sansey",
+        "name": "SanSey",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "owner-confirmed"
         ]
       }
     ],
@@ -6289,6 +6316,213 @@ window.HBSTV_TEAMS = [
     "searchAliases": []
   },
   {
+    "id": "crazyshadows",
+    "name": "CRAZY SHADOWS",
+    "aliases": [
+      "CRAZY SHADOWS",
+      "CSR"
+    ],
+    "titles": [
+      {
+        "id": "2018:tslextrememasters",
+        "title": "TSL | Brasil extreme Masters 2018",
+        "year": 2018,
+        "source": "owner-confirmed",
+        "sourceNote": "Campeão e elenco corrigidos pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "COOKIE",
+          "H2D",
+          "Andr3",
+          "Fabri",
+          "Kmblack",
+          "FooXy",
+          "s1mple",
+          "ColdzeraGOD"
+        ]
+      },
+      {
+        "id": "2018:tslhardnessproleagues2",
+        "title": "TSL | Hardness Pro League Season 2",
+        "year": 2018,
+        "source": "owner-confirmed",
+        "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "COOKIE",
+          "Whartog",
+          "FooXy",
+          "Hardzera",
+          "s1mple",
+          "Daddy",
+          "Fomezero",
+          "Andr3"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "id": "fabri",
+        "name": "Fabri",
+        "years": [
+          2019,
+          2018
+        ],
+        "sources": [
+          "Passagem pela CSR em 2018 e 2019 confirmada pelo responsável pelo site.",
+          "Campeão e elenco corrigidos pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "andr3",
+        "name": "Andr3",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Campeão e elenco corrigidos pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "coldzeragod",
+        "name": "ColdzeraGOD",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Campeão e elenco corrigidos pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "cookie",
+        "name": "COOKIE",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Campeão e elenco corrigidos pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "fooxy",
+        "name": "FooXy",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Campeão e elenco corrigidos pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "h2d",
+        "name": "H2D",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Campeão e elenco corrigidos pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "kmblack",
+        "name": "Kmblack",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Campeão e elenco corrigidos pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "s1mple",
+        "name": "s1mple",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Campeão e elenco corrigidos pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "hardzera",
+        "name": "Hardzera",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Passagem registrada no Hall of Fame. Temporada não informada.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "strong",
+        "name": "StronG",
+        "years": [],
+        "sources": [
+          "Passagem registrada no Hall of Fame. Temporada não informada."
+        ]
+      },
+      {
+        "id": "whartog",
+        "name": "Whartog",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "daddy",
+        "name": "Daddy",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "fomezero",
+        "name": "Fomezero",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      }
+    ],
+    "rankings": [
+      {
+        "year": 2019,
+        "rank": 2
+      },
+      {
+        "year": 2018,
+        "rank": 2
+      }
+    ],
+    "logo": {
+      "src": "assets/archive/11cb7cafd00935923831.jpg",
+      "crop": {
+        "x": 0.16401273885350318,
+        "y": 0.22849083215796898,
+        "w": 0.17834394904458598,
+        "h": 0.15796897038081806
+      }
+    },
+    "searchAliases": [
+      "csr"
+    ]
+  },
+  {
     "id": "exeteam",
     "name": "EXE Team",
     "aliases": [
@@ -6989,235 +7223,6 @@ window.HBSTV_TEAMS = [
     "searchAliases": []
   },
   {
-    "id": "gc2019",
-    "name": "GC 2019",
-    "aliases": [
-      "GC 2019",
-      "Goblins Cheating",
-      "GC"
-    ],
-    "titles": [
-      {
-        "id": "2019:gsehardnessproleagues2",
-        "title": "GSE | Hardness Pro League Season 2",
-        "year": 2019,
-        "source": "top-1-teams-of-years",
-        "major": false,
-        "roster": [],
-        "summary": true
-      },
-      {
-        "id": "major:7713f3c1b8fa50d7e849",
-        "title": "GSE | Brasil Extreme Masters MAJOR",
-        "year": 2019,
-        "source": "major-history",
-        "major": true,
-        "roster": [
-          "rN",
-          "Amz",
-          "FeeH",
-          "JhowW",
-          "Sansey",
-          "WhezZ",
-          "XACAU",
-          "NESK"
-        ],
-        "summary": true,
-        "blocks": [
-          {
-            "type": "heading",
-            "text": "GSE | MAJOR [2019]",
-            "level": 4
-          },
-          {
-            "type": "image",
-            "src": "assets/archive/7713f3c1b8fa50d7e849.jpeg",
-            "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-03-01%20at%2010.45.18.jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:388,cg:true",
-            "alt": ""
-          },
-          {
-            "type": "text",
-            "text": "CAMPEÃO [Goblins Cheating]"
-          },
-          {
-            "type": "text",
-            "text": "FINAL [GC Vs VE]"
-          }
-        ],
-        "legacyEventId": "2019:gsebrasilextrememasters",
-        "rosterSourceImage": "assets/archive/7713f3c1b8fa50d7e849.jpeg"
-      }
-    ],
-    "members": [
-      {
-        "id": "amz",
-        "name": "Amz",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "major-history",
-          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "brizado",
-        "name": "Brizado",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "feeh",
-        "name": "FeeH",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "major-history"
-        ]
-      },
-      {
-        "id": "felps",
-        "name": "Felps",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "hardzera",
-        "name": "Hardzera",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "jhow",
-        "name": "Jhow",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "major-history",
-          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "nesk",
-        "name": "NESK",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "major-history"
-        ]
-      },
-      {
-        "id": "rn",
-        "name": "RN",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "major-history",
-          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "sansey",
-        "name": "Sansey",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "major-history"
-        ]
-      },
-      {
-        "id": "sick",
-        "name": "Sick",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "vamp",
-        "name": "Vamp",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "whezz",
-        "name": "Whezz",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "major-history"
-        ]
-      },
-      {
-        "id": "xacau",
-        "name": "Xacau",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "major-history"
-        ]
-      },
-      {
-        "id": "zori",
-        "name": "Zori",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
-        ]
-      }
-    ],
-    "rankings": [],
-    "logo": {
-      "src": "assets/archive/450cbb3f1a617981795b.jpg",
-      "crop": {
-        "x": 0.16719745222929935,
-        "y": 0.42715700141442714,
-        "w": 0.17834394904458598,
-        "h": 0.15841584158415842
-      }
-    },
-    "searchAliases": [
-      "gc",
-      "gc2019",
-      "goblinscheating",
-      "goblinscheating2019"
-    ]
-  },
-  {
     "id": "gt2023",
     "name": "GT 2023",
     "aliases": [
@@ -7755,7 +7760,16 @@ window.HBSTV_TEAMS = [
       }
     ],
     "rankings": [],
-    "searchAliases": []
+    "searchAliases": [],
+    "logo": {
+      "src": "assets/archive/dfd80ec13b6069c38926.jpg",
+      "crop": {
+        "x": 0.16185897435897437,
+        "y": 0.6226950354609929,
+        "w": 0.1794871794871795,
+        "h": 0.15886524822695036
+      }
+    }
   },
   {
     "id": "svicious",
@@ -8750,157 +8764,6 @@ window.HBSTV_TEAMS = [
     }
   },
   {
-    "id": "crazyshadows",
-    "name": "CRAZY SHADOWS",
-    "aliases": [
-      "CRAZY SHADOWS",
-      "CSR"
-    ],
-    "titles": [
-      {
-        "id": "2018:tslextrememasters",
-        "title": "TSL | Brasil extreme Masters 2018",
-        "year": 2018,
-        "source": "owner-confirmed",
-        "sourceNote": "Campeão e elenco corrigidos pelo responsável pelo site.",
-        "manual": true,
-        "major": false,
-        "roster": [
-          "COOKIE",
-          "H2D",
-          "Andr3",
-          "Fabri",
-          "Kmblack",
-          "FooXy",
-          "s1mple",
-          "ColdzeraGOD"
-        ]
-      }
-    ],
-    "members": [
-      {
-        "id": "fabri",
-        "name": "Fabri",
-        "years": [
-          2019,
-          2018
-        ],
-        "sources": [
-          "Passagem pela CSR em 2018 e 2019 confirmada pelo responsável pelo site.",
-          "Campeão e elenco corrigidos pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "andr3",
-        "name": "Andr3",
-        "years": [
-          2018
-        ],
-        "sources": [
-          "Campeão e elenco corrigidos pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "coldzeragod",
-        "name": "ColdzeraGOD",
-        "years": [
-          2018
-        ],
-        "sources": [
-          "Campeão e elenco corrigidos pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "cookie",
-        "name": "COOKIE",
-        "years": [
-          2018
-        ],
-        "sources": [
-          "Campeão e elenco corrigidos pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "fooxy",
-        "name": "FooXy",
-        "years": [
-          2018
-        ],
-        "sources": [
-          "Campeão e elenco corrigidos pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "h2d",
-        "name": "H2D",
-        "years": [
-          2018
-        ],
-        "sources": [
-          "Campeão e elenco corrigidos pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "kmblack",
-        "name": "Kmblack",
-        "years": [
-          2018
-        ],
-        "sources": [
-          "Campeão e elenco corrigidos pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "s1mple",
-        "name": "s1mple",
-        "years": [
-          2018
-        ],
-        "sources": [
-          "Campeão e elenco corrigidos pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "hardzera",
-        "name": "Hardzera",
-        "years": [],
-        "sources": [
-          "Passagem registrada no Hall of Fame. Temporada não informada."
-        ]
-      },
-      {
-        "id": "strong",
-        "name": "StronG",
-        "years": [],
-        "sources": [
-          "Passagem registrada no Hall of Fame. Temporada não informada."
-        ]
-      }
-    ],
-    "rankings": [
-      {
-        "year": 2019,
-        "rank": 2
-      },
-      {
-        "year": 2018,
-        "rank": 2
-      }
-    ],
-    "logo": {
-      "src": "assets/archive/11cb7cafd00935923831.jpg",
-      "crop": {
-        "x": 0.16401273885350318,
-        "y": 0.22849083215796898,
-        "w": 0.17834394904458598,
-        "h": 0.15796897038081806
-      }
-    },
-    "searchAliases": [
-      "csr"
-    ]
-  },
-  {
     "id": "csl",
     "name": "CSL",
     "aliases": [
@@ -9200,6 +9063,230 @@ window.HBSTV_TEAMS = [
       "gc2018",
       "goblinscheating",
       "goblinscheating2018"
+    ]
+  },
+  {
+    "id": "gc2019",
+    "name": "GC 2019",
+    "aliases": [
+      "GC 2019",
+      "Goblins Cheating",
+      "GC"
+    ],
+    "titles": [
+      {
+        "id": "major:7713f3c1b8fa50d7e849",
+        "title": "GSE | Brasil Extreme Masters MAJOR",
+        "year": 2019,
+        "source": "major-history",
+        "major": true,
+        "roster": [
+          "rN",
+          "Amz",
+          "FeeH",
+          "JhowW",
+          "Sansey",
+          "WhezZ",
+          "XACAU",
+          "NESK"
+        ],
+        "summary": true,
+        "blocks": [
+          {
+            "type": "heading",
+            "text": "GSE | MAJOR [2019]",
+            "level": 4
+          },
+          {
+            "type": "image",
+            "src": "assets/archive/7713f3c1b8fa50d7e849.jpeg",
+            "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-03-01%20at%2010.45.18.jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:388,cg:true",
+            "alt": ""
+          },
+          {
+            "type": "text",
+            "text": "CAMPEÃO [Goblins Cheating]"
+          },
+          {
+            "type": "text",
+            "text": "FINAL [GC Vs VE]"
+          }
+        ],
+        "legacyEventId": "2019:gsebrasilextrememasters",
+        "rosterSourceImage": "assets/archive/7713f3c1b8fa50d7e849.jpeg"
+      }
+    ],
+    "members": [
+      {
+        "id": "amz",
+        "name": "Amz",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "major-history",
+          "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "brizado",
+        "name": "Brizado",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "feeh",
+        "name": "FeeH",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "major-history",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "felps",
+        "name": "Felps",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "hardzera",
+        "name": "Hardzera",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "jhow",
+        "name": "Jhow",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "major-history",
+          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "nesk",
+        "name": "NESK",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "major-history"
+        ]
+      },
+      {
+        "id": "rn",
+        "name": "RN",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "major-history",
+          "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "sansey",
+        "name": "Sansey",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "major-history"
+        ]
+      },
+      {
+        "id": "sick",
+        "name": "Sick",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "vamp",
+        "name": "Vamp",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "whezz",
+        "name": "Whezz",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "major-history",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "xacau",
+        "name": "Xacau",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "major-history"
+        ]
+      },
+      {
+        "id": "zori",
+        "name": "Zori",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
+        ]
+      }
+    ],
+    "rankings": [],
+    "logo": {
+      "src": "assets/archive/450cbb3f1a617981795b.jpg",
+      "crop": {
+        "x": 0.16719745222929935,
+        "y": 0.42715700141442714,
+        "w": 0.17834394904458598,
+        "h": 0.15841584158415842
+      }
+    },
+    "searchAliases": [
+      "gc",
+      "gc2019",
+      "goblinscheating",
+      "goblinscheating2019"
     ]
   },
   {

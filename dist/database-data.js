@@ -479,6 +479,13 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         },
         {
+          "id": "2018:tslhardnessproleagues2",
+          "title": "TSL | Hardness Pro League Season 2",
+          "year": 2018,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "major:ba4b48dba7cb6e5526a7",
           "title": "TSL | MAJOR PREMIERE",
           "year": 2018,
@@ -1081,7 +1088,17 @@ window.HBSTV_DATABASE = {
           ]
         }
       ],
-      "titles": [],
+      "titles": [
+        {
+          "id": "2019:gsehpls3",
+          "title": "GSE | Hardness Pro League Season 3",
+          "year": 2019,
+          "teamId": "tsy2019",
+          "team": "TSY",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "mvps": [],
       "evps": [
         {
@@ -1114,8 +1131,8 @@ window.HBSTV_DATABASE = {
       "awards": [],
       "historicalTitles": [
         {
-          "id": "2019:gsehpls3",
-          "title": "GSE | HPL Season 3",
+          "id": "hof:2019:GSE:hplseason3",
+          "title": "GSE | HARDNESS PRO LEAGUE 2019",
           "year": 2019,
           "organizer": "GSE",
           "major": false,
@@ -1740,9 +1757,9 @@ window.HBSTV_DATABASE = {
       "id": "amz",
       "name": "amz",
       "aliases": [
+        "amz",
         "Amz",
-        "AMZ",
-        "amz"
+        "AMZ"
       ],
       "realNames": [],
       "teams": [
@@ -1761,15 +1778,15 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
-          "id": "gc2019",
-          "name": "GC 2019",
+          "id": "tsy2019",
+          "name": "TSY",
           "years": [
             2019
           ]
         },
         {
-          "id": "tsy2019",
-          "name": "TSY",
+          "id": "gc2019",
+          "name": "GC 2019",
           "years": [
             2019
           ]
@@ -1809,6 +1826,15 @@ window.HBSTV_DATABASE = {
           "source": "major-history"
         },
         {
+          "id": "2019:gsehpls3",
+          "title": "GSE | Hardness Pro League Season 3",
+          "year": 2019,
+          "teamId": "tsy2019",
+          "team": "TSY",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "major:188f48896736e07cbe4d",
           "title": "TSL | MAJOR PREMIERE 2.0",
           "year": 2018,
@@ -1839,6 +1865,13 @@ window.HBSTV_DATABASE = {
           "source": "major-history",
           "sourceImage": "assets/archive/7713f3c1b8fa50d7e849.jpeg",
           "major": true
+        },
+        {
+          "id": "2019:gsehpls3",
+          "title": "GSE | Hardness Pro League Season 3",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2019:tslcbbs20",
@@ -1941,8 +1974,8 @@ window.HBSTV_DATABASE = {
           "source": "hall-of-fame"
         },
         {
-          "id": "2019:gsehpls3",
-          "title": "GSE | HPL Season 3",
+          "id": "hof:2019:GSE:hplseason3",
+          "title": "GSE | HARDNESS PRO LEAGUE 2019",
           "year": 2019,
           "organizer": "GSE",
           "major": false,
@@ -2093,6 +2126,15 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         },
         {
+          "id": "2018:tslhardnessproleagues2",
+          "title": "TSL | Hardness Pro League Season 2",
+          "year": 2018,
+          "teamId": "crazyshadows",
+          "team": "CRAZY SHADOWS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2018:tslmundial",
           "title": "TSL | MUNDIAL 2018",
           "year": 2018,
@@ -2115,6 +2157,13 @@ window.HBSTV_DATABASE = {
         {
           "id": "2018:tslhardnesleague",
           "title": "TSL | Hardness Pro League",
+          "year": 2018,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2018:tslhardnessproleagues2",
+          "title": "TSL | Hardness Pro League Season 2",
           "year": 2018,
           "major": false,
           "source": "owner-confirmed"
@@ -3326,8 +3375,8 @@ window.HBSTV_DATABASE = {
           "source": "hall-of-fame-3"
         },
         {
-          "id": "2019:gsehpls3",
-          "title": "GSE | HPL Season 3",
+          "id": "hof:2019:GSE:hplseason3",
+          "title": "GSE | HARDNESS PRO LEAGUE 2019",
           "year": 2019,
           "organizer": "GSE",
           "major": false,
@@ -3358,8 +3407,8 @@ window.HBSTV_DATABASE = {
           "source": "hall-of-fame-3"
         },
         {
-          "id": "2019:gsehardnessproleagues2",
-          "title": "GSE | Hardness Pro League Season 2",
+          "id": "hof:2019:GSE:hplseason2",
+          "title": "GSE | GPL SEASON 2 2019",
           "year": 2019,
           "organizer": "GSE",
           "major": false,
@@ -4411,6 +4460,15 @@ window.HBSTV_DATABASE = {
           "team": "CRAZY SHADOWS",
           "major": false,
           "source": "owner-confirmed"
+        },
+        {
+          "id": "2018:tslhardnessproleagues2",
+          "title": "TSL | Hardness Pro League Season 2",
+          "year": 2018,
+          "teamId": "crazyshadows",
+          "team": "CRAZY SHADOWS",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -4563,6 +4621,46 @@ window.HBSTV_DATABASE = {
           "name": "FENIX",
           "year": 2024,
           "rank": 5
+        }
+      ]
+    },
+    {
+      "id": "daddy",
+      "name": "Daddy",
+      "aliases": [
+        "Daddy"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "crazyshadows",
+          "name": "CRAZY SHADOWS",
+          "years": [
+            2018
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2018:tslhardnessproleagues2",
+          "title": "TSL | Hardness Pro League Season 2",
+          "year": 2018,
+          "teamId": "crazyshadows",
+          "team": "CRAZY SHADOWS",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": [
+        {
+          "teamId": "crazyshadows",
+          "name": "CRAZY SHADOWS",
+          "year": 2018,
+          "rank": 2
         }
       ]
     },
@@ -5051,21 +5149,30 @@ window.HBSTV_DATABASE = {
       "realNames": [],
       "teams": [
         {
-          "id": "tecz2019",
-          "name": "TECZ 2019",
+          "id": "tsy2019",
+          "name": "TSY",
           "years": [
             2019
           ]
         },
         {
-          "id": "tsy2019",
-          "name": "TSY",
+          "id": "tecz2019",
+          "name": "TECZ 2019",
           "years": [
             2019
           ]
         }
       ],
       "titles": [
+        {
+          "id": "2019:gsehpls3",
+          "title": "GSE | Hardness Pro League Season 3",
+          "year": 2019,
+          "teamId": "tsy2019",
+          "team": "TSY",
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2019:tslforcefield",
           "title": "TSL | Force Field League",
@@ -5633,18 +5740,18 @@ window.HBSTV_DATABASE = {
       ],
       "teams": [
         {
-          "id": "tecz2019",
-          "name": "TECZ 2019",
-          "years": [
-            2019
-          ]
-        },
-        {
           "id": "crazyshadows",
           "name": "CRAZY SHADOWS",
           "years": [
             2019,
             2018
+          ]
+        },
+        {
+          "id": "tecz2019",
+          "name": "TECZ 2019",
+          "years": [
+            2019
           ]
         },
         {
@@ -5670,15 +5777,6 @@ window.HBSTV_DATABASE = {
         }
       ],
       "titles": [
-        {
-          "id": "2019:gsehpls3",
-          "title": "GSE | HPL Season 3",
-          "year": 2019,
-          "teamId": "tsy2019",
-          "team": "TSY",
-          "major": false,
-          "source": "owner-confirmed"
-        },
         {
           "id": "2019:gseproleague",
           "title": "GSE | Pro League 2019",
@@ -5834,8 +5932,8 @@ window.HBSTV_DATABASE = {
       "realNames": [],
       "teams": [
         {
-          "id": "gc2019",
-          "name": "GC 2019",
+          "id": "tsy2019",
+          "name": "TSY",
           "years": [
             2019
           ]
@@ -5848,8 +5946,8 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
-          "id": "tsy2019",
-          "name": "TSY",
+          "id": "gc2019",
+          "name": "GC 2019",
           "years": [
             2019
           ]
@@ -5866,17 +5964,8 @@ window.HBSTV_DATABASE = {
           "source": "major-history"
         },
         {
-          "id": "2019:gsehardnessproleagues2",
-          "title": "GSE | Hardness Pro League Season 2",
-          "year": 2019,
-          "teamId": "gc2019",
-          "team": "GC 2019",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "2019:gsehpls3",
-          "title": "GSE | HPL Season 3",
+          "title": "GSE | Hardness Pro League Season 3",
           "year": 2019,
           "teamId": "tsy2019",
           "team": "TSY",
@@ -6372,10 +6461,35 @@ window.HBSTV_DATABASE = {
         "Fomezero"
       ],
       "realNames": [],
-      "teams": [],
-      "titles": [],
+      "teams": [
+        {
+          "id": "crazyshadows",
+          "name": "CRAZY SHADOWS",
+          "years": [
+            2018
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2018:tslhardnessproleagues2",
+          "title": "TSL | Hardness Pro League Season 2",
+          "year": 2018,
+          "teamId": "crazyshadows",
+          "team": "CRAZY SHADOWS",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "mvps": [],
       "evps": [
+        {
+          "id": "2019:gsehpls3",
+          "title": "GSE | Hardness Pro League Season 3",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2019:tslforcefield",
           "title": "TSL | Force Field League",
@@ -6392,7 +6506,14 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
-      "topFiveTeams": []
+      "topFiveTeams": [
+        {
+          "teamId": "crazyshadows",
+          "name": "CRAZY SHADOWS",
+          "year": 2018,
+          "rank": 2
+        }
+      ]
     },
     {
       "id": "fooxy",
@@ -6416,6 +6537,15 @@ window.HBSTV_DATABASE = {
         {
           "id": "2018:tslextrememasters",
           "title": "TSL | Brasil extreme Masters 2018",
+          "year": 2018,
+          "teamId": "crazyshadows",
+          "team": "CRAZY SHADOWS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2018:tslhardnessproleagues2",
+          "title": "TSL | Hardness Pro League Season 2",
           "year": 2018,
           "teamId": "crazyshadows",
           "team": "CRAZY SHADOWS",
@@ -7780,6 +7910,13 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
+          "id": "crazyshadows",
+          "name": "CRAZY SHADOWS",
+          "years": [
+            2018
+          ]
+        },
+        {
           "id": "selecaobr2018",
           "name": "SELEÇÃO BR 2018",
           "years": [
@@ -7792,11 +7929,6 @@ window.HBSTV_DATABASE = {
           "years": [
             2018
           ]
-        },
-        {
-          "id": "crazyshadows",
-          "name": "CRAZY SHADOWS",
-          "years": []
         }
       ],
       "titles": [
@@ -7851,6 +7983,15 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "teamId": "stompatopteam",
           "team": "STOMPA TOP TEAM",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2018:tslhardnessproleagues2",
+          "title": "TSL | Hardness Pro League Season 2",
+          "year": 2018,
+          "teamId": "crazyshadows",
+          "team": "CRAZY SHADOWS",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -7912,6 +8053,13 @@ window.HBSTV_DATABASE = {
         {
           "id": "2018:tslcbbs20",
           "title": "TSL | CBBS 2.0",
+          "year": 2018,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2018:tslhardnessproleagues2",
+          "title": "TSL | Hardness Pro League Season 2",
           "year": 2018,
           "major": false,
           "source": "owner-confirmed"
@@ -8061,6 +8209,12 @@ window.HBSTV_DATABASE = {
           "name": "IK",
           "year": 2025,
           "rank": 1
+        },
+        {
+          "teamId": "crazyshadows",
+          "name": "CRAZY SHADOWS",
+          "year": 2018,
+          "rank": 2
         },
         {
           "teamId": "stompatopteam",
@@ -9823,7 +9977,9 @@ window.HBSTV_DATABASE = {
         "Kmblack",
         "KMBLACK"
       ],
-      "realNames": [],
+      "realNames": [
+        "Kaio"
+      ],
       "teams": [
         {
           "id": "crazyshadows",
@@ -9860,7 +10016,15 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         }
       ],
-      "mvps": [],
+      "mvps": [
+        {
+          "id": "2018:tslhardnessproleagues2",
+          "title": "TSL | Hardness Pro League Season 2",
+          "year": 2018,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "evps": [
         {
           "id": "2018:tslextrememasters",
@@ -15046,8 +15210,8 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
-          "id": "gc2019",
-          "name": "GC 2019",
+          "id": "tsy2019",
+          "name": "TSY",
           "years": [
             2019
           ]
@@ -15060,8 +15224,8 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
-          "id": "tsy2019",
-          "name": "TSY",
+          "id": "gc2019",
+          "name": "GC 2019",
           "years": [
             2019
           ]
@@ -15193,17 +15357,8 @@ window.HBSTV_DATABASE = {
           "source": "major-history"
         },
         {
-          "id": "2019:gsehardnessproleagues2",
-          "title": "GSE | Hardness Pro League Season 2",
-          "year": 2019,
-          "teamId": "gc2019",
-          "team": "GC 2019",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "2019:gsehpls3",
-          "title": "GSE | HPL Season 3",
+          "title": "GSE | Hardness Pro League Season 3",
           "year": 2019,
           "teamId": "tsy2019",
           "team": "TSY",
@@ -15265,15 +15420,8 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2019:gsehardnessproleagues2",
-          "title": "GSE | Hardness Pro League Season 2",
-          "year": 2019,
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "2019:gsehpls3",
-          "title": "GSE | HPL Season 3",
+          "title": "GSE | Hardness Pro League Season 3",
           "year": 2019,
           "major": false,
           "source": "owner-confirmed"
@@ -15445,8 +15593,8 @@ window.HBSTV_DATABASE = {
           "source": "hall-of-fame"
         },
         {
-          "id": "2019:gsehpls3",
-          "title": "GSE | HPL Season 3",
+          "id": "hof:2019:GSE:hplseason3",
+          "title": "TSL | HARDNESS PRO LEAGUE 2019",
           "year": 2019,
           "organizer": "GSE",
           "major": false,
@@ -15911,6 +16059,15 @@ window.HBSTV_DATABASE = {
           "team": "SELEÇÃO BR 2020",
           "major": false,
           "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsehpls3",
+          "title": "GSE | Hardness Pro League Season 3",
+          "year": 2019,
+          "teamId": "tsy2019",
+          "team": "TSY",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [
@@ -15941,6 +16098,13 @@ window.HBSTV_DATABASE = {
           "id": "2020:tslrenovatedgameleague",
           "title": "TSL | Renovated Game League",
           "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsehpls3",
+          "title": "GSE | Hardness Pro League Season 3",
+          "year": 2019,
           "major": false,
           "source": "owner-confirmed"
         }
@@ -15982,8 +16146,8 @@ window.HBSTV_DATABASE = {
           "source": "hall-of-fame"
         },
         {
-          "id": "2019:gsehpls3",
-          "title": "GSE | HPL Season 3",
+          "id": "hof:2019:GSE:hplseason3",
+          "title": "TSL | HARDNESS PRO LEAGUE 2019",
           "year": 2019,
           "organizer": "GSE",
           "major": false,
@@ -16167,6 +16331,15 @@ window.HBSTV_DATABASE = {
         {
           "id": "2018:tslextrememasters",
           "title": "TSL | Brasil extreme Masters 2018",
+          "year": 2018,
+          "teamId": "crazyshadows",
+          "team": "CRAZY SHADOWS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2018:tslhardnessproleagues2",
+          "title": "TSL | Hardness Pro League Season 2",
           "year": 2018,
           "teamId": "crazyshadows",
           "team": "CRAZY SHADOWS",
@@ -16479,13 +16652,20 @@ window.HBSTV_DATABASE = {
       "id": "sansey",
       "name": "SanSey",
       "aliases": [
-        "Sansey",
-        "SanSey"
+        "SanSey",
+        "Sansey"
       ],
       "realNames": [
         "Alisson"
       ],
       "teams": [
+        {
+          "id": "tsy2019",
+          "name": "TSY",
+          "years": [
+            2019
+          ]
+        },
         {
           "id": "gc2019",
           "name": "GC 2019",
@@ -16524,6 +16704,15 @@ window.HBSTV_DATABASE = {
           "team": "GC 2019",
           "major": true,
           "source": "major-history"
+        },
+        {
+          "id": "2019:gsehpls3",
+          "title": "GSE | Hardness Pro League Season 3",
+          "year": 2019,
+          "teamId": "tsy2019",
+          "team": "TSY",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2017:tslmajorcup",
@@ -16572,6 +16761,12 @@ window.HBSTV_DATABASE = {
       "hallOfFame": true,
       "epithet": "The Sniper Demo",
       "topFiveTeams": [
+        {
+          "teamId": "tsy2019",
+          "name": "TSY",
+          "year": 2019,
+          "rank": 1
+        },
         {
           "teamId": "pir4tas",
           "name": "PIR4TAS",
@@ -20644,6 +20839,29 @@ window.HBSTV_DATABASE = {
       ]
     },
     {
+      "id": "thyago",
+      "name": "Thyago",
+      "aliases": [
+        "Thyago"
+      ],
+      "realNames": [],
+      "teams": [],
+      "titles": [],
+      "mvps": [],
+      "evps": [
+        {
+          "id": "2018:tslhardnessproleagues2",
+          "title": "TSL | Hardness Pro League Season 2",
+          "year": 2018,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
       "id": "trapazoid",
       "name": "Trapazoid",
       "aliases": [
@@ -21430,10 +21648,35 @@ window.HBSTV_DATABASE = {
         "Whartog"
       ],
       "realNames": [],
-      "teams": [],
-      "titles": [],
+      "teams": [
+        {
+          "id": "crazyshadows",
+          "name": "CRAZY SHADOWS",
+          "years": [
+            2018
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2018:tslhardnessproleagues2",
+          "title": "TSL | Hardness Pro League Season 2",
+          "year": 2018,
+          "teamId": "crazyshadows",
+          "team": "CRAZY SHADOWS",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "mvps": [],
       "evps": [
+        {
+          "id": "2019:gsehpls3",
+          "title": "GSE | Hardness Pro League Season 3",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2019:tslcbbs20",
           "title": "TSL | CBBS 2.0",
@@ -21445,6 +21688,13 @@ window.HBSTV_DATABASE = {
           "id": "2019:tslforcefield",
           "title": "TSL | Force Field League",
           "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2018:tslhardnessproleagues2",
+          "title": "TSL | Hardness Pro League Season 2",
+          "year": 2018,
           "major": false,
           "source": "owner-confirmed"
         }
@@ -21462,7 +21712,14 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
-      "topFiveTeams": []
+      "topFiveTeams": [
+        {
+          "teamId": "crazyshadows",
+          "name": "CRAZY SHADOWS",
+          "year": 2018,
+          "rank": 2
+        }
+      ]
     },
     {
       "id": "whezz",
@@ -21484,8 +21741,8 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
-          "id": "gc2019",
-          "name": "GC 2019",
+          "id": "tsy2019",
+          "name": "TSY",
           "years": [
             2019
           ]
@@ -21498,8 +21755,8 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
-          "id": "tsy2019",
-          "name": "TSY",
+          "id": "gc2019",
+          "name": "GC 2019",
           "years": [
             2019
           ]
@@ -21561,6 +21818,15 @@ window.HBSTV_DATABASE = {
           "source": "major-history"
         },
         {
+          "id": "2019:gsehpls3",
+          "title": "GSE | Hardness Pro League Season 3",
+          "year": 2019,
+          "teamId": "tsy2019",
+          "team": "TSY",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2019:tslapsleague",
           "title": "TSL | APS Pro Series",
           "year": 2019,
@@ -21581,6 +21847,13 @@ window.HBSTV_DATABASE = {
       ],
       "mvps": [],
       "evps": [
+        {
+          "id": "2019:gsehpls3",
+          "title": "GSE | Hardness Pro League Season 3",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2019:tslapsleague",
           "title": "TSL | APS Pro Series",
@@ -21633,8 +21906,8 @@ window.HBSTV_DATABASE = {
           "source": "hall-of-fame-3"
         },
         {
-          "id": "2019:gsehpls3",
-          "title": "GSE | HPL Season 3",
+          "id": "hof:2019:GSE:hplseason3",
+          "title": "GSE | HARDNESS PRO LEAGUE 2019",
           "year": 2019,
           "organizer": "GSE",
           "major": false,
@@ -26381,92 +26654,43 @@ window.HBSTV_DATABASE = {
       "mvs": []
     },
     {
-      "id": "2019:gsehardnessproleagues2",
-      "title": "GSE | Hardness Pro League Season 2",
-      "year": 2019,
-      "organizer": "GSE",
-      "major": false,
-      "winners": [
-        "gc2019"
-      ],
-      "roster": [],
-      "mvps": [
-        "rn"
-      ],
-      "evps": [],
-      "sources": [
-        "top-1-teams-of-years",
-        "owner-confirmed"
-      ],
-      "notes": [
-        "Premiações individuais confirmadas pelo responsável pelo site."
-      ],
-      "images": [],
-      "mvs": [],
-      "rosterReference": {
-        "players": [
-          "amz",
-          "brizado",
-          "feeh",
-          "felps",
-          "hardzera",
-          "jhow",
-          "nesk",
-          "rn",
-          "sansey",
-          "sick",
-          "vamp",
-          "whezz",
-          "xacau",
-          "zori"
-        ],
-        "year": 2019,
-        "source": "Elenco anual da equipe em 2019",
-        "kind": "annual-team"
-      }
-    },
-    {
       "id": "2019:gsehpls3",
-      "title": "GSE | HPL Season 3",
+      "title": "GSE | Hardness Pro League Season 3",
       "year": 2019,
       "organizer": "GSE",
       "major": false,
       "winners": [
         "tsy2019"
       ],
-      "roster": [],
+      "roster": [
+        "rn",
+        "amz",
+        "whezz",
+        "sansey",
+        "draken",
+        "ryota",
+        "adren",
+        "feeh"
+      ],
       "mvps": [
         "rn"
       ],
-      "evps": [],
+      "evps": [
+        "whartog",
+        "fomezero",
+        "whezz",
+        "amz",
+        "ryota"
+      ],
       "sources": [
-        "top-1-teams-of-years",
         "owner-confirmed"
       ],
       "notes": [
+        "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": [],
-      "rosterReference": {
-        "players": [
-          "rn",
-          "amz",
-          "whezz",
-          "ryota",
-          "xacau",
-          "draken",
-          "feeh",
-          "adren",
-          "fabri",
-          "scream",
-          "jhow",
-          "sick"
-        ],
-        "year": 2019,
-        "source": "Elenco anual da equipe em 2019",
-        "kind": "annual-team"
-      }
+      "mvs": []
     },
     {
       "id": "2019:gseminor",
@@ -26900,6 +27124,45 @@ window.HBSTV_DATABASE = {
         "source": "Elenco anual da equipe em 2018",
         "kind": "annual-team"
       }
+    },
+    {
+      "id": "2018:tslhardnessproleagues2",
+      "title": "TSL | Hardness Pro League Season 2",
+      "year": 2018,
+      "organizer": "TSL",
+      "major": false,
+      "winners": [
+        "crazyshadows"
+      ],
+      "roster": [
+        "cookie",
+        "whartog",
+        "fooxy",
+        "hardzera",
+        "s1mple",
+        "daddy",
+        "fomezero",
+        "andr3"
+      ],
+      "mvps": [
+        "kmblack"
+      ],
+      "evps": [
+        "thyago",
+        "whartog",
+        "hardzera",
+        "andr3",
+        "4i2o"
+      ],
+      "sources": [
+        "owner-confirmed"
+      ],
+      "notes": [
+        "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+        "Premiações individuais confirmadas pelo responsável pelo site."
+      ],
+      "images": [],
+      "mvs": []
     },
     {
       "id": "2018:tslmajorcup",
@@ -30370,12 +30633,22 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2019:gsehpls3",
-          "title": "GSE | HPL Season 3",
+          "title": "GSE | Hardness Pro League Season 3",
           "year": 2019,
-          "source": "top-1-teams-of-years",
+          "source": "owner-confirmed",
+          "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+          "manual": true,
           "major": false,
-          "roster": [],
-          "summary": true
+          "roster": [
+            "RN",
+            "amz",
+            "WhezZ",
+            "SanSey",
+            "Draken",
+            "ry0ta",
+            "AdreN",
+            "FeeH"
+          ]
         },
         {
           "id": "2019:gseproleague",
@@ -30422,7 +30695,8 @@ window.HBSTV_DATABASE = {
             2019
           ],
           "sources": [
-            "top-1-teams-of-years"
+            "top-1-teams-of-years",
+            "owner-confirmed"
           ]
         },
         {
@@ -30434,7 +30708,8 @@ window.HBSTV_DATABASE = {
           "sources": [
             "top-1-teams-of-years",
             "major-history",
-            "Passagem pela GC 2019 confirmada pelo responsável pelo site."
+            "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
+            "owner-confirmed"
           ]
         },
         {
@@ -30444,7 +30719,8 @@ window.HBSTV_DATABASE = {
             2019
           ],
           "sources": [
-            "top-1-teams-of-years"
+            "top-1-teams-of-years",
+            "owner-confirmed"
           ]
         },
         {
@@ -30502,7 +30778,8 @@ window.HBSTV_DATABASE = {
             2019
           ],
           "sources": [
-            "top-1-teams-of-years"
+            "top-1-teams-of-years",
+            "owner-confirmed"
           ]
         },
         {
@@ -30534,7 +30811,8 @@ window.HBSTV_DATABASE = {
           ],
           "sources": [
             "top-1-teams-of-years",
-            "major-history"
+            "major-history",
+            "owner-confirmed"
           ]
         },
         {
@@ -30546,6 +30824,16 @@ window.HBSTV_DATABASE = {
           "sources": [
             "top-1-teams-of-years",
             "major-history"
+          ]
+        },
+        {
+          "id": "sansey",
+          "name": "SanSey",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "owner-confirmed"
           ]
         }
       ],
@@ -33461,6 +33749,214 @@ window.HBSTV_DATABASE = {
       "searchAliases": []
     },
     {
+      "id": "crazyshadows",
+      "name": "CRAZY SHADOWS",
+      "aliases": [
+        "CRAZY SHADOWS",
+        "CSR",
+        "csr"
+      ],
+      "titles": [
+        {
+          "id": "2018:tslextrememasters",
+          "title": "TSL | Brasil extreme Masters 2018",
+          "year": 2018,
+          "source": "owner-confirmed",
+          "sourceNote": "Campeão e elenco corrigidos pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": [
+            "COOKIE",
+            "H2D",
+            "Andr3",
+            "Fabri",
+            "Kmblack",
+            "FooXy",
+            "s1mple",
+            "ColdzeraGOD"
+          ]
+        },
+        {
+          "id": "2018:tslhardnessproleagues2",
+          "title": "TSL | Hardness Pro League Season 2",
+          "year": 2018,
+          "source": "owner-confirmed",
+          "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": [
+            "COOKIE",
+            "Whartog",
+            "FooXy",
+            "Hardzera",
+            "s1mple",
+            "Daddy",
+            "Fomezero",
+            "Andr3"
+          ]
+        }
+      ],
+      "members": [
+        {
+          "id": "fabri",
+          "name": "Fabri",
+          "years": [
+            2019,
+            2018
+          ],
+          "sources": [
+            "Passagem pela CSR em 2018 e 2019 confirmada pelo responsável pelo site.",
+            "Campeão e elenco corrigidos pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "andr3",
+          "name": "Andr3",
+          "years": [
+            2018
+          ],
+          "sources": [
+            "Campeão e elenco corrigidos pelo responsável pelo site.",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "coldzeragod",
+          "name": "ColdzeraGOD",
+          "years": [
+            2018
+          ],
+          "sources": [
+            "Campeão e elenco corrigidos pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "cookie",
+          "name": "COOKIE",
+          "years": [
+            2018
+          ],
+          "sources": [
+            "Campeão e elenco corrigidos pelo responsável pelo site.",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "fooxy",
+          "name": "FooXy",
+          "years": [
+            2018
+          ],
+          "sources": [
+            "Campeão e elenco corrigidos pelo responsável pelo site.",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "h2d",
+          "name": "H2D",
+          "years": [
+            2018
+          ],
+          "sources": [
+            "Campeão e elenco corrigidos pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "kmblack",
+          "name": "Kmblack",
+          "years": [
+            2018
+          ],
+          "sources": [
+            "Campeão e elenco corrigidos pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "s1mple",
+          "name": "s1mple",
+          "years": [
+            2018
+          ],
+          "sources": [
+            "Campeão e elenco corrigidos pelo responsável pelo site.",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "hardzera",
+          "name": "Hardzera",
+          "years": [
+            2018
+          ],
+          "sources": [
+            "Passagem registrada no Hall of Fame. Temporada não informada.",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "strong",
+          "name": "StronG",
+          "years": [],
+          "sources": [
+            "Passagem registrada no Hall of Fame. Temporada não informada."
+          ]
+        },
+        {
+          "id": "whartog",
+          "name": "Whartog",
+          "years": [
+            2018
+          ],
+          "sources": [
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "daddy",
+          "name": "Daddy",
+          "years": [
+            2018
+          ],
+          "sources": [
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "fomezero",
+          "name": "Fomezero",
+          "years": [
+            2018
+          ],
+          "sources": [
+            "owner-confirmed"
+          ]
+        }
+      ],
+      "rankings": [
+        {
+          "year": 2019,
+          "rank": 2
+        },
+        {
+          "year": 2018,
+          "rank": 2
+        }
+      ],
+      "logo": {
+        "src": "assets/archive/11cb7cafd00935923831.jpg",
+        "crop": {
+          "x": 0.16401273885350318,
+          "y": 0.22849083215796898,
+          "w": 0.17834394904458598,
+          "h": 0.15796897038081806
+        }
+      },
+      "searchAliases": [
+        "csr"
+      ]
+    },
+    {
       "id": "exeteam",
       "name": "EXE Team",
       "aliases": [
@@ -34163,241 +34659,6 @@ window.HBSTV_DATABASE = {
       "searchAliases": []
     },
     {
-      "id": "gc2019",
-      "name": "GC 2019",
-      "aliases": [
-        "GC 2019",
-        "Goblins Cheating",
-        "GC",
-        "gc",
-        "gc2019",
-        "goblinscheating",
-        "goblinscheating2019"
-      ],
-      "titles": [
-        {
-          "id": "2019:gsehardnessproleagues2",
-          "title": "GSE | Hardness Pro League Season 2",
-          "year": 2019,
-          "source": "top-1-teams-of-years",
-          "major": false,
-          "roster": [],
-          "summary": true
-        },
-        {
-          "id": "major:7713f3c1b8fa50d7e849",
-          "title": "GSE | Brasil Extreme Masters MAJOR",
-          "year": 2019,
-          "source": "major-history",
-          "major": true,
-          "roster": [
-            "rN",
-            "Amz",
-            "FeeH",
-            "JhowW",
-            "Sansey",
-            "WhezZ",
-            "XACAU",
-            "NESK"
-          ],
-          "summary": true,
-          "blocks": [
-            {
-              "type": "heading",
-              "text": "GSE | MAJOR [2019]",
-              "level": 4
-            },
-            {
-              "type": "image",
-              "src": "assets/archive/7713f3c1b8fa50d7e849.jpeg",
-              "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-03-01%20at%2010.45.18.jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:388,cg:true",
-              "alt": ""
-            },
-            {
-              "type": "text",
-              "text": "CAMPEÃO [Goblins Cheating]"
-            },
-            {
-              "type": "text",
-              "text": "FINAL [GC Vs VE]"
-            }
-          ],
-          "legacyEventId": "2019:gsebrasilextrememasters",
-          "rosterSourceImage": "assets/archive/7713f3c1b8fa50d7e849.jpeg"
-        }
-      ],
-      "members": [
-        {
-          "id": "amz",
-          "name": "Amz",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "major-history",
-            "Passagem pela GC 2019 confirmada pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "brizado",
-          "name": "Brizado",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "Passagem pela GC 2019 confirmada pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "feeh",
-          "name": "FeeH",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "major-history",
-            "owner-confirmed"
-          ]
-        },
-        {
-          "id": "felps",
-          "name": "Felps",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "Passagem pela GC 2019 confirmada pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "hardzera",
-          "name": "Hardzera",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "Passagem pela GC 2019 confirmada pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "jhow",
-          "name": "Jhow",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "major-history",
-            "Passagem pela GC 2019 confirmada pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "nesk",
-          "name": "NESK",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "major-history"
-          ]
-        },
-        {
-          "id": "rn",
-          "name": "RN",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "major-history",
-            "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
-            "owner-confirmed"
-          ]
-        },
-        {
-          "id": "sansey",
-          "name": "Sansey",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "major-history"
-          ]
-        },
-        {
-          "id": "sick",
-          "name": "Sick",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "Passagem pela GC 2019 confirmada pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "vamp",
-          "name": "Vamp",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "Passagem pela GC 2019 confirmada pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "whezz",
-          "name": "Whezz",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "major-history"
-          ]
-        },
-        {
-          "id": "xacau",
-          "name": "Xacau",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "major-history"
-          ]
-        },
-        {
-          "id": "zori",
-          "name": "Zori",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "Passagem pela GC 2019 confirmada pelo responsável pelo site."
-          ]
-        }
-      ],
-      "rankings": [],
-      "logo": {
-        "src": "assets/archive/450cbb3f1a617981795b.jpg",
-        "crop": {
-          "x": 0.16719745222929935,
-          "y": 0.42715700141442714,
-          "w": 0.17834394904458598,
-          "h": 0.15841584158415842
-        }
-      },
-      "searchAliases": [
-        "gc",
-        "gc2019",
-        "goblinscheating",
-        "goblinscheating2019"
-      ]
-    },
-    {
       "id": "gt2023",
       "name": "GT 2023",
       "aliases": [
@@ -34939,7 +35200,16 @@ window.HBSTV_DATABASE = {
         }
       ],
       "rankings": [],
-      "searchAliases": []
+      "searchAliases": [],
+      "logo": {
+        "src": "assets/archive/dfd80ec13b6069c38926.jpg",
+        "crop": {
+          "x": 0.16185897435897437,
+          "y": 0.6226950354609929,
+          "w": 0.1794871794871795,
+          "h": 0.15886524822695036
+        }
+      }
     },
     {
       "id": "svicious",
@@ -35947,158 +36217,6 @@ window.HBSTV_DATABASE = {
       }
     },
     {
-      "id": "crazyshadows",
-      "name": "CRAZY SHADOWS",
-      "aliases": [
-        "CRAZY SHADOWS",
-        "CSR",
-        "csr"
-      ],
-      "titles": [
-        {
-          "id": "2018:tslextrememasters",
-          "title": "TSL | Brasil extreme Masters 2018",
-          "year": 2018,
-          "source": "owner-confirmed",
-          "sourceNote": "Campeão e elenco corrigidos pelo responsável pelo site.",
-          "manual": true,
-          "major": false,
-          "roster": [
-            "COOKIE",
-            "H2D",
-            "Andr3",
-            "Fabri",
-            "Kmblack",
-            "FooXy",
-            "s1mple",
-            "ColdzeraGOD"
-          ]
-        }
-      ],
-      "members": [
-        {
-          "id": "fabri",
-          "name": "Fabri",
-          "years": [
-            2019,
-            2018
-          ],
-          "sources": [
-            "Passagem pela CSR em 2018 e 2019 confirmada pelo responsável pelo site.",
-            "Campeão e elenco corrigidos pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "andr3",
-          "name": "Andr3",
-          "years": [
-            2018
-          ],
-          "sources": [
-            "Campeão e elenco corrigidos pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "coldzeragod",
-          "name": "ColdzeraGOD",
-          "years": [
-            2018
-          ],
-          "sources": [
-            "Campeão e elenco corrigidos pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "cookie",
-          "name": "COOKIE",
-          "years": [
-            2018
-          ],
-          "sources": [
-            "Campeão e elenco corrigidos pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "fooxy",
-          "name": "FooXy",
-          "years": [
-            2018
-          ],
-          "sources": [
-            "Campeão e elenco corrigidos pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "h2d",
-          "name": "H2D",
-          "years": [
-            2018
-          ],
-          "sources": [
-            "Campeão e elenco corrigidos pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "kmblack",
-          "name": "Kmblack",
-          "years": [
-            2018
-          ],
-          "sources": [
-            "Campeão e elenco corrigidos pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "s1mple",
-          "name": "s1mple",
-          "years": [
-            2018
-          ],
-          "sources": [
-            "Campeão e elenco corrigidos pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "hardzera",
-          "name": "Hardzera",
-          "years": [],
-          "sources": [
-            "Passagem registrada no Hall of Fame. Temporada não informada."
-          ]
-        },
-        {
-          "id": "strong",
-          "name": "StronG",
-          "years": [],
-          "sources": [
-            "Passagem registrada no Hall of Fame. Temporada não informada."
-          ]
-        }
-      ],
-      "rankings": [
-        {
-          "year": 2019,
-          "rank": 2
-        },
-        {
-          "year": 2018,
-          "rank": 2
-        }
-      ],
-      "logo": {
-        "src": "assets/archive/11cb7cafd00935923831.jpg",
-        "crop": {
-          "x": 0.16401273885350318,
-          "y": 0.22849083215796898,
-          "w": 0.17834394904458598,
-          "h": 0.15796897038081806
-        }
-      },
-      "searchAliases": [
-        "csr"
-      ]
-    },
-    {
       "id": "csl",
       "name": "CSL",
       "aliases": [
@@ -36402,6 +36520,234 @@ window.HBSTV_DATABASE = {
         "gc2018",
         "goblinscheating",
         "goblinscheating2018"
+      ]
+    },
+    {
+      "id": "gc2019",
+      "name": "GC 2019",
+      "aliases": [
+        "GC 2019",
+        "Goblins Cheating",
+        "GC",
+        "gc",
+        "gc2019",
+        "goblinscheating",
+        "goblinscheating2019"
+      ],
+      "titles": [
+        {
+          "id": "major:7713f3c1b8fa50d7e849",
+          "title": "GSE | Brasil Extreme Masters MAJOR",
+          "year": 2019,
+          "source": "major-history",
+          "major": true,
+          "roster": [
+            "rN",
+            "Amz",
+            "FeeH",
+            "JhowW",
+            "Sansey",
+            "WhezZ",
+            "XACAU",
+            "NESK"
+          ],
+          "summary": true,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "GSE | MAJOR [2019]",
+              "level": 4
+            },
+            {
+              "type": "image",
+              "src": "assets/archive/7713f3c1b8fa50d7e849.jpeg",
+              "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-03-01%20at%2010.45.18.jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:388,cg:true",
+              "alt": ""
+            },
+            {
+              "type": "text",
+              "text": "CAMPEÃO [Goblins Cheating]"
+            },
+            {
+              "type": "text",
+              "text": "FINAL [GC Vs VE]"
+            }
+          ],
+          "legacyEventId": "2019:gsebrasilextrememasters",
+          "rosterSourceImage": "assets/archive/7713f3c1b8fa50d7e849.jpeg"
+        }
+      ],
+      "members": [
+        {
+          "id": "amz",
+          "name": "Amz",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "major-history",
+            "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "brizado",
+          "name": "Brizado",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Passagem pela GC 2019 confirmada pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "feeh",
+          "name": "FeeH",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "major-history",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "felps",
+          "name": "Felps",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Passagem pela GC 2019 confirmada pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "hardzera",
+          "name": "Hardzera",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Passagem pela GC 2019 confirmada pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "jhow",
+          "name": "Jhow",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "major-history",
+            "Passagem pela GC 2019 confirmada pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "nesk",
+          "name": "NESK",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "major-history"
+          ]
+        },
+        {
+          "id": "rn",
+          "name": "RN",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "major-history",
+            "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "sansey",
+          "name": "Sansey",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "major-history"
+          ]
+        },
+        {
+          "id": "sick",
+          "name": "Sick",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "Passagem pela GC 2019 confirmada pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "vamp",
+          "name": "Vamp",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Passagem pela GC 2019 confirmada pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "whezz",
+          "name": "Whezz",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "major-history",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "xacau",
+          "name": "Xacau",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "major-history"
+          ]
+        },
+        {
+          "id": "zori",
+          "name": "Zori",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Passagem pela GC 2019 confirmada pelo responsável pelo site."
+          ]
+        }
+      ],
+      "rankings": [],
+      "logo": {
+        "src": "assets/archive/450cbb3f1a617981795b.jpg",
+        "crop": {
+          "x": 0.16719745222929935,
+          "y": 0.42715700141442714,
+          "w": 0.17834394904458598,
+          "h": 0.15841584158415842
+        }
+      },
+      "searchAliases": [
+        "gc",
+        "gc2019",
+        "goblinscheating",
+        "goblinscheating2019"
       ]
     },
     {

@@ -718,7 +718,17 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         }
       ],
-      "titles": [],
+      "titles": [
+        {
+          "id": "2019:gsehpls3",
+          "title": "GSE | Hardness Pro League Season 3",
+          "year": 2019,
+          "teamId": "tsy2019",
+          "team": "TSY",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "mvps": [],
       "evps": [],
       "rankings": [
@@ -1194,11 +1204,11 @@ window.HBSTV_PLAYER_INDEX = {
     },
     {
       "id": "amz",
-      "name": "Amz",
+      "name": "amz",
       "aliases": [
+        "amz",
         "Amz",
-        "AMZ",
-        "amz"
+        "AMZ"
       ],
       "realNames": [],
       "teams": [
@@ -1217,15 +1227,15 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
-          "id": "gc2019",
-          "name": "GC 2019",
+          "id": "tsy2019",
+          "name": "TSY",
           "years": [
             2019
           ]
         },
         {
-          "id": "tsy2019",
-          "name": "TSY",
+          "id": "gc2019",
+          "name": "GC 2019",
           "years": [
             2019
           ]
@@ -1254,6 +1264,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "KC",
           "major": false,
           "source": "events-2025"
+        },
+        {
+          "id": "2019:gsehpls3",
+          "title": "GSE | Hardness Pro League Season 3",
+          "year": 2019,
+          "teamId": "tsy2019",
+          "team": "TSY",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "major:7713f3c1b8fa50d7e849",
@@ -1431,6 +1450,15 @@ window.HBSTV_PLAYER_INDEX = {
         {
           "id": "2018:tslextrememasters",
           "title": "TSL | Brasil extreme Masters 2018",
+          "year": 2018,
+          "teamId": "crazyshadows",
+          "team": "CRAZY SHADOWS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2018:tslhardnessproleagues2",
+          "title": "TSL | Hardness Pro League Season 2",
           "year": 2018,
           "teamId": "crazyshadows",
           "team": "CRAZY SHADOWS",
@@ -3147,6 +3175,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "CRAZY SHADOWS",
           "major": false,
           "source": "owner-confirmed"
+        },
+        {
+          "id": "2018:tslhardnessproleagues2",
+          "title": "TSL | Hardness Pro League Season 2",
+          "year": 2018,
+          "teamId": "crazyshadows",
+          "team": "CRAZY SHADOWS",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -3263,6 +3300,38 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "FENIX",
           "major": false,
           "source": "events-2024"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
+      "id": "daddy",
+      "name": "Daddy",
+      "aliases": [
+        "Daddy"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "crazyshadows",
+          "name": "CRAZY SHADOWS",
+          "years": [
+            2018
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2018:tslhardnessproleagues2",
+          "title": "TSL | Hardness Pro League Season 2",
+          "year": 2018,
+          "teamId": "crazyshadows",
+          "team": "CRAZY SHADOWS",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -3690,21 +3759,30 @@ window.HBSTV_PLAYER_INDEX = {
       "realNames": [],
       "teams": [
         {
-          "id": "tecz2019",
-          "name": "TECZ 2019",
+          "id": "tsy2019",
+          "name": "TSY",
           "years": [
             2019
           ]
         },
         {
-          "id": "tsy2019",
-          "name": "TSY",
+          "id": "tecz2019",
+          "name": "TECZ 2019",
           "years": [
             2019
           ]
         }
       ],
       "titles": [
+        {
+          "id": "2019:gsehpls3",
+          "title": "GSE | Hardness Pro League Season 3",
+          "year": 2019,
+          "teamId": "tsy2019",
+          "team": "TSY",
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2019:tslforcefield",
           "title": "TSL | Force Field League 2019",
@@ -4140,18 +4218,18 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "teams": [
         {
-          "id": "tecz2019",
-          "name": "TECZ 2019",
-          "years": [
-            2019
-          ]
-        },
-        {
           "id": "crazyshadows",
           "name": "CRAZY SHADOWS",
           "years": [
             2019,
             2018
+          ]
+        },
+        {
+          "id": "tecz2019",
+          "name": "TECZ 2019",
+          "years": [
+            2019
           ]
         },
         {
@@ -4234,8 +4312,8 @@ window.HBSTV_PLAYER_INDEX = {
       "realNames": [],
       "teams": [
         {
-          "id": "gc2019",
-          "name": "GC 2019",
+          "id": "tsy2019",
+          "name": "TSY",
           "years": [
             2019
           ]
@@ -4248,8 +4326,8 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
-          "id": "tsy2019",
-          "name": "TSY",
+          "id": "gc2019",
+          "name": "GC 2019",
           "years": [
             2019
           ]
@@ -4257,13 +4335,13 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "titles": [
         {
-          "id": "major:7713f3c1b8fa50d7e849",
-          "title": "GSE | Brasil Extreme Masters MAJOR",
+          "id": "2019:gsehpls3",
+          "title": "GSE | Hardness Pro League Season 3",
           "year": 2019,
-          "teamId": "gc2019",
-          "team": "GC 2019",
-          "major": true,
-          "source": "major-history"
+          "teamId": "tsy2019",
+          "team": "TSY",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2019:tslapsleague",
@@ -4273,6 +4351,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "TECZ 2019",
           "major": false,
           "source": "owner-confirmed"
+        },
+        {
+          "id": "major:7713f3c1b8fa50d7e849",
+          "title": "GSE | Brasil Extreme Masters MAJOR",
+          "year": 2019,
+          "teamId": "gc2019",
+          "team": "GC 2019",
+          "major": true,
+          "source": "major-history"
         }
       ],
       "mvps": [],
@@ -4593,8 +4680,26 @@ window.HBSTV_PLAYER_INDEX = {
         "Fomezero"
       ],
       "realNames": [],
-      "teams": [],
-      "titles": [],
+      "teams": [
+        {
+          "id": "crazyshadows",
+          "name": "CRAZY SHADOWS",
+          "years": [
+            2018
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2018:tslhardnessproleagues2",
+          "title": "TSL | Hardness Pro League Season 2",
+          "year": 2018,
+          "teamId": "crazyshadows",
+          "team": "CRAZY SHADOWS",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "mvps": [],
       "evps": [],
       "rankings": [
@@ -4628,6 +4733,15 @@ window.HBSTV_PLAYER_INDEX = {
         {
           "id": "2018:tslextrememasters",
           "title": "TSL | Brasil extreme Masters 2018",
+          "year": 2018,
+          "teamId": "crazyshadows",
+          "team": "CRAZY SHADOWS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2018:tslhardnessproleagues2",
+          "title": "TSL | Hardness Pro League Season 2",
           "year": 2018,
           "teamId": "crazyshadows",
           "team": "CRAZY SHADOWS",
@@ -5620,6 +5734,13 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "crazyshadows",
+          "name": "CRAZY SHADOWS",
+          "years": [
+            2018
+          ]
+        },
+        {
           "id": "selecaobr2018",
           "name": "SELEÇÃO BR 2018",
           "years": [
@@ -5632,11 +5753,6 @@ window.HBSTV_PLAYER_INDEX = {
           "years": [
             2018
           ]
-        },
-        {
-          "id": "crazyshadows",
-          "name": "CRAZY SHADOWS",
-          "years": []
         }
       ],
       "titles": [
@@ -5684,6 +5800,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "D2W",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2018:tslhardnessproleagues2",
+          "title": "TSL | Hardness Pro League Season 2",
+          "year": 2018,
+          "teamId": "crazyshadows",
+          "team": "CRAZY SHADOWS",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2018:tslmundial",
@@ -7091,7 +7216,9 @@ window.HBSTV_PLAYER_INDEX = {
         "Kmblack",
         "KMBLACK"
       ],
-      "realNames": [],
+      "realNames": [
+        "Kaio"
+      ],
       "teams": [
         {
           "id": "crazyshadows",
@@ -11257,8 +11384,8 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
-          "id": "gc2019",
-          "name": "GC 2019",
+          "id": "tsy2019",
+          "name": "TSY",
           "years": [
             2019
           ]
@@ -11271,8 +11398,8 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
-          "id": "tsy2019",
-          "name": "TSY",
+          "id": "gc2019",
+          "name": "GC 2019",
           "years": [
             2019
           ]
@@ -11379,13 +11506,13 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         },
         {
-          "id": "major:7713f3c1b8fa50d7e849",
-          "title": "GSE | Brasil Extreme Masters MAJOR",
+          "id": "2019:gsehpls3",
+          "title": "GSE | Hardness Pro League Season 3",
           "year": 2019,
-          "teamId": "gc2019",
-          "team": "GC 2019",
-          "major": true,
-          "source": "major-history"
+          "teamId": "tsy2019",
+          "team": "TSY",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2019:tslforcefield",
@@ -11395,6 +11522,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "TECZ 2019",
           "major": false,
           "source": "owner-confirmed"
+        },
+        {
+          "id": "major:7713f3c1b8fa50d7e849",
+          "title": "GSE | Brasil Extreme Masters MAJOR",
+          "year": 2019,
+          "teamId": "gc2019",
+          "team": "GC 2019",
+          "major": true,
+          "source": "major-history"
         }
       ],
       "mvps": [
@@ -11728,6 +11864,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "SELEÇÃO BR 2020",
           "major": false,
           "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsehpls3",
+          "title": "GSE | Hardness Pro League Season 3",
+          "year": 2019,
+          "teamId": "tsy2019",
+          "team": "TSY",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -11829,6 +11974,15 @@ window.HBSTV_PLAYER_INDEX = {
         {
           "id": "2018:tslextrememasters",
           "title": "TSL | Brasil extreme Masters 2018",
+          "year": 2018,
+          "teamId": "crazyshadows",
+          "team": "CRAZY SHADOWS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2018:tslhardnessproleagues2",
+          "title": "TSL | Hardness Pro League Season 2",
           "year": 2018,
           "teamId": "crazyshadows",
           "team": "CRAZY SHADOWS",
@@ -12082,13 +12236,20 @@ window.HBSTV_PLAYER_INDEX = {
       "id": "sansey",
       "name": "SanSey",
       "aliases": [
-        "Sansey",
-        "SanSey"
+        "SanSey",
+        "Sansey"
       ],
       "realNames": [
         "Alisson"
       ],
       "teams": [
+        {
+          "id": "tsy2019",
+          "name": "TSY",
+          "years": [
+            2019
+          ]
+        },
         {
           "id": "gc2019",
           "name": "GC 2019",
@@ -12119,6 +12280,15 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "titles": [
+        {
+          "id": "2019:gsehpls3",
+          "title": "GSE | Hardness Pro League Season 3",
+          "year": 2019,
+          "teamId": "tsy2019",
+          "team": "TSY",
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "major:7713f3c1b8fa50d7e849",
           "title": "GSE | Brasil Extreme Masters MAJOR",
@@ -14995,6 +15165,20 @@ window.HBSTV_PLAYER_INDEX = {
       "awards": []
     },
     {
+      "id": "thyago",
+      "name": "Thyago",
+      "aliases": [
+        "Thyago"
+      ],
+      "realNames": [],
+      "teams": [],
+      "titles": [],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
       "id": "trapazoid",
       "name": "Trapazoid",
       "aliases": [
@@ -15612,8 +15796,26 @@ window.HBSTV_PLAYER_INDEX = {
         "Whartog"
       ],
       "realNames": [],
-      "teams": [],
-      "titles": [],
+      "teams": [
+        {
+          "id": "crazyshadows",
+          "name": "CRAZY SHADOWS",
+          "years": [
+            2018
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2018:tslhardnessproleagues2",
+          "title": "TSL | Hardness Pro League Season 2",
+          "year": 2018,
+          "teamId": "crazyshadows",
+          "team": "CRAZY SHADOWS",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "mvps": [],
       "evps": [],
       "rankings": [
@@ -15650,8 +15852,8 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
-          "id": "gc2019",
-          "name": "GC 2019",
+          "id": "tsy2019",
+          "name": "TSY",
           "years": [
             2019
           ]
@@ -15664,8 +15866,8 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
-          "id": "tsy2019",
-          "name": "TSY",
+          "id": "gc2019",
+          "name": "GC 2019",
           "years": [
             2019
           ]
@@ -15718,13 +15920,13 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         },
         {
-          "id": "major:7713f3c1b8fa50d7e849",
-          "title": "GSE | Brasil Extreme Masters MAJOR",
+          "id": "2019:gsehpls3",
+          "title": "GSE | Hardness Pro League Season 3",
           "year": 2019,
-          "teamId": "gc2019",
-          "team": "GC 2019",
-          "major": true,
-          "source": "major-history"
+          "teamId": "tsy2019",
+          "team": "TSY",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2019:tslapsleague",
@@ -15743,6 +15945,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "TECZ 2019",
           "major": false,
           "source": "owner-confirmed"
+        },
+        {
+          "id": "major:7713f3c1b8fa50d7e849",
+          "title": "GSE | Brasil Extreme Masters MAJOR",
+          "year": 2019,
+          "teamId": "gc2019",
+          "team": "GC 2019",
+          "major": true,
+          "source": "major-history"
         }
       ],
       "mvps": [],

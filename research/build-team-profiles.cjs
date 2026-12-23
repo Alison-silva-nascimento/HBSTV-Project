@@ -85,4 +85,13 @@ goblins2019.members = goblins2019.members.filter(member => member.sources.some(s
 goblins2019.rankings = [];
 goblins2019.logo = goblins2019.extraLogo;
 delete goblins2019.extraLogo;
+// Apply confirmed edition identities after historical team generations are separated.
+for(const row of JSON.parse(fs.readFileSync('research/tournament-edition-corrections.json','utf8'))){
+ for(const t of teams.values())t.titles=t.titles.filter(r=>![row.previousId,row.id].includes(r.id));
+ const t=teams.get(row.teamId);if(!t)throw Error('Unknown corrected champion '+row.teamId);
+ t.titles.push({id:row.id,title:row.title,year:row.year,source:'owner-confirmed',sourceNote:'Edição, campeão e elenco corrigidos pelo responsável pelo site.',manual:true,major:false,roster:row.roster});
+ for(const name of row.roster)member(t,name,row.year,'owner-confirmed');
+ t.titles.sort((a,b)=>b.year-a.year||a.title.localeCompare(b.title));
+}
+if(teams.has('st')&&teams.get('saintsteam')?.logo)teams.get('st').logo=teams.get('saintsteam').logo;
 const list=[...teams.values()].sort((a,b)=>b.titles.length-a.titles.length||a.name.localeCompare(b.name));fs.writeFileSync('dist/team-profiles-data.js','window.HBSTV_TEAMS = '+JSON.stringify(list,null,2)+';\n');console.log(JSON.stringify({teams:list.length,titles:list.reduce((s,t)=>s+t.titles.length,0),memberships:list.reduce((s,t)=>s+t.members.length,0),championshipsWithRoster:list.flatMap(t=>t.titles).filter(r=>r.roster.length).length}));

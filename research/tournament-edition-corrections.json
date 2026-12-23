@@ -1,0 +1,36 @@
+[
+  {
+    "previousId": "2019:gsehardnessproleagues2",
+    "id": "2018:tslhardnessproleagues2",
+    "title": "TSL | Hardness Pro League Season 2",
+    "year": 2018,
+    "teamId": "crazyshadows",
+    "roster": [
+      "COOKIE",
+      "Whartog",
+      "FooXy",
+      "Hardzera",
+      "s1mple",
+      "Daddy",
+      "Fomezero",
+      "Andr3"
+    ]
+  },
+  {
+    "previousId": "2019:gsehpls3",
+    "id": "2019:gsehpls3",
+    "title": "GSE | Hardness Pro League Season 3",
+    "year": 2019,
+    "teamId": "tsy2019",
+    "roster": [
+      "RN",
+      "amz",
+      "WhezZ",
+      "SanSey",
+      "Draken",
+      "ry0ta",
+      "AdreN",
+      "FeeH"
+    ]
+  }
+]

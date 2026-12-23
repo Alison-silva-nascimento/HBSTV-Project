@@ -156,13 +156,16 @@
   {
     "id": "2019:gsehpls3",
     "year": 2019,
-    "confirmedRoster": [
-      "Fabri",
-      "FeeH",
-      "RN"
-    ],
     "mvp": [
       "RN"
+    ],
+    "title": "GSE | Hardness Pro League Season 3",
+    "evps": [
+      "Whartog",
+      "Fomezero",
+      "WhezZ",
+      "amz",
+      "ry0ta"
     ]
   },
   {
@@ -260,14 +263,18 @@
     ]
   },
   {
-    "id": "2019:gsehardnessproleagues2",
-    "year": 2019,
-    "confirmedRoster": [
-      "FeeH",
-      "RN"
-    ],
+    "id": "2018:tslhardnessproleagues2",
+    "title": "TSL | Hardness Pro League Season 2",
+    "year": 2018,
     "mvp": [
-      "RN"
+      "Kmblack"
+    ],
+    "evps": [
+      "Thyago",
+      "Whartog",
+      "Hardzera",
+      "Andr3",
+      "4i20"
     ]
   },
   {
