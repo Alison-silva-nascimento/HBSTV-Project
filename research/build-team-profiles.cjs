@@ -99,4 +99,6 @@ for(const id of ['tecz','tecz2019'])if(teams.has(id))teams.get(id).logo={src:'as
 if(teams.has('v7'))teams.get('v7').logo={src:'assets/v7-logo.png',crop:{x:0,y:0,w:1,h:1}};
 if(teams.has('sp3t'))teams.get('sp3t').logo={src:'assets/sp3t-logo-updated.png',crop:{x:0,y:0,w:1,h:1}};
 if(teams.has('st')){const st=teams.get('st');st.name='SAINTS TEAM';for(const alias of ['ST','SAINTS TEAM'])if(!st.aliases.includes(alias))st.aliases.push(alias);for(const alias of ['st','saintsteam'])if(!st.searchAliases.includes(alias))st.searchAliases.push(alias);}
+if(teams.has('astralis2018')&&teams.get('astralis')?.logo)teams.get('astralis2018').logo=teams.get('astralis').logo;
+if(teams.has('astralis')){const ast=teams.get('astralis');ast.name='AST 2020';if(!ast.aliases.includes('AST 2020'))ast.aliases.push('AST 2020');if(!ast.searchAliases.includes('ast2020'))ast.searchAliases.push('ast2020');}
 const list=[...teams.values()].sort((a,b)=>b.titles.length-a.titles.length||a.name.localeCompare(b.name));fs.writeFileSync('dist/team-profiles-data.js','window.HBSTV_TEAMS = '+JSON.stringify(list,null,2)+';\n');console.log(JSON.stringify({teams:list.length,titles:list.reduce((s,t)=>s+t.titles.length,0),memberships:list.reduce((s,t)=>s+t.members.length,0),championshipsWithRoster:list.flatMap(t=>t.titles).filter(r=>r.roster.length).length}));

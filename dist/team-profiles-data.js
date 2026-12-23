@@ -8460,13 +8460,23 @@ window.HBSTV_TEAMS = [
     "rankings": [],
     "searchAliases": [
       "ast2018"
-    ]
+    ],
+    "logo": {
+      "src": "assets/archive/dfd80ec13b6069c38926.jpg",
+      "crop": {
+        "x": 0.16185897435897437,
+        "y": 0.425531914893617,
+        "w": 0.1794871794871795,
+        "h": 0.15886524822695036
+      }
+    }
   },
   {
     "id": "astralis",
-    "name": "ASTRALIS",
+    "name": "AST 2020",
     "aliases": [
-      "ASTRALIS"
+      "ASTRALIS",
+      "AST 2020"
     ],
     "titles": [
       {
@@ -8590,7 +8600,8 @@ window.HBSTV_TEAMS = [
       }
     },
     "searchAliases": [
-      "ast"
+      "ast",
+      "ast2020"
     ]
   },
   {

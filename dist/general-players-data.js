@@ -175,7 +175,7 @@ window.HBSTV_PLAYER_INDEX = {
         },
         {
           "id": "astralis",
-          "name": "ASTRALIS",
+          "name": "AST 2020",
           "years": [
             2020
           ]
@@ -341,7 +341,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "GSE | MAJOR Adrenaline",
           "year": 2020,
           "teamId": "astralis",
-          "team": "ASTRALIS",
+          "team": "AST 2020",
           "major": true,
           "source": "major-history"
         },
@@ -1614,7 +1614,7 @@ window.HBSTV_PLAYER_INDEX = {
       "teams": [
         {
           "id": "astralis",
-          "name": "ASTRALIS",
+          "name": "AST 2020",
           "years": [
             2020
           ]
@@ -1626,7 +1626,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "GSE | MAJOR Adrenaline",
           "year": 2020,
           "teamId": "astralis",
-          "team": "ASTRALIS",
+          "team": "AST 2020",
           "major": true,
           "source": "major-history"
         }
@@ -1879,7 +1879,7 @@ window.HBSTV_PLAYER_INDEX = {
       "teams": [
         {
           "id": "astralis",
-          "name": "ASTRALIS",
+          "name": "AST 2020",
           "years": [
             2020
           ]
@@ -1891,7 +1891,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "GSE | MAJOR Adrenaline",
           "year": 2020,
           "teamId": "astralis",
-          "team": "ASTRALIS",
+          "team": "AST 2020",
           "major": true,
           "source": "major-history"
         }
@@ -4081,7 +4081,7 @@ window.HBSTV_PLAYER_INDEX = {
       "teams": [
         {
           "id": "astralis",
-          "name": "ASTRALIS",
+          "name": "AST 2020",
           "years": [
             2020
           ]
@@ -4093,7 +4093,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "GSE | MAJOR Adrenaline",
           "year": 2020,
           "teamId": "astralis",
-          "team": "ASTRALIS",
+          "team": "AST 2020",
           "major": true,
           "source": "major-history"
         }
@@ -13241,7 +13241,7 @@ window.HBSTV_PLAYER_INDEX = {
         },
         {
           "id": "astralis",
-          "name": "ASTRALIS",
+          "name": "AST 2020",
           "years": [
             2020
           ]
@@ -13305,7 +13305,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "GSE | MAJOR Adrenaline",
           "year": 2020,
           "teamId": "astralis",
-          "team": "ASTRALIS",
+          "team": "AST 2020",
           "major": true,
           "source": "major-history"
         },
@@ -17328,7 +17328,7 @@ window.HBSTV_PLAYER_INDEX = {
       "teams": [
         {
           "id": "astralis",
-          "name": "ASTRALIS",
+          "name": "AST 2020",
           "years": [
             2020
           ]
@@ -17340,7 +17340,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "GSE | MAJOR Adrenaline",
           "year": 2020,
           "teamId": "astralis",
-          "team": "ASTRALIS",
+          "team": "AST 2020",
           "major": true,
           "source": "major-history"
         }
