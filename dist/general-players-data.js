@@ -1503,7 +1503,10 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "awards": [],
-      "hallOfFame": true
+      "hallOfFame": true,
+      "retired": true,
+      "active": false,
+      "nationality": "BR"
     },
     {
       "id": "anju",
@@ -7478,7 +7481,10 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "ak-de-ouro-awards"
         }
       ],
-      "hallOfFame": true
+      "hallOfFame": true,
+      "retired": true,
+      "active": false,
+      "nationality": "BR"
     },
     {
       "id": "kmx",
@@ -12351,7 +12357,9 @@ window.HBSTV_PLAYER_INDEX = {
         "s1mple",
         "S1mple"
       ],
-      "realNames": [],
+      "realNames": [
+        "Jorge"
+      ],
       "teams": [
         {
           "id": "crazyshadows",
@@ -12417,7 +12425,10 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "awards": [],
-      "hallOfFame": true
+      "hallOfFame": true,
+      "retired": true,
+      "active": false,
+      "nationality": "BR"
     },
     {
       "id": "sacrilege",
@@ -15698,7 +15709,10 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "awards": [],
-      "hallOfFame": true
+      "hallOfFame": true,
+      "retired": true,
+      "active": false,
+      "nationality": "BR"
     },
     {
       "id": "theuzz",
@@ -16197,7 +16211,10 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "rankings": [],
       "awards": [],
-      "hallOfFame": true
+      "hallOfFame": true,
+      "retired": true,
+      "active": false,
+      "nationality": "BR"
     },
     {
       "id": "vat",

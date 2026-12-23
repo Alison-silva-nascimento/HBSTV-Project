@@ -2227,7 +2227,10 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "rank": 2
         }
-      ]
+      ],
+      "retired": true,
+      "active": false,
+      "nationality": "BR"
     },
     {
       "id": "anju",
@@ -10370,7 +10373,10 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "rank": 2
         }
-      ]
+      ],
+      "retired": true,
+      "active": false,
+      "nationality": "BR"
     },
     {
       "id": "kmx",
@@ -16900,7 +16906,9 @@ window.HBSTV_DATABASE = {
         "s1mple",
         "S1mple"
       ],
-      "realNames": [],
+      "realNames": [
+        "Jorge"
+      ],
       "teams": [
         {
           "id": "crazyshadows",
@@ -16995,7 +17003,10 @@ window.HBSTV_DATABASE = {
           "year": 2017,
           "rank": 2
         }
-      ]
+      ],
+      "retired": true,
+      "active": false,
+      "nationality": "BR"
     },
     {
       "id": "sacrilege",
@@ -21598,7 +21609,10 @@ window.HBSTV_DATABASE = {
           "year": 2017,
           "rank": 1
         }
-      ]
+      ],
+      "retired": true,
+      "active": false,
+      "nationality": "BR"
     },
     {
       "id": "theuzz",
@@ -22298,7 +22312,9 @@ window.HBSTV_DATABASE = {
           "rank": 3
         }
       ],
-      "retired": true
+      "retired": true,
+      "active": false,
+      "nationality": "BR"
     },
     {
       "id": "vat",
@@ -41144,7 +41160,7 @@ window.HBSTV_DATABASE = {
         }
       ],
       "logo": {
-        "src": "assets/sp3t-logo.png",
+        "src": "assets/sp3t-logo-updated.png",
         "crop": {
           "x": 0,
           "y": 0,

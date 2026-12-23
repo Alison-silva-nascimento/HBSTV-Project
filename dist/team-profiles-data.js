@@ -12460,7 +12460,7 @@ window.HBSTV_TEAMS = [
       }
     ],
     "logo": {
-      "src": "assets/sp3t-logo.png",
+      "src": "assets/sp3t-logo-updated.png",
       "crop": {
         "x": 0,
         "y": 0,

@@ -738,7 +738,7 @@ window.RANKS_TEAM_YEARS = {
             null,
             null
           ],
-          "logoSrc": "assets/sp3t-logo.png"
+          "logoSrc": "assets/sp3t-logo-updated.png"
         }
       ]
     },

@@ -146,23 +146,39 @@
   "andr3": {
     "name": "Andr3",
     "realName": "Andre",
-    "hallOfFame": true
+    "hallOfFame": true,
+    "retired": true,
+    "active": false,
+    "nationality": "BR"
   },
   "kmblack": {
     "name": "Kmblack",
     "realName": "Kaio",
-    "hallOfFame": true
+    "hallOfFame": true,
+    "retired": true,
+    "active": false,
+    "nationality": "BR"
   },
   "terror": {
     "name": "TerroR",
-    "hallOfFame": true
+    "hallOfFame": true,
+    "retired": true,
+    "active": false,
+    "nationality": "BR"
   },
   "s1mple": {
     "name": "s1mple",
-    "hallOfFame": true
+    "hallOfFame": true,
+    "retired": true,
+    "active": false,
+    "nationality": "BR",
+    "realName": "Jorge"
   },
   "vamp": {
     "name": "VamP",
-    "hallOfFame": true
+    "hallOfFame": true,
+    "retired": true,
+    "active": false,
+    "nationality": "BR"
   }
 }
