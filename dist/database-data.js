@@ -2138,6 +2138,29 @@ window.HBSTV_DATABASE = {
       ]
     },
     {
+      "id": "anju",
+      "name": "Anju",
+      "aliases": [
+        "Anju"
+      ],
+      "realNames": [],
+      "teams": [],
+      "titles": [],
+      "mvps": [],
+      "evps": [
+        {
+          "id": "2019:tslapsleague",
+          "title": "TSL | APS Pro Series",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
       "id": "anxiety",
       "name": "Anxiety",
       "aliases": [
@@ -2166,6 +2189,47 @@ window.HBSTV_DATABASE = {
       ],
       "mvps": [],
       "evps": [],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
+      "id": "arrow",
+      "name": "ArroW",
+      "aliases": [
+        "ArroW"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "v7",
+          "name": "V7",
+          "years": [
+            2020
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2020:tslsupercopaleaders",
+          "title": "TSL | SUPERCOPA LEADERS",
+          "year": 2020,
+          "teamId": "v7",
+          "team": "V7",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [
+        {
+          "id": "2020:tslsupercopaleaders",
+          "title": "TSL | SUPERCOPA LEADERS",
+          "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "rankings": [],
       "awards": [],
       "topFiveTeams": []
@@ -3097,8 +3161,8 @@ window.HBSTV_DATABASE = {
       "name": "Brizado",
       "aliases": [
         "briza",
-        "Brizado",
         "Briza",
+        "Brizado",
         "BRIZADO"
       ],
       "realNames": [
@@ -3117,6 +3181,13 @@ window.HBSTV_DATABASE = {
           "name": "SX",
           "years": [
             2025
+          ]
+        },
+        {
+          "id": "tecz2019",
+          "name": "TECZ 2019",
+          "years": [
+            2019
           ]
         },
         {
@@ -3159,6 +3230,15 @@ window.HBSTV_DATABASE = {
           "team": "IK",
           "major": false,
           "source": "events-2025"
+        },
+        {
+          "id": "2019:tslforcefield",
+          "title": "TSL | Force Field League",
+          "year": 2019,
+          "teamId": "tecz2019",
+          "team": "TECZ 2019",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "major:188f48896736e07cbe4d",
@@ -3936,6 +4016,47 @@ window.HBSTV_DATABASE = {
       ]
     },
     {
+      "id": "carp3diem",
+      "name": "Carp3dieM",
+      "aliases": [
+        "Carp3dieM"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "v7",
+          "name": "V7",
+          "years": [
+            2020
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2020:tslsupercopaleaders",
+          "title": "TSL | SUPERCOPA LEADERS",
+          "year": 2020,
+          "teamId": "v7",
+          "team": "V7",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [
+        {
+          "id": "2020:tslsupercopaleaders",
+          "title": "TSL | SUPERCOPA LEADERS",
+          "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
       "id": "casta",
       "name": "Casta",
       "aliases": [
@@ -4181,6 +4302,47 @@ window.HBSTV_DATABASE = {
           "rank": 5
         }
       ]
+    },
+    {
+      "id": "chef",
+      "name": "chef",
+      "aliases": [
+        "chef"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "tecz2019",
+          "name": "TECZ 2019",
+          "years": [
+            2019
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2019:tslapsleague",
+          "title": "TSL | APS Pro Series",
+          "year": 2019,
+          "teamId": "tecz2019",
+          "team": "TECZ 2019",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [
+        {
+          "id": "2019:tslapsleague",
+          "title": "TSL | APS Pro Series",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
     },
     {
       "id": "coldzeragod",
@@ -4547,13 +4709,32 @@ window.HBSTV_DATABASE = {
     },
     {
       "id": "doctor",
-      "name": "DOCTOR",
+      "name": "Doctor",
       "aliases": [
+        "Doctor",
         "DOCTOR"
       ],
       "realNames": [],
-      "teams": [],
-      "titles": [],
+      "teams": [
+        {
+          "id": "tecz2019",
+          "name": "TECZ 2019",
+          "years": [
+            2019
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2019:tslapsleague",
+          "title": "TSL | APS Pro Series",
+          "year": 2019,
+          "teamId": "tecz2019",
+          "team": "TECZ 2019",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "mvps": [],
       "evps": [
         {
@@ -4563,6 +4744,13 @@ window.HBSTV_DATABASE = {
           "source": "major-history",
           "sourceImage": "assets/archive/7713f3c1b8fa50d7e849.jpeg",
           "major": true
+        },
+        {
+          "id": "2019:tslapsleague",
+          "title": "TSL | APS Pro Series",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "rankings": [],
@@ -4863,6 +5051,13 @@ window.HBSTV_DATABASE = {
       "realNames": [],
       "teams": [
         {
+          "id": "tecz2019",
+          "name": "TECZ 2019",
+          "years": [
+            2019
+          ]
+        },
+        {
           "id": "tsy2019",
           "name": "TSY",
           "years": [
@@ -4870,9 +5065,27 @@ window.HBSTV_DATABASE = {
           ]
         }
       ],
-      "titles": [],
+      "titles": [
+        {
+          "id": "2019:tslforcefield",
+          "title": "TSL | Force Field League",
+          "year": 2019,
+          "teamId": "tecz2019",
+          "team": "TECZ 2019",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "mvps": [],
-      "evps": [],
+      "evps": [
+        {
+          "id": "2019:tslforcefield",
+          "title": "TSL | Force Field League",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "rankings": [],
       "awards": [],
       "topFiveTeams": [
@@ -5420,6 +5633,13 @@ window.HBSTV_DATABASE = {
       ],
       "teams": [
         {
+          "id": "tecz2019",
+          "name": "TECZ 2019",
+          "years": [
+            2019
+          ]
+        },
+        {
           "id": "crazyshadows",
           "name": "CRAZY SHADOWS",
           "years": [
@@ -5496,20 +5716,11 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2019:tslapsleague",
-          "title": "TSL | APS League 2019",
-          "year": 2019,
-          "teamId": "tsy2019",
-          "team": "TSY",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "2019:tslforcefield",
-          "title": "TSL | Forcefield 2019",
+          "title": "TSL | Force Field League",
           "year": 2019,
-          "teamId": "tsy2019",
-          "team": "TSY",
+          "teamId": "tecz2019",
+          "team": "TECZ 2019",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -5630,6 +5841,13 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
+          "id": "tecz2019",
+          "name": "TECZ 2019",
+          "years": [
+            2019
+          ]
+        },
+        {
           "id": "tsy2019",
           "name": "TSY",
           "years": [
@@ -5703,25 +5921,24 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2019:tslapsleague",
-          "title": "TSL | APS League 2019",
+          "title": "TSL | APS Pro Series",
           "year": 2019,
-          "teamId": "tsy2019",
-          "team": "TSY",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2019:tslforcefield",
-          "title": "TSL | Forcefield 2019",
-          "year": 2019,
-          "teamId": "tsy2019",
-          "team": "TSY",
+          "teamId": "tecz2019",
+          "team": "TECZ 2019",
           "major": false,
           "source": "owner-confirmed"
         }
       ],
       "mvps": [],
-      "evps": [],
+      "evps": [
+        {
+          "id": "2019:tslapsleague",
+          "title": "TSL | APS Pro Series",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "rankings": [
         {
           "year": 2019,
@@ -6158,7 +6375,15 @@ window.HBSTV_DATABASE = {
       "teams": [],
       "titles": [],
       "mvps": [],
-      "evps": [],
+      "evps": [
+        {
+          "id": "2019:tslforcefield",
+          "title": "TSL | Force Field League",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "rankings": [
         {
           "year": 2019,
@@ -6200,6 +6425,13 @@ window.HBSTV_DATABASE = {
       ],
       "mvps": [],
       "evps": [
+        {
+          "id": "2019:tslforcefield",
+          "title": "TSL | Force Field League",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "major:ba4b48dba7cb6e5526a7",
           "title": "TSL | MAJOR PREMIERE",
@@ -9152,6 +9384,13 @@ window.HBSTV_DATABASE = {
           "years": [
             2025
           ]
+        },
+        {
+          "id": "v7",
+          "name": "V7",
+          "years": [
+            2020
+          ]
         }
       ],
       "titles": [
@@ -9181,9 +9420,26 @@ window.HBSTV_DATABASE = {
           "team": "EXE Team",
           "major": false,
           "source": "events-2025"
+        },
+        {
+          "id": "2020:tslsupercopaleaders",
+          "title": "TSL | SUPERCOPA LEADERS",
+          "year": 2020,
+          "teamId": "v7",
+          "team": "V7",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
-      "mvps": [],
+      "mvps": [
+        {
+          "id": "2020:tslsupercopaleaders",
+          "title": "TSL | SUPERCOPA LEADERS",
+          "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "evps": [],
       "rankings": [],
       "awards": [],
@@ -9514,6 +9770,47 @@ window.HBSTV_DATABASE = {
         }
       ],
       "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
+      "id": "kjaerbye",
+      "name": "Kjaerbye",
+      "aliases": [
+        "Kjaerbye"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "tecz2019",
+          "name": "TECZ 2019",
+          "years": [
+            2019
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2019:tslapsleague",
+          "title": "TSL | APS Pro Series",
+          "year": 2019,
+          "teamId": "tecz2019",
+          "team": "TECZ 2019",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [
+        {
+          "id": "2019:tslapsleague",
+          "title": "TSL | APS Pro Series",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "evps": [],
       "rankings": [],
       "awards": [],
@@ -11408,6 +11705,47 @@ window.HBSTV_DATABASE = {
           "rank": 3
         }
       ]
+    },
+    {
+      "id": "mouss",
+      "name": "Mouss",
+      "aliases": [
+        "Mouss"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "v7",
+          "name": "V7",
+          "years": [
+            2020
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2020:tslsupercopaleaders",
+          "title": "TSL | SUPERCOPA LEADERS",
+          "year": 2020,
+          "teamId": "v7",
+          "team": "V7",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [
+        {
+          "id": "2020:tslsupercopaleaders",
+          "title": "TSL | SUPERCOPA LEADERS",
+          "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
     },
     {
       "id": "movingon",
@@ -14623,6 +14961,29 @@ window.HBSTV_DATABASE = {
       "topFiveTeams": []
     },
     {
+      "id": "rbz",
+      "name": "Rbz",
+      "aliases": [
+        "Rbz"
+      ],
+      "realNames": [],
+      "teams": [],
+      "titles": [],
+      "mvps": [],
+      "evps": [
+        {
+          "id": "2020:tslsupercopaleaders",
+          "title": "TSL | SUPERCOPA LEADERS",
+          "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
       "id": "rn",
       "name": "RN",
       "aliases": [
@@ -14687,6 +15048,13 @@ window.HBSTV_DATABASE = {
         {
           "id": "gc2019",
           "name": "GC 2019",
+          "years": [
+            2019
+          ]
+        },
+        {
+          "id": "tecz2019",
+          "name": "TECZ 2019",
           "years": [
             2019
           ]
@@ -14879,20 +15247,11 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2019:tslapsleague",
-          "title": "TSL | APS League 2019",
-          "year": 2019,
-          "teamId": "tsy2019",
-          "team": "TSY",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "2019:tslforcefield",
-          "title": "TSL | Forcefield 2019",
+          "title": "TSL | Force Field League",
           "year": 2019,
-          "teamId": "tsy2019",
-          "team": "TSY",
+          "teamId": "tecz2019",
+          "team": "TECZ 2019",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -14948,15 +15307,8 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2019:tslapsleague",
-          "title": "TSL | APS League 2019",
-          "year": 2019,
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "2019:tslforcefield",
-          "title": "TSL | Forcefield 2019",
+          "title": "TSL | Force Field League",
           "year": 2019,
           "major": false,
           "source": "owner-confirmed"
@@ -15077,16 +15429,16 @@ window.HBSTV_DATABASE = {
       ],
       "historicalTitles": [
         {
-          "id": "2019:tslapsleague",
-          "title": "TSL | APS League 2019",
+          "id": "hof:2019:TSL:apsleague",
+          "title": "TSL | APS LEAGUE 2019",
           "year": 2019,
           "organizer": "TSL",
           "major": false,
           "source": "hall-of-fame"
         },
         {
-          "id": "2019:tslforcefield",
-          "title": "TSL | Forcefield 2019",
+          "id": "hof:2019:TSL:forcefield",
+          "title": "TSL | FORCEFIELD 2019",
           "year": 2019,
           "organizer": "TSL",
           "major": false,
@@ -21088,6 +21440,13 @@ window.HBSTV_DATABASE = {
           "year": 2019,
           "major": false,
           "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:tslforcefield",
+          "title": "TSL | Force Field League",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "rankings": [
@@ -21127,6 +21486,13 @@ window.HBSTV_DATABASE = {
         {
           "id": "gc2019",
           "name": "GC 2019",
+          "years": [
+            2019
+          ]
+        },
+        {
+          "id": "tecz2019",
+          "name": "TECZ 2019",
           "years": [
             2019
           ]
@@ -21193,10 +21559,43 @@ window.HBSTV_DATABASE = {
           "team": "GC 2019",
           "major": true,
           "source": "major-history"
+        },
+        {
+          "id": "2019:tslapsleague",
+          "title": "TSL | APS Pro Series",
+          "year": 2019,
+          "teamId": "tecz2019",
+          "team": "TECZ 2019",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:tslforcefield",
+          "title": "TSL | Force Field League",
+          "year": 2019,
+          "teamId": "tecz2019",
+          "team": "TECZ 2019",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
-      "evps": [],
+      "evps": [
+        {
+          "id": "2019:tslapsleague",
+          "title": "TSL | APS Pro Series",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:tslforcefield",
+          "title": "TSL | Force Field League",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "rankings": [
         {
           "year": 2019,
@@ -21210,16 +21609,16 @@ window.HBSTV_DATABASE = {
       "hallOfFame": true,
       "historicalTitles": [
         {
-          "id": "2019:tslapsleague",
-          "title": "TSL | APS League 2019",
+          "id": "hof:2019:TSL:apsleague",
+          "title": "TSL | APS LEAGUE 2019",
           "year": 2019,
           "organizer": "TSL",
           "major": false,
           "source": "hall-of-fame-3"
         },
         {
-          "id": "2019:tslforcefield",
-          "title": "TSL | Forcefield 2019",
+          "id": "hof:2019:TSL:forcefield",
+          "title": "TSL | FORCEFIELD 2019",
           "year": 2019,
           "organizer": "TSL",
           "major": false,
@@ -22496,10 +22895,36 @@ window.HBSTV_DATABASE = {
         "Zunhn"
       ],
       "realNames": [],
-      "teams": [],
-      "titles": [],
+      "teams": [
+        {
+          "id": "v7",
+          "name": "V7",
+          "years": [
+            2020
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2020:tslsupercopaleaders",
+          "title": "TSL | SUPERCOPA LEADERS",
+          "year": 2020,
+          "teamId": "v7",
+          "team": "V7",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "mvps": [],
-      "evps": [],
+      "evps": [
+        {
+          "id": "2020:tslsupercopaleaders",
+          "title": "TSL | SUPERCOPA LEADERS",
+          "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "rankings": [
         {
           "year": 2021,
@@ -22562,7 +22987,8 @@ window.HBSTV_DATABASE = {
     "sharp1": "SharP",
     "and3": "Andr3",
     "hd2": "H2D",
-    "djeni": "COOKIE"
+    "djeni": "COOKIE",
+    "zuhn": "Zunhn"
   },
   "events": [
     {
@@ -25875,6 +26301,42 @@ window.HBSTV_DATABASE = {
       }
     },
     {
+      "id": "2020:tslsupercopaleaders",
+      "title": "TSL | SUPERCOPA LEADERS",
+      "year": 2020,
+      "organizer": "TSL",
+      "major": false,
+      "winners": [
+        "v7"
+      ],
+      "roster": [
+        "jest",
+        "zunhn",
+        "mouss",
+        "carp3diem",
+        "arrow"
+      ],
+      "mvps": [
+        "jest"
+      ],
+      "evps": [
+        "mouss",
+        "rbz",
+        "zunhn",
+        "arrow",
+        "carp3diem"
+      ],
+      "sources": [
+        "owner-confirmed"
+      ],
+      "notes": [
+        "Campeão e elenco confirmados pelo responsável pelo site.",
+        "Premiações individuais confirmadas pelo responsável pelo site."
+      ],
+      "images": [],
+      "mvs": []
+    },
+    {
       "id": "major:7713f3c1b8fa50d7e849",
       "title": "GSE | Brasil Extreme Masters MAJOR",
       "year": 2019,
@@ -26201,46 +26663,39 @@ window.HBSTV_DATABASE = {
     },
     {
       "id": "2019:tslapsleague",
-      "title": "TSL | APS League 2019",
+      "title": "TSL | APS Pro Series",
       "year": 2019,
       "organizer": "TSL",
       "major": false,
       "winners": [
-        "tsy2019"
+        "tecz2019"
       ],
-      "roster": [],
+      "roster": [
+        "kjaerbye",
+        "feeh",
+        "chef",
+        "doctor",
+        "whezz"
+      ],
       "mvps": [
-        "rn"
+        "kjaerbye"
       ],
-      "evps": [],
+      "evps": [
+        "whezz",
+        "feeh",
+        "anju",
+        "doctor",
+        "chef"
+      ],
       "sources": [
-        "top-1-teams-of-years",
         "owner-confirmed"
       ],
       "notes": [
+        "Campeão e elenco da APS Pro Series 2019 confirmados pelo responsável pelo site.",
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": [],
-      "rosterReference": {
-        "players": [
-          "rn",
-          "amz",
-          "whezz",
-          "ryota",
-          "xacau",
-          "draken",
-          "feeh",
-          "adren",
-          "fabri",
-          "scream",
-          "jhow",
-          "sick"
-        ],
-        "year": 2019,
-        "source": "Elenco anual da equipe em 2019",
-        "kind": "annual-team"
-      }
+      "mvs": []
     },
     {
       "id": "2019:tslcbbs20",
@@ -26283,46 +26738,39 @@ window.HBSTV_DATABASE = {
     },
     {
       "id": "2019:tslforcefield",
-      "title": "TSL | Forcefield 2019",
+      "title": "TSL | Force Field League",
       "year": 2019,
       "organizer": "TSL",
       "major": false,
       "winners": [
-        "tsy2019"
+        "tecz2019"
       ],
-      "roster": [],
+      "roster": [
+        "rn",
+        "whezz",
+        "draken",
+        "brizado",
+        "fabri"
+      ],
       "mvps": [
         "rn"
       ],
-      "evps": [],
+      "evps": [
+        "whezz",
+        "draken",
+        "whartog",
+        "fooxy",
+        "fomezero"
+      ],
       "sources": [
-        "top-1-teams-of-years",
         "owner-confirmed"
       ],
       "notes": [
+        "Campeão e elenco de 2019 confirmados pelo responsável pelo site; equipe distinta da TECZ de 2018.",
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": [],
-      "rosterReference": {
-        "players": [
-          "rn",
-          "amz",
-          "whezz",
-          "ryota",
-          "xacau",
-          "draken",
-          "feeh",
-          "adren",
-          "fabri",
-          "scream",
-          "jhow",
-          "sick"
-        ],
-        "year": 2019,
-        "source": "Elenco anual da equipe em 2019",
-        "kind": "annual-team"
-      }
+      "mvs": []
     },
     {
       "id": "2018:tslextrememasters",
@@ -28499,239 +28947,6 @@ window.HBSTV_DATABASE = {
       ]
     },
     {
-      "id": "tsy2019",
-      "name": "TSY",
-      "aliases": [
-        "Temp Stormy",
-        "TSY",
-        "Temp Stormy / GC 2019",
-        "Temp Stormy / Goblins Cheating",
-        "tempstormy",
-        "tsy",
-        "tsy2019"
-      ],
-      "searchAliases": [
-        "tempstormy",
-        "tsy",
-        "tsy2019"
-      ],
-      "titles": [
-        {
-          "id": "2019:gsehpls3",
-          "title": "GSE | HPL Season 3",
-          "year": 2019,
-          "source": "top-1-teams-of-years",
-          "major": false,
-          "roster": [],
-          "summary": true
-        },
-        {
-          "id": "2019:gseproleague",
-          "title": "GSE | Pro League 2019",
-          "year": 2019,
-          "source": "top-1-teams-of-years",
-          "major": false,
-          "roster": [],
-          "summary": true
-        },
-        {
-          "id": "2019:gsetoc",
-          "title": "GSE | TOC 2019",
-          "year": 2019,
-          "source": "top-1-teams-of-years",
-          "major": false,
-          "roster": [],
-          "summary": true
-        },
-        {
-          "id": "2019:gsetourii",
-          "title": "GSE | Tour II 2019",
-          "year": 2019,
-          "source": "top-1-teams-of-years",
-          "major": false,
-          "roster": [],
-          "summary": true
-        },
-        {
-          "id": "2019:gsetuessone",
-          "title": "GSE | TUES Season One 2019",
-          "year": 2019,
-          "source": "top-1-teams-of-years",
-          "major": false,
-          "roster": [],
-          "summary": true
-        },
-        {
-          "id": "2019:tslapsleague",
-          "title": "TSL | APS League 2019",
-          "year": 2019,
-          "source": "top-1-teams-of-years",
-          "major": false,
-          "roster": [],
-          "summary": true
-        },
-        {
-          "id": "2019:tslforcefield",
-          "title": "TSL | Forcefield 2019",
-          "year": 2019,
-          "source": "top-1-teams-of-years",
-          "major": false,
-          "roster": [],
-          "summary": true
-        }
-      ],
-      "members": [
-        {
-          "id": "adren",
-          "name": "AdreN",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "top-1-teams-of-years"
-          ]
-        },
-        {
-          "id": "amz",
-          "name": "Amz",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "major-history",
-            "Passagem pela GC 2019 confirmada pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "draken",
-          "name": "Draken",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "top-1-teams-of-years"
-          ]
-        },
-        {
-          "id": "fabri",
-          "name": "Fabri",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "owner-confirmed"
-          ]
-        },
-        {
-          "id": "feeh",
-          "name": "FeeH",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "major-history",
-            "owner-confirmed"
-          ]
-        },
-        {
-          "id": "jhow",
-          "name": "Jhow",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "major-history",
-            "Passagem pela GC 2019 confirmada pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "rn",
-          "name": "RN",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "major-history",
-            "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
-            "owner-confirmed"
-          ]
-        },
-        {
-          "id": "ryota",
-          "name": "ry0ta",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "top-1-teams-of-years"
-          ]
-        },
-        {
-          "id": "scream",
-          "name": "ScreaM",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "top-1-teams-of-years"
-          ]
-        },
-        {
-          "id": "sick",
-          "name": "Sick",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "Passagem pela GC 2019 confirmada pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "whezz",
-          "name": "Whezz",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "major-history"
-          ]
-        },
-        {
-          "id": "xacau",
-          "name": "Xacau",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "major-history"
-          ]
-        }
-      ],
-      "rankings": [
-        {
-          "year": 2019,
-          "rank": 1
-        }
-      ],
-      "logo": {
-        "src": "assets/archive/11cb7cafd00935923831.jpg",
-        "crop": {
-          "x": 0.027070063694267517,
-          "y": 0.031029619181946404,
-          "w": 0.17834394904458598,
-          "h": 0.15796897038081806
-        }
-      }
-    },
-    {
       "id": "d2w",
       "name": "D2W",
       "aliases": [
@@ -30134,6 +30349,221 @@ window.HBSTV_DATABASE = {
         "teaminfinity",
         "fy"
       ]
+    },
+    {
+      "id": "tsy2019",
+      "name": "TSY",
+      "aliases": [
+        "Temp Stormy",
+        "TSY",
+        "Temp Stormy / GC 2019",
+        "Temp Stormy / Goblins Cheating",
+        "tempstormy",
+        "tsy",
+        "tsy2019"
+      ],
+      "searchAliases": [
+        "tempstormy",
+        "tsy",
+        "tsy2019"
+      ],
+      "titles": [
+        {
+          "id": "2019:gsehpls3",
+          "title": "GSE | HPL Season 3",
+          "year": 2019,
+          "source": "top-1-teams-of-years",
+          "major": false,
+          "roster": [],
+          "summary": true
+        },
+        {
+          "id": "2019:gseproleague",
+          "title": "GSE | Pro League 2019",
+          "year": 2019,
+          "source": "top-1-teams-of-years",
+          "major": false,
+          "roster": [],
+          "summary": true
+        },
+        {
+          "id": "2019:gsetoc",
+          "title": "GSE | TOC 2019",
+          "year": 2019,
+          "source": "top-1-teams-of-years",
+          "major": false,
+          "roster": [],
+          "summary": true
+        },
+        {
+          "id": "2019:gsetourii",
+          "title": "GSE | Tour II 2019",
+          "year": 2019,
+          "source": "top-1-teams-of-years",
+          "major": false,
+          "roster": [],
+          "summary": true
+        },
+        {
+          "id": "2019:gsetuessone",
+          "title": "GSE | TUES Season One 2019",
+          "year": 2019,
+          "source": "top-1-teams-of-years",
+          "major": false,
+          "roster": [],
+          "summary": true
+        }
+      ],
+      "members": [
+        {
+          "id": "adren",
+          "name": "AdreN",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "top-1-teams-of-years"
+          ]
+        },
+        {
+          "id": "amz",
+          "name": "Amz",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "major-history",
+            "Passagem pela GC 2019 confirmada pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "draken",
+          "name": "Draken",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "top-1-teams-of-years"
+          ]
+        },
+        {
+          "id": "fabri",
+          "name": "Fabri",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "feeh",
+          "name": "FeeH",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "major-history",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "jhow",
+          "name": "Jhow",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "major-history",
+            "Passagem pela GC 2019 confirmada pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "rn",
+          "name": "RN",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "major-history",
+            "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "ryota",
+          "name": "ry0ta",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "top-1-teams-of-years"
+          ]
+        },
+        {
+          "id": "scream",
+          "name": "ScreaM",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "top-1-teams-of-years"
+          ]
+        },
+        {
+          "id": "sick",
+          "name": "Sick",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "Passagem pela GC 2019 confirmada pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "whezz",
+          "name": "Whezz",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "major-history"
+          ]
+        },
+        {
+          "id": "xacau",
+          "name": "Xacau",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "major-history"
+          ]
+        }
+      ],
+      "rankings": [
+        {
+          "year": 2019,
+          "rank": 1
+        }
+      ],
+      "logo": {
+        "src": "assets/archive/11cb7cafd00935923831.jpg",
+        "crop": {
+          "x": 0.027070063694267517,
+          "y": 0.031029619181946404,
+          "w": 0.17834394904458598,
+          "h": 0.15796897038081806
+        }
+      }
     },
     {
       "id": "miracle",
@@ -34830,6 +35260,142 @@ window.HBSTV_DATABASE = {
       ]
     },
     {
+      "id": "tecz2019",
+      "name": "TECZ 2019",
+      "aliases": [
+        "TECZ 2019"
+      ],
+      "titles": [
+        {
+          "id": "2019:tslapsleague",
+          "title": "TSL | APS Pro Series",
+          "year": 2019,
+          "source": "owner-confirmed",
+          "sourceNote": "Campeão e elenco da APS Pro Series 2019 confirmados pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": [
+            "Kjaerbye",
+            "FeeH",
+            "chef",
+            "Doctor",
+            "WhezZ"
+          ]
+        },
+        {
+          "id": "2019:tslforcefield",
+          "title": "TSL | Force Field League",
+          "year": 2019,
+          "source": "owner-confirmed",
+          "sourceNote": "Campeão e elenco de 2019 confirmados pelo responsável pelo site; equipe distinta da TECZ de 2018.",
+          "manual": true,
+          "major": false,
+          "roster": [
+            "RN",
+            "WhezZ",
+            "Draken",
+            "Briza",
+            "Fabri"
+          ]
+        }
+      ],
+      "members": [
+        {
+          "id": "brizado",
+          "name": "Brizado",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Campeão e elenco de 2019 confirmados pelo responsável pelo site; equipe distinta da TECZ de 2018."
+          ]
+        },
+        {
+          "id": "chef",
+          "name": "chef",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Campeão e elenco da APS Pro Series 2019 confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "doctor",
+          "name": "Doctor",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Campeão e elenco da APS Pro Series 2019 confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "draken",
+          "name": "Draken",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Campeão e elenco de 2019 confirmados pelo responsável pelo site; equipe distinta da TECZ de 2018."
+          ]
+        },
+        {
+          "id": "fabri",
+          "name": "Fabri",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Campeão e elenco de 2019 confirmados pelo responsável pelo site; equipe distinta da TECZ de 2018."
+          ]
+        },
+        {
+          "id": "feeh",
+          "name": "FeeH",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Campeão e elenco da APS Pro Series 2019 confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "kjaerbye",
+          "name": "Kjaerbye",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Campeão e elenco da APS Pro Series 2019 confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "rn",
+          "name": "RN",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Campeão e elenco de 2019 confirmados pelo responsável pelo site; equipe distinta da TECZ de 2018."
+          ]
+        },
+        {
+          "id": "whezz",
+          "name": "WhezZ",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Campeão e elenco de 2019 confirmados pelo responsável pelo site; equipe distinta da TECZ de 2018.",
+            "Campeão e elenco da APS Pro Series 2019 confirmados pelo responsável pelo site."
+          ]
+        }
+      ],
+      "rankings": [],
+      "searchAliases": []
+    },
+    {
       "id": "00",
       "name": "00",
       "aliases": [
@@ -37734,6 +38300,85 @@ window.HBSTV_DATABASE = {
           ],
           "sources": [
             "events-2023"
+          ]
+        }
+      ],
+      "rankings": [],
+      "searchAliases": []
+    },
+    {
+      "id": "v7",
+      "name": "V7",
+      "aliases": [
+        "V7"
+      ],
+      "titles": [
+        {
+          "id": "2020:tslsupercopaleaders",
+          "title": "TSL | SUPERCOPA LEADERS",
+          "year": 2020,
+          "source": "owner-confirmed",
+          "sourceNote": "Campeão e elenco confirmados pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": [
+            "Jest",
+            "Zunhn",
+            "Mouss",
+            "Carp3dieM",
+            "ArroW"
+          ]
+        }
+      ],
+      "members": [
+        {
+          "id": "arrow",
+          "name": "ArroW",
+          "years": [
+            2020
+          ],
+          "sources": [
+            "Campeão e elenco confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "carp3diem",
+          "name": "Carp3dieM",
+          "years": [
+            2020
+          ],
+          "sources": [
+            "Campeão e elenco confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "jest",
+          "name": "Jest",
+          "years": [
+            2020
+          ],
+          "sources": [
+            "Campeão e elenco confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "mouss",
+          "name": "Mouss",
+          "years": [
+            2020
+          ],
+          "sources": [
+            "Campeão e elenco confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "zunhn",
+          "name": "Zunhn",
+          "years": [
+            2020
+          ],
+          "sources": [
+            "Campeão e elenco confirmados pelo responsável pelo site."
           ]
         }
       ],

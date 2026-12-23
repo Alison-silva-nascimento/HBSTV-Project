@@ -50,7 +50,8 @@ window.HBSTV_PLAYER_INDEX = {
     "sharp1": "SharP",
     "and3": "Andr3",
     "hd2": "H2D",
-    "djeni": "COOKIE"
+    "djeni": "COOKIE",
+    "zuhn": "Zunhn"
   },
   "players": [
     {
@@ -1458,6 +1459,20 @@ window.HBSTV_PLAYER_INDEX = {
       "awards": []
     },
     {
+      "id": "anju",
+      "name": "Anju",
+      "aliases": [
+        "Anju"
+      ],
+      "realNames": [],
+      "teams": [],
+      "titles": [],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
       "id": "anxiety",
       "name": "Anxiety",
       "aliases": [
@@ -1482,6 +1497,38 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "RS4",
           "major": false,
           "source": "events-2024"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
+      "id": "arrow",
+      "name": "ArroW",
+      "aliases": [
+        "ArroW"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "v7",
+          "name": "V7",
+          "years": [
+            2020
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2020:tslsupercopaleaders",
+          "title": "TSL | SUPERCOPA LEADERS 2020",
+          "year": 2020,
+          "teamId": "v7",
+          "team": "V7",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -2284,8 +2331,8 @@ window.HBSTV_PLAYER_INDEX = {
       "name": "Brizado",
       "aliases": [
         "briza",
-        "Brizado",
         "Briza",
+        "Brizado",
         "BRIZADO"
       ],
       "realNames": [
@@ -2304,6 +2351,13 @@ window.HBSTV_PLAYER_INDEX = {
           "name": "SX",
           "years": [
             2025
+          ]
+        },
+        {
+          "id": "tecz2019",
+          "name": "TECZ 2019",
+          "years": [
+            2019
           ]
         },
         {
@@ -2346,6 +2400,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "SX",
           "major": false,
           "source": "events-2025"
+        },
+        {
+          "id": "2019:tslforcefield",
+          "title": "TSL | Force Field League 2019",
+          "year": 2019,
+          "teamId": "tecz2019",
+          "team": "TECZ 2019",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "major:188f48896736e07cbe4d",
@@ -2767,6 +2830,38 @@ window.HBSTV_PLAYER_INDEX = {
       ]
     },
     {
+      "id": "carp3diem",
+      "name": "Carp3dieM",
+      "aliases": [
+        "Carp3dieM"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "v7",
+          "name": "V7",
+          "years": [
+            2020
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2020:tslsupercopaleaders",
+          "title": "TSL | SUPERCOPA LEADERS 2020",
+          "year": 2020,
+          "teamId": "v7",
+          "team": "V7",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
       "id": "casta",
       "name": "Casta",
       "aliases": [
@@ -2959,6 +3054,38 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
+      "awards": []
+    },
+    {
+      "id": "chef",
+      "name": "chef",
+      "aliases": [
+        "chef"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "tecz2019",
+          "name": "TECZ 2019",
+          "years": [
+            2019
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2019:tslapsleague",
+          "title": "TSL | APS Pro Series 2019",
+          "year": 2019,
+          "teamId": "tecz2019",
+          "team": "TECZ 2019",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
       "awards": []
     },
     {
@@ -3260,13 +3387,32 @@ window.HBSTV_PLAYER_INDEX = {
     },
     {
       "id": "doctor",
-      "name": "DOCTOR",
+      "name": "Doctor",
       "aliases": [
+        "Doctor",
         "DOCTOR"
       ],
       "realNames": [],
-      "teams": [],
-      "titles": [],
+      "teams": [
+        {
+          "id": "tecz2019",
+          "name": "TECZ 2019",
+          "years": [
+            2019
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2019:tslapsleague",
+          "title": "TSL | APS Pro Series 2019",
+          "year": 2019,
+          "teamId": "tecz2019",
+          "team": "TECZ 2019",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "mvps": [],
       "evps": [
         {
@@ -3544,6 +3690,13 @@ window.HBSTV_PLAYER_INDEX = {
       "realNames": [],
       "teams": [
         {
+          "id": "tecz2019",
+          "name": "TECZ 2019",
+          "years": [
+            2019
+          ]
+        },
+        {
           "id": "tsy2019",
           "name": "TSY",
           "years": [
@@ -3551,7 +3704,17 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         }
       ],
-      "titles": [],
+      "titles": [
+        {
+          "id": "2019:tslforcefield",
+          "title": "TSL | Force Field League 2019",
+          "year": 2019,
+          "teamId": "tecz2019",
+          "team": "TECZ 2019",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "mvps": [],
       "evps": [],
       "rankings": [],
@@ -3977,6 +4140,13 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "teams": [
         {
+          "id": "tecz2019",
+          "name": "TECZ 2019",
+          "years": [
+            2019
+          ]
+        },
+        {
           "id": "crazyshadows",
           "name": "CRAZY SHADOWS",
           "years": [
@@ -4007,6 +4177,15 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "titles": [
+        {
+          "id": "2019:tslforcefield",
+          "title": "TSL | Force Field League 2019",
+          "year": 2019,
+          "teamId": "tecz2019",
+          "team": "TECZ 2019",
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2018:tslextrememasters",
           "title": "TSL | Brasil extreme Masters 2018",
@@ -4062,6 +4241,13 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "tecz2019",
+          "name": "TECZ 2019",
+          "years": [
+            2019
+          ]
+        },
+        {
           "id": "tsy2019",
           "name": "TSY",
           "years": [
@@ -4078,6 +4264,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "GC 2019",
           "major": true,
           "source": "major-history"
+        },
+        {
+          "id": "2019:tslapsleague",
+          "title": "TSL | APS Pro Series 2019",
+          "year": 2019,
+          "teamId": "tecz2019",
+          "team": "TECZ 2019",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -6550,6 +6745,13 @@ window.HBSTV_PLAYER_INDEX = {
           "years": [
             2025
           ]
+        },
+        {
+          "id": "v7",
+          "name": "V7",
+          "years": [
+            2020
+          ]
         }
       ],
       "titles": [
@@ -6579,6 +6781,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "I2N",
           "major": false,
           "source": "events-2025"
+        },
+        {
+          "id": "2020:tslsupercopaleaders",
+          "title": "TSL | SUPERCOPA LEADERS 2020",
+          "year": 2020,
+          "teamId": "v7",
+          "team": "V7",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -6834,6 +7045,38 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "CONTROL Z",
           "major": false,
           "source": "events-2024"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
+      "id": "kjaerbye",
+      "name": "Kjaerbye",
+      "aliases": [
+        "Kjaerbye"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "tecz2019",
+          "name": "TECZ 2019",
+          "years": [
+            2019
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2019:tslapsleague",
+          "title": "TSL | APS Pro Series 2019",
+          "year": 2019,
+          "teamId": "tecz2019",
+          "team": "TECZ 2019",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -8404,6 +8647,38 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
+      "awards": []
+    },
+    {
+      "id": "mouss",
+      "name": "Mouss",
+      "aliases": [
+        "Mouss"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "v7",
+          "name": "V7",
+          "years": [
+            2020
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2020:tslsupercopaleaders",
+          "title": "TSL | SUPERCOPA LEADERS 2020",
+          "year": 2020,
+          "teamId": "v7",
+          "team": "V7",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
       "awards": []
     },
     {
@@ -10906,6 +11181,20 @@ window.HBSTV_PLAYER_INDEX = {
       "awards": []
     },
     {
+      "id": "rbz",
+      "name": "Rbz",
+      "aliases": [
+        "Rbz"
+      ],
+      "realNames": [],
+      "teams": [],
+      "titles": [],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
       "id": "rn",
       "name": "RN",
       "aliases": [
@@ -10970,6 +11259,13 @@ window.HBSTV_PLAYER_INDEX = {
         {
           "id": "gc2019",
           "name": "GC 2019",
+          "years": [
+            2019
+          ]
+        },
+        {
+          "id": "tecz2019",
+          "name": "TECZ 2019",
           "years": [
             2019
           ]
@@ -11090,6 +11386,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "GC 2019",
           "major": true,
           "source": "major-history"
+        },
+        {
+          "id": "2019:tslforcefield",
+          "title": "TSL | Force Field League 2019",
+          "year": 2019,
+          "teamId": "tecz2019",
+          "team": "TECZ 2019",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [
@@ -15352,6 +15657,13 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "tecz2019",
+          "name": "TECZ 2019",
+          "years": [
+            2019
+          ]
+        },
+        {
           "id": "tsy2019",
           "name": "TSY",
           "years": [
@@ -15413,6 +15725,24 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "GC 2019",
           "major": true,
           "source": "major-history"
+        },
+        {
+          "id": "2019:tslapsleague",
+          "title": "TSL | APS Pro Series 2019",
+          "year": 2019,
+          "teamId": "tecz2019",
+          "team": "TECZ 2019",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:tslforcefield",
+          "title": "TSL | Force Field League 2019",
+          "year": 2019,
+          "teamId": "tecz2019",
+          "team": "TECZ 2019",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -16271,8 +16601,26 @@ window.HBSTV_PLAYER_INDEX = {
         "Zunhn"
       ],
       "realNames": [],
-      "teams": [],
-      "titles": [],
+      "teams": [
+        {
+          "id": "v7",
+          "name": "V7",
+          "years": [
+            2020
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2020:tslsupercopaleaders",
+          "title": "TSL | SUPERCOPA LEADERS 2020",
+          "year": 2020,
+          "teamId": "v7",
+          "team": "V7",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "mvps": [],
       "evps": [],
       "rankings": [

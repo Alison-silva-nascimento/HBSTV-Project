@@ -216,25 +216,31 @@
   {
     "id": "2019:tslapsleague",
     "year": 2019,
-    "confirmedRoster": [
-      "Fabri",
-      "FeeH",
-      "RN"
-    ],
     "mvp": [
-      "RN"
+      "Kjaerbye"
+    ],
+    "title": "TSL | APS Pro Series",
+    "evps": [
+      "WhezZ",
+      "FeeH",
+      "Anju",
+      "Doctor",
+      "chef"
     ]
   },
   {
     "id": "2019:tslforcefield",
     "year": 2019,
-    "confirmedRoster": [
-      "Fabri",
-      "FeeH",
-      "RN"
-    ],
     "mvp": [
       "RN"
+    ],
+    "title": "TSL | Force Field League",
+    "evps": [
+      "WhezZ",
+      "Draken",
+      "Whartog",
+      "FooXy",
+      "Fomezero"
     ]
   },
   {
@@ -426,6 +432,21 @@
       "SanSey",
       "Lucas",
       "Aerial"
+    ]
+  },
+  {
+    "id": "2020:tslsupercopaleaders",
+    "title": "TSL | SUPERCOPA LEADERS",
+    "year": 2020,
+    "mvp": [
+      "Jest"
+    ],
+    "evps": [
+      "Mouss",
+      "Rbz",
+      "Zunhn",
+      "ArroW",
+      "Carp3dieM"
     ]
   }
 ]

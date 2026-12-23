@@ -1,5 +1,5 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');const c={window:{}};vm.runInNewContext(fs.readFileSync('dist/team-profiles-data.js','utf8'),c);const teams=c.window.HBSTV_TEAMS;
-assert.equal(teams.length,66);assert.equal(new Set(teams.map(t=>t.id)).size,teams.length);
+assert.equal(teams.length,68);assert.equal(new Set(teams.map(t=>t.id)).size,teams.length);
 for(const t of teams){assert.equal(new Set(t.titles.map(r=>r.id)).size,t.titles.length);assert.equal(new Set(t.members.map(m=>m.id)).size,t.members.length);for(const r of t.titles){assert(r.year>=2017&&r.year<=2025);assert(r.source);if(r.roster.length){const text=(r.blocks||[]).filter(b=>b.type==='text').map(b=>b.text).join('\n');if(r.rosterSourceImage)assert(fs.existsSync('dist/'+r.rosterSourceImage));else assert(r.manual||/PLAYERS/.test(text));assert(!r.roster.some(n=>/MVP|EVP|CAMPE[ÃA]O/i.test(n)));}}for(const m of t.members){assert(m.name && m.sources.length && (m.years.length || m.sources.some(source => source.includes('Temporada não informada'))));assert.equal(new Set(m.years).size,m.years.length);}}
 assert.equal(teams.find(t=>t.name==='IK').titles.length,7);assert.equal(teams.find(t=>t.name==='Miracle').titles.length,4);
 const gc=teams.find(t=>t.id==='gc2019');assert.equal(gc.titles.filter(r=>r.year===2019).length,2);assert.equal(gc.titles.filter(r=>r.year===2019&&r.major).length,1);
@@ -13,3 +13,7 @@ const st=teams.find(t=>t.id==='st');assert.equal(st.titles.map(r=>r.title).join(
 const fnx=teams.find(t=>t.id==='fnx');assert.equal(fnx.name,'FNX');for(const title of ['LCB | CHAMPIONSHIP 2023','GTR | SUPER LEAGUE 2023','LNE | LAN CUP 2023'])assert(fnx.titles.some(r=>r.title===title&&r.year===2023));for(const id of ['almeida','jhou','gah','misuuta','seven','ghost','doria','raku'])assert(fnx.members.some(p=>p.id===id&&p.years.includes(2023)));assert(teams.some(t=>t.id==='fenix'&&t.id!==fnx.id));
 console.log('Team profiles: unique teams, titles, memberships, champion rosters and sources verified.');
 
+
+const tecz2019=teams.find(t=>t.id==='tecz2019');assert(tecz2019);assert.equal(tecz2019.titles.map(t=>t.id).sort().join(','),'2019:tslapsleague,2019:tslforcefield');assert.equal(tecz2019.members.map(p=>p.id).sort().join(','),'brizado,chef,doctor,draken,fabri,feeh,kjaerbye,rn,whezz');assert.equal(tecz2019.titles.find(t=>t.id==='2019:tslapsleague').roster.join(','),'Kjaerbye,FeeH,chef,Doctor,WhezZ');assert(!teams.find(t=>t.id==='tsy2019').titles.some(t=>t.id==='2019:tslforcefield'));assert(!teams.find(t=>t.id==='tecz').members.some(p=>p.years.includes(2019)));
+
+const v7=teams.find(t=>t.id==='v7');assert(v7);assert.equal(v7.titles.find(t=>t.id==='2020:tslsupercopaleaders').roster.join(','),'Jest,Zunhn,Mouss,Carp3dieM,ArroW');

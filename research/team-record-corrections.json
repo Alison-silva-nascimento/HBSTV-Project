@@ -351,5 +351,55 @@
     ],
     "rosterConfirmed": true,
     "source": "Campeão e elenco confirmados pelo responsável pelo site."
+  },
+  {
+    "team": "TECZ 2019",
+    "year": 2019,
+    "titles": [
+      "TSL | Force Field League 2019"
+    ],
+    "players": [
+      "RN",
+      "WhezZ",
+      "Draken",
+      "Briza",
+      "Fabri"
+    ],
+    "exclusiveWinner": true,
+    "rosterConfirmed": true,
+    "source": "Campeão e elenco de 2019 confirmados pelo responsável pelo site; equipe distinta da TECZ de 2018."
+  },
+  {
+    "team": "TECZ 2019",
+    "year": 2019,
+    "titles": [
+      "TSL | APS Pro Series 2019"
+    ],
+    "players": [
+      "Kjaerbye",
+      "FeeH",
+      "chef",
+      "Doctor",
+      "WhezZ"
+    ],
+    "exclusiveWinner": true,
+    "rosterConfirmed": true,
+    "source": "Campeão e elenco da APS Pro Series 2019 confirmados pelo responsável pelo site."
+  },
+  {
+    "team": "V7",
+    "year": 2020,
+    "titles": [
+      "TSL | SUPERCOPA LEADERS 2020"
+    ],
+    "players": [
+      "Jest",
+      "Zunhn",
+      "Mouss",
+      "Carp3dieM",
+      "ArroW"
+    ],
+    "rosterConfirmed": true,
+    "source": "Campeão e elenco confirmados pelo responsável pelo site."
   }
 ]
