@@ -359,6 +359,13 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "major": false,
           "source": "owner-confirmed"
+        },
+        {
+          "id": "2018:tslhardnesleague",
+          "title": "TSL | Hardness Pro League",
+          "year": 2018,
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "evps": [
@@ -1219,6 +1226,13 @@ window.HBSTV_DATABASE = {
       "realNames": [],
       "teams": [
         {
+          "id": "st",
+          "name": "ST",
+          "years": [
+            2019
+          ]
+        },
+        {
           "id": "thunderzgaming",
           "name": "THUNDERZ GAMING",
           "years": [
@@ -1226,9 +1240,27 @@ window.HBSTV_DATABASE = {
           ]
         }
       ],
-      "titles": [],
+      "titles": [
+        {
+          "id": "2019:tslcbbs20",
+          "title": "TSL | CBBS 2.0",
+          "year": 2019,
+          "teamId": "st",
+          "team": "ST",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "mvps": [],
-      "evps": [],
+      "evps": [
+        {
+          "id": "2019:tslcbbs20",
+          "title": "TSL | CBBS 2.0",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "rankings": [
         {
           "year": 2019,
@@ -1809,6 +1841,13 @@ window.HBSTV_DATABASE = {
           "major": true
         },
         {
+          "id": "2019:tslcbbs20",
+          "title": "TSL | CBBS 2.0",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "major:188f48896736e07cbe4d",
           "title": "TSL | MAJOR PREMIERE 2.0",
           "year": 2018,
@@ -2072,7 +2111,15 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         }
       ],
-      "evps": [],
+      "evps": [
+        {
+          "id": "2018:tslhardnesleague",
+          "title": "TSL | Hardness Pro League",
+          "year": 2018,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "rankings": [
         {
           "year": 2018,
@@ -4097,6 +4144,13 @@ window.HBSTV_DATABASE = {
           "title": "GBL | STARS CUP SEASON 2",
           "year": 2024,
           "source": "events-2024"
+        },
+        {
+          "id": "2019:tslcbbs20",
+          "title": "TSL | CBBS 2.0",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "rankings": [
@@ -4379,6 +4433,47 @@ window.HBSTV_DATABASE = {
           "rank": 1
         }
       ]
+    },
+    {
+      "id": "daster",
+      "name": "Daster",
+      "aliases": [
+        "Daster"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "st",
+          "name": "ST",
+          "years": [
+            2019
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2019:tslcbbs20",
+          "title": "TSL | CBBS 2.0",
+          "year": 2019,
+          "teamId": "st",
+          "team": "ST",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [
+        {
+          "id": "2019:tslcbbs20",
+          "title": "TSL | CBBS 2.0",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
     },
     {
       "id": "dede",
@@ -4974,6 +5069,47 @@ window.HBSTV_DATABASE = {
       "topFiveTeams": []
     },
     {
+      "id": "erron",
+      "name": "ErroN",
+      "aliases": [
+        "ErroN"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "st",
+          "name": "ST",
+          "years": [
+            2019
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2019:tslcbbs20",
+          "title": "TSL | CBBS 2.0",
+          "year": 2019,
+          "teamId": "st",
+          "team": "ST",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [
+        {
+          "id": "2019:tslcbbs20",
+          "title": "TSL | CBBS 2.0",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "evps": [],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
       "id": "exotic",
       "name": "Ex0tic",
       "aliases": [
@@ -5425,6 +5561,13 @@ window.HBSTV_DATABASE = {
       ],
       "mvps": [],
       "evps": [
+        {
+          "id": "2018:tslhardnesleague",
+          "title": "TSL | Hardness Pro League",
+          "year": 2018,
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "major:ba4b48dba7cb6e5526a7",
           "title": "TSL | MAJOR PREMIERE",
@@ -7074,6 +7217,13 @@ window.HBSTV_DATABASE = {
       "titles": [],
       "mvps": [],
       "evps": [
+        {
+          "id": "2018:tslhardnesleague",
+          "title": "TSL | Hardness Pro League",
+          "year": 2018,
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2018:tslproleague",
           "title": "TSL | PRO LEAGUE",
@@ -8888,6 +9038,39 @@ window.HBSTV_DATABASE = {
       "topFiveTeams": []
     },
     {
+      "id": "jackz",
+      "name": "Jackz",
+      "aliases": [
+        "Jackz"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "st",
+          "name": "ST",
+          "years": [
+            2019
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2019:tslcbbs20",
+          "title": "TSL | CBBS 2.0",
+          "year": 2019,
+          "teamId": "st",
+          "team": "ST",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
       "id": "jeff",
       "name": "Jeff",
       "aliases": [
@@ -9596,7 +9779,15 @@ window.HBSTV_DATABASE = {
         }
       ],
       "mvps": [],
-      "evps": [],
+      "evps": [
+        {
+          "id": "2018:tslhardnesleague",
+          "title": "TSL | Hardness Pro League",
+          "year": 2018,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "rankings": [],
       "awards": [],
       "nationality": "BR",
@@ -12614,15 +12805,15 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
-          "id": "chaos2020",
-          "name": "CHAOS 2020",
+          "id": "st",
+          "name": "ST",
           "years": [
             2020
           ]
         },
         {
-          "id": "st",
-          "name": "ST",
+          "id": "chaos2020",
+          "name": "CHAOS 2020",
           "years": [
             2020
           ]
@@ -14843,6 +15034,13 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "major": false,
           "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:tslcbbs20",
+          "title": "TSL | CBBS 2.0",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "rankings": [
@@ -15641,6 +15839,13 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "major": false,
           "source": "owner-confirmed"
+        },
+        {
+          "id": "2018:tslhardnesleague",
+          "title": "TSL | Hardness Pro League",
+          "year": 2018,
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "rankings": [
@@ -15697,23 +15902,23 @@ window.HBSTV_DATABASE = {
     },
     {
       "id": "sadzera",
-      "name": "sadzera",
+      "name": "Sadzera",
       "aliases": [
-        "sadzera",
-        "Sadzera"
+        "Sadzera",
+        "sadzera"
       ],
       "realNames": [],
       "teams": [
         {
-          "id": "ibp",
-          "name": "IBP",
+          "id": "st",
+          "name": "ST",
           "years": [
             2020
           ]
         },
         {
-          "id": "st",
-          "name": "ST",
+          "id": "ibp",
+          "name": "IBP",
           "years": [
             2020
           ]
@@ -15979,7 +16184,15 @@ window.HBSTV_DATABASE = {
         }
       ],
       "mvps": [],
-      "evps": [],
+      "evps": [
+        {
+          "id": "2019:tslcbbs20",
+          "title": "TSL | CBBS 2.0",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "rankings": [
         {
           "year": 2018,
@@ -16975,15 +17188,15 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
-          "id": "selecaobr2020",
-          "name": "SELEÇÃO BR 2020",
+          "id": "st",
+          "name": "ST",
           "years": [
             2020
           ]
         },
         {
-          "id": "st",
-          "name": "ST",
+          "id": "selecaobr2020",
+          "name": "SELEÇÃO BR 2020",
           "years": [
             2020
           ]
@@ -17488,6 +17701,13 @@ window.HBSTV_DATABASE = {
           "id": "2020:lcbproleague",
           "title": "LCB | Pro League",
           "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2018:tslhardnesleague",
+          "title": "TSL | Hardness Pro League",
+          "year": 2018,
           "major": false,
           "source": "owner-confirmed"
         },
@@ -18293,6 +18513,13 @@ window.HBSTV_DATABASE = {
         {
           "id": "2018:tslcbbs20",
           "title": "TSL | CBBS 2.0",
+          "year": 2018,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2018:tslhardnesleague",
+          "title": "TSL | Hardness Pro League",
           "year": 2018,
           "major": false,
           "source": "owner-confirmed"
@@ -20854,7 +21081,15 @@ window.HBSTV_DATABASE = {
       "teams": [],
       "titles": [],
       "mvps": [],
-      "evps": [],
+      "evps": [
+        {
+          "id": "2019:tslcbbs20",
+          "title": "TSL | CBBS 2.0",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "rankings": [
         {
           "year": 2019,
@@ -21297,7 +21532,8 @@ window.HBSTV_DATABASE = {
           "id": "st",
           "name": "ST",
           "years": [
-            2020
+            2020,
+            2019
           ]
         }
       ],
@@ -21310,10 +21546,27 @@ window.HBSTV_DATABASE = {
           "team": "ST",
           "major": false,
           "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:tslcbbs20",
+          "title": "TSL | CBBS 2.0",
+          "year": 2019,
+          "teamId": "st",
+          "team": "ST",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
-      "evps": [],
+      "evps": [
+        {
+          "id": "2019:tslcbbs20",
+          "title": "TSL | CBBS 2.0",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "rankings": [],
       "awards": [
         {
@@ -21355,7 +21608,15 @@ window.HBSTV_DATABASE = {
         }
       ],
       "mvps": [],
-      "evps": [],
+      "evps": [
+        {
+          "id": "2018:tslhardnesleague",
+          "title": "TSL | Hardness Pro League",
+          "year": 2018,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "rankings": [],
       "awards": [],
       "topFiveTeams": [
@@ -25982,6 +26243,45 @@ window.HBSTV_DATABASE = {
       }
     },
     {
+      "id": "2019:tslcbbs20",
+      "title": "TSL | CBBS 2.0",
+      "year": 2019,
+      "organizer": "TSL",
+      "major": false,
+      "winners": [
+        "st"
+      ],
+      "roster": [
+        "yoda",
+        "daster",
+        "erron",
+        "aerial",
+        "jackz"
+      ],
+      "mvps": [
+        "erron"
+      ],
+      "evps": [
+        "whartog",
+        "rn",
+        "yoda",
+        "daster",
+        "amz",
+        "sansey",
+        "cheaprain",
+        "aerial"
+      ],
+      "sources": [
+        "owner-confirmed"
+      ],
+      "notes": [
+        "Campeão e elenco confirmados pelo responsável pelo site.",
+        "Premiações individuais confirmadas pelo responsável pelo site."
+      ],
+      "images": [],
+      "mvs": []
+    },
+    {
       "id": "2019:tslforcefield",
       "title": "TSL | Forcefield 2019",
       "year": 2019,
@@ -26114,13 +26414,26 @@ window.HBSTV_DATABASE = {
         "razer"
       ],
       "roster": [],
-      "mvps": [],
-      "evps": [],
+      "mvps": [
+        "4i2o"
+      ],
+      "evps": [
+        "fabri",
+        "andr3",
+        "strong",
+        "shelzz",
+        "yonk",
+        "s1mple",
+        "gury",
+        "kns"
+      ],
       "sources": [
         "top-1-teams-of-years",
         "owner-confirmed"
       ],
-      "notes": [],
+      "notes": [
+        "Premiações individuais confirmadas pelo responsável pelo site."
+      ],
       "images": [],
       "mvs": [],
       "rosterReference": {
@@ -34051,6 +34364,154 @@ window.HBSTV_DATABASE = {
       ]
     },
     {
+      "id": "st",
+      "name": "ST",
+      "aliases": [
+        "ST"
+      ],
+      "titles": [
+        {
+          "id": "2020:tslmundialclubs",
+          "title": "TSL | MUNDIAL CLUBS 2020",
+          "year": 2020,
+          "source": "owner-confirmed",
+          "sourceNote": "Nome corrigido, campeã e elenco da TSL Mundial Clubs 2020 confirmados pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": [
+            "Yoda",
+            "SharP",
+            "Oskar",
+            "Passarin",
+            "Badzera",
+            "Sadzera"
+          ]
+        },
+        {
+          "id": "2019:tslcbbs20",
+          "title": "TSL | CBBS 2.0",
+          "year": 2019,
+          "source": "owner-confirmed",
+          "sourceNote": "Campeão e elenco confirmados pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": [
+            "Yoda",
+            "Daster",
+            "ErroN",
+            "Aerial",
+            "Jackz"
+          ]
+        }
+      ],
+      "members": [
+        {
+          "id": "badzera",
+          "name": "Badzera",
+          "years": [
+            2020
+          ],
+          "sources": [
+            "Nome corrigido, campeã e elenco da TSL Mundial Clubs 2020 confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "oskar",
+          "name": "Oskar",
+          "years": [
+            2020
+          ],
+          "sources": [
+            "Nome corrigido, campeã e elenco da TSL Mundial Clubs 2020 confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "passarin",
+          "name": "Passarin",
+          "years": [
+            2020
+          ],
+          "sources": [
+            "Nome corrigido, campeã e elenco da TSL Mundial Clubs 2020 confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "sadzera",
+          "name": "Sadzera",
+          "years": [
+            2020
+          ],
+          "sources": [
+            "Nome corrigido, campeã e elenco da TSL Mundial Clubs 2020 confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "sharp",
+          "name": "SharP",
+          "years": [
+            2020
+          ],
+          "sources": [
+            "Nome corrigido, campeã e elenco da TSL Mundial Clubs 2020 confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "yoda",
+          "name": "Yoda",
+          "years": [
+            2020,
+            2019
+          ],
+          "sources": [
+            "Nome corrigido, campeã e elenco da TSL Mundial Clubs 2020 confirmados pelo responsável pelo site.",
+            "Campeão e elenco confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "aerial",
+          "name": "Aerial",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Campeão e elenco confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "daster",
+          "name": "Daster",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Campeão e elenco confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "erron",
+          "name": "ErroN",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Campeão e elenco confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "jackz",
+          "name": "Jackz",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Campeão e elenco confirmados pelo responsável pelo site."
+          ]
+        }
+      ],
+      "rankings": [],
+      "searchAliases": []
+    },
+    {
       "id": "svicious",
       "name": "Svicious",
       "aliases": [
@@ -36724,96 +37185,6 @@ window.HBSTV_DATABASE = {
           "h": 1
         }
       }
-    },
-    {
-      "id": "st",
-      "name": "ST",
-      "aliases": [
-        "ST"
-      ],
-      "titles": [
-        {
-          "id": "2020:tslmundialclubs",
-          "title": "TSL | MUNDIAL CLUBS 2020",
-          "year": 2020,
-          "source": "owner-confirmed",
-          "sourceNote": "Nome corrigido, campeã e elenco da TSL Mundial Clubs 2020 confirmados pelo responsável pelo site.",
-          "manual": true,
-          "major": false,
-          "roster": [
-            "Yoda",
-            "SharP",
-            "Oskar",
-            "Passarin",
-            "Badzera",
-            "Sadzera"
-          ]
-        }
-      ],
-      "members": [
-        {
-          "id": "badzera",
-          "name": "Badzera",
-          "years": [
-            2020
-          ],
-          "sources": [
-            "Nome corrigido, campeã e elenco da TSL Mundial Clubs 2020 confirmados pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "oskar",
-          "name": "Oskar",
-          "years": [
-            2020
-          ],
-          "sources": [
-            "Nome corrigido, campeã e elenco da TSL Mundial Clubs 2020 confirmados pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "passarin",
-          "name": "Passarin",
-          "years": [
-            2020
-          ],
-          "sources": [
-            "Nome corrigido, campeã e elenco da TSL Mundial Clubs 2020 confirmados pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "sadzera",
-          "name": "Sadzera",
-          "years": [
-            2020
-          ],
-          "sources": [
-            "Nome corrigido, campeã e elenco da TSL Mundial Clubs 2020 confirmados pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "sharp",
-          "name": "SharP",
-          "years": [
-            2020
-          ],
-          "sources": [
-            "Nome corrigido, campeã e elenco da TSL Mundial Clubs 2020 confirmados pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "yoda",
-          "name": "Yoda",
-          "years": [
-            2020
-          ],
-          "sources": [
-            "Nome corrigido, campeã e elenco da TSL Mundial Clubs 2020 confirmados pelo responsável pelo site."
-          ]
-        }
-      ],
-      "rankings": [],
-      "searchAliases": []
     },
     {
       "id": "stompatopteam",

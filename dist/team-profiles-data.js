@@ -7628,6 +7628,154 @@ window.HBSTV_TEAMS = [
     ]
   },
   {
+    "id": "st",
+    "name": "ST",
+    "aliases": [
+      "ST"
+    ],
+    "titles": [
+      {
+        "id": "2020:tslmundialclubs",
+        "title": "TSL | MUNDIAL CLUBS 2020",
+        "year": 2020,
+        "source": "owner-confirmed",
+        "sourceNote": "Nome corrigido, campeã e elenco da TSL Mundial Clubs 2020 confirmados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "Yoda",
+          "SharP",
+          "Oskar",
+          "Passarin",
+          "Badzera",
+          "Sadzera"
+        ]
+      },
+      {
+        "id": "2019:tslcbbs20",
+        "title": "TSL | CBBS 2.0 2019",
+        "year": 2019,
+        "source": "owner-confirmed",
+        "sourceNote": "Campeão e elenco confirmados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "Yoda",
+          "Daster",
+          "ErroN",
+          "Aerial",
+          "Jackz"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "id": "badzera",
+        "name": "Badzera",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Nome corrigido, campeã e elenco da TSL Mundial Clubs 2020 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "oskar",
+        "name": "Oskar",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Nome corrigido, campeã e elenco da TSL Mundial Clubs 2020 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "passarin",
+        "name": "Passarin",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Nome corrigido, campeã e elenco da TSL Mundial Clubs 2020 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "sadzera",
+        "name": "Sadzera",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Nome corrigido, campeã e elenco da TSL Mundial Clubs 2020 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "sharp",
+        "name": "SharP",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Nome corrigido, campeã e elenco da TSL Mundial Clubs 2020 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "yoda",
+        "name": "Yoda",
+        "years": [
+          2020,
+          2019
+        ],
+        "sources": [
+          "Nome corrigido, campeã e elenco da TSL Mundial Clubs 2020 confirmados pelo responsável pelo site.",
+          "Campeão e elenco confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "aerial",
+        "name": "Aerial",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "Campeão e elenco confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "daster",
+        "name": "Daster",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "Campeão e elenco confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "erron",
+        "name": "ErroN",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "Campeão e elenco confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "jackz",
+        "name": "Jackz",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "Campeão e elenco confirmados pelo responsável pelo site."
+        ]
+      }
+    ],
+    "rankings": [],
+    "searchAliases": []
+  },
+  {
     "id": "svicious",
     "name": "Svicious",
     "aliases": [
@@ -10282,96 +10430,6 @@ window.HBSTV_TEAMS = [
         "h": 1
       }
     }
-  },
-  {
-    "id": "st",
-    "name": "ST",
-    "aliases": [
-      "ST"
-    ],
-    "titles": [
-      {
-        "id": "2020:tslmundialclubs",
-        "title": "TSL | MUNDIAL CLUBS 2020",
-        "year": 2020,
-        "source": "owner-confirmed",
-        "sourceNote": "Nome corrigido, campeã e elenco da TSL Mundial Clubs 2020 confirmados pelo responsável pelo site.",
-        "manual": true,
-        "major": false,
-        "roster": [
-          "Yoda",
-          "SharP",
-          "Oskar",
-          "Passarin",
-          "Badzera",
-          "Sadzera"
-        ]
-      }
-    ],
-    "members": [
-      {
-        "id": "badzera",
-        "name": "Badzera",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Nome corrigido, campeã e elenco da TSL Mundial Clubs 2020 confirmados pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "oskar",
-        "name": "Oskar",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Nome corrigido, campeã e elenco da TSL Mundial Clubs 2020 confirmados pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "passarin",
-        "name": "Passarin",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Nome corrigido, campeã e elenco da TSL Mundial Clubs 2020 confirmados pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "sadzera",
-        "name": "Sadzera",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Nome corrigido, campeã e elenco da TSL Mundial Clubs 2020 confirmados pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "sharp",
-        "name": "SharP",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Nome corrigido, campeã e elenco da TSL Mundial Clubs 2020 confirmados pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "yoda",
-        "name": "Yoda",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Nome corrigido, campeã e elenco da TSL Mundial Clubs 2020 confirmados pelo responsável pelo site."
-        ]
-      }
-    ],
-    "rankings": [],
-    "searchAliases": []
   },
   {
     "id": "stompatopteam",

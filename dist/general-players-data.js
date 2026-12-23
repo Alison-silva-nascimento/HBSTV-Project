@@ -743,6 +743,13 @@ window.HBSTV_PLAYER_INDEX = {
       "realNames": [],
       "teams": [
         {
+          "id": "st",
+          "name": "ST",
+          "years": [
+            2019
+          ]
+        },
+        {
           "id": "thunderzgaming",
           "name": "THUNDERZ GAMING",
           "years": [
@@ -750,7 +757,17 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         }
       ],
-      "titles": [],
+      "titles": [
+        {
+          "id": "2019:tslcbbs20",
+          "title": "TSL | CBBS 2.0 2019",
+          "year": 2019,
+          "teamId": "st",
+          "team": "ST",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "mvps": [],
       "evps": [],
       "rankings": [
@@ -1179,7 +1196,8 @@ window.HBSTV_PLAYER_INDEX = {
       "name": "Amz",
       "aliases": [
         "Amz",
-        "AMZ"
+        "AMZ",
+        "amz"
       ],
       "realNames": [],
       "teams": [
@@ -3148,6 +3166,38 @@ window.HBSTV_PLAYER_INDEX = {
       "awards": []
     },
     {
+      "id": "daster",
+      "name": "Daster",
+      "aliases": [
+        "Daster"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "st",
+          "name": "ST",
+          "years": [
+            2019
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2019:tslcbbs20",
+          "title": "TSL | CBBS 2.0 2019",
+          "year": 2019,
+          "teamId": "st",
+          "team": "ST",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
       "id": "dede",
       "name": "Dede",
       "aliases": [
@@ -3672,6 +3722,38 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "V13",
           "major": false,
           "source": "events-2023"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
+      "id": "erron",
+      "name": "ErroN",
+      "aliases": [
+        "ErroN"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "st",
+          "name": "ST",
+          "years": [
+            2019
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2019:tslcbbs20",
+          "title": "TSL | CBBS 2.0 2019",
+          "year": 2019,
+          "teamId": "st",
+          "team": "ST",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -6359,6 +6441,38 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "events-2023"
         }
       ],
+      "rankings": [],
+      "awards": []
+    },
+    {
+      "id": "jackz",
+      "name": "Jackz",
+      "aliases": [
+        "Jackz"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "st",
+          "name": "ST",
+          "years": [
+            2019
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2019:tslcbbs20",
+          "title": "TSL | CBBS 2.0 2019",
+          "year": 2019,
+          "teamId": "st",
+          "team": "ST",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
       "rankings": [],
       "awards": []
     },
@@ -9349,15 +9463,15 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
-          "id": "chaos2020",
-          "name": "CHAOS 2020",
+          "id": "st",
+          "name": "ST",
           "years": [
             2020
           ]
         },
         {
-          "id": "st",
-          "name": "ST",
+          "id": "chaos2020",
+          "name": "CHAOS 2020",
           "years": [
             2020
           ]
@@ -9455,20 +9569,20 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2020:tslcbbs40",
-          "title": "TSL | CBBS 4.0 2020",
-          "year": 2020,
-          "teamId": "chaos2020",
-          "team": "CHAOS 2020",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "2020:tslmundialclubs",
           "title": "TSL | MUNDIAL CLUBS 2020",
           "year": 2020,
           "teamId": "st",
           "team": "ST",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:tslcbbs40",
+          "title": "TSL | CBBS 4.0 2020",
+          "year": 2020,
+          "teamId": "chaos2020",
+          "team": "CHAOS 2020",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -11467,23 +11581,23 @@ window.HBSTV_PLAYER_INDEX = {
     },
     {
       "id": "sadzera",
-      "name": "sadzera",
+      "name": "Sadzera",
       "aliases": [
-        "sadzera",
-        "Sadzera"
+        "Sadzera",
+        "sadzera"
       ],
       "realNames": [],
       "teams": [
         {
-          "id": "ibp",
-          "name": "IBP",
+          "id": "st",
+          "name": "ST",
           "years": [
             2020
           ]
         },
         {
-          "id": "st",
-          "name": "ST",
+          "id": "ibp",
+          "name": "IBP",
           "years": [
             2020
           ]
@@ -11491,20 +11605,20 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "titles": [
         {
-          "id": "2020:ebss1",
-          "title": "EBS | SEASON 1 2020",
-          "year": 2020,
-          "teamId": "ibp",
-          "team": "IBP",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "2020:tslmundialclubs",
           "title": "TSL | MUNDIAL CLUBS 2020",
           "year": 2020,
           "teamId": "st",
           "team": "ST",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:ebss1",
+          "title": "EBS | SEASON 1 2020",
+          "year": 2020,
+          "teamId": "ibp",
+          "team": "IBP",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -12435,15 +12549,15 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
-          "id": "selecaobr2020",
-          "name": "SELEÇÃO BR 2020",
+          "id": "st",
+          "name": "ST",
           "years": [
             2020
           ]
         },
         {
-          "id": "st",
-          "name": "ST",
+          "id": "selecaobr2020",
+          "name": "SELEÇÃO BR 2020",
           "years": [
             2020
           ]
@@ -12496,20 +12610,20 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2020:tslmundial",
-          "title": "TSL | MUNDIAL 2020",
-          "year": 2020,
-          "teamId": "selecaobr2020",
-          "team": "SELEÇÃO BR 2020",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "2020:tslmundialclubs",
           "title": "TSL | MUNDIAL CLUBS 2020",
           "year": 2020,
           "teamId": "st",
           "team": "ST",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:tslmundial",
+          "title": "TSL | MUNDIAL 2020",
+          "year": 2020,
+          "teamId": "selecaobr2020",
+          "team": "SELEÇÃO BR 2020",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -15544,7 +15658,8 @@ window.HBSTV_PLAYER_INDEX = {
           "id": "st",
           "name": "ST",
           "years": [
-            2020
+            2020,
+            2019
           ]
         }
       ],
@@ -15553,6 +15668,15 @@ window.HBSTV_PLAYER_INDEX = {
           "id": "2020:tslmundialclubs",
           "title": "TSL | MUNDIAL CLUBS 2020",
           "year": 2020,
+          "teamId": "st",
+          "team": "ST",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:tslcbbs20",
+          "title": "TSL | CBBS 2.0 2019",
+          "year": 2019,
           "teamId": "st",
           "team": "ST",
           "major": false,

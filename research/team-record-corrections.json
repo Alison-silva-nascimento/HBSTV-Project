@@ -335,5 +335,21 @@
     "exclusiveWinner": true,
     "rosterConfirmed": true,
     "source": "Campeão e elenco corrigidos pelo responsável pelo site."
+  },
+  {
+    "team": "ST",
+    "year": 2019,
+    "titles": [
+      "TSL | CBBS 2.0 2019"
+    ],
+    "players": [
+      "Yoda",
+      "Daster",
+      "ErroN",
+      "Aerial",
+      "Jackz"
+    ],
+    "rosterConfirmed": true,
+    "source": "Campeão e elenco confirmados pelo responsável pelo site."
   }
 ]
