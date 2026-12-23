@@ -1,0 +1,81 @@
+# Nacionalidades pendentes
+
+274 perfis conferidos; 75 sem nacionalidade exibida; 199 com nacionalidade disponível.
+
+Preencha o país ao lado de cada nick.
+
+- `Zont1x — 
+- 2good — 
+- Akashi — 
+- Altair — 
+- Alucard — 
+- ArroW — 
+- Atlair — 
+- Benji — 
+- BENZ1N — 
+- BLEEDING EYE — 
+- Blondi — 
+- bobstars — 
+- Bondrewd — 
+- Bonjour — 
+- Demzo — 
+- Doge — 
+- Dontletmebe — 
+- Dontletmebee — 
+- Dripwave — 
+- EMORCES — 
+- ENQLADEE — 
+- EZ4RAIZEE — 
+- FRIDAY — 
+- FUYUTSUKI — 
+- Ghost — 
+- ITOSHI — 
+- jh0u — 
+- kento — 
+- Ler1x — 
+- LINK — 
+- Locas — 
+- LORDCE — 
+- Mainya — 
+- Metro — 
+- Michi — 
+- Micho — 
+- mistery — 
+- MovingON — 
+- MUIA KOTUK — 
+- Mullla — 
+- NEZHNO — 
+- NoNeedSound — 
+- PALA4 — 
+- pokpi — 
+- PUSHECHNY — 
+- rainfall — 
+- Ralent1r — 
+- Rare — 
+- RAWRRY — 
+- ryumma — 
+- SACRILEGE — 
+- SALEM — 
+- Sawpai — 
+- SAWPAY — 
+- SUDEE ON — 
+- SVG3 — 
+- SVG4 — 
+- teapazoid — 
+- Trapazoid — 
+- Trapazoide — 
+- Trask — 
+- Trex999 — 
+- Truxx — 
+- Trxy — 
+- Vncx — 
+- VuekO — 
+- W1nzZ — 
+- WARTHOG — 
+- Wentyl — 
+- WenzZ — 
+- Whitday — 
+- whiteday — 
+- Wiem — 
+- WUKANG — 
+- Xzr — 

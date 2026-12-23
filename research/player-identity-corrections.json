@@ -141,7 +141,8 @@
   },
   "cookie": {
     "name": "COOKIE",
-    "realName": "Djeni"
+    "realName": "Djeni",
+    "nationality": "BR"
   },
   "andr3": {
     "name": "Andr3",
@@ -179,6 +180,414 @@
     "hallOfFame": true,
     "retired": true,
     "active": false,
+    "nationality": "BR"
+  },
+  "almeida": {
+    "name": "Almeida",
+    "nationality": "BR"
+  },
+  "amber": {
+    "name": "Amber",
+    "nationality": "BR"
+  },
+  "anarchy": {
+    "name": "Anarchy",
+    "nationality": "BR"
+  },
+  "ancelita": {
+    "name": "Ancelita",
+    "nationality": "BR"
+  },
+  "anju": {
+    "name": "Anju",
+    "nationality": "BR"
+  },
+  "anxiety": {
+    "name": "Anxiety",
+    "nationality": "BR"
+  },
+  "atk": {
+    "name": "ATK",
+    "nationality": "BR"
+  },
+  "b1el": {
+    "name": "B1eL",
+    "nationality": "BR"
+  },
+  "badzera": {
+    "name": "Badzera",
+    "nationality": "BR"
+  },
+  "bee": {
+    "name": "Bee",
+    "nationality": "BR"
+  },
+  "biondi": {
+    "name": "Biondi",
+    "nationality": "BR"
+  },
+  "broky": {
+    "name": "Broky",
+    "nationality": "BR"
+  },
+  "bronkz": {
+    "name": "Bronkz",
+    "nationality": "BR"
+  },
+  "carp3diem": {
+    "name": "Carp3dieM",
+    "nationality": "BR"
+  },
+  "casta": {
+    "name": "Casta",
+    "nationality": "BR"
+  },
+  "cauajr": {
+    "name": "Cauajr",
+    "nationality": "BR"
+  },
+  "chef": {
+    "name": "chef",
+    "nationality": "BR"
+  },
+  "coldzeragod": {
+    "name": "ColdzeraGOD",
+    "nationality": "BR"
+  },
+  "coringa": {
+    "name": "Coringa",
+    "nationality": "BR"
+  },
+  "covisk": {
+    "name": "CovisK",
+    "nationality": "BR"
+  },
+  "darc": {
+    "name": "D´Arc",
+    "nationality": "BR"
+  },
+  "dark": {
+    "name": "DarK",
+    "nationality": "BR"
+  },
+  "daster": {
+    "name": "Daster",
+    "nationality": "BR"
+  },
+  "doctor": {
+    "name": "Doctor",
+    "nationality": "BR"
+  },
+  "dollyn": {
+    "name": "Dollyn",
+    "nationality": "BR"
+  },
+  "doria": {
+    "name": "Doria",
+    "nationality": "BR"
+  },
+  "draken": {
+    "name": "Draken",
+    "nationality": "BR"
+  },
+  "elige": {
+    "name": "Elige",
+    "nationality": "BR"
+  },
+  "erickntc": {
+    "name": "ErickNTC",
+    "nationality": "BR"
+  },
+  "erron": {
+    "name": "ErroN",
+    "nationality": "BR"
+  },
+  "felpera": {
+    "name": "Felpera",
+    "nationality": "BR"
+  },
+  "exotic": {
+    "name": "Ex0tic",
+    "nationality": "BR"
+  },
+  "flamez": {
+    "name": "FlameZ",
+    "nationality": "BR"
+  },
+  "guiofc": {
+    "name": "GuiOFC",
+    "nationality": "BR"
+  },
+  "gury": {
+    "name": "Gury",
+    "nationality": "BR"
+  },
+  "h2d": {
+    "name": "H2D",
+    "nationality": "BR"
+  },
+  "henzo": {
+    "name": "Henzo",
+    "nationality": "BR"
+  },
+  "hitlerzinho": {
+    "name": "HITLERZINHO",
+    "nationality": "BR"
+  },
+  "jackz": {
+    "name": "Jackz",
+    "nationality": "BR"
+  },
+  "jeff": {
+    "name": "Jeff",
+    "nationality": "BR"
+  },
+  "kjaerbye": {
+    "name": "Kjaerbye",
+    "nationality": "BR"
+  },
+  "knustjex": {
+    "name": "Knustjex",
+    "nationality": "BR"
+  },
+  "kurt": {
+    "name": "Kurt",
+    "nationality": "BR"
+  },
+  "kzl": {
+    "name": "KZL",
+    "nationality": "BR"
+  },
+  "kzr": {
+    "name": "KZR",
+    "nationality": "BR"
+  },
+  "lako": {
+    "name": "Lako",
+    "nationality": "BR"
+  },
+  "lan": {
+    "name": "LaN",
+    "nationality": "BR"
+  },
+  "london": {
+    "name": "LondoN",
+    "nationality": "BR"
+  },
+  "madara": {
+    "name": "Madara",
+    "nationality": "BR"
+  },
+  "mambo": {
+    "name": "Mambo",
+    "nationality": "BR"
+  },
+  "mary": {
+    "name": "Mary",
+    "nationality": "BR"
+  },
+  "money": {
+    "name": "Money",
+    "nationality": "BR"
+  },
+  "michel": {
+    "name": "Michel",
+    "nationality": "BR"
+  },
+  "mouss": {
+    "name": "Mouss",
+    "nationality": "BR"
+  },
+  "mts": {
+    "name": "MTS",
+    "nationality": "BR"
+  },
+  "n3xd": {
+    "name": "N3XD",
+    "nationality": "BR"
+  },
+  "neguin": {
+    "name": "Neguin",
+    "nationality": "BR"
+  },
+  "nekiz": {
+    "name": "nekiz",
+    "nationality": "BR"
+  },
+  "nesk": {
+    "name": "NESK",
+    "nationality": "BR"
+  },
+  "nifty": {
+    "name": "NIFTY",
+    "nationality": "BR"
+  },
+  "nishimiyaa": {
+    "name": "NISHIMIYAA",
+    "nationality": "BR"
+  },
+  "noon": {
+    "name": "NooN",
+    "nationality": "BR"
+  },
+  "noway": {
+    "name": "Noway",
+    "nationality": "BR"
+  },
+  "noxis": {
+    "name": "Noxis",
+    "nationality": "BR"
+  },
+  "orichamaro": {
+    "name": "Orichamaro",
+    "nationality": "BR"
+  },
+  "page": {
+    "name": "Page",
+    "nationality": "BR"
+  },
+  "pain": {
+    "name": "PaiN",
+    "nationality": "BR"
+  },
+  "pao": {
+    "name": "Pão",
+    "nationality": "BR"
+  },
+  "paqueta": {
+    "name": "Paqueta",
+    "nationality": "BR"
+  },
+  "passarin": {
+    "name": "Passarin",
+    "nationality": "BR"
+  },
+  "pedro": {
+    "name": "PEDRO",
+    "nationality": "BR"
+  },
+  "perfect": {
+    "name": "Perfect",
+    "nationality": "BR"
+  },
+  "power": {
+    "name": "PoweR",
+    "nationality": "BR"
+  },
+  "pz579": {
+    "name": "Pz579",
+    "nationality": "BR"
+  },
+  "raku": {
+    "name": "Raku",
+    "nationality": "BR"
+  },
+  "rapunzel": {
+    "name": "RAPUNZEL",
+    "nationality": "BR"
+  },
+  "rbz": {
+    "name": "Rbz",
+    "nationality": "BR"
+  },
+  "sadzera": {
+    "name": "Sadzera",
+    "nationality": "BR"
+  },
+  "seven": {
+    "name": "seven",
+    "nationality": "BR"
+  },
+  "shenny": {
+    "name": "Shenny",
+    "nationality": "BR"
+  },
+  "sayorin": {
+    "name": "Sayorin",
+    "nationality": "BR"
+  },
+  "shiver": {
+    "name": "Shiver",
+    "nationality": "BR"
+  },
+  "sk4rpier": {
+    "name": "Sk4rpier",
+    "nationality": "BR"
+  },
+  "skillzes": {
+    "name": "Skillzes",
+    "nationality": "BR"
+  },
+  "solitude": {
+    "name": "solitude",
+    "nationality": "BR"
+  },
+  "sonic": {
+    "name": "SoniC",
+    "nationality": "BR"
+  },
+  "soulzuhn": {
+    "name": "SoulZuhn",
+    "nationality": "BR"
+  },
+  "sun": {
+    "name": "Sun",
+    "nationality": "BR"
+  },
+  "surf": {
+    "name": "Surf",
+    "nationality": "BR"
+  },
+  "tec": {
+    "name": "TEC",
+    "nationality": "BR"
+  },
+  "teco": {
+    "name": "Teco",
+    "nationality": "BR"
+  },
+  "theuzz": {
+    "name": "theuzz",
+    "nationality": "BR"
+  },
+  "thyago": {
+    "name": "Thyago",
+    "nationality": "BR"
+  },
+  "uch": {
+    "name": "UCH",
+    "nationality": "BR"
+  },
+  "whartog": {
+    "name": "Whartog",
+    "nationality": "BR"
+  },
+  "wash6k": {
+    "name": "Wash6K",
+    "nationality": "BR"
+  },
+  "yoda": {
+    "name": "Yoda",
+    "nationality": "BR"
+  },
+  "yonk": {
+    "name": "YonK",
+    "nationality": "BR"
+  },
+  "zenk": {
+    "name": "ZenK",
+    "nationality": "BR"
+  },
+  "zkill": {
+    "name": "zKill",
+    "nationality": "BR"
+  },
+  "zmat": {
+    "name": "zMAT",
+    "nationality": "BR"
+  },
+  "zori": {
+    "name": "Zori",
     "nationality": "BR"
   }
 }

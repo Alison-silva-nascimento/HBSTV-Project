@@ -1,0 +1,604 @@
+[
+  {
+    "id": "zont1x",
+    "name": "`Zont1x",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/zont1x",
+    "nationality": ""
+  },
+  {
+    "id": "2good",
+    "name": "2good",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/2good",
+    "nationality": ""
+  },
+  {
+    "id": "akashi",
+    "name": "Akashi",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/akashi",
+    "nationality": ""
+  },
+  {
+    "id": "altair",
+    "name": "Altair",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/altair",
+    "nationality": ""
+  },
+  {
+    "id": "alucard",
+    "name": "Alucard",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/alucard",
+    "nationality": ""
+  },
+  {
+    "id": "arrow",
+    "name": "ArroW",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/arrow",
+    "nationality": ""
+  },
+  {
+    "id": "atlair",
+    "name": "Atlair",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/atlair",
+    "nationality": ""
+  },
+  {
+    "id": "benji",
+    "name": "Benji",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/benji",
+    "nationality": ""
+  },
+  {
+    "id": "benz1n",
+    "name": "BENZ1N",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/benz1n",
+    "nationality": ""
+  },
+  {
+    "id": "bleedingeye",
+    "name": "BLEEDING EYE",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/bleedingeye",
+    "nationality": ""
+  },
+  {
+    "id": "blondi",
+    "name": "Blondi",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/blondi",
+    "nationality": ""
+  },
+  {
+    "id": "bobstars",
+    "name": "bobstars",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/bobstars",
+    "nationality": ""
+  },
+  {
+    "id": "bondrewd",
+    "name": "Bondrewd",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/bondrewd",
+    "nationality": ""
+  },
+  {
+    "id": "bonjour",
+    "name": "Bonjour",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/bonjour",
+    "nationality": ""
+  },
+  {
+    "id": "demzo",
+    "name": "Demzo",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/demzo",
+    "nationality": ""
+  },
+  {
+    "id": "doge",
+    "name": "Doge",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/doge",
+    "nationality": ""
+  },
+  {
+    "id": "dontletmebe",
+    "name": "Dontletmebe",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/dontletmebe",
+    "nationality": ""
+  },
+  {
+    "id": "dontletmebee",
+    "name": "Dontletmebee",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/dontletmebee",
+    "nationality": ""
+  },
+  {
+    "id": "dripwave",
+    "name": "Dripwave",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/dripwave",
+    "nationality": ""
+  },
+  {
+    "id": "emorces",
+    "name": "EMORCES",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/emorces",
+    "nationality": ""
+  },
+  {
+    "id": "enqladee",
+    "name": "ENQLADEE",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/enqladee",
+    "nationality": ""
+  },
+  {
+    "id": "ez4raizee",
+    "name": "EZ4RAIZEE",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/ez4raizee",
+    "nationality": ""
+  },
+  {
+    "id": "friday",
+    "name": "FRIDAY",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/friday",
+    "nationality": ""
+  },
+  {
+    "id": "fuyutsuki",
+    "name": "FUYUTSUKI",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/fuyutsuki",
+    "nationality": ""
+  },
+  {
+    "id": "ghost",
+    "name": "Ghost",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/ghost",
+    "nationality": ""
+  },
+  {
+    "id": "itoshi",
+    "name": "ITOSHI",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/itoshi",
+    "nationality": ""
+  },
+  {
+    "id": "jhou",
+    "name": "jh0u",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/jhou",
+    "nationality": ""
+  },
+  {
+    "id": "kento",
+    "name": "kento",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/kento",
+    "nationality": ""
+  },
+  {
+    "id": "ler1x",
+    "name": "Ler1x",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/ler1x",
+    "nationality": ""
+  },
+  {
+    "id": "link",
+    "name": "LINK",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/link",
+    "nationality": ""
+  },
+  {
+    "id": "locas",
+    "name": "Locas",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/locas",
+    "nationality": ""
+  },
+  {
+    "id": "lordce",
+    "name": "LORDCE",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/lordce",
+    "nationality": ""
+  },
+  {
+    "id": "mainya",
+    "name": "Mainya",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/mainya",
+    "nationality": ""
+  },
+  {
+    "id": "metro",
+    "name": "Metro",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/metro",
+    "nationality": ""
+  },
+  {
+    "id": "michi",
+    "name": "Michi",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/michi",
+    "nationality": ""
+  },
+  {
+    "id": "micho",
+    "name": "Micho",
+    "realNames": [
+      "Benji"
+    ],
+    "hallOfFame": false,
+    "profile": "#jogador/micho",
+    "nationality": ""
+  },
+  {
+    "id": "mistery",
+    "name": "mistery",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/mistery",
+    "nationality": ""
+  },
+  {
+    "id": "movingon",
+    "name": "MovingON",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/movingon",
+    "nationality": ""
+  },
+  {
+    "id": "muiakotuk",
+    "name": "MUIA KOTUK",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/muiakotuk",
+    "nationality": ""
+  },
+  {
+    "id": "mullla",
+    "name": "Mullla",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/mullla",
+    "nationality": ""
+  },
+  {
+    "id": "nezhno",
+    "name": "NEZHNO",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/nezhno",
+    "nationality": ""
+  },
+  {
+    "id": "noneedsound",
+    "name": "NoNeedSound",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/noneedsound",
+    "nationality": ""
+  },
+  {
+    "id": "pala4",
+    "name": "PALA4",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/pala4",
+    "nationality": ""
+  },
+  {
+    "id": "pokpi",
+    "name": "pokpi",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/pokpi",
+    "nationality": ""
+  },
+  {
+    "id": "pushechny",
+    "name": "PUSHECHNY",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/pushechny",
+    "nationality": ""
+  },
+  {
+    "id": "rainfall",
+    "name": "rainfall",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/rainfall",
+    "nationality": ""
+  },
+  {
+    "id": "ralent1r",
+    "name": "Ralent1r",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/ralent1r",
+    "nationality": ""
+  },
+  {
+    "id": "rare",
+    "name": "Rare",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/rare",
+    "nationality": ""
+  },
+  {
+    "id": "rawrry",
+    "name": "RAWRRY",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/rawrry",
+    "nationality": ""
+  },
+  {
+    "id": "ryumma",
+    "name": "ryumma",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/ryumma",
+    "nationality": ""
+  },
+  {
+    "id": "sacrilege",
+    "name": "SACRILEGE",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/sacrilege",
+    "nationality": ""
+  },
+  {
+    "id": "salem",
+    "name": "SALEM",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/salem",
+    "nationality": ""
+  },
+  {
+    "id": "sawpai",
+    "name": "Sawpai",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/sawpai",
+    "nationality": ""
+  },
+  {
+    "id": "sawpay",
+    "name": "SAWPAY",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/sawpay",
+    "nationality": ""
+  },
+  {
+    "id": "sudeeon",
+    "name": "SUDEE ON",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/sudeeon",
+    "nationality": ""
+  },
+  {
+    "id": "svg3",
+    "name": "SVG3",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/svg3",
+    "nationality": ""
+  },
+  {
+    "id": "svg4",
+    "name": "SVG4",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/svg4",
+    "nationality": ""
+  },
+  {
+    "id": "teapazoid",
+    "name": "teapazoid",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/teapazoid",
+    "nationality": ""
+  },
+  {
+    "id": "trapazoid",
+    "name": "Trapazoid",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/trapazoid",
+    "nationality": ""
+  },
+  {
+    "id": "trapazoide",
+    "name": "Trapazoide",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/trapazoide",
+    "nationality": ""
+  },
+  {
+    "id": "trask",
+    "name": "Trask",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/trask",
+    "nationality": ""
+  },
+  {
+    "id": "trex999",
+    "name": "Trex999",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/trex999",
+    "nationality": ""
+  },
+  {
+    "id": "truxx",
+    "name": "Truxx",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/truxx",
+    "nationality": ""
+  },
+  {
+    "id": "trxy",
+    "name": "Trxy",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/trxy",
+    "nationality": ""
+  },
+  {
+    "id": "vncx",
+    "name": "Vncx",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/vncx",
+    "nationality": ""
+  },
+  {
+    "id": "vueko",
+    "name": "VuekO",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/vueko",
+    "nationality": ""
+  },
+  {
+    "id": "w1nzz",
+    "name": "W1nzZ",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/w1nzz",
+    "nationality": ""
+  },
+  {
+    "id": "warthog",
+    "name": "WARTHOG",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/warthog",
+    "nationality": ""
+  },
+  {
+    "id": "wentyl",
+    "name": "Wentyl",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/wentyl",
+    "nationality": ""
+  },
+  {
+    "id": "wenzz",
+    "name": "WenzZ",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/wenzz",
+    "nationality": ""
+  },
+  {
+    "id": "whitday",
+    "name": "Whitday",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/whitday",
+    "nationality": ""
+  },
+  {
+    "id": "whiteday",
+    "name": "whiteday",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/whiteday",
+    "nationality": ""
+  },
+  {
+    "id": "wiem",
+    "name": "Wiem",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/wiem",
+    "nationality": ""
+  },
+  {
+    "id": "wukang",
+    "name": "WUKANG",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/wukang",
+    "nationality": ""
+  },
+  {
+    "id": "xzr",
+    "name": "Xzr",
+    "realNames": [],
+    "hallOfFame": false,
+    "profile": "#jogador/xzr",
+    "nationality": ""
+  }
+]

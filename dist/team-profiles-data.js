@@ -7618,8 +7618,9 @@ window.HBSTV_TEAMS = [
   },
   {
     "id": "st",
-    "name": "ST",
+    "name": "SAINTS TEAM",
     "aliases": [
+      "SAINTS TEAM",
       "ST"
     ],
     "titles": [
@@ -7641,8 +7642,8 @@ window.HBSTV_TEAMS = [
         ]
       },
       {
-        "id": "2019:tslcbbs20",
-        "title": "TSL | CBBS 2.0 2019",
+        "id": "2019:tslcbbs30",
+        "title": "TSL | CBBS 3.0 2019",
         "year": 2019,
         "source": "owner-confirmed",
         "sourceNote": "Campeão e elenco confirmados pelo responsável pelo site.",
@@ -7659,18 +7660,20 @@ window.HBSTV_TEAMS = [
     ],
     "members": [
       {
-        "id": "badzera",
-        "name": "Badzera",
+        "id": "oskar",
+        "name": "Oskar",
         "years": [
+          2021,
           2020
         ],
         "sources": [
+          "Passagem e temporada confirmadas pelo responsável pelo site.",
           "Nome corrigido, campeã e elenco da TSL Mundial Clubs 2020 confirmados pelo responsável pelo site."
         ]
       },
       {
-        "id": "oskar",
-        "name": "Oskar",
+        "id": "badzera",
+        "name": "Badzera",
         "years": [
           2020
         ],
@@ -7761,8 +7764,12 @@ window.HBSTV_TEAMS = [
         ]
       }
     ],
-    "rankings": [],
-    "searchAliases": [],
+    "rankings": [
+      {
+        "year": 2020,
+        "rank": 4
+      }
+    ],
     "logo": {
       "src": "assets/archive/dfd80ec13b6069c38926.jpg",
       "crop": {
@@ -7771,7 +7778,11 @@ window.HBSTV_TEAMS = [
         "w": 0.1794871794871795,
         "h": 0.15886524822695036
       }
-    }
+    },
+    "searchAliases": [
+      "st",
+      "saintsteam"
+    ]
   },
   {
     "id": "svicious",
@@ -12219,43 +12230,6 @@ window.HBSTV_TEAMS = [
     "searchAliases": []
   },
   {
-    "id": "saintsteam",
-    "name": "SAINTS TEAM",
-    "aliases": [
-      "SAINTS TEAM"
-    ],
-    "titles": [],
-    "members": [
-      {
-        "id": "oskar",
-        "name": "Oskar",
-        "years": [
-          2021,
-          2020
-        ],
-        "sources": [
-          "Passagem e temporada confirmadas pelo responsável pelo site."
-        ]
-      }
-    ],
-    "rankings": [
-      {
-        "year": 2020,
-        "rank": 4
-      }
-    ],
-    "logo": {
-      "src": "assets/archive/dfd80ec13b6069c38926.jpg",
-      "crop": {
-        "x": 0.16185897435897437,
-        "y": 0.6226950354609929,
-        "w": 0.1794871794871795,
-        "h": 0.15886524822695036
-      }
-    },
-    "searchAliases": []
-  },
-  {
     "id": "shadowwarrior",
     "name": "SHADOW WARRIOR",
     "aliases": [
@@ -12276,6 +12250,16 @@ window.HBSTV_TEAMS = [
       {
         "id": "astro",
         "name": "Astr0",
+        "years": [
+          2017
+        ],
+        "sources": [
+          "top-1-teams-of-years"
+        ]
+      },
+      {
+        "id": "biondi",
+        "name": "Biondi",
         "years": [
           2017
         ],
@@ -12316,16 +12300,6 @@ window.HBSTV_TEAMS = [
       {
         "id": "galaxy",
         "name": "Galaxy",
-        "years": [
-          2017
-        ],
-        "sources": [
-          "top-1-teams-of-years"
-        ]
-      },
-      {
-        "id": "gooselp",
-        "name": "GooseLP",
         "years": [
           2017
         ],
@@ -12443,8 +12417,8 @@ window.HBSTV_TEAMS = [
         ]
       },
       {
-        "id": "passaro",
-        "name": "Passaro",
+        "id": "passarin",
+        "name": "Passarin",
         "years": [
           2020
         ],

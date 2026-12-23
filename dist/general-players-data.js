@@ -53,7 +53,11 @@ window.HBSTV_PLAYER_INDEX = {
     "djeni": "COOKIE",
     "zuhn": "Zunhn",
     "sk4pier": "Sk4rpier",
-    "jrg": "s1mple"
+    "jrg": "s1mple",
+    "gooselp": "Biondi",
+    "passaro": "Passarin",
+    "perfectt": "Perfect",
+    "nishimiya": "NISHIMIYAA"
   },
   "players": [
     {
@@ -773,7 +777,7 @@ window.HBSTV_PLAYER_INDEX = {
       "teams": [
         {
           "id": "st",
-          "name": "ST",
+          "name": "SAINTS TEAM",
           "years": [
             2019
           ]
@@ -788,11 +792,11 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "titles": [
         {
-          "id": "2019:tslcbbs20",
-          "title": "TSL | CBBS 2.0 2019",
+          "id": "2019:tslcbbs30",
+          "title": "TSL | CBBS 3.0 2019",
           "year": 2019,
           "teamId": "st",
-          "team": "ST",
+          "team": "SAINTS TEAM",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -1037,7 +1041,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "altair",
@@ -1218,7 +1223,8 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "amz",
@@ -1416,7 +1422,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "ancelita",
@@ -1437,7 +1444,8 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "andr3",
@@ -1503,10 +1511,10 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "awards": [],
-      "hallOfFame": true,
+      "nationality": "BR",
       "retired": true,
       "active": false,
-      "nationality": "BR"
+      "hallOfFame": true
     },
     {
       "id": "anju",
@@ -1520,7 +1528,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "anxiety",
@@ -1552,7 +1561,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "arrow",
@@ -1756,7 +1766,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "atlair",
@@ -1820,7 +1831,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "badzera",
@@ -1832,7 +1844,7 @@ window.HBSTV_PLAYER_INDEX = {
       "teams": [
         {
           "id": "st",
-          "name": "ST",
+          "name": "SAINTS TEAM",
           "years": [
             2020
           ]
@@ -1844,7 +1856,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "TSL | MUNDIAL CLUBS 2020",
           "year": 2020,
           "teamId": "st",
-          "team": "ST",
+          "team": "SAINTS TEAM",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -1852,7 +1864,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "balboa",
@@ -2010,7 +2023,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "benji",
@@ -2195,7 +2209,8 @@ window.HBSTV_PLAYER_INDEX = {
       "id": "biondi",
       "name": "Biondi",
       "aliases": [
-        "Biondi"
+        "Biondi",
+        "GooseLP"
       ],
       "realNames": [],
       "teams": [
@@ -2204,6 +2219,13 @@ window.HBSTV_PLAYER_INDEX = {
           "name": "STOMPA TOP TEAM",
           "years": [
             2018
+          ]
+        },
+        {
+          "id": "shadowwarrior",
+          "name": "SHADOW WARRIOR",
+          "years": [
+            2017
           ]
         }
       ],
@@ -2227,7 +2249,8 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "bleedingeye",
@@ -2628,7 +2651,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "bronkz",
@@ -2667,7 +2691,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "conjure",
@@ -3012,7 +3037,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "casta",
@@ -3044,7 +3070,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "cauajr",
@@ -3066,7 +3093,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "chave",
@@ -3239,7 +3267,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "coldzeragod",
@@ -3271,7 +3300,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "cookie",
@@ -3331,7 +3361,8 @@ window.HBSTV_PLAYER_INDEX = {
           "sourceImage": "assets/archive/98dbd927447979b7c66e.png",
           "source": "ak-de-ouro-awards"
         }
-      ]
+      ],
+      "nationality": "BR"
     },
     {
       "id": "coringa",
@@ -3345,7 +3376,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "covisk",
@@ -3384,7 +3416,8 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "crash",
@@ -3444,7 +3477,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "dark",
@@ -3466,7 +3500,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "daster",
@@ -3478,7 +3513,7 @@ window.HBSTV_PLAYER_INDEX = {
       "teams": [
         {
           "id": "st",
-          "name": "ST",
+          "name": "SAINTS TEAM",
           "years": [
             2019
           ]
@@ -3486,11 +3521,11 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "titles": [
         {
-          "id": "2019:tslcbbs20",
-          "title": "TSL | CBBS 2.0 2019",
+          "id": "2019:tslcbbs30",
+          "title": "TSL | CBBS 3.0 2019",
           "year": 2019,
           "teamId": "st",
-          "team": "ST",
+          "team": "SAINTS TEAM",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -3498,7 +3533,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "dede",
@@ -3601,7 +3637,8 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "doge",
@@ -3678,7 +3715,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "dontletmebe",
@@ -3855,7 +3893,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "draken",
@@ -3903,7 +3942,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "dripwave",
@@ -3986,7 +4026,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "embra",
@@ -4121,7 +4162,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "erron",
@@ -4133,7 +4175,7 @@ window.HBSTV_PLAYER_INDEX = {
       "teams": [
         {
           "id": "st",
-          "name": "ST",
+          "name": "SAINTS TEAM",
           "years": [
             2019
           ]
@@ -4141,11 +4183,11 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "titles": [
         {
-          "id": "2019:tslcbbs20",
-          "title": "TSL | CBBS 2.0 2019",
+          "id": "2019:tslcbbs30",
+          "title": "TSL | CBBS 3.0 2019",
           "year": 2019,
           "teamId": "st",
-          "team": "ST",
+          "team": "SAINTS TEAM",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -4153,7 +4195,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "exotic",
@@ -4201,7 +4244,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "ez4raizee",
@@ -4593,7 +4637,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "felps",
@@ -4705,7 +4750,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "fnx",
@@ -5578,28 +5624,6 @@ window.HBSTV_PLAYER_INDEX = {
       "awards": []
     },
     {
-      "id": "gooselp",
-      "name": "GooseLP",
-      "aliases": [
-        "GooseLP"
-      ],
-      "realNames": [],
-      "teams": [
-        {
-          "id": "shadowwarrior",
-          "name": "SHADOW WARRIOR",
-          "years": [
-            2017
-          ]
-        }
-      ],
-      "titles": [],
-      "mvps": [],
-      "evps": [],
-      "rankings": [],
-      "awards": []
-    },
-    {
       "id": "guiofc",
       "name": "GuiOFC",
       "aliases": [
@@ -5629,7 +5653,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "gury",
@@ -5643,7 +5668,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "hope",
@@ -5853,7 +5879,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "hardzera",
@@ -6327,7 +6354,8 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "hitlerzinho",
@@ -6350,7 +6378,8 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "inovate",
@@ -6959,7 +6988,7 @@ window.HBSTV_PLAYER_INDEX = {
       "teams": [
         {
           "id": "st",
-          "name": "ST",
+          "name": "SAINTS TEAM",
           "years": [
             2019
           ]
@@ -6967,11 +6996,11 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "titles": [
         {
-          "id": "2019:tslcbbs20",
-          "title": "TSL | CBBS 2.0 2019",
+          "id": "2019:tslcbbs30",
+          "title": "TSL | CBBS 3.0 2019",
           "year": 2019,
           "teamId": "st",
-          "team": "ST",
+          "team": "SAINTS TEAM",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -6979,7 +7008,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "jeff",
@@ -7030,7 +7060,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "jest",
@@ -7372,7 +7403,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "kmblack",
@@ -7481,10 +7513,10 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "ak-de-ouro-awards"
         }
       ],
-      "hallOfFame": true,
+      "nationality": "BR",
       "retired": true,
       "active": false,
-      "nationality": "BR"
+      "hallOfFame": true
     },
     {
       "id": "kmx",
@@ -7681,7 +7713,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "krein",
@@ -7787,7 +7820,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "kzl",
@@ -7819,7 +7853,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "kzr",
@@ -7840,7 +7875,8 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "lako",
@@ -7881,7 +7917,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "lan",
@@ -7895,7 +7932,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "ler1x",
@@ -8018,7 +8056,8 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "lordce",
@@ -8232,7 +8271,8 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "mainya",
@@ -8296,7 +8336,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "marvywn",
@@ -8569,7 +8610,8 @@ window.HBSTV_PLAYER_INDEX = {
           "sourceImage": "assets/archive/127015a4498591f58c89.png",
           "source": "ak-de-ouro-awards"
         }
-      ]
+      ],
+      "nationality": "BR"
     },
     {
       "id": "metro",
@@ -8622,7 +8664,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "michi",
@@ -9059,7 +9102,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "monster",
@@ -9112,7 +9156,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "movingon",
@@ -9239,7 +9284,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "muiakotuk",
@@ -9334,7 +9380,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "nathan",
@@ -9421,7 +9468,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "nekiz",
@@ -9453,7 +9501,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "nescau",
@@ -9540,7 +9589,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "nezhno",
@@ -9584,7 +9634,8 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "niko",
@@ -9958,7 +10009,8 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "noneedsound",
@@ -10040,7 +10092,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "noway",
@@ -10095,7 +10148,8 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "noxis",
@@ -10127,7 +10181,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "orichamaro",
@@ -10141,7 +10196,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "oskar",
@@ -10177,18 +10233,18 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
-          "id": "nike",
-          "name": "NIKE",
-          "years": [
-            2021
-          ]
-        },
-        {
-          "id": "saintsteam",
+          "id": "st",
           "name": "SAINTS TEAM",
           "years": [
             2021,
             2020
+          ]
+        },
+        {
+          "id": "nike",
+          "name": "NIKE",
+          "years": [
+            2021
           ]
         },
         {
@@ -10201,13 +10257,6 @@ window.HBSTV_PLAYER_INDEX = {
         {
           "id": "vanx",
           "name": "VANX",
-          "years": [
-            2020
-          ]
-        },
-        {
-          "id": "st",
-          "name": "ST",
           "years": [
             2020
           ]
@@ -10316,7 +10365,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "TSL | MUNDIAL CLUBS 2020",
           "year": 2020,
           "teamId": "st",
-          "team": "ST",
+          "team": "SAINTS TEAM",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -10611,7 +10660,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "pain",
@@ -10643,7 +10693,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "pala4",
@@ -10707,7 +10758,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "paqueta",
@@ -10728,7 +10780,8 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "pasha",
@@ -10842,13 +10895,21 @@ window.HBSTV_PLAYER_INDEX = {
       "id": "passarin",
       "name": "Passarin",
       "aliases": [
-        "Passarin"
+        "Passarin",
+        "Passaro"
       ],
       "realNames": [],
       "teams": [
         {
           "id": "st",
-          "name": "ST",
+          "name": "SAINTS TEAM",
+          "years": [
+            2020
+          ]
+        },
+        {
+          "id": "sp3t",
+          "name": "SP3T",
           "years": [
             2020
           ]
@@ -10860,7 +10921,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "TSL | MUNDIAL CLUBS 2020",
           "year": 2020,
           "teamId": "st",
-          "team": "ST",
+          "team": "SAINTS TEAM",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -10868,29 +10929,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
-    },
-    {
-      "id": "passaro",
-      "name": "Passaro",
-      "aliases": [
-        "Passaro"
-      ],
-      "realNames": [],
-      "teams": [
-        {
-          "id": "sp3t",
-          "name": "SP3T",
-          "years": [
-            2020
-          ]
-        }
-      ],
-      "titles": [],
-      "mvps": [],
-      "evps": [],
-      "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "pedrin",
@@ -11021,13 +11061,15 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "perfect",
       "name": "Perfect",
       "aliases": [
-        "Perfect"
+        "Perfect",
+        "PERFECTT"
       ],
       "realNames": [],
       "teams": [
@@ -11060,20 +11102,6 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "mvps": [],
-      "evps": [],
-      "rankings": [],
-      "awards": []
-    },
-    {
-      "id": "perfectt",
-      "name": "PERFECTT",
-      "aliases": [
-        "PERFECTT"
-      ],
-      "realNames": [],
-      "teams": [],
-      "titles": [],
-      "mvps": [],
       "evps": [
         {
           "id": "2024:gzproseriesleague",
@@ -11083,7 +11111,8 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "ping",
@@ -11201,7 +11230,8 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "pushechny",
@@ -11275,7 +11305,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "rainfall",
@@ -11367,7 +11398,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "ralent1r",
@@ -11542,7 +11574,8 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "rare",
@@ -11723,7 +11756,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "rn",
@@ -12425,10 +12459,10 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "awards": [],
-      "hallOfFame": true,
+      "nationality": "BR",
       "retired": true,
       "active": false,
-      "nationality": "BR"
+      "hallOfFame": true
     },
     {
       "id": "sacrilege",
@@ -12464,7 +12498,7 @@ window.HBSTV_PLAYER_INDEX = {
       "teams": [
         {
           "id": "st",
-          "name": "ST",
+          "name": "SAINTS TEAM",
           "years": [
             2020
           ]
@@ -12483,7 +12517,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "TSL | MUNDIAL CLUBS 2020",
           "year": 2020,
           "teamId": "st",
-          "team": "ST",
+          "team": "SAINTS TEAM",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -12500,7 +12534,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "salem",
@@ -12835,7 +12870,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "scr1mx",
@@ -13409,7 +13445,8 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "sharp",
@@ -13440,7 +13477,7 @@ window.HBSTV_PLAYER_INDEX = {
         },
         {
           "id": "st",
-          "name": "ST",
+          "name": "SAINTS TEAM",
           "years": [
             2020
           ]
@@ -13504,7 +13541,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "TSL | MUNDIAL CLUBS 2020",
           "year": 2020,
           "teamId": "st",
-          "team": "ST",
+          "team": "SAINTS TEAM",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -13835,7 +13872,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "shiver",
@@ -13883,7 +13921,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "sick",
@@ -14043,7 +14082,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "skillzes",
@@ -14083,7 +14123,8 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "solitude",
@@ -14115,7 +14156,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "sonic",
@@ -14147,7 +14189,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "soulzuhn",
@@ -14179,7 +14222,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "spinard",
@@ -14456,7 +14500,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "surf",
@@ -14525,7 +14570,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "svg3",
@@ -15557,7 +15603,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "teco",
@@ -15571,7 +15618,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "tenz",
@@ -15709,10 +15757,10 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "awards": [],
-      "hallOfFame": true,
+      "nationality": "BR",
       "retired": true,
       "active": false,
-      "nationality": "BR"
+      "hallOfFame": true
     },
     {
       "id": "theuzz",
@@ -15753,7 +15801,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "thyago",
@@ -15785,7 +15834,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "trapazoid",
@@ -15984,7 +16034,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "valknut",
@@ -16211,10 +16262,10 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "rankings": [],
       "awards": [],
-      "hallOfFame": true,
+      "nationality": "BR",
       "retired": true,
       "active": false,
-      "nationality": "BR"
+      "hallOfFame": true
     },
     {
       "id": "vat",
@@ -16464,7 +16515,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "wentyl",
@@ -16587,7 +16639,8 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "whezz",
@@ -16954,7 +17007,7 @@ window.HBSTV_PLAYER_INDEX = {
       "teams": [
         {
           "id": "st",
-          "name": "ST",
+          "name": "SAINTS TEAM",
           "years": [
             2020,
             2019
@@ -16967,16 +17020,16 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "TSL | MUNDIAL CLUBS 2020",
           "year": 2020,
           "teamId": "st",
-          "team": "ST",
+          "team": "SAINTS TEAM",
           "major": false,
           "source": "owner-confirmed"
         },
         {
-          "id": "2019:tslcbbs20",
-          "title": "TSL | CBBS 2.0 2019",
+          "id": "2019:tslcbbs30",
+          "title": "TSL | CBBS 3.0 2019",
           "year": 2019,
           "teamId": "st",
-          "team": "ST",
+          "team": "SAINTS TEAM",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -16993,7 +17046,8 @@ window.HBSTV_PLAYER_INDEX = {
           "sourceImage": "assets/archive/9427c471a43e4f8317c6.png",
           "source": "ak-de-ouro-awards"
         }
-      ]
+      ],
+      "nationality": "BR"
     },
     {
       "id": "yonk",
@@ -17025,7 +17079,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "zdr",
@@ -17293,7 +17348,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "zenn",
@@ -17471,7 +17527,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "zmat",
@@ -17553,7 +17610,8 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "zori",
@@ -17592,7 +17650,8 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "zunhn",
