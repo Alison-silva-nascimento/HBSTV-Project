@@ -587,6 +587,8 @@ window.HBSTV_DATABASE = {
           "source": "ak-de-ouro-awards"
         }
       ],
+      "retired": false,
+      "active": true,
       "historicalTitles": [
         {
           "id": "2017:tslmajorcup",
@@ -1579,7 +1581,9 @@ window.HBSTV_DATABASE = {
       "aliases": [
         "Almeida"
       ],
-      "realNames": [],
+      "realNames": [
+        "Diogo"
+      ],
       "teams": [
         {
           "id": "iklegends",
@@ -1683,6 +1687,8 @@ window.HBSTV_DATABASE = {
       "rankings": [],
       "awards": [],
       "nationality": "BR",
+      "retired": true,
+      "active": false,
       "topFiveTeams": [
         {
           "teamId": "iklegends",
@@ -3194,6 +3200,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": false,
+      "active": true,
       "topFiveTeams": [
         {
           "teamId": "exeteam",
@@ -3767,6 +3775,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": false,
+      "active": true,
       "historicalTitles": [
         {
           "id": "major:188f48896736e07cbe4d",
@@ -3876,8 +3886,7 @@ window.HBSTV_DATABASE = {
           "year": 2017,
           "rank": 1
         }
-      ],
-      "retired": true
+      ]
     },
     {
       "id": "broky",
@@ -4288,6 +4297,8 @@ window.HBSTV_DATABASE = {
           "source": "ak-de-ouro-awards"
         }
       ],
+      "retired": false,
+      "active": true,
       "mvs": [
         {
           "id": "2021:gsemasters",
@@ -9082,8 +9093,8 @@ window.HBSTV_DATABASE = {
       ],
       "awards": [],
       "nationality": "BR",
-      "retired": true,
-      "active": false,
+      "retired": false,
+      "active": true,
       "historicalTitles": [
         {
           "id": "2018:tslcbbs20",
@@ -10142,6 +10153,8 @@ window.HBSTV_DATABASE = {
           "source": "awards"
         }
       ],
+      "retired": false,
+      "active": true,
       "historicalTitles": [
         {
           "id": "major:86ed67893904be137a59",
@@ -10451,6 +10464,8 @@ window.HBSTV_DATABASE = {
           "source": "awards"
         }
       ],
+      "retired": false,
+      "active": true,
       "topFiveTeams": [
         {
           "teamId": "iklegends",
@@ -10786,6 +10801,9 @@ window.HBSTV_DATABASE = {
       "evps": [],
       "rankings": [],
       "awards": [],
+      "nationality": "BR",
+      "retired": false,
+      "active": true,
       "topFiveTeams": [
         {
           "teamId": "sdpinterlude",
@@ -12205,54 +12223,13 @@ window.HBSTV_DATABASE = {
       ]
     },
     {
-      "id": "marvin",
-      "name": "Marvin",
-      "aliases": [
-        "D´Arc",
-        "Marvin"
-      ],
-      "realNames": [],
-      "teams": [
-        {
-          "id": "fenix",
-          "name": "FENIX",
-          "years": [
-            2024
-          ]
-        }
-      ],
-      "titles": [
-        {
-          "id": "2024:gblstarscups2",
-          "title": "GBL | STARS CUP SEASON 2",
-          "year": 2024,
-          "teamId": "fenix",
-          "team": "FENIX",
-          "major": false,
-          "source": "events-2024"
-        }
-      ],
-      "mvps": [],
-      "evps": [],
-      "rankings": [],
-      "awards": [],
-      "nationality": "BR",
-      "topFiveTeams": [
-        {
-          "teamId": "fenix",
-          "name": "FENIX",
-          "year": 2024,
-          "rank": 5
-        }
-      ]
-    },
-    {
       "id": "marvywn",
       "name": "Marvywn",
       "aliases": [
         "Marvywn",
         "Marvwyn",
         "Marvyw",
+        "D´Arc",
         "MARVYWN",
         "marvywn",
         "MARVWYN"
@@ -12278,6 +12255,13 @@ window.HBSTV_DATABASE = {
           "name": "SX",
           "years": [
             2025
+          ]
+        },
+        {
+          "id": "fenix",
+          "name": "FENIX",
+          "years": [
+            2024
           ]
         }
       ],
@@ -12353,6 +12337,15 @@ window.HBSTV_DATABASE = {
           "team": "IK",
           "major": false,
           "source": "events-2025"
+        },
+        {
+          "id": "2024:gblstarscups2",
+          "title": "GBL | STARS CUP SEASON 2",
+          "year": 2024,
+          "teamId": "fenix",
+          "team": "FENIX",
+          "major": false,
+          "source": "events-2024"
         }
       ],
       "mvps": [],
@@ -12405,6 +12398,9 @@ window.HBSTV_DATABASE = {
           "source": "awards"
         }
       ],
+      "nationality": "BR",
+      "retired": false,
+      "active": true,
       "topFiveTeams": [
         {
           "teamId": "iklegends",
@@ -12417,6 +12413,12 @@ window.HBSTV_DATABASE = {
           "name": "Vissionary",
           "year": 2025,
           "rank": 4
+        },
+        {
+          "teamId": "fenix",
+          "name": "FENIX",
+          "year": 2024,
+          "rank": 5
         }
       ]
     },
@@ -13031,6 +13033,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": false,
+      "active": true,
       "historicalTitles": [
         {
           "id": "hof:2023:LCB:summerchampionship",
@@ -14252,6 +14256,8 @@ window.HBSTV_DATABASE = {
           "source": "ak-de-ouro-awards"
         }
       ],
+      "retired": false,
+      "active": true,
       "historicalTitles": [
         {
           "id": "hof:2021:TSL:suzuka",
@@ -15095,6 +15101,8 @@ window.HBSTV_DATABASE = {
           "source": "awards"
         }
       ],
+      "retired": false,
+      "active": true,
       "historicalTitles": [
         {
           "id": "hof:2019:BSL:cup",
@@ -18354,6 +18362,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": false,
+      "active": true,
       "topFiveTeams": [
         {
           "teamId": "iklegends",
@@ -21683,6 +21693,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": false,
+      "active": true,
       "topFiveTeams": [
         {
           "teamId": "exeteam",
@@ -22091,6 +22103,8 @@ window.HBSTV_DATABASE = {
           "source": "ak-de-ouro-awards"
         }
       ],
+      "retired": false,
+      "active": true,
       "historicalTitles": [
         {
           "id": "2020:gsemastersinverno",
@@ -22624,6 +22638,8 @@ window.HBSTV_DATABASE = {
           "source": "awards"
         }
       ],
+      "retired": false,
+      "active": true,
       "historicalTitles": [
         {
           "id": "2023:whlztournoment",
@@ -23901,6 +23917,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": false,
+      "active": true,
       "topFiveTeams": [
         {
           "teamId": "exeteam",
@@ -25167,6 +25185,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": false,
+      "active": true,
       "historicalTitles": [
         {
           "id": "2025:bcnfinals",
@@ -25948,8 +25968,8 @@ window.HBSTV_DATABASE = {
     "amber": "Amber",
     "anxiety": "Amber",
     "anarchy": "Amber",
-    "marvin": "Marvin",
-    "darc": "Marvin",
+    "marvin": "Marvywn",
+    "darc": "Marvywn",
     "benji": "Benji",
     "michi": "Benji",
     "mainya": "TENZ",
@@ -25979,7 +25999,8 @@ window.HBSTV_DATABASE = {
     "mat": "zMAT",
     "cr7": "Bale",
     "lucastz": "CheapRain",
-    "hazz": "Insani"
+    "hazz": "Insani",
+    "marvywnm": "Marvywn"
   },
   "events": [
     {
@@ -26902,7 +26923,7 @@ window.HBSTV_DATABASE = {
         "ryumma",
         "raulbigode",
         "lucky",
-        "marvin",
+        "marvywn",
         "amber"
       ],
       "mvps": [
@@ -32463,7 +32484,8 @@ window.HBSTV_DATABASE = {
       "searchAliases": [
         "ik",
         "iklegends"
-      ]
+      ],
+      "captainId": "insani"
     },
     {
       "id": "d2w",
@@ -38007,8 +38029,8 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
-          "id": "marvin",
-          "name": "Marvin",
+          "id": "marvywn",
+          "name": "Marvywn",
           "years": [
             2024
           ],
@@ -38080,7 +38102,8 @@ window.HBSTV_DATABASE = {
           "h": 0.16017316017316016
         }
       },
-      "searchAliases": []
+      "searchAliases": [],
+      "captainId": "h1o"
     },
     {
       "id": "gc2019",

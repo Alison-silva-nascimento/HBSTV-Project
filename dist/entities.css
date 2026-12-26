@@ -20,3 +20,31 @@
 .club-captain-badge{position:absolute;z-index:2;top:8px;left:8px;display:grid;place-items:center;width:20px;height:20px;border-radius:4px;background:#337ba7;color:#fff;box-shadow:0 1px 4px #0005}.club-captain-badge svg{width:15px;height:15px}
 
 .club-rankings{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px;background:#2c3e4b;border:1px solid #4b657b;border-top:0}.club-rankings>span{font-size:11px;color:#b1c8d9;font-weight:600}.club-rankings>div{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:8px}.club-rankings a{display:flex;align-items:center;gap:7px;padding:5px 9px;border:1px solid #506b80;background:#233541;min-height:32px;color:#e0eef7}.club-rankings a:hover{background:#3b566b}.club-rankings b{font-size:17px;color:#a4cbe7}.club-rankings small{font-size:10px;color:#b1c5d4}@media(max-width:600px){.club-rankings{padding:10px 12px;align-items:flex-start}.club-rankings>span{font-size:10px;max-width:110px}.club-rankings>div{gap:5px}.club-rankings a{padding:5px 7px}}
+
+
+
+
+
+.club-lineup-player[data-entity-player="h1o"] .club-lineup-photo img{transform:scale(1.5);transform-origin:50% 100%}
+
+/* Annual number-one teams receive the Hall of Fame palette. */
+#team-profile-screen.is-top-team{--club-gold:#e3c889;--club-gold-muted:#c5b58d;--club-gold-border:#6d5c3b;color:#eee8d9}
+#team-profile-screen.is-top-team .club-lineup{background:radial-gradient(ellipse at 50% 100%,#4a402e,#29271f 60%,#191917);border-color:var(--club-gold-border)}
+#team-profile-screen.is-top-team .club-lineup-heading{color:var(--club-gold-muted)}
+#team-profile-screen.is-top-team .club-lineup-name{background:linear-gradient(transparent,#171611ed 45%);color:#f3ecd9}
+#team-profile-screen.is-top-team .club-lineup-placeholder,#team-profile-screen.is-top-team .club-lineup-placeholder:after{background:#191916}
+#team-profile-screen.is-top-team .club-header{background:repeating-linear-gradient(158deg,transparent 0 29px,#c7a46109 30px 32px,transparent 34px 62px),radial-gradient(ellipse at 30% 0,#393126,#151515 75%);border-color:var(--club-gold-border);box-shadow:inset 0 2px #e3c88955}
+#team-profile-screen.is-top-team .club-header h2{color:var(--club-gold)}
+#team-profile-screen.is-top-team .club-header .eyebrow,#team-profile-screen.is-top-team .club-header p{color:var(--club-gold-muted)}
+.club-top-honour{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:9px 0 5px;color:#e3c889}.club-top-honour>span{display:grid;place-items:center;width:23px;height:23px;border:1px solid #a28650;background:#4a3c23;font-size:17px}.club-top-honour strong{font-size:9px;letter-spacing:1.5px}.club-top-honour small{font-size:10px;letter-spacing:.5px;color:#c5b58d}
+#team-profile-screen.is-top-team :is(.club-metrics,.club-rankings,.club-trophy-ribbon,.club-tabs,.club-source-note){background:#282720;border-color:var(--club-gold-border)}
+#team-profile-screen.is-top-team .club-metrics>div{border-color:var(--club-gold-border)}
+#team-profile-screen.is-top-team .club-metrics b,#team-profile-screen.is-top-team .club-rankings b,#team-profile-screen.is-top-team .club-timeline article>b{color:var(--club-gold)}
+#team-profile-screen.is-top-team :is(.club-metrics span,.club-rankings>span,.club-rankings small,.club-source-note,.club-filter p,.club-filter label,.club-section-head>span,.club-timeline p,.club-member small,.club-member-label){color:var(--club-gold-muted)}
+#team-profile-screen.is-top-team :is(.club-tabs a,.club-trophy-ribbon button){border-color:var(--club-gold-border);color:#e3d5b5}
+#team-profile-screen.is-top-team :is(.club-member,.club-title,.entity-field,.club-filter select,.club-rankings a){background:#302d24;border-color:var(--club-gold-border);color:#eee8d9}
+#team-profile-screen.is-top-team :is(.club-member:hover,.club-title:hover,.club-tabs a:hover,.club-trophy-ribbon button:hover,.club-rankings a:hover){background:#443c2b;border-color:#aa8b50}
+#team-profile-screen.is-top-team .club-timeline article{border-color:var(--club-gold-border)}
+#team-profile-screen.is-top-team .club-source-note{border-left-color:#b69a5f}
+#team-profile-screen.is-top-team .club-captain-badge{background:#8a6a2d;color:#fff5d6}
+@media(max-width:600px){.club-top-honour{gap:5px}.club-top-honour strong{font-size:8px;letter-spacing:1px}.club-top-honour small{font-size:9px}.club-top-honour>span{width:20px;height:20px}}

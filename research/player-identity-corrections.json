@@ -27,7 +27,9 @@
   },
   "brizado": {
     "name": "Brizado",
-    "realName": "Juan"
+    "realName": "Juan",
+    "active": true,
+    "retired": false
   },
   "raulbigode": {
     "name": "Raul Bigode",
@@ -112,7 +114,9 @@
   },
   "zdr": {
     "name": "ZDR",
-    "realName": "Alyson"
+    "realName": "Alyson",
+    "active": true,
+    "retired": false
   },
   "helix": {
     "name": "Helix",
@@ -139,8 +143,8 @@
     "name": "Hardzera",
     "realName": "Matheus",
     "nationality": "BR",
-    "active": false,
-    "retired": true
+    "active": true,
+    "retired": false
   },
   "cookie": {
     "name": "COOKIE",
@@ -187,7 +191,10 @@
   },
   "almeida": {
     "name": "Almeida",
-    "nationality": "BR"
+    "nationality": "BR",
+    "realName": "Diogo",
+    "retired": true,
+    "active": false
   },
   "amber": {
     "name": "Amber",
@@ -577,10 +584,6 @@
   "altair": {
     "name": "Altair"
   },
-  "marvin": {
-    "name": "Marvin",
-    "nationality": "BR"
-  },
   "benji": {
     "name": "Benji"
   },
@@ -591,7 +594,9 @@
     "name": "Bonjour"
   },
   "invoke": {
-    "name": "Invoke"
+    "name": "Invoke",
+    "active": true,
+    "retired": false
   },
   "adren": {
     "name": "AdreN",
@@ -627,6 +632,79 @@
   },
   "jhou": {
     "name": "Jh0u",
-    "realName": "João"
+    "realName": "João",
+    "nationality": "BR",
+    "active": true,
+    "retired": false
+  },
+  "h1o": {
+    "name": "H10",
+    "realName": "Henrique"
+  },
+  "tabsenn": {
+    "name": "tabsenn",
+    "active": true,
+    "retired": false
+  },
+  "4i2o": {
+    "name": "4i20",
+    "active": true,
+    "retired": false
+  },
+  "conjure": {
+    "name": "c0njure",
+    "active": true,
+    "retired": false
+  },
+  "salty": {
+    "name": "Salty",
+    "active": true,
+    "retired": false
+  },
+  "insani": {
+    "name": "Insani",
+    "active": true,
+    "retired": false
+  },
+  "marvywn": {
+    "name": "Marvywn",
+    "nationality": "BR",
+    "active": true,
+    "retired": false
+  },
+  "oskar": {
+    "name": "Oskar",
+    "active": true,
+    "retired": false
+  },
+  "tamashi": {
+    "name": "Tamashi",
+    "active": true,
+    "retired": false
+  },
+  "t1o": {
+    "name": "T10",
+    "active": true,
+    "retired": false
+  },
+  "bezdarnost": {
+    "name": "Bezdarnost",
+    "active": true,
+    "retired": false
+  },
+  "misuuta": {
+    "name": "misuuta",
+    "active": true,
+    "retired": false
+  },
+  "niko": {
+    "name": "NIKO",
+    "active": true,
+    "retired": false
+  },
+  "vat": {
+    "name": "Vat",
+    "active": true,
+    "retired": false
   }
 }

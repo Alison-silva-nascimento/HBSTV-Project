@@ -1816,7 +1816,8 @@ window.HBSTV_TEAMS = [
     "searchAliases": [
       "ik",
       "iklegends"
-    ]
+    ],
+    "captainId": "insani"
   },
   {
     "id": "d2w",
@@ -7317,8 +7318,8 @@ window.HBSTV_TEAMS = [
         ]
       },
       {
-        "id": "marvin",
-        "name": "Marvin",
+        "id": "marvywn",
+        "name": "Marvywn",
         "years": [
           2024
         ],
@@ -7390,7 +7391,8 @@ window.HBSTV_TEAMS = [
         "h": 0.16017316017316016
       }
     },
-    "searchAliases": []
+    "searchAliases": [],
+    "captainId": "h1o"
   },
   {
     "id": "gc2019",

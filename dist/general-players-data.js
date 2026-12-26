@@ -64,8 +64,8 @@ window.HBSTV_PLAYER_INDEX = {
     "amber": "Amber",
     "anxiety": "Amber",
     "anarchy": "Amber",
-    "marvin": "Marvin",
-    "darc": "Marvin",
+    "marvin": "Marvywn",
+    "darc": "Marvywn",
     "benji": "Benji",
     "michi": "Benji",
     "mainya": "TENZ",
@@ -95,7 +95,8 @@ window.HBSTV_PLAYER_INDEX = {
     "mat": "zMAT",
     "cr7": "Bale",
     "lucastz": "CheapRain",
-    "hazz": "Insani"
+    "hazz": "Insani",
+    "marvywnm": "Marvywn"
   },
   "players": [
     {
@@ -625,7 +626,9 @@ window.HBSTV_PLAYER_INDEX = {
           "sourceImage": "assets/archive/98dbd927447979b7c66e.png",
           "source": "ak-de-ouro-awards"
         }
-      ]
+      ],
+      "retired": false,
+      "active": true
     },
     {
       "id": "4kkp",
@@ -1005,7 +1008,9 @@ window.HBSTV_PLAYER_INDEX = {
       "aliases": [
         "Almeida"
       ],
-      "realNames": [],
+      "realNames": [
+        "Diogo"
+      ],
       "teams": [
         {
           "id": "iklegends",
@@ -1108,7 +1113,9 @@ window.HBSTV_PLAYER_INDEX = {
       "evps": [],
       "rankings": [],
       "awards": [],
-      "nationality": "BR"
+      "nationality": "BR",
+      "retired": true,
+      "active": false
     },
     {
       "id": "altair",
@@ -2271,7 +2278,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "KZ"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": false,
+      "active": true
     },
     {
       "id": "bezia",
@@ -2758,7 +2767,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": false,
+      "active": true
     },
     {
       "id": "broky",
@@ -3110,7 +3121,9 @@ window.HBSTV_PLAYER_INDEX = {
           "sourceImage": "assets/archive/b121ef5c805eed55d138.png",
           "source": "ak-de-ouro-awards"
         }
-      ]
+      ],
+      "retired": false,
+      "active": true
     },
     {
       "id": "carp3diem",
@@ -6471,8 +6484,8 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "awards": [],
       "nationality": "BR",
-      "retired": true,
-      "active": false
+      "retired": false,
+      "active": true
     },
     {
       "id": "helix",
@@ -6907,7 +6920,7 @@ window.HBSTV_PLAYER_INDEX = {
     },
     {
       "id": "insani",
-      "name": "INSANI",
+      "name": "Insani",
       "aliases": [
         "INSANI",
         "Insani",
@@ -7236,7 +7249,9 @@ window.HBSTV_PLAYER_INDEX = {
           "sourceImage": "assets/archive/37e30feeb92f511c6931.jpg",
           "source": "awards"
         }
-      ]
+      ],
+      "retired": false,
+      "active": true
     },
     {
       "id": "invoke",
@@ -7391,7 +7406,9 @@ window.HBSTV_PLAYER_INDEX = {
           "sourceImage": "assets/archive/26fba3f9ca3cc0c8c968.png",
           "source": "awards"
         }
-      ]
+      ],
+      "retired": false,
+      "active": true
     },
     {
       "id": "itoshi",
@@ -7673,7 +7690,10 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR",
+      "retired": false,
+      "active": true
     },
     {
       "id": "jhow",
@@ -8811,45 +8831,13 @@ window.HBSTV_PLAYER_INDEX = {
       "nationality": "BR"
     },
     {
-      "id": "marvin",
-      "name": "Marvin",
-      "aliases": [
-        "D´Arc"
-      ],
-      "realNames": [],
-      "teams": [
-        {
-          "id": "fenix",
-          "name": "FENIX",
-          "years": [
-            2024
-          ]
-        }
-      ],
-      "titles": [
-        {
-          "id": "2024:gblstarscups2",
-          "title": "GBL | STARS CUP SEASON 2 [TIER S]",
-          "year": 2024,
-          "teamId": "fenix",
-          "team": "FENIX",
-          "major": false,
-          "source": "events-2024"
-        }
-      ],
-      "mvps": [],
-      "evps": [],
-      "rankings": [],
-      "awards": [],
-      "nationality": "BR"
-    },
-    {
       "id": "marvywn",
       "name": "Marvywn",
       "aliases": [
         "Marvywn",
         "Marvwyn",
         "Marvyw",
+        "D´Arc",
         "MARVYWN",
         "marvywn",
         "MARVWYN"
@@ -8875,6 +8863,13 @@ window.HBSTV_PLAYER_INDEX = {
           "name": "SX",
           "years": [
             2025
+          ]
+        },
+        {
+          "id": "fenix",
+          "name": "FENIX",
+          "years": [
+            2024
           ]
         }
       ],
@@ -8950,6 +8945,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "SX",
           "major": false,
           "source": "events-2025"
+        },
+        {
+          "id": "2024:gblstarscups2",
+          "title": "GBL | STARS CUP SEASON 2 [TIER S]",
+          "year": 2024,
+          "teamId": "fenix",
+          "team": "FENIX",
+          "major": false,
+          "source": "events-2024"
         }
       ],
       "mvps": [],
@@ -9001,7 +9005,10 @@ window.HBSTV_PLAYER_INDEX = {
           "sourceImage": "assets/archive/aa51b4266238066c7bd8.png",
           "source": "awards"
         }
-      ]
+      ],
+      "nationality": "BR",
+      "retired": false,
+      "active": true
     },
     {
       "id": "mary",
@@ -9584,7 +9591,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": false,
+      "active": true
     },
     {
       "id": "money",
@@ -10147,7 +10156,7 @@ window.HBSTV_PLAYER_INDEX = {
     },
     {
       "id": "niko",
-      "name": "Niko",
+      "name": "NIKO",
       "aliases": [
         "Niko",
         "NIKO",
@@ -10494,7 +10503,9 @@ window.HBSTV_PLAYER_INDEX = {
           "sourceImage": "assets/archive/b121ef5c805eed55d138.png",
           "source": "ak-de-ouro-awards"
         }
-      ]
+      ],
+      "retired": false,
+      "active": true
     },
     {
       "id": "nishimiyaa",
@@ -11075,7 +11086,9 @@ window.HBSTV_PLAYER_INDEX = {
           "sourceImage": "assets/archive/2d2a1ba76bfaee252c68.jpeg",
           "source": "awards"
         }
-      ]
+      ],
+      "retired": false,
+      "active": true
     },
     {
       "id": "over",
@@ -13229,7 +13242,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "DE"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": false,
+      "active": true
     },
     {
       "id": "sansey",
@@ -15493,7 +15508,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": false,
+      "active": true
     },
     {
       "id": "tabsenn",
@@ -15861,7 +15878,9 @@ window.HBSTV_PLAYER_INDEX = {
           "sourceImage": "assets/archive/127015a4498591f58c89.png",
           "source": "ak-de-ouro-awards"
         }
-      ]
+      ],
+      "retired": false,
+      "active": true
     },
     {
       "id": "taco",
@@ -16242,7 +16261,9 @@ window.HBSTV_PLAYER_INDEX = {
           "sourceImage": "assets/archive/3e3303f472dfd0ec160d.jpeg",
           "source": "awards"
         }
-      ]
+      ],
+      "retired": false,
+      "active": true
     },
     {
       "id": "teapazoid",
@@ -17080,7 +17101,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "PT"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": false,
+      "active": true
     },
     {
       "id": "vncx",
@@ -18097,7 +18120,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": false,
+      "active": true
     },
     {
       "id": "zenk",
