@@ -722,5 +722,20 @@
     "id": "2020:gseevolutionchampionship",
     "title": "GSE | Evolution Championship III",
     "year": 2020
+  },
+  {
+    "id": "2020:elgbschampionship",
+    "title": "ELG | BS Championship",
+    "year": 2020,
+    "mvp": [
+      "4i20"
+    ],
+    "evps": [
+      "ScreaM",
+      "ShelzZ",
+      "AdreN",
+      "Bezia",
+      "RN"
+    ]
   }
 ]

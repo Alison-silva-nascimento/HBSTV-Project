@@ -872,7 +872,11 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "nationality": "BR",
+      "retired": true,
+      "active": false,
+      "hallOfFame": true
     },
     {
       "id": "akashi",
@@ -2269,8 +2273,26 @@ window.HBSTV_PLAYER_INDEX = {
         "Bezia"
       ],
       "realNames": [],
-      "teams": [],
-      "titles": [],
+      "teams": [
+        {
+          "id": "dvl",
+          "name": "DVL",
+          "years": [
+            2020
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2020:elgbschampionship",
+          "title": "ELG | BS Championship",
+          "year": 2020,
+          "teamId": "dvl",
+          "team": "DVL",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "mvps": [],
       "evps": [],
       "rankings": [],
@@ -4150,6 +4172,13 @@ window.HBSTV_PLAYER_INDEX = {
       "realNames": [],
       "teams": [
         {
+          "id": "dvl",
+          "name": "DVL",
+          "years": [
+            2020
+          ]
+        },
+        {
           "id": "c9",
           "name": "C9",
           "years": [
@@ -4158,6 +4187,15 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "titles": [
+        {
+          "id": "2020:elgbschampionship",
+          "title": "ELG | BS Championship",
+          "year": 2020,
+          "teamId": "dvl",
+          "team": "DVL",
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2018:tslhardnessproleagues2",
           "title": "TSL | Hardness Pro League Season 2",
@@ -4342,6 +4380,38 @@ window.HBSTV_PLAYER_INDEX = {
       "rankings": [],
       "awards": [],
       "nationality": "BR"
+    },
+    {
+      "id": "estrelinha",
+      "name": "estrelinha",
+      "aliases": [
+        "estrelinha"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "dvl",
+          "name": "DVL",
+          "years": [
+            2020
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2020:elgbschampionship",
+          "title": "ELG | BS Championship",
+          "year": 2020,
+          "teamId": "dvl",
+          "team": "DVL",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
     },
     {
       "id": "exotic",
@@ -5111,7 +5181,11 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "nationality": "BR",
+      "retired": true,
+      "active": false,
+      "hallOfFame": true
     },
     {
       "id": "fooxy",
@@ -14538,6 +14612,38 @@ window.HBSTV_PLAYER_INDEX = {
       "nationality": "BR"
     },
     {
+      "id": "skullz",
+      "name": "Skullz",
+      "aliases": [
+        "Skullz"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "dvl",
+          "name": "DVL",
+          "years": [
+            2020
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2020:elgbschampionship",
+          "title": "ELG | BS Championship",
+          "year": 2020,
+          "teamId": "dvl",
+          "team": "DVL",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
       "id": "solitude",
       "name": "solitude",
       "aliases": [
@@ -14635,6 +14741,38 @@ window.HBSTV_PLAYER_INDEX = {
       "rankings": [],
       "awards": [],
       "nationality": "BR"
+    },
+    {
+      "id": "spider",
+      "name": "Spider",
+      "aliases": [
+        "Spider"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "dvl",
+          "name": "DVL",
+          "years": [
+            2020
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2020:elgbschampionship",
+          "title": "ELG | BS Championship",
+          "year": 2020,
+          "teamId": "dvl",
+          "team": "DVL",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
     },
     {
       "id": "spinard",

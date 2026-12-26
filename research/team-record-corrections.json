@@ -595,5 +595,21 @@
     ],
     "rosterConfirmed": true,
     "source": "Edição MINOR distinta da Evolution Championship II; campeão e elenco confirmados pelo responsável pelo site."
+  },
+  {
+    "team": "DVL",
+    "year": 2020,
+    "titles": [
+      "ELG | BS Championship"
+    ],
+    "players": [
+      "Bezia",
+      "Skullz",
+      "Elige",
+      "Spider",
+      "estrelinha"
+    ],
+    "rosterConfirmed": true,
+    "source": "Campeã e elenco do ELG BS Championship 2020 confirmados pelo responsável pelo site."
   }
 ]

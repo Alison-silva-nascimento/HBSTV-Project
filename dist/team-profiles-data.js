@@ -9704,6 +9704,85 @@ window.HBSTV_TEAMS = [
     "searchAliases": []
   },
   {
+    "id": "dvl",
+    "name": "DVL",
+    "aliases": [
+      "DVL"
+    ],
+    "titles": [
+      {
+        "id": "2020:elgbschampionship",
+        "title": "ELG | BS Championship",
+        "year": 2020,
+        "source": "owner-confirmed",
+        "sourceNote": "Campeã e elenco do ELG BS Championship 2020 confirmados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "Bezia",
+          "Skullz",
+          "Elige",
+          "Spider",
+          "estrelinha"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "id": "bezia",
+        "name": "Bezia",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã e elenco do ELG BS Championship 2020 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "elige",
+        "name": "Elige",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã e elenco do ELG BS Championship 2020 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "estrelinha",
+        "name": "estrelinha",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã e elenco do ELG BS Championship 2020 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "skullz",
+        "name": "Skullz",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã e elenco do ELG BS Championship 2020 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "spider",
+        "name": "Spider",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã e elenco do ELG BS Championship 2020 confirmados pelo responsável pelo site."
+        ]
+      }
+    ],
+    "rankings": [],
+    "searchAliases": []
+  },
+  {
     "id": "gc2018",
     "name": "GC 2018",
     "aliases": [

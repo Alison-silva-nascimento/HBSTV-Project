@@ -604,5 +604,19 @@
   "roggers": {
     "name": "Roggers",
     "realName": "Rogerio"
+  },
+  "aerial": {
+    "name": "Aerial",
+    "hallOfFame": true,
+    "nationality": "BR",
+    "retired": true,
+    "active": false
+  },
+  "fomezero": {
+    "name": "Fomezero",
+    "hallOfFame": true,
+    "nationality": "BR",
+    "retired": true,
+    "active": false
   }
 }
