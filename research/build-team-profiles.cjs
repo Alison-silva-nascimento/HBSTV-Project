@@ -97,6 +97,8 @@ if(teams.has('st')&&teams.get('saintsteam')?.logo)teams.get('st').logo=teams.get
 for(const row of JSON.parse(fs.readFileSync('research/team-record-corrections.json','utf8'))){if(!row.displayName)continue;const t=team(row.team,row.year);t.name=row.displayName;if(!t.aliases.includes(row.displayName))t.aliases.push(row.displayName);if(!t.searchAliases.includes(norm(row.displayName)))t.searchAliases.push(norm(row.displayName));}
 for(const id of ['tecz','tecz2019'])if(teams.has(id))teams.get(id).logo={src:'assets/tecz-logo.png',crop:{x:0,y:0,w:1,h:1}};
 if(teams.has('v7'))teams.get('v7').logo={src:'assets/v7-logo.png',crop:{x:0,y:0,w:1,h:1}};
+if(teams.has('csl'))teams.get('csl').logo={src:'assets/csl-logo.png',crop:{x:0,y:0,w:1,h:1}};
+if(teams.has('dvl'))teams.get('dvl').logo={src:'assets/dvl-logo.png',crop:{x:0,y:0,w:1,h:1}};
 if(teams.has('sp3t'))teams.get('sp3t').logo={src:'assets/sp3t-logo-updated.png',crop:{x:0,y:0,w:1,h:1}};
 if(teams.has('st')){const st=teams.get('st');st.name='SAINTS TEAM';for(const alias of ['ST','SAINTS TEAM'])if(!st.aliases.includes(alias))st.aliases.push(alias);for(const alias of ['st','saintsteam'])if(!st.searchAliases.includes(alias))st.searchAliases.push(alias);}
 if(teams.has('astralis2018')&&teams.get('astralis')?.logo)teams.get('astralis2018').logo=teams.get('astralis').logo;

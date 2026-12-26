@@ -3271,10 +3271,10 @@ window.HBSTV_TEAMS = [
           "4i20",
           "NIKO",
           "Ezeq",
-          "Zenn",
+          "Insani",
           "Valknut",
           "Alfa",
-          "Insani"
+          "Zenn"
         ],
         "blocks": [
           {
@@ -3399,7 +3399,7 @@ window.HBSTV_TEAMS = [
       },
       {
         "id": "zenn",
-        "name": "zenn",
+        "name": "Zenn",
         "years": [
           2021
         ],
@@ -4981,16 +4981,6 @@ window.HBSTV_TEAMS = [
         "sources": [
           "events-2024",
           "Título e jogadores confirmados pelo proprietário do site."
-        ]
-      },
-      {
-        "id": "zenn",
-        "name": "zenn",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "events-2024"
         ]
       },
       {
@@ -9780,7 +9770,16 @@ window.HBSTV_TEAMS = [
       }
     ],
     "rankings": [],
-    "searchAliases": []
+    "searchAliases": [],
+    "logo": {
+      "src": "assets/dvl-logo.png",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      }
+    }
   },
   {
     "id": "gc2018",

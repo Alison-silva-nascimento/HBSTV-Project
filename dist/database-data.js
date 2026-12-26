@@ -9732,6 +9732,7 @@ window.HBSTV_DATABASE = {
         "INSANI",
         "Insani",
         "insani",
+        "Hazz",
         "BETÃO",
         "BETAO"
       ],
@@ -9895,6 +9896,15 @@ window.HBSTV_DATABASE = {
           "source": "events-2024"
         },
         {
+          "id": "2024:xmsextrememasters",
+          "title": "XMS | EXTREME MASTERS",
+          "year": 2024,
+          "teamId": "controlz",
+          "team": "CONTROL Z",
+          "major": false,
+          "source": "events-2024"
+        },
+        {
           "id": "major:86ed67893904be137a59",
           "title": "TSL | MAJOR",
           "year": 2021,
@@ -9962,8 +9972,32 @@ window.HBSTV_DATABASE = {
           "source": "events-2025"
         },
         {
+          "id": "2024:bcnchallengers",
+          "title": "BCN | CHALLENGERS BRAZIL",
+          "year": 2024,
+          "source": "events-2024"
+        },
+        {
+          "id": "2024:gzproseriesleague",
+          "title": "GAMEZONE | PRO SERIES LEAGUE",
+          "year": 2024,
+          "source": "events-2024"
+        },
+        {
           "id": "2024:gzproseriesleagues3",
           "title": "GAMEZONE | PRO SERIES LEAGUE SEASON 3",
+          "year": 2024,
+          "source": "events-2024"
+        },
+        {
+          "id": "2024:llpstrikeones4",
+          "title": "LLP | STRIKE ONE SEASON 4",
+          "year": 2024,
+          "source": "events-2024"
+        },
+        {
+          "id": "2024:whlworldrankings2",
+          "title": "WHL | WORLD RANKING S2",
           "year": 2024,
           "source": "events-2024"
         },
@@ -9972,6 +10006,12 @@ window.HBSTV_DATABASE = {
           "title": "XMS x BSTV | DREAM MASTERS STARS S2",
           "year": 2024,
           "source": "events-2024"
+        },
+        {
+          "id": "2023:ranksdreamhack",
+          "title": "RANK S | DREAM HACK BRAZIL",
+          "year": 2023,
+          "source": "events-2023"
         }
       ],
       "rankings": [
@@ -25150,18 +25190,10 @@ window.HBSTV_DATABASE = {
       "name": "zenn",
       "aliases": [
         "Zenn",
-        "Hazz",
         "zenn"
       ],
       "realNames": [],
       "teams": [
-        {
-          "id": "controlz",
-          "name": "CONTROL Z",
-          "years": [
-            2024
-          ]
-        },
         {
           "id": "gt2021",
           "name": "GT 2021",
@@ -25212,15 +25244,6 @@ window.HBSTV_DATABASE = {
       ],
       "titles": [
         {
-          "id": "2024:xmsextrememasters",
-          "title": "XMS | EXTREME MASTERS",
-          "year": 2024,
-          "teamId": "controlz",
-          "team": "CONTROL Z",
-          "major": false,
-          "source": "events-2024"
-        },
-        {
           "id": "2021:gsemasters",
           "title": "GSE | Masters Inverno",
           "year": 2021,
@@ -25267,36 +25290,6 @@ window.HBSTV_DATABASE = {
         }
       ],
       "evps": [
-        {
-          "id": "2024:bcnchallengers",
-          "title": "BCN | CHALLENGERS BRAZIL",
-          "year": 2024,
-          "source": "events-2024"
-        },
-        {
-          "id": "2024:gzproseriesleague",
-          "title": "GAMEZONE | PRO SERIES LEAGUE",
-          "year": 2024,
-          "source": "events-2024"
-        },
-        {
-          "id": "2024:llpstrikeones4",
-          "title": "LLP | STRIKE ONE SEASON 4",
-          "year": 2024,
-          "source": "events-2024"
-        },
-        {
-          "id": "2024:whlworldrankings2",
-          "title": "WHL | WORLD RANKING S2",
-          "year": 2024,
-          "source": "events-2024"
-        },
-        {
-          "id": "2023:ranksdreamhack",
-          "title": "RANK S | DREAM HACK BRAZIL",
-          "year": 2023,
-          "source": "events-2023"
-        },
         {
           "id": "2021:pnlpeninsulacup",
           "title": "PNL | Peninsula Cup",
@@ -25351,6 +25344,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": true,
+      "active": false,
       "historicalTitles": [
         {
           "id": "2017:tslmajorcup",
@@ -25761,7 +25756,6 @@ window.HBSTV_DATABASE = {
     "valk": "Valknut",
     "briza": "Brizado",
     "misutaaa": "misuuta",
-    "hazz": "zenn",
     "4kpp": "4kkp",
     "ryota": "ry0ta",
     "misiuta": "misuuta",
@@ -25842,7 +25836,8 @@ window.HBSTV_DATABASE = {
     "helcurt": "ry0ta",
     "mat": "zMAT",
     "cr7": "Bale",
-    "lucastz": "CheapRain"
+    "lucastz": "CheapRain",
+    "hazz": "Insani"
   },
   "events": [
     {
@@ -26436,11 +26431,11 @@ window.HBSTV_DATABASE = {
         "4i2o",
         "gah",
         "inovate",
+        "insani",
         "misuuta",
         "niko",
         "raulbigode",
-        "zdr",
-        "zenn"
+        "zdr"
       ],
       "sources": [
         "events-2024"
@@ -26661,11 +26656,11 @@ window.HBSTV_DATABASE = {
       ],
       "evps": [
         "4i2o",
+        "insani",
         "niko",
         "oskar",
         "perfect",
-        "scream",
-        "zenn"
+        "scream"
       ],
       "sources": [
         "events-2024"
@@ -26892,10 +26887,10 @@ window.HBSTV_DATABASE = {
         "aspen",
         "conjure",
         "inovate",
+        "insani",
         "misuuta",
         "seven",
-        "valknut",
-        "zenn"
+        "valknut"
       ],
       "sources": [
         "events-2024"
@@ -27003,14 +26998,14 @@ window.HBSTV_DATABASE = {
         "tamashi"
       ],
       "evps": [
+        "insani",
         "kzr",
         "lucky",
         "niko",
         "pedrin",
         "rare",
         "trask",
-        "vncx",
-        "zenn"
+        "vncx"
       ],
       "sources": [
         "events-2024"
@@ -27032,7 +27027,7 @@ window.HBSTV_DATABASE = {
       "roster": [
         "tamashi",
         "niko",
-        "zenn",
+        "insani",
         "mistery",
         "kzl",
         "money",
@@ -27568,14 +27563,14 @@ window.HBSTV_DATABASE = {
       "evps": [
         "4i2o",
         "fnx",
+        "insani",
         "kmx",
         "niko",
         "oskar",
         "rn",
         "t1o",
         "tabsenn",
-        "valknut",
-        "zenn"
+        "valknut"
       ],
       "sources": [
         "events-2023"
@@ -28415,10 +28410,10 @@ window.HBSTV_DATABASE = {
         "4i2o",
         "niko",
         "ezeq",
-        "zenn",
+        "insani",
         "valknut",
         "alfa",
-        "insani"
+        "zenn"
       ],
       "mvps": [
         "4i2o"
@@ -33803,10 +33798,10 @@ window.HBSTV_DATABASE = {
             "4i20",
             "NIKO",
             "Ezeq",
-            "Zenn",
+            "Insani",
             "Valknut",
             "Alfa",
-            "Insani"
+            "Zenn"
           ],
           "blocks": [
             {
@@ -33931,7 +33926,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "zenn",
-          "name": "zenn",
+          "name": "Zenn",
           "years": [
             2021
           ],
@@ -35519,16 +35514,6 @@ window.HBSTV_DATABASE = {
           "sources": [
             "events-2024",
             "Título e jogadores confirmados pelo proprietário do site."
-          ]
-        },
-        {
-          "id": "zenn",
-          "name": "zenn",
-          "years": [
-            2024
-          ],
-          "sources": [
-            "events-2024"
           ]
         },
         {
@@ -40357,7 +40342,16 @@ window.HBSTV_DATABASE = {
         }
       ],
       "rankings": [],
-      "searchAliases": []
+      "searchAliases": [],
+      "logo": {
+        "src": "assets/dvl-logo.png",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        }
+      }
     },
     {
       "id": "gc2018",

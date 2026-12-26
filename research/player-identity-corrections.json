@@ -618,5 +618,10 @@
     "nationality": "BR",
     "retired": true,
     "active": false
+  },
+  "zenn": {
+    "name": "zenn",
+    "retired": true,
+    "active": false
   }
 }

@@ -14,7 +14,6 @@ window.HBSTV_PLAYER_INDEX = {
     "valk": "Valknut",
     "briza": "Brizado",
     "misutaaa": "misuuta",
-    "hazz": "zenn",
     "4kpp": "4kkp",
     "ryota": "ry0ta",
     "misiuta": "misuuta",
@@ -95,7 +94,8 @@ window.HBSTV_PLAYER_INDEX = {
     "helcurt": "ry0ta",
     "mat": "zMAT",
     "cr7": "Bale",
-    "lucastz": "CheapRain"
+    "lucastz": "CheapRain",
+    "hazz": "Insani"
   },
   "players": [
     {
@@ -6863,6 +6863,7 @@ window.HBSTV_PLAYER_INDEX = {
         "INSANI",
         "Insani",
         "insani",
+        "Hazz",
         "BETÃO",
         "BETAO"
       ],
@@ -7008,6 +7009,15 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "events-2024"
         },
         {
+          "id": "2024:xmsextrememasters",
+          "title": "XMS | EXTREME MASTERS [TIER S]",
+          "year": 2024,
+          "teamId": "controlz",
+          "team": "CONTROL Z",
+          "major": false,
+          "source": "events-2024"
+        },
+        {
           "id": "2024:gzproseriesleagues3",
           "title": "GAMEZONE | PRO SERIES LEAGUE SEASON 3 [TIER S+]",
           "year": 2024,
@@ -7103,6 +7113,36 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "XMS x BSTV | DREAM MASTERS STARS S2 [TIER S]",
           "year": 2024,
           "source": "events-2024"
+        },
+        {
+          "id": "2024:bcnchallengers",
+          "title": "BCN | CHALLENGERS BRAZIL [TIER S]",
+          "year": 2024,
+          "source": "events-2024"
+        },
+        {
+          "id": "2024:llpstrikeones4",
+          "title": "LLP | STRIKE ONE SEASON 4 [TIER S]",
+          "year": 2024,
+          "source": "events-2024"
+        },
+        {
+          "id": "2024:gzproseriesleague",
+          "title": "GAMEZONE | PRO SERIES LEAGUE [TIER S]",
+          "year": 2024,
+          "source": "events-2024"
+        },
+        {
+          "id": "2024:whlworldrankings2",
+          "title": "WHL | WORLD RANKING S2 [TIER S]",
+          "year": 2024,
+          "source": "events-2024"
+        },
+        {
+          "id": "2023:ranksdreamhack",
+          "title": "RANK S | DREAM HACK BRAZIL [TIER S]",
+          "year": 2023,
+          "source": "events-2023"
         }
       ],
       "rankings": [
@@ -18015,21 +18055,13 @@ window.HBSTV_PLAYER_INDEX = {
     },
     {
       "id": "zenn",
-      "name": "Zenn",
+      "name": "zenn",
       "aliases": [
         "Zenn",
-        "Hazz",
         "zenn"
       ],
       "realNames": [],
       "teams": [
-        {
-          "id": "controlz",
-          "name": "CONTROL Z",
-          "years": [
-            2024
-          ]
-        },
         {
           "id": "gt2021",
           "name": "GT 2021",
@@ -18080,15 +18112,6 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "titles": [
         {
-          "id": "2024:xmsextrememasters",
-          "title": "XMS | EXTREME MASTERS [TIER S]",
-          "year": 2024,
-          "teamId": "controlz",
-          "team": "CONTROL Z",
-          "major": false,
-          "source": "events-2024"
-        },
-        {
           "id": "major:86ed67893904be137a59",
           "title": "TSL | MAJOR",
           "year": 2021,
@@ -18108,38 +18131,7 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "mvps": [],
-      "evps": [
-        {
-          "id": "2024:bcnchallengers",
-          "title": "BCN | CHALLENGERS BRAZIL [TIER S]",
-          "year": 2024,
-          "source": "events-2024"
-        },
-        {
-          "id": "2024:llpstrikeones4",
-          "title": "LLP | STRIKE ONE SEASON 4 [TIER S]",
-          "year": 2024,
-          "source": "events-2024"
-        },
-        {
-          "id": "2024:gzproseriesleague",
-          "title": "GAMEZONE | PRO SERIES LEAGUE [TIER S]",
-          "year": 2024,
-          "source": "events-2024"
-        },
-        {
-          "id": "2024:whlworldrankings2",
-          "title": "WHL | WORLD RANKING S2 [TIER S]",
-          "year": 2024,
-          "source": "events-2024"
-        },
-        {
-          "id": "2023:ranksdreamhack",
-          "title": "RANK S | DREAM HACK BRAZIL [TIER S]",
-          "year": 2023,
-          "source": "events-2023"
-        }
-      ],
+      "evps": [],
       "rankings": [
         {
           "year": 2021,
@@ -18157,7 +18149,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": true,
+      "active": false
     },
     {
       "id": "zkill",
