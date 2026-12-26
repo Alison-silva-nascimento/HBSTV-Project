@@ -7382,7 +7382,10 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "rank": 3
         }
-      ]
+      ],
+      "active": true,
+      "retired": false,
+      "nationality": "BR"
     },
     {
       "id": "gah",

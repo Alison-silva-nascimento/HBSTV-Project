@@ -5326,7 +5326,10 @@ window.HBSTV_PLAYER_INDEX = {
           "sourceImage": "assets/archive/6d32fa4313e54376ba8a.jpg",
           "source": "awards"
         }
-      ]
+      ],
+      "active": true,
+      "retired": false,
+      "nationality": "BR"
     },
     {
       "id": "gah",
