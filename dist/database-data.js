@@ -19514,13 +19514,6 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2020:gse2proleague",
-          "title": "GSE | 2.PRO LEAGUE 2020",
-          "year": 2020,
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "2020:gseproleague",
           "title": "GSE | Pro League Season 3",
           "year": 2020,
@@ -28651,27 +28644,6 @@ window.HBSTV_DATABASE = {
       ],
       "notes": [
         "Campeã e elenco do ELG BS Championship 2020 confirmados pelo responsável pelo site.",
-        "Premiações individuais confirmadas pelo responsável pelo site."
-      ],
-      "images": [],
-      "mvs": []
-    },
-    {
-      "id": "2020:gse2proleague",
-      "title": "GSE | 2.PRO LEAGUE 2020",
-      "year": 2020,
-      "organizer": "GSE",
-      "major": false,
-      "winners": [],
-      "roster": [],
-      "mvps": [
-        "sharp"
-      ],
-      "evps": [],
-      "sources": [
-        "owner-confirmed"
-      ],
-      "notes": [
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],

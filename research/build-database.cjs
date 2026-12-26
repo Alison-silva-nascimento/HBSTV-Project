@@ -33,6 +33,9 @@ for (const row of confirmedTournaments) {
     if (title.id === e.id) title.title = e.title;
   }
 }
+const disputedIds = new Set(JSON.parse(fs.readFileSync('research/disputed-tournaments.json','utf8')).map(row=>row.id));
+for (const id of disputedIds) events.delete(id);
+for (const player of index.players) for (const field of ['titles','mvps','evps','mvs','historicalTitles']) if (player[field]) player[field] = player[field].filter(row=>!disputedIds.has(row.id));
 const annualCtx={window:{}};vm.runInNewContext(fs.readFileSync('dist/team-years-data.js','utf8'),annualCtx);const annual=annualCtx.window.RANKS_TEAM_YEARS;
 for(const e of events.values()){if(e.roster.length||!e.winners.length)continue;const candidates=[];for(const tid of e.winners){const t=c.window.HBSTV_TEAMS.find(t=>t.id===tid);if(!t)continue;const labels=new Set([t.name,...t.aliases,...t.searchAliases].map(norm));const match=x=>labels.has(norm(x.name));const champion=annual.champions.find(x=>x.year===e.year&&match(x)),ranked=annual.rankings.find(x=>x.year===e.year)?.teams.find(match);const row=champion?.roster.length?champion:ranked?.roster.length?ranked:null;const ids=row?row.roster.map(n=>key(n.match(/[“"]([^”"]+)[”"]/)?.[1]||n)):t.members.filter(m=>m.years.includes(e.year)).map(m=>key(m.name));for(const id of ids)if(index.players.some(p=>p.id===id)&&!candidates.includes(id))candidates.push(id);}if(candidates.length)e.rosterReference={players:candidates,year:e.year,source:'Elenco anual da equipe em '+e.year,kind:'annual-team'};}
 for (const row of confirmedTournaments.filter(row => row.confirmedRoster || row.excludedRoster)) {
