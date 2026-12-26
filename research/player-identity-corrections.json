@@ -567,7 +567,8 @@
   },
   "zmat": {
     "name": "zMAT",
-    "nationality": "BR"
+    "nationality": "BR",
+    "realName": "Matheus"
   },
   "zori": {
     "name": "Zori",
@@ -591,5 +592,17 @@
   },
   "invoke": {
     "name": "Invoke"
+  },
+  "adren": {
+    "name": "AdreN",
+    "realName": "Caue"
+  },
+  "jigsaw": {
+    "name": "Jigsaw",
+    "realName": "Lucas"
+  },
+  "roggers": {
+    "name": "Roggers",
+    "realName": "Rogerio"
   }
 }

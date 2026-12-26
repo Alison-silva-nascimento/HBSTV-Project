@@ -1077,7 +1077,9 @@ window.HBSTV_DATABASE = {
       "aliases": [
         "AdreN"
       ],
-      "realNames": [],
+      "realNames": [
+        "Caue"
+      ],
       "teams": [
         {
           "id": "pentaesports",
@@ -10020,7 +10022,9 @@ window.HBSTV_DATABASE = {
         "Jigsaw",
         "jigsaw"
       ],
-      "realNames": [],
+      "realNames": [
+        "Lucas"
+      ],
       "teams": [
         {
           "id": "vissionary",
@@ -16267,7 +16271,9 @@ window.HBSTV_DATABASE = {
         "Roggers",
         "roggers"
       ],
-      "realNames": [],
+      "realNames": [
+        "Rogerio"
+      ],
       "teams": [
         {
           "id": "gt2023",
@@ -23957,7 +23963,9 @@ window.HBSTV_DATABASE = {
       "aliases": [
         "zMAT"
       ],
-      "realNames": [],
+      "realNames": [
+        "Matheus"
+      ],
       "teams": [
         {
           "id": "vanx",
