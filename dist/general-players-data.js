@@ -1552,8 +1552,15 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "teams": [
         {
+          "id": "crazyshadows2019",
+          "name": "CSR 2019",
+          "years": [
+            2019
+          ]
+        },
+        {
           "id": "crazyshadows",
-          "name": "CRAZY SHADOWS",
+          "name": "CSR 2018",
           "years": [
             2018
           ]
@@ -1572,7 +1579,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "TSL | Brasil extreme Masters 2018",
           "year": 2018,
           "teamId": "crazyshadows",
-          "team": "CRAZY SHADOWS",
+          "team": "CSR 2018",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -1581,7 +1588,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "TSL | MAJOR CUP OCTOBER 2018",
           "year": 2018,
           "teamId": "crazyshadows",
-          "team": "CRAZY SHADOWS",
+          "team": "CSR 2018",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -3419,8 +3426,15 @@ window.HBSTV_PLAYER_INDEX = {
       "realNames": [],
       "teams": [
         {
+          "id": "crazyshadows2019",
+          "name": "CSR 2019",
+          "years": [
+            2019
+          ]
+        },
+        {
           "id": "crazyshadows",
-          "name": "CRAZY SHADOWS",
+          "name": "CSR 2018",
           "years": [
             2018
           ]
@@ -3432,7 +3446,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "TSL | Brasil extreme Masters 2018",
           "year": 2018,
           "teamId": "crazyshadows",
-          "team": "CRAZY SHADOWS",
+          "team": "CSR 2018",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -3447,15 +3461,23 @@ window.HBSTV_PLAYER_INDEX = {
       "id": "cookie",
       "name": "COOKIE",
       "aliases": [
-        "COOKIE"
+        "COOKIE",
+        "Cookie"
       ],
       "realNames": [
         "Djeni"
       ],
       "teams": [
         {
+          "id": "crazyshadows2019",
+          "name": "CSR 2019",
+          "years": [
+            2019
+          ]
+        },
+        {
           "id": "crazyshadows",
-          "name": "CRAZY SHADOWS",
+          "name": "CSR 2018",
           "years": [
             2018
           ]
@@ -3467,7 +3489,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "TSL | Brasil extreme Masters 2018",
           "year": 2018,
           "teamId": "crazyshadows",
-          "team": "CRAZY SHADOWS",
+          "team": "CSR 2018",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -3476,7 +3498,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "TSL | MAJOR CUP OCTOBER 2018",
           "year": 2018,
           "teamId": "crazyshadows",
-          "team": "CRAZY SHADOWS",
+          "team": "CSR 2018",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -4639,14 +4661,6 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "teams": [
         {
-          "id": "crazyshadows",
-          "name": "CRAZY SHADOWS",
-          "years": [
-            2019,
-            2018
-          ]
-        },
-        {
           "id": "tecz2019",
           "name": "TECZ 2019",
           "years": [
@@ -4658,6 +4672,20 @@ window.HBSTV_PLAYER_INDEX = {
           "name": "TSY",
           "years": [
             2019
+          ]
+        },
+        {
+          "id": "crazyshadows2019",
+          "name": "CSR 2019",
+          "years": [
+            2019
+          ]
+        },
+        {
+          "id": "crazyshadows",
+          "name": "CSR 2018",
+          "years": [
+            2018
           ]
         },
         {
@@ -4690,7 +4718,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "TSL | Brasil extreme Masters 2018",
           "year": 2018,
           "teamId": "crazyshadows",
-          "team": "CRAZY SHADOWS",
+          "team": "CSR 2018",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -5145,8 +5173,15 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "crazyshadows2019",
+          "name": "CSR 2019",
+          "years": [
+            2019
+          ]
+        },
+        {
           "id": "crazyshadows",
-          "name": "CRAZY SHADOWS",
+          "name": "CSR 2018",
           "years": [
             2018
           ]
@@ -5167,7 +5202,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "TSL | MAJOR CUP OCTOBER 2018",
           "year": 2018,
           "teamId": "crazyshadows",
-          "team": "CRAZY SHADOWS",
+          "team": "CSR 2018",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -5198,8 +5233,15 @@ window.HBSTV_PLAYER_INDEX = {
       "realNames": [],
       "teams": [
         {
+          "id": "crazyshadows2019",
+          "name": "CSR 2019",
+          "years": [
+            2019
+          ]
+        },
+        {
           "id": "crazyshadows",
-          "name": "CRAZY SHADOWS",
+          "name": "CSR 2018",
           "years": [
             2018
           ]
@@ -5211,7 +5253,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "TSL | Brasil extreme Masters 2018",
           "year": 2018,
           "teamId": "crazyshadows",
-          "team": "CRAZY SHADOWS",
+          "team": "CSR 2018",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -5220,7 +5262,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "TSL | MAJOR CUP OCTOBER 2018",
           "year": 2018,
           "teamId": "crazyshadows",
-          "team": "CRAZY SHADOWS",
+          "team": "CSR 2018",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -6187,7 +6229,7 @@ window.HBSTV_PLAYER_INDEX = {
       "teams": [
         {
           "id": "crazyshadows",
-          "name": "CRAZY SHADOWS",
+          "name": "CSR 2018",
           "years": [
             2018
           ]
@@ -6199,7 +6241,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "TSL | Brasil extreme Masters 2018",
           "year": 2018,
           "teamId": "crazyshadows",
-          "team": "CRAZY SHADOWS",
+          "team": "CSR 2018",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -6267,6 +6309,13 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "crazyshadows2019",
+          "name": "CSR 2019",
+          "years": [
+            2019
+          ]
+        },
+        {
           "id": "gc2019",
           "name": "GC 2019",
           "years": [
@@ -6275,7 +6324,7 @@ window.HBSTV_PLAYER_INDEX = {
         },
         {
           "id": "crazyshadows",
-          "name": "CRAZY SHADOWS",
+          "name": "CSR 2018",
           "years": [
             2018
           ]
@@ -6346,7 +6395,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "TSL | MAJOR CUP OCTOBER 2018",
           "year": 2018,
           "teamId": "crazyshadows",
-          "team": "CRAZY SHADOWS",
+          "team": "CSR 2018",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -7530,13 +7579,15 @@ window.HBSTV_PLAYER_INDEX = {
     },
     {
       "id": "jhou",
-      "name": "jh0u",
+      "name": "Jh0u",
       "aliases": [
         "jh0u",
         "Jhou",
         "Jhou``"
       ],
-      "realNames": [],
+      "realNames": [
+        "João"
+      ],
       "teams": [
         {
           "id": "sdpinterlude",
@@ -7821,8 +7872,15 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "teams": [
         {
+          "id": "crazyshadows2019",
+          "name": "CSR 2019",
+          "years": [
+            2019
+          ]
+        },
+        {
           "id": "crazyshadows",
-          "name": "CRAZY SHADOWS",
+          "name": "CSR 2018",
           "years": [
             2018
           ]
@@ -7848,7 +7906,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "TSL | Brasil extreme Masters 2018",
           "year": 2018,
           "teamId": "crazyshadows",
-          "team": "CRAZY SHADOWS",
+          "team": "CSR 2018",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -7857,7 +7915,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "TSL | MAJOR CUP OCTOBER 2018",
           "year": 2018,
           "teamId": "crazyshadows",
-          "team": "CRAZY SHADOWS",
+          "team": "CSR 2018",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -12880,8 +12938,15 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "teams": [
         {
+          "id": "crazyshadows2019",
+          "name": "CSR 2019",
+          "years": [
+            2019
+          ]
+        },
+        {
           "id": "crazyshadows",
-          "name": "CRAZY SHADOWS",
+          "name": "CSR 2018",
           "years": [
             2018
           ]
@@ -12900,7 +12965,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "TSL | Brasil extreme Masters 2018",
           "year": 2018,
           "teamId": "crazyshadows",
-          "team": "CRAZY SHADOWS",
+          "team": "CSR 2018",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -12909,7 +12974,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "TSL | MAJOR CUP OCTOBER 2018",
           "year": 2018,
           "teamId": "crazyshadows",
-          "team": "CRAZY SHADOWS",
+          "team": "CSR 2018",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -14955,7 +15020,7 @@ window.HBSTV_PLAYER_INDEX = {
         },
         {
           "id": "crazyshadows",
-          "name": "CRAZY SHADOWS",
+          "name": "CSR 2018",
           "years": []
         }
       ],
@@ -16896,6 +16961,13 @@ window.HBSTV_PLAYER_INDEX = {
       "realNames": [],
       "teams": [
         {
+          "id": "crazyshadows2019",
+          "name": "CSR 2019",
+          "years": [
+            2019
+          ]
+        },
+        {
           "id": "gc2019",
           "name": "GC 2019",
           "years": [
@@ -16904,7 +16976,7 @@ window.HBSTV_PLAYER_INDEX = {
         },
         {
           "id": "crazyshadows",
-          "name": "CRAZY SHADOWS",
+          "name": "CSR 2018",
           "years": [
             2018
           ]
@@ -16923,7 +16995,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "TSL | MAJOR CUP OCTOBER 2018",
           "year": 2018,
           "teamId": "crazyshadows",
-          "team": "CRAZY SHADOWS",
+          "team": "CSR 2018",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -17247,8 +17319,15 @@ window.HBSTV_PLAYER_INDEX = {
       "realNames": [],
       "teams": [
         {
+          "id": "crazyshadows2019",
+          "name": "CSR 2019",
+          "years": [
+            2019
+          ]
+        },
+        {
           "id": "crazyshadows",
-          "name": "CRAZY SHADOWS",
+          "name": "CSR 2018",
           "years": [
             2018
           ]
@@ -17260,7 +17339,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "TSL | MAJOR CUP OCTOBER 2018",
           "year": 2018,
           "teamId": "crazyshadows",
-          "team": "CRAZY SHADOWS",
+          "team": "CSR 2018",
           "major": false,
           "source": "owner-confirmed"
         }

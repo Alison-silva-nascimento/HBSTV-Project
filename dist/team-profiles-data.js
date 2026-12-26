@@ -685,7 +685,8 @@ window.HBSTV_TEAMS = [
       "chaos",
       "chaossportsclub",
       "chs"
-    ]
+    ],
+    "captainId": "oskar"
   },
   {
     "id": "pentaesports",
@@ -882,7 +883,8 @@ window.HBSTV_TEAMS = [
       "penta",
       "pentaesports",
       "pnt"
-    ]
+    ],
+    "captainId": "shelzz"
   },
   {
     "id": "iklegends",
@@ -2551,7 +2553,8 @@ window.HBSTV_TEAMS = [
         "w": 1,
         "h": 1
       }
-    }
+    },
+    "captainId": "tamashi"
   },
   {
     "id": "luvv",
@@ -3003,7 +3006,8 @@ window.HBSTV_TEAMS = [
       "infinity",
       "teaminfinity",
       "fy"
-    ]
+    ],
+    "captainId": "shelzz"
   },
   {
     "id": "tsy2019",
@@ -3241,7 +3245,8 @@ window.HBSTV_TEAMS = [
         "w": 0.17834394904458598,
         "h": 0.15796897038081806
       }
-    }
+    },
+    "captainId": "amz"
   },
   {
     "id": "gt2021",
@@ -3428,7 +3433,8 @@ window.HBSTV_TEAMS = [
       "legendaryteam",
       "gt2021",
       "legendaryteam2021"
-    ]
+    ],
+    "captainId": "4kkp"
   },
   {
     "id": "miracle",
@@ -3785,7 +3791,8 @@ window.HBSTV_TEAMS = [
     "searchAliases": [
       "miracle",
       "mi"
-    ]
+    ],
+    "captainId": "tamashi"
   },
   {
     "id": "sdpinterlude",
@@ -4476,7 +4483,8 @@ window.HBSTV_TEAMS = [
     "searchAliases": [
       "sdp",
       "sdpinterlude"
-    ]
+    ],
+    "captainId": "jhou"
   },
   {
     "id": "vanx",
@@ -4652,7 +4660,8 @@ window.HBSTV_TEAMS = [
         "h": 0.15886524822695036
       }
     },
-    "searchAliases": []
+    "searchAliases": [],
+    "captainId": "zmat"
   },
   {
     "id": "controlz",
@@ -5072,7 +5081,8 @@ window.HBSTV_TEAMS = [
     "searchAliases": [
       "rz",
       "controlz"
-    ]
+    ],
+    "captainId": "salem"
   },
   {
     "id": "fnx",
@@ -5222,7 +5232,8 @@ window.HBSTV_TEAMS = [
       }
     ],
     "rankings": [],
-    "searchAliases": []
+    "searchAliases": [],
+    "captainId": "almeida"
   },
   {
     "id": "razer",
@@ -5432,7 +5443,8 @@ window.HBSTV_TEAMS = [
       "raz3r",
       "raz3rteam",
       "rz3r"
-    ]
+    ],
+    "captainId": "strong"
   },
   {
     "id": "vissionary",
@@ -6284,216 +6296,8 @@ window.HBSTV_TEAMS = [
         "h": 0.16017316017316016
       }
     },
-    "searchAliases": []
-  },
-  {
-    "id": "crazyshadows",
-    "name": "CRAZY SHADOWS",
-    "aliases": [
-      "CRAZY SHADOWS",
-      "CSR"
-    ],
-    "titles": [
-      {
-        "id": "2018:tslextrememasters",
-        "title": "TSL | Brasil extreme Masters 2018",
-        "year": 2018,
-        "source": "owner-confirmed",
-        "sourceNote": "Campeão e elenco corrigidos pelo responsável pelo site.",
-        "manual": true,
-        "major": false,
-        "roster": [
-          "COOKIE",
-          "H2D",
-          "Andr3",
-          "Fabri",
-          "Kmblack",
-          "FooXy",
-          "s1mple",
-          "ColdzeraGOD"
-        ]
-      },
-      {
-        "id": "2018:tslmajorcupoctober",
-        "title": "TSL | MAJOR CUP OCTOBER 2018",
-        "year": 2018,
-        "source": "owner-confirmed",
-        "sourceNote": "Campeão e elenco da edição October confirmados pelo responsável pelo site.",
-        "manual": true,
-        "major": false,
-        "roster": [
-          "VamP",
-          "FooXy",
-          "Andr3",
-          "Fomezero",
-          "COOKIE",
-          "Kmblack",
-          "s1mple",
-          "Hardzera",
-          "Whartog"
-        ]
-      }
-    ],
-    "members": [
-      {
-        "id": "fabri",
-        "name": "Fabri",
-        "years": [
-          2019,
-          2018
-        ],
-        "sources": [
-          "Passagem pela CSR em 2018 e 2019 confirmada pelo responsável pelo site.",
-          "Campeão e elenco corrigidos pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "andr3",
-        "name": "Andr3",
-        "years": [
-          2018
-        ],
-        "sources": [
-          "Campeão e elenco corrigidos pelo responsável pelo site.",
-          "Campeão e elenco da edição October confirmados pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "coldzeragod",
-        "name": "ColdzeraGOD",
-        "years": [
-          2018
-        ],
-        "sources": [
-          "Campeão e elenco corrigidos pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "cookie",
-        "name": "COOKIE",
-        "years": [
-          2018
-        ],
-        "sources": [
-          "Campeão e elenco corrigidos pelo responsável pelo site.",
-          "Campeão e elenco da edição October confirmados pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "fomezero",
-        "name": "Fomezero",
-        "years": [
-          2018
-        ],
-        "sources": [
-          "Campeão e elenco da edição October confirmados pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "fooxy",
-        "name": "FooXy",
-        "years": [
-          2018
-        ],
-        "sources": [
-          "Campeão e elenco corrigidos pelo responsável pelo site.",
-          "Campeão e elenco da edição October confirmados pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "h2d",
-        "name": "H2D",
-        "years": [
-          2018
-        ],
-        "sources": [
-          "Campeão e elenco corrigidos pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "hardzera",
-        "name": "Hardzera",
-        "years": [
-          2018
-        ],
-        "sources": [
-          "Passagem registrada no Hall of Fame. Temporada não informada.",
-          "Campeão e elenco da edição October confirmados pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "kmblack",
-        "name": "Kmblack",
-        "years": [
-          2018
-        ],
-        "sources": [
-          "Campeão e elenco corrigidos pelo responsável pelo site.",
-          "Campeão e elenco da edição October confirmados pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "s1mple",
-        "name": "s1mple",
-        "years": [
-          2018
-        ],
-        "sources": [
-          "Campeão e elenco corrigidos pelo responsável pelo site.",
-          "Campeão e elenco da edição October confirmados pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "vamp",
-        "name": "VamP",
-        "years": [
-          2018
-        ],
-        "sources": [
-          "Campeão e elenco da edição October confirmados pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "whartog",
-        "name": "Whartog",
-        "years": [
-          2018
-        ],
-        "sources": [
-          "Campeão e elenco da edição October confirmados pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "strong",
-        "name": "StronG",
-        "years": [],
-        "sources": [
-          "Passagem registrada no Hall of Fame. Temporada não informada."
-        ]
-      }
-    ],
-    "rankings": [
-      {
-        "year": 2019,
-        "rank": 2
-      },
-      {
-        "year": 2018,
-        "rank": 2
-      }
-    ],
-    "logo": {
-      "src": "assets/archive/11cb7cafd00935923831.jpg",
-      "crop": {
-        "x": 0.16401273885350318,
-        "y": 0.22849083215796898,
-        "w": 0.17834394904458598,
-        "h": 0.15796897038081806
-      }
-    },
-    "searchAliases": [
-      "csr"
-    ]
+    "searchAliases": [],
+    "captainId": "oskar"
   },
   {
     "id": "csl",
@@ -6675,6 +6479,228 @@ window.HBSTV_TEAMS = [
         "h": 1
       }
     }
+  },
+  {
+    "id": "crazyshadows",
+    "name": "CSR 2018",
+    "aliases": [
+      "CSR",
+      "CRAZY SHADOWS",
+      "CSR 2018",
+      "CRAZY SHADOWS 2018"
+    ],
+    "titles": [
+      {
+        "id": "2018:tslextrememasters",
+        "title": "TSL | Brasil extreme Masters 2018",
+        "year": 2018,
+        "source": "owner-confirmed",
+        "sourceNote": "Campeão e elenco corrigidos pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "COOKIE",
+          "H2D",
+          "Andr3",
+          "Fabri",
+          "Kmblack",
+          "FooXy",
+          "s1mple",
+          "ColdzeraGOD"
+        ]
+      },
+      {
+        "id": "2018:tslmajorcupoctober",
+        "title": "TSL | MAJOR CUP OCTOBER 2018",
+        "year": 2018,
+        "source": "owner-confirmed",
+        "sourceNote": "Campeão e elenco da edição October confirmados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "VamP",
+          "FooXy",
+          "Andr3",
+          "Fomezero",
+          "COOKIE",
+          "Kmblack",
+          "s1mple",
+          "Hardzera",
+          "Whartog"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "id": "fabri",
+        "name": "Fabri",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Passagem pela CSR em 2018 e 2019 confirmada pelo responsável pelo site.",
+          "Campeão e elenco corrigidos pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "andr3",
+        "name": "Andr3",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Campeão e elenco corrigidos pelo responsável pelo site.",
+          "Campeão e elenco da edição October confirmados pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "coldzeragod",
+        "name": "ColdzeraGOD",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Campeão e elenco corrigidos pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "cookie",
+        "name": "COOKIE",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Campeão e elenco corrigidos pelo responsável pelo site.",
+          "Campeão e elenco da edição October confirmados pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "fomezero",
+        "name": "Fomezero",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Campeão e elenco da edição October confirmados pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "fooxy",
+        "name": "FooXy",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Campeão e elenco corrigidos pelo responsável pelo site.",
+          "Campeão e elenco da edição October confirmados pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "h2d",
+        "name": "H2D",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Campeão e elenco corrigidos pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "hardzera",
+        "name": "Hardzera",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Passagem registrada no Hall of Fame. Temporada não informada.",
+          "Campeão e elenco da edição October confirmados pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "kmblack",
+        "name": "Kmblack",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Campeão e elenco corrigidos pelo responsável pelo site.",
+          "Campeão e elenco da edição October confirmados pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "s1mple",
+        "name": "s1mple",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Campeão e elenco corrigidos pelo responsável pelo site.",
+          "Campeão e elenco da edição October confirmados pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "vamp",
+        "name": "VamP",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Campeão e elenco da edição October confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "whartog",
+        "name": "Whartog",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Campeão e elenco da edição October confirmados pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      }
+    ],
+    "rankings": [
+      {
+        "year": 2018,
+        "rank": 2
+      }
+    ],
+    "logo": {
+      "src": "assets/archive/11cb7cafd00935923831.jpg",
+      "crop": {
+        "x": 0.16401273885350318,
+        "y": 0.22849083215796898,
+        "w": 0.17834394904458598,
+        "h": 0.15796897038081806
+      }
+    },
+    "searchAliases": [
+      "csr",
+      "crazyshadows",
+      "csr2018"
+    ],
+    "seasonLineup": {
+      "year": 2018,
+      "players": [
+        "Cookie",
+        "s1mple",
+        "Kmblack",
+        "Andr3",
+        "Hardzera",
+        "FooXy",
+        "Fomezero",
+        "Whartog"
+      ]
+    },
+    "captainId": "cookie"
   },
   {
     "id": "exeteam",
@@ -7598,7 +7624,8 @@ window.HBSTV_TEAMS = [
       "gc2019",
       "goblinscheating",
       "goblinscheating2019"
-    ]
+    ],
+    "captainId": "amz"
   },
   {
     "id": "go",
@@ -9088,7 +9115,8 @@ window.HBSTV_TEAMS = [
         "w": 0.1794871794871795,
         "h": 0.15886524822695036
       }
-    }
+    },
+    "captainId": "guiofc"
   },
   {
     "id": "astralis",
@@ -9221,7 +9249,8 @@ window.HBSTV_TEAMS = [
     "searchAliases": [
       "ast",
       "ast2020"
-    ]
+    ],
+    "captainId": "balboa"
   },
   {
     "id": "bm",
@@ -9612,7 +9641,8 @@ window.HBSTV_TEAMS = [
         "w": 0.1766990291262136,
         "h": 0.15757575757575756
       }
-    }
+    },
+    "captainId": "zmat"
   },
   {
     "id": "crz",
@@ -10106,7 +10136,8 @@ window.HBSTV_TEAMS = [
       }
     ],
     "rankings": [],
-    "searchAliases": []
+    "searchAliases": [],
+    "captainId": "tamashi"
   },
   {
     "id": "ibp",
@@ -10501,7 +10532,8 @@ window.HBSTV_TEAMS = [
         "w": 0.1794871794871795,
         "h": 0.15886524822695036
       }
-    }
+    },
+    "captainId": "shelzz"
   },
   {
     "id": "pir4tas",
@@ -10630,7 +10662,8 @@ window.HBSTV_TEAMS = [
     },
     "searchAliases": [
       "p4"
-    ]
+    ],
+    "captainId": "4kkp"
   },
   {
     "id": "pure",
@@ -11368,7 +11401,8 @@ window.HBSTV_TEAMS = [
         "h": 1
       }
     },
-    "searchAliases": []
+    "searchAliases": [],
+    "captainId": "4kkp"
   },
   {
     "id": "stompatopteam",
@@ -11952,7 +11986,8 @@ window.HBSTV_TEAMS = [
     "searchAliases": [
       "thunder",
       "tz"
-    ]
+    ],
+    "captainId": "aerial"
   },
   {
     "id": "v13",
@@ -12282,6 +12317,166 @@ window.HBSTV_TEAMS = [
     "searchAliases": []
   },
   {
+    "id": "crazyshadows2019",
+    "name": "CSR 2019",
+    "aliases": [
+      "CSR",
+      "CRAZY SHADOWS",
+      "CSR 2019",
+      "CRAZY SHADOWS 2019"
+    ],
+    "titles": [],
+    "members": [
+      {
+        "id": "fabri",
+        "name": "Fabri",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "Passagem pela CSR em 2018 e 2019 confirmada pelo responsável pelo site.",
+          "Campeão e elenco corrigidos pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "cookie",
+        "name": "Cookie",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "s1mple",
+        "name": "s1mple",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "kmblack",
+        "name": "Kmblack",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "andr3",
+        "name": "Andr3",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "hardzera",
+        "name": "Hardzera",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "fooxy",
+        "name": "FooXy",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "fomezero",
+        "name": "Fomezero",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "whartog",
+        "name": "Whartog",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "vamp",
+        "name": "VamP",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "coldzeragod",
+        "name": "ColdzeraGOD",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      }
+    ],
+    "rankings": [
+      {
+        "year": 2019,
+        "rank": 2
+      }
+    ],
+    "logo": {
+      "src": "assets/archive/11cb7cafd00935923831.jpg",
+      "crop": {
+        "x": 0.16401273885350318,
+        "y": 0.22849083215796898,
+        "w": 0.17834394904458598,
+        "h": 0.15796897038081806
+      }
+    },
+    "searchAliases": [
+      "csr",
+      "crazyshadows",
+      "csr2019"
+    ],
+    "seasonLineup": {
+      "year": 2019,
+      "players": [
+        "Cookie",
+        "s1mple",
+        "Kmblack",
+        "Andr3",
+        "Hardzera",
+        "FooXy",
+        "Fomezero",
+        "Whartog",
+        "VamP",
+        "ColdzeraGOD"
+      ]
+    },
+    "captainId": "cookie"
+  },
+  {
     "id": "ence",
     "name": "ENCE",
     "aliases": [
@@ -12442,7 +12637,8 @@ window.HBSTV_TEAMS = [
       }
     ],
     "rankings": [],
-    "searchAliases": []
+    "searchAliases": [],
+    "captainId": "oskar"
   },
   {
     "id": "mouz",
@@ -12627,7 +12823,8 @@ window.HBSTV_TEAMS = [
         "w": 1,
         "h": 1
       }
-    }
+    },
+    "captainId": "shelzz"
   },
   {
     "id": "pyro",

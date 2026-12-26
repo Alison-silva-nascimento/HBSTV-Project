@@ -103,4 +103,11 @@ if(teams.has('sp3t'))teams.get('sp3t').logo={src:'assets/sp3t-logo-updated.png',
 if(teams.has('st')){const st=teams.get('st');st.name='SAINTS TEAM';for(const alias of ['ST','SAINTS TEAM'])if(!st.aliases.includes(alias))st.aliases.push(alias);for(const alias of ['st','saintsteam'])if(!st.searchAliases.includes(alias))st.searchAliases.push(alias);}
 if(teams.has('astralis2018')&&teams.get('astralis')?.logo)teams.get('astralis2018').logo=teams.get('astralis').logo;
 if(teams.has('astralis')){const ast=teams.get('astralis');ast.name='AST 2020';if(!ast.aliases.includes('AST 2020'))ast.aliases.push('AST 2020');if(!ast.searchAliases.includes('ast2020'))ast.searchAliases.push('ast2020');}
+const csrBase=teams.get('crazyshadows');
+for(const row of JSON.parse(fs.readFileSync('research/csr-seasons.json','utf8'))){
+ const t={...csrBase,id:row.id,name:row.name,aliases:['CSR','CRAZY SHADOWS',row.name,'CRAZY SHADOWS '+row.year],searchAliases:['csr','crazyshadows',norm(row.name)],titles:csrBase.titles.filter(r=>r.year===row.year),rankings:csrBase.rankings.filter(r=>r.year===row.year),members:csrBase.members.filter(m=>m.years.includes(row.year)).map(m=>({...m,years:[row.year],sources:[...m.sources]})),seasonLineup:{year:row.year,players:row.roster}};
+ for(const name of row.roster)member(t,name,row.year,'owner-confirmed');
+ teams.set(row.id,t);
+}
+for(const [teamId,playerId] of Object.entries(JSON.parse(fs.readFileSync('research/team-captains.json','utf8')))){const t=teams.get(teamId);if(!t||!t.members.some(m=>m.id===playerId))throw Error('Unknown captain membership: '+teamId+' / '+playerId);t.captainId=playerId;}
 const list=[...teams.values()].sort((a,b)=>b.titles.length-a.titles.length||a.name.localeCompare(b.name));fs.writeFileSync('dist/team-profiles-data.js','window.HBSTV_TEAMS = '+JSON.stringify(list,null,2)+';\n');console.log(JSON.stringify({teams:list.length,titles:list.reduce((s,t)=>s+t.titles.length,0),memberships:list.reduce((s,t)=>s+t.members.length,0),championshipsWithRoster:list.flatMap(t=>t.titles).filter(r=>r.roster.length).length}));
