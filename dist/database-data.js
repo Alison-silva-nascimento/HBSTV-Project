@@ -16907,6 +16907,13 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         },
         {
+          "id": "2019:gseproleagues1",
+          "title": "GSE | Pro League Season 1",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2019:gsetourii",
           "title": "GSE | Tour II 2019",
           "year": 2019,
@@ -29578,7 +29585,9 @@ window.HBSTV_DATABASE = {
         "laranjo",
         "carp3diem"
       ],
-      "mvps": [],
+      "mvps": [
+        "rn"
+      ],
       "evps": [],
       "sources": [
         "owner-confirmed"
