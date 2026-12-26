@@ -25,28 +25,6 @@ window.HBSTV_DATABASE = {
       "topFiveTeams": []
     },
     {
-      "id": "2good",
-      "name": "2good",
-      "aliases": [
-        "2good"
-      ],
-      "realNames": [],
-      "teams": [],
-      "titles": [],
-      "mvps": [],
-      "evps": [
-        {
-          "id": "2025:bcnemulabilecup",
-          "title": "BCN | EMULABILE CUP",
-          "year": 2025,
-          "source": "events-2025"
-        }
-      ],
-      "rankings": [],
-      "awards": [],
-      "topFiveTeams": []
-    },
-    {
       "id": "4i2o",
       "name": "4i20",
       "aliases": [
@@ -821,7 +799,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "teamId": "astralis",
-          "name": "ASTRALIS",
+          "name": "AST 2020",
           "year": 2020,
           "rank": 3
         },
@@ -1583,10 +1561,26 @@ window.HBSTV_DATABASE = {
       "id": "altair",
       "name": "Altair",
       "aliases": [
-        "Altair"
+        "Atlair",
+        "Altair",
+        "Wentyl"
       ],
       "realNames": [],
       "teams": [
+        {
+          "id": "i2n",
+          "name": "I2N",
+          "years": [
+            2025
+          ]
+        },
+        {
+          "id": "d2w",
+          "name": "D2W",
+          "years": [
+            2024
+          ]
+        },
         {
           "id": "miracle",
           "name": "Miracle",
@@ -1604,11 +1598,29 @@ window.HBSTV_DATABASE = {
       ],
       "titles": [
         {
+          "id": "2025:bcnimpactleague",
+          "title": "BCN | IMPACT LEAGUE",
+          "year": 2025,
+          "teamId": "i2n",
+          "team": "I2N",
+          "major": false,
+          "source": "events-2025"
+        },
+        {
           "id": "2024:gzproseriesleague",
           "title": "GAMEZONE | PRO SERIES LEAGUE",
           "year": 2024,
           "teamId": "miracle",
           "team": "Miracle",
+          "major": false,
+          "source": "events-2024"
+        },
+        {
+          "id": "2024:whlworldrankings2",
+          "title": "WHL | WORLD RANKING S2",
+          "year": 2024,
+          "teamId": "d2w",
+          "team": "D2W",
           "major": false,
           "source": "events-2024"
         },
@@ -1693,7 +1705,9 @@ window.HBSTV_DATABASE = {
       "id": "amber",
       "name": "Amber",
       "aliases": [
-        "Amber"
+        "Amber",
+        "Anarchy",
+        "Anxiety"
       ],
       "realNames": [],
       "teams": [
@@ -1714,6 +1728,13 @@ window.HBSTV_DATABASE = {
         {
           "id": "csl",
           "name": "CSL",
+          "years": [
+            2024
+          ]
+        },
+        {
+          "id": "rs4",
+          "name": "RS4",
           "years": [
             2024
           ]
@@ -1739,6 +1760,15 @@ window.HBSTV_DATABASE = {
           "source": "events-2024"
         },
         {
+          "id": "2024:gblstarscups2",
+          "title": "GBL | STARS CUP SEASON 2",
+          "year": 2024,
+          "teamId": "fenix",
+          "team": "FENIX",
+          "major": false,
+          "source": "events-2024"
+        },
+        {
           "id": "2024:xmsxbstvdreammastersstars",
           "title": "XMS x BSTV | DREAM MASTERS STARS",
           "year": 2024,
@@ -1753,6 +1783,15 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "teamId": "vissionary",
           "team": "Vissionary",
+          "major": false,
+          "source": "events-2024"
+        },
+        {
+          "id": "2024:xmsxbstvewcproleague",
+          "title": "XMS x BSTV | EWC PRO LEAGUE",
+          "year": 2024,
+          "teamId": "rs4",
+          "team": "RS4",
           "major": false,
           "source": "events-2024"
         }
@@ -2066,47 +2105,6 @@ window.HBSTV_DATABASE = {
       "retired": true
     },
     {
-      "id": "anarchy",
-      "name": "Anarchy",
-      "aliases": [
-        "Anarchy"
-      ],
-      "realNames": [],
-      "teams": [
-        {
-          "id": "fenix",
-          "name": "FENIX",
-          "years": [
-            2024
-          ]
-        }
-      ],
-      "titles": [
-        {
-          "id": "2024:gblstarscups2",
-          "title": "GBL | STARS CUP SEASON 2",
-          "year": 2024,
-          "teamId": "fenix",
-          "team": "FENIX",
-          "major": false,
-          "source": "events-2024"
-        }
-      ],
-      "mvps": [],
-      "evps": [],
-      "rankings": [],
-      "awards": [],
-      "nationality": "BR",
-      "topFiveTeams": [
-        {
-          "teamId": "fenix",
-          "name": "FENIX",
-          "year": 2024,
-          "rank": 5
-        }
-      ]
-    },
-    {
       "id": "ancelita",
       "name": "Ancelita",
       "aliases": [
@@ -2261,40 +2259,6 @@ window.HBSTV_DATABASE = {
       "topFiveTeams": []
     },
     {
-      "id": "anxiety",
-      "name": "Anxiety",
-      "aliases": [
-        "Anxiety"
-      ],
-      "realNames": [],
-      "teams": [
-        {
-          "id": "rs4",
-          "name": "RS4",
-          "years": [
-            2024
-          ]
-        }
-      ],
-      "titles": [
-        {
-          "id": "2024:xmsxbstvewcproleague",
-          "title": "XMS x BSTV | EWC PRO LEAGUE",
-          "year": 2024,
-          "teamId": "rs4",
-          "team": "RS4",
-          "major": false,
-          "source": "events-2024"
-        }
-      ],
-      "mvps": [],
-      "evps": [],
-      "rankings": [],
-      "awards": [],
-      "nationality": "BR",
-      "topFiveTeams": []
-    },
-    {
       "id": "arrow",
       "name": "ArroW",
       "aliases": [
@@ -2390,7 +2354,7 @@ window.HBSTV_DATABASE = {
       "topFiveTeams": [
         {
           "teamId": "astralis",
-          "name": "ASTRALIS",
+          "name": "AST 2020",
           "year": 2020,
           "rank": 3
         }
@@ -2555,39 +2519,6 @@ window.HBSTV_DATABASE = {
       "topFiveTeams": []
     },
     {
-      "id": "atlair",
-      "name": "Atlair",
-      "aliases": [
-        "Atlair"
-      ],
-      "realNames": [],
-      "teams": [
-        {
-          "id": "d2w",
-          "name": "D2W",
-          "years": [
-            2024
-          ]
-        }
-      ],
-      "titles": [
-        {
-          "id": "2024:whlworldrankings2",
-          "title": "WHL | WORLD RANKING S2",
-          "year": 2024,
-          "teamId": "d2w",
-          "team": "D2W",
-          "major": false,
-          "source": "events-2024"
-        }
-      ],
-      "mvps": [],
-      "evps": [],
-      "rankings": [],
-      "awards": [],
-      "topFiveTeams": []
-    },
-    {
       "id": "b1el",
       "name": "B1eL",
       "aliases": [
@@ -2701,7 +2632,7 @@ window.HBSTV_DATABASE = {
       "topFiveTeams": [
         {
           "teamId": "astralis",
-          "name": "ASTRALIS",
+          "name": "AST 2020",
           "year": 2020,
           "rank": 3
         }
@@ -2850,7 +2781,9 @@ window.HBSTV_DATABASE = {
       "name": "Benji",
       "aliases": [
         "Benji",
-        "benji"
+        "benji",
+        "Michi",
+        "MICHI"
       ],
       "realNames": [],
       "teams": [
@@ -2915,7 +2848,14 @@ window.HBSTV_DATABASE = {
         }
       ],
       "mvps": [],
-      "evps": [],
+      "evps": [
+        {
+          "id": "major:67b535053e8ba3d242da",
+          "title": "RANK S | Major",
+          "year": 2023,
+          "source": "events-2023"
+        }
+      ],
       "rankings": [],
       "awards": [],
       "topFiveTeams": [
@@ -3251,6 +3191,7 @@ window.HBSTV_DATABASE = {
       "name": "Bonjour",
       "aliases": [
         "Bonjour",
+        "2good",
         "bonjour"
       ],
       "realNames": [],
@@ -3334,6 +3275,12 @@ window.HBSTV_DATABASE = {
       ],
       "mvps": [],
       "evps": [
+        {
+          "id": "2025:bcnemulabilecup",
+          "title": "BCN | EMULABILE CUP",
+          "year": 2025,
+          "source": "events-2025"
+        },
         {
           "id": "2024:bcnyallacompass",
           "title": "BCN | YALLA COMPASS 2024",
@@ -4830,47 +4777,6 @@ window.HBSTV_DATABASE = {
       ]
     },
     {
-      "id": "darc",
-      "name": "D´Arc",
-      "aliases": [
-        "D´Arc"
-      ],
-      "realNames": [],
-      "teams": [
-        {
-          "id": "fenix",
-          "name": "FENIX",
-          "years": [
-            2024
-          ]
-        }
-      ],
-      "titles": [
-        {
-          "id": "2024:gblstarscups2",
-          "title": "GBL | STARS CUP SEASON 2",
-          "year": 2024,
-          "teamId": "fenix",
-          "team": "FENIX",
-          "major": false,
-          "source": "events-2024"
-        }
-      ],
-      "mvps": [],
-      "evps": [],
-      "rankings": [],
-      "awards": [],
-      "nationality": "BR",
-      "topFiveTeams": [
-        {
-          "teamId": "fenix",
-          "name": "FENIX",
-          "year": 2024,
-          "rank": 5
-        }
-      ]
-    },
-    {
       "id": "dark",
       "name": "DarK",
       "aliases": [
@@ -5595,7 +5501,7 @@ window.HBSTV_DATABASE = {
       "topFiveTeams": [
         {
           "teamId": "astralis",
-          "name": "ASTRALIS",
+          "name": "AST 2020",
           "year": 2020,
           "rank": 3
         }
@@ -5787,6 +5693,7 @@ window.HBSTV_DATABASE = {
       "aliases": [
         "Ezeq",
         "EZEQUIEL",
+        "NIFTY",
         "Ezequiel"
       ],
       "realNames": [
@@ -5898,6 +5805,14 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "source": "major-history",
           "sourceImage": "assets/archive/007759b02a7d7543b0a1.jpeg",
+          "major": true
+        },
+        {
+          "id": "major:86ed67893904be137a59",
+          "title": "TSL | MAJOR",
+          "year": 2021,
+          "source": "major-history",
+          "sourceImage": "assets/archive/86ed67893904be137a59.jpeg",
           "major": true
         }
       ],
@@ -7369,6 +7284,9 @@ window.HBSTV_DATABASE = {
           "source": "awards"
         }
       ],
+      "nationality": "BR",
+      "retired": false,
+      "active": true,
       "topFiveTeams": [
         {
           "teamId": "sdpinterlude",
@@ -7382,10 +7300,7 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "rank": 3
         }
-      ],
-      "active": true,
-      "retired": false,
-      "nationality": "BR"
+      ]
     },
     {
       "id": "gah",
@@ -9541,6 +9456,7 @@ window.HBSTV_DATABASE = {
       "name": "Invoke",
       "aliases": [
         "Invoke",
+        "Locas",
         "INVOKE"
       ],
       "realNames": [],
@@ -10954,46 +10870,6 @@ window.HBSTV_DATABASE = {
       "topFiveTeams": []
     },
     {
-      "id": "locas",
-      "name": "Locas",
-      "aliases": [
-        "Locas"
-      ],
-      "realNames": [],
-      "teams": [
-        {
-          "id": "svicious",
-          "name": "Svicious",
-          "years": [
-            2023
-          ]
-        }
-      ],
-      "titles": [
-        {
-          "id": "2023:ranksworlds",
-          "title": "RANK S | WORLDS 2023",
-          "year": 2023,
-          "teamId": "svicious",
-          "team": "Svicious",
-          "major": false,
-          "source": "events-2023"
-        }
-      ],
-      "mvps": [],
-      "evps": [],
-      "rankings": [],
-      "awards": [],
-      "topFiveTeams": [
-        {
-          "teamId": "svicious",
-          "name": "Svicious",
-          "year": 2023,
-          "rank": 3
-        }
-      ]
-    },
-    {
       "id": "london",
       "name": "LondoN",
       "aliases": [
@@ -11292,46 +11168,6 @@ window.HBSTV_DATABASE = {
       "topFiveTeams": []
     },
     {
-      "id": "mainya",
-      "name": "Mainya",
-      "aliases": [
-        "Mainya"
-      ],
-      "realNames": [],
-      "teams": [
-        {
-          "id": "svicious",
-          "name": "Svicious",
-          "years": [
-            2023
-          ]
-        }
-      ],
-      "titles": [
-        {
-          "id": "2023:ranksworlds",
-          "title": "RANK S | WORLDS 2023",
-          "year": 2023,
-          "teamId": "svicious",
-          "team": "Svicious",
-          "major": false,
-          "source": "events-2023"
-        }
-      ],
-      "mvps": [],
-      "evps": [],
-      "rankings": [],
-      "awards": [],
-      "topFiveTeams": [
-        {
-          "teamId": "svicious",
-          "name": "Svicious",
-          "year": 2023,
-          "rank": 3
-        }
-      ]
-    },
-    {
       "id": "mambo",
       "name": "Mambo",
       "aliases": [
@@ -11369,6 +11205,48 @@ window.HBSTV_DATABASE = {
           "name": "PRIMEIRO COMANDO",
           "year": 2019,
           "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "marvin",
+      "name": "Marvin",
+      "aliases": [
+        "D´Arc",
+        "Marvin"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "fenix",
+          "name": "FENIX",
+          "years": [
+            2024
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2024:gblstarscups2",
+          "title": "GBL | STARS CUP SEASON 2",
+          "year": 2024,
+          "teamId": "fenix",
+          "team": "FENIX",
+          "major": false,
+          "source": "events-2024"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": [],
+      "nationality": "BR",
+      "topFiveTeams": [
+        {
+          "teamId": "fenix",
+          "name": "FENIX",
+          "year": 2024,
+          "rank": 5
         }
       ]
     },
@@ -11731,29 +11609,6 @@ window.HBSTV_DATABASE = {
           "rank": 2
         }
       ]
-    },
-    {
-      "id": "michi",
-      "name": "Michi",
-      "aliases": [
-        "Michi",
-        "MICHI"
-      ],
-      "realNames": [],
-      "teams": [],
-      "titles": [],
-      "mvps": [],
-      "evps": [
-        {
-          "id": "major:67b535053e8ba3d242da",
-          "title": "RANK S | Major",
-          "year": 2023,
-          "source": "events-2023"
-        }
-      ],
-      "rankings": [],
-      "awards": [],
-      "topFiveTeams": []
     },
     {
       "id": "micho",
@@ -12285,6 +12140,7 @@ window.HBSTV_DATABASE = {
       "id": "money",
       "name": "Money",
       "aliases": [
+        "nekiz",
         "Money"
       ],
       "realNames": [],
@@ -12298,6 +12154,15 @@ window.HBSTV_DATABASE = {
         }
       ],
       "titles": [
+        {
+          "id": "2024:gzproseriesleagues2",
+          "title": "GAMEZONE | PRO SERIES LEAGUE SEASON 2",
+          "year": 2024,
+          "teamId": "controlz",
+          "team": "CONTROL Z",
+          "major": false,
+          "source": "events-2024"
+        },
         {
           "id": "2024:xmsextrememasters",
           "title": "XMS | EXTREME MASTERS",
@@ -12744,40 +12609,6 @@ window.HBSTV_DATABASE = {
       ]
     },
     {
-      "id": "nekiz",
-      "name": "nekiz",
-      "aliases": [
-        "nekiz"
-      ],
-      "realNames": [],
-      "teams": [
-        {
-          "id": "controlz",
-          "name": "CONTROL Z",
-          "years": [
-            2024
-          ]
-        }
-      ],
-      "titles": [
-        {
-          "id": "2024:gzproseriesleagues2",
-          "title": "GAMEZONE | PRO SERIES LEAGUE SEASON 2",
-          "year": 2024,
-          "teamId": "controlz",
-          "team": "CONTROL Z",
-          "major": false,
-          "source": "events-2024"
-        }
-      ],
-      "mvps": [],
-      "evps": [],
-      "rankings": [],
-      "awards": [],
-      "nationality": "BR",
-      "topFiveTeams": []
-    },
-    {
       "id": "nescau",
       "name": "Nescau",
       "aliases": [
@@ -12982,31 +12813,6 @@ window.HBSTV_DATABASE = {
       ],
       "rankings": [],
       "awards": [],
-      "topFiveTeams": []
-    },
-    {
-      "id": "nifty",
-      "name": "NIFTY",
-      "aliases": [
-        "NIFTY"
-      ],
-      "realNames": [],
-      "teams": [],
-      "titles": [],
-      "mvps": [],
-      "evps": [
-        {
-          "id": "major:86ed67893904be137a59",
-          "title": "TSL | MAJOR",
-          "year": 2021,
-          "source": "major-history",
-          "sourceImage": "assets/archive/86ed67893904be137a59.jpeg",
-          "major": true
-        }
-      ],
-      "rankings": [],
-      "awards": [],
-      "nationality": "BR",
       "topFiveTeams": []
     },
     {
@@ -18231,7 +18037,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "teamId": "astralis",
-          "name": "ASTRALIS",
+          "name": "AST 2020",
           "year": 2020,
           "rank": 3
         }
@@ -21509,6 +21315,7 @@ window.HBSTV_DATABASE = {
       "id": "tenz",
       "name": "TENZ",
       "aliases": [
+        "Mainya",
         "downbad",
         "Downbad",
         "Tenz",
@@ -21516,8 +21323,26 @@ window.HBSTV_DATABASE = {
         "TENZ"
       ],
       "realNames": [],
-      "teams": [],
-      "titles": [],
+      "teams": [
+        {
+          "id": "svicious",
+          "name": "Svicious",
+          "years": [
+            2023
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2023:ranksworlds",
+          "title": "RANK S | WORLDS 2023",
+          "year": 2023,
+          "teamId": "svicious",
+          "team": "Svicious",
+          "major": false,
+          "source": "events-2023"
+        }
+      ],
       "mvps": [],
       "evps": [
         {
@@ -21559,7 +21384,14 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
-      "topFiveTeams": []
+      "topFiveTeams": [
+        {
+          "teamId": "svicious",
+          "name": "Svicious",
+          "year": 2023,
+          "rank": 3
+        }
+      ]
     },
     {
       "id": "terror",
@@ -22660,62 +22492,6 @@ window.HBSTV_DATABASE = {
       "topFiveTeams": []
     },
     {
-      "id": "wentyl",
-      "name": "Wentyl",
-      "aliases": [
-        "Wentyl"
-      ],
-      "realNames": [],
-      "teams": [
-        {
-          "id": "i2n",
-          "name": "I2N",
-          "years": [
-            2025
-          ]
-        },
-        {
-          "id": "miracle",
-          "name": "Miracle",
-          "years": [
-            2024
-          ]
-        }
-      ],
-      "titles": [
-        {
-          "id": "2025:bcnimpactleague",
-          "title": "BCN | IMPACT LEAGUE",
-          "year": 2025,
-          "teamId": "i2n",
-          "team": "I2N",
-          "major": false,
-          "source": "events-2025"
-        },
-        {
-          "id": "2024:gzproseriesleague",
-          "title": "GAMEZONE | PRO SERIES LEAGUE",
-          "year": 2024,
-          "teamId": "miracle",
-          "team": "Miracle",
-          "major": false,
-          "source": "events-2024"
-        }
-      ],
-      "mvps": [],
-      "evps": [],
-      "rankings": [],
-      "awards": [],
-      "topFiveTeams": [
-        {
-          "teamId": "miracle",
-          "name": "Miracle",
-          "year": 2024,
-          "rank": 1
-        }
-      ]
-    },
-    {
       "id": "wenzz",
       "name": "WenzZ",
       "aliases": [
@@ -23804,7 +23580,7 @@ window.HBSTV_DATABASE = {
       "topFiveTeams": [
         {
           "teamId": "astralis",
-          "name": "ASTRALIS",
+          "name": "AST 2020",
           "year": 2020,
           "rank": 3
         }
@@ -24421,7 +24197,25 @@ window.HBSTV_DATABASE = {
     "gooselp": "Biondi",
     "passaro": "Passarin",
     "perfectt": "Perfect",
-    "nishimiya": "NISHIMIYAA"
+    "nishimiya": "NISHIMIYAA",
+    "altair": "Altair",
+    "wentyl": "Altair",
+    "atlair": "Altair",
+    "amber": "Amber",
+    "anxiety": "Amber",
+    "anarchy": "Amber",
+    "marvin": "Marvin",
+    "darc": "Marvin",
+    "benji": "Benji",
+    "michi": "Benji",
+    "mainya": "TENZ",
+    "money": "Money",
+    "nekiz": "Money",
+    "bonjour": "Bonjour",
+    "2good": "Bonjour",
+    "invoke": "Invoke",
+    "locas": "Invoke",
+    "nifty": "Ezeq"
   },
   "events": [
     {
@@ -24525,8 +24319,8 @@ window.HBSTV_DATABASE = {
         "tamashi"
       ],
       "evps": [
-        "2good",
         "4i2o",
+        "bonjour",
         "brizado",
         "conjure",
         "insani",
@@ -24595,7 +24389,7 @@ window.HBSTV_DATABASE = {
         "salem",
         "mts",
         "jest",
-        "wentyl"
+        "altair"
       ],
       "mvps": [
         "niko"
@@ -25233,7 +25027,6 @@ window.HBSTV_DATABASE = {
         "t1o",
         "vncx",
         "altair",
-        "wentyl",
         "flamez"
       ],
       "mvps": [
@@ -25269,7 +25062,7 @@ window.HBSTV_DATABASE = {
         "tamashi",
         "kento",
         "niko",
-        "nekiz",
+        "money",
         "insani",
         "mistery",
         "mts"
@@ -25345,8 +25138,8 @@ window.HBSTV_DATABASE = {
         "ryumma",
         "raulbigode",
         "lucky",
-        "darc",
-        "anarchy"
+        "marvin",
+        "amber"
       ],
       "mvps": [
         "insani"
@@ -25436,7 +25229,7 @@ window.HBSTV_DATABASE = {
           "dollyn",
           "vncx",
           "tamashi",
-          "wentyl",
+          "altair",
           "bonjour"
         ],
         "year": 2024,
@@ -25552,7 +25345,7 @@ window.HBSTV_DATABASE = {
           "dollyn",
           "vncx",
           "tamashi",
-          "wentyl",
+          "altair",
           "bonjour"
         ],
         "year": 2024,
@@ -25577,7 +25370,7 @@ window.HBSTV_DATABASE = {
         "t1o",
         "vncx",
         "exotic",
-        "atlair"
+        "altair"
       ],
       "mvps": [
         "tamashi"
@@ -25723,7 +25516,7 @@ window.HBSTV_DATABASE = {
         "mirezz",
         "wiem",
         "bezdarnost",
-        "anxiety",
+        "amber",
         "pala4",
         "rawrry",
         "sawpai"
@@ -25847,9 +25640,8 @@ window.HBSTV_DATABASE = {
           "bondrewd",
           "invoke",
           "krein",
-          "locas",
-          "mainya",
           "salty",
+          "tenz",
           "xzr"
         ],
         "year": 2023,
@@ -26228,9 +26020,9 @@ window.HBSTV_DATABASE = {
         "oskar"
       ],
       "evps": [
+        "benji",
         "gah",
         "kmx",
-        "michi",
         "misuuta",
         "salty",
         "scr1mx",
@@ -26259,12 +26051,11 @@ window.HBSTV_DATABASE = {
       ],
       "roster": [
         "krein",
-        "mainya",
+        "tenz",
         "bondrewd",
         "salty",
         "invoke",
         "benji",
-        "locas",
         "xzr"
       ],
       "mvps": [
@@ -27013,8 +26804,8 @@ window.HBSTV_DATABASE = {
       "evps": [
         "alfa",
         "ez4raizee",
+        "ezeq",
         "link",
-        "nifty",
         "niko",
         "oskar",
         "pushechny",
@@ -30359,7 +30150,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "invoke",
-          "name": "INVOKE",
+          "name": "Invoke",
           "years": [
             2025
           ],
@@ -31120,8 +30911,8 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
-          "id": "atlair",
-          "name": "Atlair",
+          "id": "altair",
+          "name": "Altair",
           "years": [
             2024
           ],
@@ -32418,6 +32209,7 @@ window.HBSTV_DATABASE = {
             2024
           ],
           "sources": [
+            "top-1-teams-of-years",
             "events-2024"
           ]
         },
@@ -32498,17 +32290,6 @@ window.HBSTV_DATABASE = {
         {
           "id": "vncx",
           "name": "Vncx",
-          "years": [
-            2024
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "events-2024"
-          ]
-        },
-        {
-          "id": "wentyl",
-          "name": "Wentyl",
           "years": [
             2024
           ],
@@ -33690,16 +33471,6 @@ window.HBSTV_DATABASE = {
         {
           "id": "mts",
           "name": "MTS",
-          "years": [
-            2024
-          ],
-          "sources": [
-            "events-2024"
-          ]
-        },
-        {
-          "id": "nekiz",
-          "name": "nekiz",
           "years": [
             2024
           ],
@@ -35501,7 +35272,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "benji",
-          "name": "benji",
+          "name": "Benji",
           "years": [
             2025
           ],
@@ -35841,16 +35612,6 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
-          "id": "anarchy",
-          "name": "Anarchy",
-          "years": [
-            2024
-          ],
-          "sources": [
-            "events-2024"
-          ]
-        },
-        {
           "id": "cheaprain",
           "name": "Cheaprain",
           "years": [
@@ -35863,16 +35624,6 @@ window.HBSTV_DATABASE = {
         {
           "id": "covisk",
           "name": "CovisK",
-          "years": [
-            2024
-          ],
-          "sources": [
-            "events-2024"
-          ]
-        },
-        {
-          "id": "darc",
-          "name": "D´Arc",
           "years": [
             2024
           ],
@@ -35903,6 +35654,16 @@ window.HBSTV_DATABASE = {
         {
           "id": "lucky",
           "name": "Lucky",
+          "years": [
+            2024
+          ],
+          "sources": [
+            "events-2024"
+          ]
+        },
+        {
+          "id": "marvin",
+          "name": "Marvin",
           "years": [
             2024
           ],
@@ -36796,28 +36557,18 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
-          "id": "locas",
-          "name": "Locas",
-          "years": [
-            2023
-          ],
-          "sources": [
-            "events-2023"
-          ]
-        },
-        {
-          "id": "mainya",
-          "name": "Mainya",
-          "years": [
-            2023
-          ],
-          "sources": [
-            "events-2023"
-          ]
-        },
-        {
           "id": "salty",
           "name": "Salty",
+          "years": [
+            2023
+          ],
+          "sources": [
+            "events-2023"
+          ]
+        },
+        {
+          "id": "tenz",
+          "name": "TENZ",
           "years": [
             2023
           ],
@@ -37247,8 +36998,9 @@ window.HBSTV_DATABASE = {
       "name": "AST 2020",
       "aliases": [
         "ASTRALIS",
+        "AST 2020",
         "ast",
-        "AST 2020"
+        "ast2020"
       ],
       "titles": [
         {
@@ -38414,6 +38166,16 @@ window.HBSTV_DATABASE = {
       ],
       "members": [
         {
+          "id": "altair",
+          "name": "Altair",
+          "years": [
+            2025
+          ],
+          "sources": [
+            "events-2025"
+          ]
+        },
+        {
           "id": "jest",
           "name": "Jest",
           "years": [
@@ -38476,16 +38238,6 @@ window.HBSTV_DATABASE = {
         {
           "id": "tamashi",
           "name": "Tamashi",
-          "years": [
-            2025
-          ],
-          "sources": [
-            "events-2025"
-          ]
-        },
-        {
-          "id": "wentyl",
-          "name": "Wentyl",
           "years": [
             2025
           ],
@@ -39354,8 +39106,8 @@ window.HBSTV_DATABASE = {
       ],
       "members": [
         {
-          "id": "anxiety",
-          "name": "Anxiety",
+          "id": "amber",
+          "name": "Amber",
           "years": [
             2024
           ],

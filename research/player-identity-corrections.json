@@ -16,10 +16,10 @@
   },
   "ezeq": {
     "name": "Ezeq",
+    "nationality": "BR",
     "realName": "Ezequiel",
     "retired": true,
-    "active": false,
-    "nationality": "BR"
+    "active": false
   },
   "cheaprain": {
     "name": "CheapRain",
@@ -193,20 +193,12 @@
     "name": "Amber",
     "nationality": "BR"
   },
-  "anarchy": {
-    "name": "Anarchy",
-    "nationality": "BR"
-  },
   "ancelita": {
     "name": "Ancelita",
     "nationality": "BR"
   },
   "anju": {
     "name": "Anju",
-    "nationality": "BR"
-  },
-  "anxiety": {
-    "name": "Anxiety",
     "nationality": "BR"
   },
   "atk": {
@@ -263,10 +255,6 @@
   },
   "covisk": {
     "name": "CovisK",
-    "nationality": "BR"
-  },
-  "darc": {
-    "name": "D´Arc",
     "nationality": "BR"
   },
   "dark": {
@@ -413,16 +401,8 @@
     "name": "Neguin",
     "nationality": "BR"
   },
-  "nekiz": {
-    "name": "nekiz",
-    "nationality": "BR"
-  },
   "nesk": {
     "name": "NESK",
-    "nationality": "BR"
-  },
-  "nifty": {
-    "name": "NIFTY",
     "nationality": "BR"
   },
   "nishimiyaa": {
@@ -592,5 +572,24 @@
   "zori": {
     "name": "Zori",
     "nationality": "BR"
+  },
+  "altair": {
+    "name": "Altair"
+  },
+  "marvin": {
+    "name": "Marvin",
+    "nationality": "BR"
+  },
+  "benji": {
+    "name": "Benji"
+  },
+  "tenz": {
+    "name": "TENZ"
+  },
+  "bonjour": {
+    "name": "Bonjour"
+  },
+  "invoke": {
+    "name": "Invoke"
   }
 }

@@ -1,16 +1,14 @@
 # Nacionalidades pendentes
 
-274 perfis conferidos; 75 sem nacionalidade exibida; 199 com nacionalidade disponível.
+264 perfis conferidos; 69 sem nacionalidade exibida; 195 com nacionalidade disponível.
 
 Preencha o país ao lado de cada nick.
 
 - `Zont1x — 
-- 2good — 
 - Akashi — 
 - Altair — 
 - Alucard — 
 - ArroW — 
-- Atlair — 
 - Benji — 
 - BENZ1N — 
 - BLEEDING EYE — 
@@ -34,11 +32,8 @@ Preencha o país ao lado de cada nick.
 - kento — 
 - Ler1x — 
 - LINK — 
-- Locas — 
 - LORDCE — 
-- Mainya — 
 - Metro — 
-- Michi — 
 - Micho — 
 - mistery — 
 - MovingON — 
@@ -72,7 +67,6 @@ Preencha o país ao lado de cada nick.
 - VuekO — 
 - W1nzZ — 
 - WARTHOG — 
-- Wentyl — 
 - WenzZ — 
 - Whitday — 
 - whiteday — 

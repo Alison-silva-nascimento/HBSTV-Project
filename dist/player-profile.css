@@ -1,0 +1,50 @@
+.unified-player-profile{--profile-bg:#1e2d38;--profile-panel:#223440;--profile-tile:#2a4051;--profile-border:#465c6f;--profile-text:#e0ecf5;--profile-muted:#adc4d6;--profile-accent:#b8d8ee;--profile-active:#304d62;background:var(--profile-bg);color:var(--profile-text)}
+.unified-player-profile.is-hall-of-fame{--profile-bg:#201f1c;--profile-panel:#282720;--profile-tile:#302d24;--profile-border:#6d5c3b;--profile-text:#eee8d9;--profile-muted:#c5b58d;--profile-accent:#e3c889;--profile-active:#393326}
+.unified-player-profile .hof-identity{background:var(--profile-panel);border-color:var(--profile-border)}
+.unified-player-profile.is-hall-of-fame .hof-identity{background:repeating-linear-gradient(158deg,transparent 0 29px,#c7a46109 30px 32px,transparent 34px 62px),radial-gradient(ellipse at 30% 0,#393126,#151515 65%)}
+.unified-player-profile .hof-bio h2,.unified-player-profile .hof-bio>.eyebrow{color:var(--profile-accent)}
+.unified-player-profile .hof-facts>div{border-color:var(--profile-border)}
+.unified-player-profile .hof-facts dt{color:var(--profile-muted)}
+.unified-player-profile .hof-player-label{background:var(--profile-accent);color:var(--profile-bg)}
+.unified-player-profile .hof-view-tabs{background:var(--profile-panel);border-color:var(--profile-border);margin-bottom:0}
+.unified-player-profile .hof-view-tabs button{color:var(--profile-muted)}
+.unified-player-profile .hof-view-tabs button[aria-selected=true]{color:var(--profile-accent);background:var(--profile-active);border-color:var(--profile-accent)}
+.unified-player-profile .gp-metrics{grid-template-columns:repeat(4,minmax(0,1fr));background:var(--profile-panel);border-color:var(--profile-border)}
+.unified-player-profile .gp-metrics>div{border-color:var(--profile-border);border-bottom:0;min-width:0}
+.unified-player-profile .gp-metrics b{color:var(--profile-text)}
+.unified-player-profile.is-hall-of-fame .gp-metrics b{color:var(--profile-accent)}
+.unified-player-profile .gp-metrics span{color:var(--profile-muted)}
+.unified-player-profile .gp-section{background:var(--profile-bg);border-color:var(--profile-border)}
+.unified-player-profile .gp-section-head h3{color:var(--profile-text)}
+.unified-player-profile .gp-section-head>span{color:var(--profile-muted)}
+.unified-player-profile .gp-trophy-gallery .gp-title.gp-trophy,.unified-player-profile .gp-teams.gp-team-gallery>.gp-team-tile,.unified-player-profile .gp-ranks>span,.unified-player-profile .gp-awards a,.unified-player-profile .gp-award-record{background:var(--profile-tile);border-color:var(--profile-border);color:var(--profile-text)}
+.unified-player-profile .gp-trophy-gallery .gp-trophy-org,.unified-player-profile .gp-teams.gp-team-gallery strong,.unified-player-profile .gp-ranks b{color:var(--profile-text)}
+.unified-player-profile .gp-trophy-gallery .gp-trophy-year,.unified-player-profile .gp-teams.gp-team-gallery small,.unified-player-profile .gp-ranks small,.unified-player-profile .gp-empty,.unified-player-profile .gp-awards small{color:var(--profile-muted)}
+.unified-player-profile .gp-trophy-gallery .gp-trophy>.gp-award-kind{background:var(--profile-accent);color:var(--profile-bg)}
+.unified-player-profile .gp-source-note{background:var(--profile-panel);color:var(--profile-muted)}
+.gp-awards .gp-award-record{display:flex;gap:13px;align-items:center;border:1px solid;padding:14px}
+.gp-award-record>span{font-size:25px;color:var(--profile-accent)}
+.gp-award-record>div{flex:1;min-width:0}
+.gp-award-record strong{display:block;font-size:13px;line-height:1.6}
+.gp-award-record small{display:block;font-size:10px;margin-top:5px}
+.unified-player-profile .hof-player-stats{background:var(--profile-bg);padding-top:10px}
+.unified-player-profile .ps-heading h3,.unified-player-profile .ps-heading .eyebrow,.unified-player-profile .ps-career h4,.unified-player-profile .ps-career b{color:var(--profile-accent)}
+.unified-player-profile .ps-status{border-color:var(--profile-border);color:var(--profile-muted)}
+.unified-player-profile .ps-dashboard{background:var(--profile-panel);border-color:var(--profile-border)}
+.unified-player-profile .ps-portrait{background:var(--profile-tile);border-color:var(--profile-border)}
+.unified-player-profile .ps-skill,.unified-player-profile .ps-career>div>div{background:var(--profile-tile);border-color:var(--profile-border)}
+.unified-player-profile .ps-skill summary,.unified-player-profile .ps-skill p,.unified-player-profile .ps-note,.unified-player-profile .ps-source{color:var(--profile-text)}
+.unified-player-profile .ps-skill summary small,.unified-player-profile .ps-career span{color:var(--profile-muted)}
+.unified-player-profile .ps-skill-track{background:var(--profile-border)}
+.unified-player-profile .ps-skill-track>span{background:var(--profile-accent)}
+.unified-player-profile .ps-career{border-color:var(--profile-border)}
+@media(max-width:700px){.unified-player-profile .gp-section{padding:18px 12px}.unified-player-profile .gp-metrics>div{padding:10px 6px}.unified-player-profile .gp-metrics b{font-size:23px}.unified-player-profile .gp-metrics span{font-size:8px;line-height:1.4}.unified-player-profile .gp-section-head{gap:8px}.unified-player-profile .gp-section-head h3{font-size:15px}.unified-player-profile .gp-section-head>span{font-size:8px}.unified-player-profile .ps-metrics{border-color:var(--profile-border)}}
+
+.hof-facts .profile-top20-row dd{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:3px 7px;max-width:82%;text-align:right}
+.profile-top20-result{display:inline-flex;align-items:baseline;gap:3px;white-space:nowrap}
+.profile-top20-result b{font-size:inherit;font-weight:600;color:inherit}
+.profile-top20-result small{font-size:.85em;opacity:.78;color:inherit}
+
+.hof-major-evp-badge{display:inline-block;padding:4px 6px;background:#35546c;border:1px solid #799ab3;color:#e7f1f8;font-size:9px;font-weight:700;white-space:nowrap;line-height:1.3}
+.unified-player-profile .hof-major-mvp-badge,.unified-player-profile .hof-major-evp-badge{background:var(--profile-active);border:1px solid var(--profile-border);color:var(--profile-accent)}
+@media(max-width:700px){.hof-major-evp-badge{font-size:7px;padding:3px 4px}}

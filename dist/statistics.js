@@ -8,7 +8,7 @@ const metrics = {
   players: {
     titles: ['Títulos', 'Conquistas das fichas de torneios e do Hall of Fame, contadas uma vez por edição.', 'event'],
     majors: ['Majors conquistados', 'Títulos de Major identificados nas fichas e no Hall of Fame.', 'event'],
-    mvps: ['MVPs', 'Premiações por torneio. Na visão geral, inclui os totais históricos do Hall of Fame.', 'event'],
+    mvps: ['MVPs', 'Premiações MVP documentadas por edição cadastrada.', 'event'],
     evps: ['EVPs', 'Premiações EVP documentadas por edição.', 'event'],
     mvs: ['MVS · Melhor sniper', 'Premiações de melhor sniper registradas nas fichas dos torneios.', 'event'],
     awards: ['Awards individuais', 'Categorias de premiação individual vencidas por temporada.', 'year'],
@@ -108,10 +108,9 @@ function playerValue(player) {
     case 'titles':
     case 'majors': return playerTitleRecords(player).length;
     case 'mvps': {
-      const count = distinct(player.mvps).filter(record => matches(record)).length;
-      return year || organizer ? count : Math.max(count, Number(player.hall?.mvps) || 0);
+      return window.getPlayerAwardRecords(player,'mvps').filter(record => matches(record)).length;
     }
-    case 'evps': return distinct(player.evps).filter(record => matches(record)).length;
+    case 'evps': return window.getPlayerAwardRecords(player,'evps').filter(record => matches(record)).length;
     case 'mvs': return distinct(player.mvs || []).filter(record => matches(record)).length;
     case 'awards': return distinct(player.awards).filter(record => matches(record, false)).length;
     case 'top20': return new Set(player.rankings.filter(record => matches(record, false)).map(record => record.year)).size;

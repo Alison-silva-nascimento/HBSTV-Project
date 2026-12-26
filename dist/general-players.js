@@ -31,6 +31,18 @@ window.getPlayerTitleRecords = (player, fallback = []) => {
   }
   return rows.sort((a,b) => b.year - a.year);
 };
+window.getPlayerAwardRecords = (player, kind) => {
+ if(!player || !['mvps','evps','mvs'].includes(kind))return [];
+ const H=window.HBSTV,registered=H?.db?.events;
+ const rows=new Map();
+ for(const record of player[kind]||[]){
+   const event=H?.event(record.id)||registered?.find(event=>event.id===record.id);
+   if(registered && (!event || !event[kind]?.includes(player.id)))continue;
+   rows.set(event?.id||record.id,event?{...record,id:event.id,title:event.title,year:event.year,major:event.major}:record);
+ }
+ for(const event of registered||[])if(event[kind]?.includes(player.id))rows.set(event.id,{id:event.id,title:event.title,year:event.year,major:event.major,source:'owner-confirmed'});
+ return [...rows.values()].sort((a,b)=>b.year-a.year||a.title.localeCompare(b.title,'pt-BR'));
+};
 window.renderPlayerTitleCards = (player, fallback = []) => {
   const rows = window.getPlayerTitleRecords(player, fallback);
   return `<section class="gp-section"><div class="gp-section-head"><h3>Títulos conquistados</h3><span>${rows.length} REGISTROS</span></div>${events(rows,'TÍTULO')}</section>`;
@@ -80,11 +92,46 @@ window.renderDocumentedPlayerAwards = player => {
     .filter(([, , records]) => records?.length)
     .map(([heading, kind, records]) => `<section class="gp-section"><div class="gp-section-head"><h3>${heading}</h3><span>${records.length} REGISTROS</span></div>${events(records,kind)}</section>`).join('');
 };
-window.showRegisteredPlayerProfile=id=>{
-const p=records.get(key(id));if(!p)return false;
-document.querySelector('#detail').classList.remove('image-dialog');document.querySelector('#detail').classList.add('profile-dialog','registered-player-dialog');
-showDetail(`<div class="hof-profile gp-profile${p.hallOfFame?' is-hall-of-fame':''}"><div class="hof-identity"><div class="hof-portrait${window.getPlayerPortrait?.(p.name)?' has-player-photo':''}" role="img" aria-label="${window.getPlayerPortrait?.(p.name)?'Retrato':'Silhueta padrão'} de ${esc(p.name)}">${window.renderPlayerPortrait?.(p.name)||''}<span class="hof-player-label">JOGADOR</span><span class="hof-portrait-footer">HISTÓRICO COMPETITIVO<br><b>HBSTV.ORG</b></span></div><div class="hof-bio"><span class="eyebrow">${esc(p.epithet||(p.hallOfFame?'HBSTV · HALL OF FAME':'HBSTV · JOGADOR REGISTRADO'))}</span><h2>${esc(p.name)}</h2><p class="hof-real-name">${esc(p.realNames.at(-1)||'Histórico nos registros competitivos')}</p>${window.renderPlayerProfileFacts(p)}</div></div>${window.renderPlayerAchievementRibbon?.(p)||''}<div class="gp-metrics"><div><b>${window.getPlayerTitleRecords(p).length}</b><span>Títulos registrados</span></div><div><b>${p.mvps.length}</b><span>MVPs</span></div><div><b>${p.evps.length}</b><span>EVPs</span></div><div><b>${p.rankings.length}</b><span>Top 20 anuais</span></div></div>${window.renderPlayerTitleCards(p)}${window.renderPlayerTeamCards(p)}<section class="gp-section"><div class="gp-section-head"><h3>MVPs</h3><span>${p.mvps.length} REGISTROS</span></div>${events(p.mvps,'MVP')}</section><section class="gp-section"><div class="gp-section-head"><h3>EVPs</h3><span>${p.evps.length} REGISTROS</span></div>${events(p.evps,'EVP')}</section>${p.mvs?.length?'<section class="gp-section"><div class="gp-section-head"><h3>MVS · Melhor sniper</h3></div>'+events(p.mvs,'MVS')+'</section>':''}<section class="gp-section"><div class="gp-section-head"><h3>Top 20 · Histórico anual</h3><span>${p.rankings.length} APARIÇÕES</span></div>${p.rankings.length?`<div class="gp-ranks">${p.rankings.map(r=>`<span><b>#${r.rank}</b><small>${r.year}</small></span>`).join('')}</div>`:'<p class="gp-empty">NO TOP 20 INDICATION</p>'}</section><section class="gp-section"><div class="gp-section-head"><h3>Awards vencidos</h3><span>${p.awards.length} REGISTROS</span></div>${p.awards.length?`<div class="gp-awards">${p.awards.map(r=>`<a href="#acervo/${r.source}" data-entity-close><span aria-hidden="true">♜</span><div><strong>${esc(r.category)}</strong><small>${r.year} · ${esc(r.series)}</small></div><i>↗</i></a>`).join('')}</div>`:empty}</section><p class="gp-source-note">Dados dos torneios e rankings registrados. Títulos são atribuídos quando o jogador consta na escalação campeã. MVPs e EVPs são contados por campeonato; MVS não entra nessas contagens. Campos sem registro não indicam ausência de conquistas.</p></div>`);
-return true;
+window.isHallOfFamePlayer = player => !!player && (player.hallOfFame === true || (typeof players !== 'undefined' && players.some(p => key(p.name) === player.id)));
+window.renderUnifiedPlayerProfile = (p, summary = {}) => {
+ const hallOfFame = summary.isHallOfFame ?? window.isHallOfFamePlayer(p);
+ const titles = window.getPlayerTitleRecords(p, summary.titles || []);
+ const rankings = summary.rankings || p.rankings;
+ const mvpRecords=window.getPlayerAwardRecords(p,'mvps'),evpRecords=window.getPlayerAwardRecords(p,'evps');
+ const mvps=mvpRecords.length;
+ const realName = p.realNames.at(-1) || summary.realName || '';
+ const awards = [...p.awards];
+ for(const award of summary.legacyAwards || [])for(const year of award.years){
+   if(!awards.some(row => row.year === year && row.category === award.category))awards.push({category:award.category,year});
+ }
+ awards.sort((a,b)=>b.year-a.year||a.category.localeCompare(b.category,'pt-BR'));
+ const performanceSummary = {...summary,titleCount:titles.length,mvps,rankings,realName,isHallOfFame:hallOfFame};
+ const awardContent = awards.length ? `<div class="gp-awards">${awards.map(row=>{
+   const body=`<span aria-hidden="true">♜</span><div><strong>${esc(row.category)}</strong><small>${row.year}${row.series?' · '+esc(row.series):''}</small></div>`;
+   return row.source ? `<a href="#acervo/${esc(row.source)}" data-entity-close>${body}<i>↗</i></a>` : `<div class="gp-award-record">${body}</div>`;
+ }).join('')}</div>` : empty;
+ return `<div class="hof-profile gp-profile unified-player-profile${hallOfFame?' is-hall-of-fame':''}">
+ <div class="hof-identity"><div class="hof-portrait${window.getPlayerPortrait?.(p.name)?' has-player-photo':''}" role="img" aria-label="Retrato de ${esc(p.name)}">${window.renderPlayerPortrait?.(p.name)||''}<span class="hof-player-label">${hallOfFame?'HoF':'JOGADOR'}</span><span class="hof-portrait-footer">HBSTV.ORG</span></div><div class="hof-bio"><span class="eyebrow">HBSTV · PERFIL DE JOGADOR</span><h2>${esc(p.name)}</h2>${realName?`<p class="hof-real-name">${esc(realName)}</p>`:''}${window.renderPlayerProfileFacts(p,performanceSummary)}</div></div>
+ ${window.renderHofStatsNavigation()}
+ <div data-hof-panel="overview" role="tabpanel" aria-label="Perfil">
+ ${window.renderPlayerAchievementRibbon?.(p)||''}
+ <div class="gp-metrics"><div><b>${titles.length}</b><span>Títulos registrados</span></div><div><b>${mvps}</b><span>MVPs</span></div><div><b>${evpRecords.length}</b><span>EVPs</span></div><div><b>${rankings.length}</b><span>Top 20 anuais</span></div></div>
+ ${awards.length?`<section class="gp-section"><div class="gp-section-head"><h3>Awards vencidos</h3><span>${awards.length} REGISTROS</span></div>${awardContent}</section>`:''}
+ <section class="gp-section"><div class="gp-section-head"><h3>MVPs</h3><span>${mvpRecords.length} REGISTROS</span></div>${events(mvpRecords,'MVP')}</section>
+ <section class="gp-section"><div class="gp-section-head"><h3>EVPs</h3><span>${evpRecords.length} REGISTROS</span></div>${events(evpRecords,'EVP')}</section>
+ ${p.mvs?.length?`<section class="gp-section"><div class="gp-section-head"><h3>MVS · Melhor sniper</h3><span>${p.mvs.length} REGISTROS</span></div>${events(p.mvs,'MVS')}</section>`:''}
+
+
+ ${window.renderPlayerTitleCards(p,summary.titles||[])}${window.renderPlayerTeamCards(p,summary.teams||[])}
+ <p class="gp-source-note">Dados do acervo competitivo do HBSTV. MVPs e EVPs são contados por campeonato; MVS não entra nessas contagens. Campos sem registro não indicam ausência de conquistas.</p>
+ </div>${window.renderHofPlayerStats(p,performanceSummary)}</div>`;
 };
+window.showRegisteredPlayerProfile=id=>{
+ const p=records.get(key(id));if(!p)return false;
+ document.querySelector('#detail').classList.remove('image-dialog');document.querySelector('#detail').classList.add('profile-dialog','registered-player-dialog');
+ showDetail(window.renderUnifiedPlayerProfile(p));
+ return true;
+};
+
 document.querySelector('#detail').addEventListener('close',()=>document.querySelector('#detail').classList.remove('registered-player-dialog'));
 })();

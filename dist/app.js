@@ -31,8 +31,9 @@ function render(){const term=normalizeText($('#search').value.trim()),year=$('#y
   renderPlayerCards(term);
 }
 function renderPlayerCards(term){
+  const mvpTotal=p=>window.getPlayerAwardRecords?.(window.HBSTV?.person(p.name),'mvps').length??0;
   const titleCount=p=>window.getPlayerTitleRecords?.(window.HBSTV?.person(p.name)).length ?? p.titles ?? 0;
-  const ps=players.filter(p=>normalizeText(p.full+' '+p.label+' '+p.text).includes(term)),visible=showAllPlayers||term?ps:ps.slice(0,6);$('#players').innerHTML=visible.length?visible.map(p=>`<button class="player-card" data-player="${players.indexOf(p)}">${window.renderPlayerAvatar(p.name,'avatar '+(p.className||''))}<small>${escapeHtml(p.label)}</small><h3>${escapeHtml(p.name)}</h3><p>${p.mvps?escapeHtml(p.mvps)+' MVPs':''}${titleCount(p)?(p.mvps?' · ':'')+escapeHtml(titleCount(p))+' títulos':''} ↗</p></button>`).join('')+(visible.length<ps.length?`<button id="more-players" class="load-more">Ver os ${ps.length} jogadores do Hall of Fame ↓</button>`:''):'<p class="empty">Nenhum perfil encontrado.</p>';
+  const ps=players.filter(p=>normalizeText(p.full+' '+p.label+' '+p.text).includes(term)),visible=showAllPlayers||term?ps:ps.slice(0,6);$('#players').innerHTML=visible.length?visible.map(p=>`<button class="player-card" data-player="${players.indexOf(p)}">${window.renderPlayerAvatar(p.name,'avatar '+(p.className||''))}<small>${escapeHtml(p.label)}</small><h3>${escapeHtml(p.name)}</h3><p>${mvpTotal(p)?escapeHtml(mvpTotal(p))+' MVPs':''}${titleCount(p)?(mvpTotal(p)?' · ':'')+escapeHtml(titleCount(p))+' títulos':''} ↗</p></button>`).join('')+(visible.length<ps.length?`<button id="more-players" class="load-more">Ver os ${ps.length} jogadores do Hall of Fame ↓</button>`:''):'<p class="empty">Nenhum perfil encontrado.</p>';
 }
 function showDetail(content){$('#detail-content').innerHTML=content;$('#detail').showModal();}
 function fullRecord(blocks){return window.ranksRenderArchiveBlocks?window.ranksRenderArchiveBlocks(blocks):blocks.filter(b=>b.text).map(b=>`<p>${escapeHtml(b.text)}</p>`).join('');}

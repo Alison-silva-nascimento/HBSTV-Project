@@ -8,14 +8,6 @@
     "nationality": ""
   },
   {
-    "id": "2good",
-    "name": "2good",
-    "realNames": [],
-    "hallOfFame": false,
-    "profile": "#jogador/2good",
-    "nationality": ""
-  },
-  {
     "id": "akashi",
     "name": "Akashi",
     "realNames": [],
@@ -45,14 +37,6 @@
     "realNames": [],
     "hallOfFame": false,
     "profile": "#jogador/arrow",
-    "nationality": ""
-  },
-  {
-    "id": "atlair",
-    "name": "Atlair",
-    "realNames": [],
-    "hallOfFame": false,
-    "profile": "#jogador/atlair",
     "nationality": ""
   },
   {
@@ -240,14 +224,6 @@
     "nationality": ""
   },
   {
-    "id": "locas",
-    "name": "Locas",
-    "realNames": [],
-    "hallOfFame": false,
-    "profile": "#jogador/locas",
-    "nationality": ""
-  },
-  {
     "id": "lordce",
     "name": "LORDCE",
     "realNames": [],
@@ -256,27 +232,11 @@
     "nationality": ""
   },
   {
-    "id": "mainya",
-    "name": "Mainya",
-    "realNames": [],
-    "hallOfFame": false,
-    "profile": "#jogador/mainya",
-    "nationality": ""
-  },
-  {
     "id": "metro",
     "name": "Metro",
     "realNames": [],
     "hallOfFame": false,
     "profile": "#jogador/metro",
-    "nationality": ""
-  },
-  {
-    "id": "michi",
-    "name": "Michi",
-    "realNames": [],
-    "hallOfFame": false,
-    "profile": "#jogador/michi",
     "nationality": ""
   },
   {
@@ -543,14 +503,6 @@
     "realNames": [],
     "hallOfFame": false,
     "profile": "#jogador/warthog",
-    "nationality": ""
-  },
-  {
-    "id": "wentyl",
-    "name": "Wentyl",
-    "realNames": [],
-    "hallOfFame": false,
-    "profile": "#jogador/wentyl",
     "nationality": ""
   },
   {

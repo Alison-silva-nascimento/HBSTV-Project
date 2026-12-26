@@ -57,7 +57,25 @@ window.HBSTV_PLAYER_INDEX = {
     "gooselp": "Biondi",
     "passaro": "Passarin",
     "perfectt": "Perfect",
-    "nishimiya": "NISHIMIYAA"
+    "nishimiya": "NISHIMIYAA",
+    "altair": "Altair",
+    "wentyl": "Altair",
+    "atlair": "Altair",
+    "amber": "Amber",
+    "anxiety": "Amber",
+    "anarchy": "Amber",
+    "marvin": "Marvin",
+    "darc": "Marvin",
+    "benji": "Benji",
+    "michi": "Benji",
+    "mainya": "TENZ",
+    "money": "Money",
+    "nekiz": "Money",
+    "bonjour": "Bonjour",
+    "2good": "Bonjour",
+    "invoke": "Invoke",
+    "locas": "Invoke",
+    "nifty": "Ezeq"
   },
   "players": [
     {
@@ -76,27 +94,6 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "LLP | STRIKE ONE SEASON 4 [TIER S]",
           "year": 2024,
           "source": "events-2024"
-        }
-      ],
-      "rankings": [],
-      "awards": []
-    },
-    {
-      "id": "2good",
-      "name": "2good",
-      "aliases": [
-        "2good"
-      ],
-      "realNames": [],
-      "teams": [],
-      "titles": [],
-      "mvps": [],
-      "evps": [
-        {
-          "id": "2025:bcnemulabilecup",
-          "title": "BCN | EMULABILE CUP",
-          "year": 2025,
-          "source": "events-2025"
         }
       ],
       "rankings": [],
@@ -1048,10 +1045,26 @@ window.HBSTV_PLAYER_INDEX = {
       "id": "altair",
       "name": "Altair",
       "aliases": [
-        "Altair"
+        "Atlair",
+        "Altair",
+        "Wentyl"
       ],
       "realNames": [],
       "teams": [
+        {
+          "id": "i2n",
+          "name": "I2N",
+          "years": [
+            2025
+          ]
+        },
+        {
+          "id": "d2w",
+          "name": "D2W",
+          "years": [
+            2024
+          ]
+        },
         {
           "id": "miracle",
           "name": "Miracle",
@@ -1068,6 +1081,24 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "titles": [
+        {
+          "id": "2025:bcnimpactleague",
+          "title": "BCN | IMPACT LEAGUE",
+          "year": 2025,
+          "teamId": "i2n",
+          "team": "I2N",
+          "major": false,
+          "source": "events-2025"
+        },
+        {
+          "id": "2024:whlworldrankings2",
+          "title": "WHL | WORLD RANKING S2 [TIER S]",
+          "year": 2024,
+          "teamId": "d2w",
+          "team": "D2W",
+          "major": false,
+          "source": "events-2024"
+        },
         {
           "id": "2024:gzproseriesleague",
           "title": "GAMEZONE | PRO SERIES LEAGUE [TIER S]",
@@ -1143,7 +1174,9 @@ window.HBSTV_PLAYER_INDEX = {
       "id": "amber",
       "name": "Amber",
       "aliases": [
-        "Amber"
+        "Amber",
+        "Anarchy",
+        "Anxiety"
       ],
       "realNames": [],
       "teams": [
@@ -1164,6 +1197,13 @@ window.HBSTV_PLAYER_INDEX = {
         {
           "id": "csl",
           "name": "CSL",
+          "years": [
+            2024
+          ]
+        },
+        {
+          "id": "rs4",
+          "name": "RS4",
           "years": [
             2024
           ]
@@ -1189,6 +1229,15 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "events-2024"
         },
         {
+          "id": "2024:gblstarscups2",
+          "title": "GBL | STARS CUP SEASON 2 [TIER S]",
+          "year": 2024,
+          "teamId": "fenix",
+          "team": "FENIX",
+          "major": false,
+          "source": "events-2024"
+        },
+        {
           "id": "2024:xmsxbstvdreammastersstars",
           "title": "XMS x BSTV | DREAM MASTERS STARS [TIER S]",
           "year": 2024,
@@ -1203,6 +1252,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2024,
           "teamId": "csl",
           "team": "CSL",
+          "major": false,
+          "source": "events-2024"
+        },
+        {
+          "id": "2024:xmsxbstvewcproleague",
+          "title": "XMS x BSTV | EWC PRO LEAGUE [TIER S]",
+          "year": 2024,
+          "teamId": "rs4",
+          "team": "RS4",
           "major": false,
           "source": "events-2024"
         }
@@ -1393,39 +1451,6 @@ window.HBSTV_PLAYER_INDEX = {
       ]
     },
     {
-      "id": "anarchy",
-      "name": "Anarchy",
-      "aliases": [
-        "Anarchy"
-      ],
-      "realNames": [],
-      "teams": [
-        {
-          "id": "fenix",
-          "name": "FENIX",
-          "years": [
-            2024
-          ]
-        }
-      ],
-      "titles": [
-        {
-          "id": "2024:gblstarscups2",
-          "title": "GBL | STARS CUP SEASON 2 [TIER S]",
-          "year": 2024,
-          "teamId": "fenix",
-          "team": "FENIX",
-          "major": false,
-          "source": "events-2024"
-        }
-      ],
-      "mvps": [],
-      "evps": [],
-      "rankings": [],
-      "awards": [],
-      "nationality": "BR"
-    },
-    {
       "id": "ancelita",
       "name": "Ancelita",
       "aliases": [
@@ -1525,39 +1550,6 @@ window.HBSTV_PLAYER_INDEX = {
       "realNames": [],
       "teams": [],
       "titles": [],
-      "mvps": [],
-      "evps": [],
-      "rankings": [],
-      "awards": [],
-      "nationality": "BR"
-    },
-    {
-      "id": "anxiety",
-      "name": "Anxiety",
-      "aliases": [
-        "Anxiety"
-      ],
-      "realNames": [],
-      "teams": [
-        {
-          "id": "rs4",
-          "name": "RS4",
-          "years": [
-            2024
-          ]
-        }
-      ],
-      "titles": [
-        {
-          "id": "2024:xmsxbstvewcproleague",
-          "title": "XMS x BSTV | EWC PRO LEAGUE [TIER S]",
-          "year": 2024,
-          "teamId": "rs4",
-          "team": "RS4",
-          "major": false,
-          "source": "events-2024"
-        }
-      ],
       "mvps": [],
       "evps": [],
       "rankings": [],
@@ -1768,38 +1760,6 @@ window.HBSTV_PLAYER_INDEX = {
       "rankings": [],
       "awards": [],
       "nationality": "BR"
-    },
-    {
-      "id": "atlair",
-      "name": "Atlair",
-      "aliases": [
-        "Atlair"
-      ],
-      "realNames": [],
-      "teams": [
-        {
-          "id": "d2w",
-          "name": "D2W",
-          "years": [
-            2024
-          ]
-        }
-      ],
-      "titles": [
-        {
-          "id": "2024:whlworldrankings2",
-          "title": "WHL | WORLD RANKING S2 [TIER S]",
-          "year": 2024,
-          "teamId": "d2w",
-          "team": "D2W",
-          "major": false,
-          "source": "events-2024"
-        }
-      ],
-      "mvps": [],
-      "evps": [],
-      "rankings": [],
-      "awards": []
     },
     {
       "id": "b1el",
@@ -2031,7 +1991,9 @@ window.HBSTV_PLAYER_INDEX = {
       "name": "Benji",
       "aliases": [
         "Benji",
-        "benji"
+        "benji",
+        "Michi",
+        "MICHI"
       ],
       "realNames": [],
       "teams": [
@@ -2096,7 +2058,14 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "mvps": [],
-      "evps": [],
+      "evps": [
+        {
+          "id": "major:67b535053e8ba3d242da",
+          "title": "RANK S | MajoR LEAGUE 2023 [TIER S+]",
+          "year": 2023,
+          "source": "events-2023"
+        }
+      ],
       "rankings": [],
       "awards": []
     },
@@ -2371,6 +2340,7 @@ window.HBSTV_PLAYER_INDEX = {
       "name": "Bonjour",
       "aliases": [
         "Bonjour",
+        "2good",
         "bonjour"
       ],
       "realNames": [],
@@ -2454,6 +2424,12 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "mvps": [],
       "evps": [
+        {
+          "id": "2025:bcnemulabilecup",
+          "title": "BCN | EMULABILE CUP",
+          "year": 2025,
+          "source": "events-2025"
+        },
         {
           "id": "2024:bcnyallacompass",
           "title": "BCN | YALLA COMPASS 2024 [TIER S]",
@@ -3448,39 +3424,6 @@ window.HBSTV_PLAYER_INDEX = {
       "awards": []
     },
     {
-      "id": "darc",
-      "name": "D´Arc",
-      "aliases": [
-        "D´Arc"
-      ],
-      "realNames": [],
-      "teams": [
-        {
-          "id": "fenix",
-          "name": "FENIX",
-          "years": [
-            2024
-          ]
-        }
-      ],
-      "titles": [
-        {
-          "id": "2024:gblstarscups2",
-          "title": "GBL | STARS CUP SEASON 2 [TIER S]",
-          "year": 2024,
-          "teamId": "fenix",
-          "team": "FENIX",
-          "major": false,
-          "source": "events-2024"
-        }
-      ],
-      "mvps": [],
-      "evps": [],
-      "rankings": [],
-      "awards": [],
-      "nationality": "BR"
-    },
-    {
       "id": "dark",
       "name": "DarK",
       "aliases": [
@@ -4276,6 +4219,7 @@ window.HBSTV_PLAYER_INDEX = {
       "aliases": [
         "Ezeq",
         "EZEQUIEL",
+        "NIFTY",
         "Ezequiel"
       ],
       "realNames": [
@@ -4387,6 +4331,14 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2021,
           "source": "major-history",
           "sourceImage": "assets/archive/007759b02a7d7543b0a1.jpeg",
+          "major": true
+        },
+        {
+          "id": "major:86ed67893904be137a59",
+          "title": "TSL | MAJOR",
+          "year": 2021,
+          "source": "major-history",
+          "sourceImage": "assets/archive/86ed67893904be137a59.jpeg",
           "major": true
         }
       ],
@@ -5327,9 +5279,9 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "awards"
         }
       ],
-      "active": true,
+      "nationality": "BR",
       "retired": false,
-      "nationality": "BR"
+      "active": true
     },
     {
       "id": "gah",
@@ -6811,6 +6763,7 @@ window.HBSTV_PLAYER_INDEX = {
       "name": "Invoke",
       "aliases": [
         "Invoke",
+        "Locas",
         "INVOKE"
       ],
       "realNames": [],
@@ -7983,38 +7936,6 @@ window.HBSTV_PLAYER_INDEX = {
       "awards": []
     },
     {
-      "id": "locas",
-      "name": "Locas",
-      "aliases": [
-        "Locas"
-      ],
-      "realNames": [],
-      "teams": [
-        {
-          "id": "svicious",
-          "name": "Svicious",
-          "years": [
-            2023
-          ]
-        }
-      ],
-      "titles": [
-        {
-          "id": "2023:ranksworlds",
-          "title": "RANK S | WORLDS 2023 [TIER S]",
-          "year": 2023,
-          "teamId": "svicious",
-          "team": "Svicious",
-          "major": false,
-          "source": "events-2023"
-        }
-      ],
-      "mvps": [],
-      "evps": [],
-      "rankings": [],
-      "awards": []
-    },
-    {
       "id": "london",
       "name": "LondoN",
       "aliases": [
@@ -8278,38 +8199,6 @@ window.HBSTV_PLAYER_INDEX = {
       "nationality": "BR"
     },
     {
-      "id": "mainya",
-      "name": "Mainya",
-      "aliases": [
-        "Mainya"
-      ],
-      "realNames": [],
-      "teams": [
-        {
-          "id": "svicious",
-          "name": "Svicious",
-          "years": [
-            2023
-          ]
-        }
-      ],
-      "titles": [
-        {
-          "id": "2023:ranksworlds",
-          "title": "RANK S | WORLDS 2023 [TIER S]",
-          "year": 2023,
-          "teamId": "svicious",
-          "team": "Svicious",
-          "major": false,
-          "source": "events-2023"
-        }
-      ],
-      "mvps": [],
-      "evps": [],
-      "rankings": [],
-      "awards": []
-    },
-    {
       "id": "mambo",
       "name": "Mambo",
       "aliases": [
@@ -8334,6 +8223,39 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "PRIMEIRO COMANDO",
           "major": false,
           "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": [],
+      "nationality": "BR"
+    },
+    {
+      "id": "marvin",
+      "name": "Marvin",
+      "aliases": [
+        "D´Arc"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "fenix",
+          "name": "FENIX",
+          "years": [
+            2024
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2024:gblstarscups2",
+          "title": "GBL | STARS CUP SEASON 2 [TIER S]",
+          "year": 2024,
+          "teamId": "fenix",
+          "team": "FENIX",
+          "major": false,
+          "source": "events-2024"
         }
       ],
       "mvps": [],
@@ -8669,28 +8591,6 @@ window.HBSTV_PLAYER_INDEX = {
       "rankings": [],
       "awards": [],
       "nationality": "BR"
-    },
-    {
-      "id": "michi",
-      "name": "Michi",
-      "aliases": [
-        "Michi",
-        "MICHI"
-      ],
-      "realNames": [],
-      "teams": [],
-      "titles": [],
-      "mvps": [],
-      "evps": [
-        {
-          "id": "major:67b535053e8ba3d242da",
-          "title": "RANK S | MajoR LEAGUE 2023 [TIER S+]",
-          "year": 2023,
-          "source": "events-2023"
-        }
-      ],
-      "rankings": [],
-      "awards": []
     },
     {
       "id": "micho",
@@ -9079,6 +8979,7 @@ window.HBSTV_PLAYER_INDEX = {
       "id": "money",
       "name": "Money",
       "aliases": [
+        "nekiz",
         "Money"
       ],
       "realNames": [],
@@ -9092,6 +8993,15 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "titles": [
+        {
+          "id": "2024:gzproseriesleagues2",
+          "title": "GAMEZONE | PRO SERIES LEAGUE SEASON 2 [TIER S]",
+          "year": 2024,
+          "teamId": "controlz",
+          "team": "CONTROL Z",
+          "major": false,
+          "source": "events-2024"
+        },
         {
           "id": "2024:xmsextrememasters",
           "title": "XMS | EXTREME MASTERS [TIER S]",
@@ -9475,39 +9385,6 @@ window.HBSTV_PLAYER_INDEX = {
       "nationality": "BR"
     },
     {
-      "id": "nekiz",
-      "name": "nekiz",
-      "aliases": [
-        "nekiz"
-      ],
-      "realNames": [],
-      "teams": [
-        {
-          "id": "controlz",
-          "name": "CONTROL Z",
-          "years": [
-            2024
-          ]
-        }
-      ],
-      "titles": [
-        {
-          "id": "2024:gzproseriesleagues2",
-          "title": "GAMEZONE | PRO SERIES LEAGUE SEASON 2 [TIER S]",
-          "year": 2024,
-          "teamId": "controlz",
-          "team": "CONTROL Z",
-          "major": false,
-          "source": "events-2024"
-        }
-      ],
-      "mvps": [],
-      "evps": [],
-      "rankings": [],
-      "awards": [],
-      "nationality": "BR"
-    },
-    {
       "id": "nescau",
       "name": "Nescau",
       "aliases": [
@@ -9615,30 +9492,6 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "rankings": [],
       "awards": []
-    },
-    {
-      "id": "nifty",
-      "name": "NIFTY",
-      "aliases": [
-        "NIFTY"
-      ],
-      "realNames": [],
-      "teams": [],
-      "titles": [],
-      "mvps": [],
-      "evps": [
-        {
-          "id": "major:86ed67893904be137a59",
-          "title": "TSL | MAJOR",
-          "year": 2021,
-          "source": "major-history",
-          "sourceImage": "assets/archive/86ed67893904be137a59.jpeg",
-          "major": true
-        }
-      ],
-      "rankings": [],
-      "awards": [],
-      "nationality": "BR"
     },
     {
       "id": "niko",
@@ -15628,6 +15481,7 @@ window.HBSTV_PLAYER_INDEX = {
       "id": "tenz",
       "name": "TENZ",
       "aliases": [
+        "Mainya",
         "downbad",
         "Downbad",
         "Tenz",
@@ -15635,8 +15489,26 @@ window.HBSTV_PLAYER_INDEX = {
         "TENZ"
       ],
       "realNames": [],
-      "teams": [],
-      "titles": [],
+      "teams": [
+        {
+          "id": "svicious",
+          "name": "Svicious",
+          "years": [
+            2023
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2023:ranksworlds",
+          "title": "RANK S | WORLDS 2023 [TIER S]",
+          "year": 2023,
+          "teamId": "svicious",
+          "team": "Svicious",
+          "major": false,
+          "source": "events-2023"
+        }
+      ],
       "mvps": [],
       "evps": [
         {
@@ -16520,54 +16392,6 @@ window.HBSTV_PLAYER_INDEX = {
       "rankings": [],
       "awards": [],
       "nationality": "BR"
-    },
-    {
-      "id": "wentyl",
-      "name": "Wentyl",
-      "aliases": [
-        "Wentyl"
-      ],
-      "realNames": [],
-      "teams": [
-        {
-          "id": "i2n",
-          "name": "I2N",
-          "years": [
-            2025
-          ]
-        },
-        {
-          "id": "miracle",
-          "name": "Miracle",
-          "years": [
-            2024
-          ]
-        }
-      ],
-      "titles": [
-        {
-          "id": "2025:bcnimpactleague",
-          "title": "BCN | IMPACT LEAGUE",
-          "year": 2025,
-          "teamId": "i2n",
-          "team": "I2N",
-          "major": false,
-          "source": "events-2025"
-        },
-        {
-          "id": "2024:gzproseriesleague",
-          "title": "GAMEZONE | PRO SERIES LEAGUE [TIER S]",
-          "year": 2024,
-          "teamId": "miracle",
-          "team": "Miracle",
-          "major": false,
-          "source": "events-2024"
-        }
-      ],
-      "mvps": [],
-      "evps": [],
-      "rankings": [],
-      "awards": []
     },
     {
       "id": "wenzz",

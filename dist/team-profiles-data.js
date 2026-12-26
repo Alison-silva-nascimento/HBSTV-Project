@@ -1648,7 +1648,7 @@ window.HBSTV_TEAMS = [
       },
       {
         "id": "invoke",
-        "name": "INVOKE",
+        "name": "Invoke",
         "years": [
           2025
         ],
@@ -2409,8 +2409,8 @@ window.HBSTV_TEAMS = [
         ]
       },
       {
-        "id": "atlair",
-        "name": "Atlair",
+        "id": "altair",
+        "name": "Altair",
         "years": [
           2024
         ],
@@ -3683,6 +3683,7 @@ window.HBSTV_TEAMS = [
           2024
         ],
         "sources": [
+          "top-1-teams-of-years",
           "events-2024"
         ]
       },
@@ -3763,17 +3764,6 @@ window.HBSTV_TEAMS = [
       {
         "id": "vncx",
         "name": "Vncx",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "events-2024"
-        ]
-      },
-      {
-        "id": "wentyl",
-        "name": "Wentyl",
         "years": [
           2024
         ],
@@ -4951,16 +4941,6 @@ window.HBSTV_TEAMS = [
       {
         "id": "mts",
         "name": "MTS",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "events-2024"
-        ]
-      },
-      {
-        "id": "nekiz",
-        "name": "nekiz",
         "years": [
           2024
         ],
@@ -6749,7 +6729,7 @@ window.HBSTV_TEAMS = [
       },
       {
         "id": "benji",
-        "name": "benji",
+        "name": "Benji",
         "years": [
           2025
         ],
@@ -7089,16 +7069,6 @@ window.HBSTV_TEAMS = [
         ]
       },
       {
-        "id": "anarchy",
-        "name": "Anarchy",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "events-2024"
-        ]
-      },
-      {
         "id": "cheaprain",
         "name": "Cheaprain",
         "years": [
@@ -7111,16 +7081,6 @@ window.HBSTV_TEAMS = [
       {
         "id": "covisk",
         "name": "CovisK",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "events-2024"
-        ]
-      },
-      {
-        "id": "darc",
-        "name": "D´Arc",
         "years": [
           2024
         ],
@@ -7151,6 +7111,16 @@ window.HBSTV_TEAMS = [
       {
         "id": "lucky",
         "name": "Lucky",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "events-2024"
+        ]
+      },
+      {
+        "id": "marvin",
+        "name": "Marvin",
         "years": [
           2024
         ],
@@ -8036,28 +8006,18 @@ window.HBSTV_TEAMS = [
         ]
       },
       {
-        "id": "locas",
-        "name": "Locas",
-        "years": [
-          2023
-        ],
-        "sources": [
-          "events-2023"
-        ]
-      },
-      {
-        "id": "mainya",
-        "name": "Mainya",
-        "years": [
-          2023
-        ],
-        "sources": [
-          "events-2023"
-        ]
-      },
-      {
         "id": "salty",
         "name": "Salty",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "events-2023"
+        ]
+      },
+      {
+        "id": "tenz",
+        "name": "TENZ",
         "years": [
           2023
         ],
@@ -9634,6 +9594,16 @@ window.HBSTV_TEAMS = [
     ],
     "members": [
       {
+        "id": "altair",
+        "name": "Altair",
+        "years": [
+          2025
+        ],
+        "sources": [
+          "events-2025"
+        ]
+      },
+      {
         "id": "jest",
         "name": "Jest",
         "years": [
@@ -9696,16 +9666,6 @@ window.HBSTV_TEAMS = [
       {
         "id": "tamashi",
         "name": "Tamashi",
-        "years": [
-          2025
-        ],
-        "sources": [
-          "events-2025"
-        ]
-      },
-      {
-        "id": "wentyl",
-        "name": "Wentyl",
         "years": [
           2025
         ],
@@ -10572,8 +10532,8 @@ window.HBSTV_TEAMS = [
     ],
     "members": [
       {
-        "id": "anxiety",
-        "name": "Anxiety",
+        "id": "amber",
+        "name": "Amber",
         "years": [
           2024
         ],
