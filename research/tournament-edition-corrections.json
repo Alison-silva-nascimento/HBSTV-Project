@@ -29,5 +29,69 @@
       "AdreN",
       "FeeH"
     ]
+  },
+  {
+    "previousId": "2021:suvohloftuscups3",
+    "id": "2021:suvohloftuscups3",
+    "title": "SUVOH | LOFTUS CUP S3",
+    "year": 2021,
+    "teamId": "csl",
+    "roster": []
+  },
+  {
+    "previousId": "2019:gsetoc",
+    "id": "2019:gsetoc",
+    "title": "GSE | TOC 3.0",
+    "year": 2019,
+    "teamId": "tsy2019",
+    "roster": []
+  },
+  {
+    "previousId": "2019:gseproleague",
+    "id": "2019:gseproleague",
+    "title": "GSE | Pro League Season 2",
+    "year": 2019,
+    "teamId": "tsy2019",
+    "roster": []
+  },
+  {
+    "previousId": "2019:gseevolutionchampionshipi",
+    "id": "2019:gseevolutionchampionshipi",
+    "title": "GSE | Evolution Championship I",
+    "year": 2019,
+    "teamId": "gc2019",
+    "roster": []
+  },
+  {
+    "previousId": "2020:gseproleague",
+    "id": "2020:gseproleague",
+    "title": "GSE | Pro League Season 3",
+    "year": 2020,
+    "teamId": "pentaesports",
+    "roster": []
+  },
+  {
+    "previousId": "2020:gsetour",
+    "id": "2020:gsetour",
+    "title": "GSE | Tour III",
+    "year": 2020,
+    "teamId": "pentaesports",
+    "roster": []
+  },
+  {
+    "previousId": "2020:gseevolutionchampionship",
+    "id": "2020:gseevolutionchampionship",
+    "title": "GSE | Evolution Championship III",
+    "year": 2020,
+    "teamId": "vanx",
+    "roster": [
+      "Oskar",
+      "Scuba",
+      "Force",
+      "Bale",
+      "SpinarD",
+      "zMAT",
+      "iNovate"
+    ]
   }
 ]

@@ -493,5 +493,107 @@
     ],
     "rosterConfirmed": true,
     "source": "Campeão e elenco confirmados pelo responsável pelo site. Sem MVP ou EVPs registrados nesta edição."
+  },
+  {
+    "team": "GC 2019",
+    "year": 2019,
+    "titles": [
+      "GSE | Evolution Championship I 2019"
+    ],
+    "players": [],
+    "rosterConfirmed": false,
+    "source": "Campeão confirmado pelo responsável pelo site. Escalação campeã ainda não informada."
+  },
+  {
+    "team": "GO",
+    "year": 2019,
+    "titles": [
+      "GSE | Evolution Championship II 2019"
+    ],
+    "players": [],
+    "rosterConfirmed": false,
+    "source": "Campeão confirmado pelo responsável pelo site. Escalação campeã ainda não informada."
+  },
+  {
+    "team": "PC",
+    "year": 2019,
+    "titles": [
+      "GSE | Pro League Season 1 2019"
+    ],
+    "players": [
+      "HITLERZINHO",
+      "Monstter",
+      "Flusha",
+      "Laranjo",
+      "Carp3dieM"
+    ],
+    "rosterConfirmed": true,
+    "source": "Campeão confirmado pelo responsável pelo site. Elenco confirmado."
+  },
+  {
+    "team": "SP3T",
+    "year": 2020,
+    "titles": [
+      "TSL | WORLD PRO LEAGUE 2020"
+    ],
+    "players": [
+      "4i20",
+      "4kkp",
+      "ArroW",
+      "Passarin",
+      "Nescau",
+      "PaGe"
+    ],
+    "rosterConfirmed": true,
+    "source": "Campeão confirmado pelo responsável; elenco SP3T 2020 informado anteriormente."
+  },
+  {
+    "team": "CRZ",
+    "year": 2020,
+    "titles": [
+      "GSE | Masters Inverno"
+    ],
+    "players": [
+      "Force",
+      "Mineiro",
+      "Scuba",
+      "Seven",
+      "Tabsenn"
+    ],
+    "rosterConfirmed": true,
+    "source": "Campeã e elenco da Masters Inverno 2020 confirmados pelo responsável pelo site."
+  },
+  {
+    "team": "TZ",
+    "year": 2019,
+    "titles": [
+      "GSE | TUES Season 2"
+    ],
+    "players": [
+      "Aerial",
+      "ScreaM",
+      "gowther",
+      "Kioshima",
+      "Dolly"
+    ],
+    "rosterConfirmed": true,
+    "source": "Campeã e elenco confirmados pelo responsável pelo site."
+  },
+  {
+    "team": "GO",
+    "year": 2019,
+    "titles": [
+      "GSE | Evolution Championship II MINOR"
+    ],
+    "players": [
+      "Aerial",
+      "Fomezero",
+      "Yoda",
+      "Lucas",
+      "Teco",
+      "YaGaM"
+    ],
+    "rosterConfirmed": true,
+    "source": "Edição MINOR distinta da Evolution Championship II; campeão e elenco confirmados pelo responsável pelo site."
   }
 ]

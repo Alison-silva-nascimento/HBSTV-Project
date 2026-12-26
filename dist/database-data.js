@@ -268,6 +268,15 @@ window.HBSTV_DATABASE = {
           "source": "major-history"
         },
         {
+          "id": "2020:tslworldproleague",
+          "title": "TSL | WORLD PRO LEAGUE 2020",
+          "year": 2020,
+          "teamId": "sp3t",
+          "team": "SP3T",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "major:ba4b48dba7cb6e5526a7",
           "title": "TSL | MAJOR PREMIERE",
           "year": 2018,
@@ -341,6 +350,13 @@ window.HBSTV_DATABASE = {
         {
           "id": "2020:tslrenovatedgameleague",
           "title": "TSL | Renovated Game League",
+          "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:tslworldproleague",
+          "title": "TSL | WORLD PRO LEAGUE 2020",
           "year": 2020,
           "major": false,
           "source": "owner-confirmed"
@@ -462,6 +478,20 @@ window.HBSTV_DATABASE = {
           "title": "WHL | Z TOURNOMENT",
           "year": 2023,
           "source": "events-2023"
+        },
+        {
+          "id": "2021:suvohloftuscups3",
+          "title": "SUVOH | LOFTUS CUP S3",
+          "year": 2021,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:gseproleague",
+          "title": "GSE | Pro League Season 3",
+          "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2018:tslcbbs20",
@@ -885,6 +915,15 @@ window.HBSTV_DATABASE = {
       ],
       "titles": [
         {
+          "id": "2020:tslworldproleague",
+          "title": "TSL | WORLD PRO LEAGUE 2020",
+          "year": 2020,
+          "teamId": "sp3t",
+          "team": "SP3T",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2018:tslcbbs10",
           "title": "TSL | CBBS 1.0",
           "year": 2018,
@@ -923,6 +962,13 @@ window.HBSTV_DATABASE = {
       ],
       "mvps": [],
       "evps": [
+        {
+          "id": "2020:tslworldproleague",
+          "title": "TSL | WORLD PRO LEAGUE 2020",
+          "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2018:tslmajorcup",
           "title": "TSL | MAJOR CUP",
@@ -980,8 +1026,8 @@ window.HBSTV_DATABASE = {
           "source": "hall-of-fame-3"
         },
         {
-          "id": "hof:2020:TSL:worldproleague",
-          "title": "TSL  | WORLD PRO LEAGUE 2020",
+          "id": "2020:tslworldproleague",
+          "title": "TSL | WORLD PRO LEAGUE 2020",
           "year": 2020,
           "organizer": "TSL",
           "major": false,
@@ -1114,7 +1160,15 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         }
       ],
-      "mvps": [],
+      "mvps": [
+        {
+          "id": "2019:gseproleague",
+          "title": "GSE | Pro League Season 2",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "evps": [
         {
           "id": "2020:acecup",
@@ -1127,6 +1181,13 @@ window.HBSTV_DATABASE = {
           "id": "2020:lcbproleague",
           "title": "LCB | Pro League",
           "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gseevolutionchampionshipii",
+          "title": "GSE | Evolution Championship II",
+          "year": 2019,
           "major": false,
           "source": "owner-confirmed"
         }
@@ -1162,8 +1223,8 @@ window.HBSTV_DATABASE = {
           "source": "hall-of-fame"
         },
         {
-          "id": "2019:gseproleague",
-          "title": "GSE | Pro League 2019",
+          "id": "hof:2019:GSE:proleague",
+          "title": "GSE | PRO LEAGUE 2019",
           "year": 2019,
           "organizer": "GSE",
           "major": false,
@@ -1219,7 +1280,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2020:gsetour",
-          "title": "GSE | Tour",
+          "title": "GSE | Tour III",
           "year": 2020,
           "organizer": "GSE",
           "major": false,
@@ -1258,6 +1319,13 @@ window.HBSTV_DATABASE = {
       "realNames": [],
       "teams": [
         {
+          "id": "go",
+          "name": "GO",
+          "years": [
+            2019
+          ]
+        },
+        {
           "id": "st",
           "name": "SAINTS TEAM",
           "years": [
@@ -1274,6 +1342,24 @@ window.HBSTV_DATABASE = {
       ],
       "titles": [
         {
+          "id": "2019:gseevolutionchampionshipiiminor",
+          "title": "GSE | Evolution Championship II MINOR",
+          "year": 2019,
+          "teamId": "go",
+          "team": "GO",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetuess2",
+          "title": "GSE | TUES Season 2",
+          "year": 2019,
+          "teamId": "thunderzgaming",
+          "team": "THUNDERZ GAMING",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2019:tslcbbs30",
           "title": "TSL | CBBS 3.0",
           "year": 2019,
@@ -1283,8 +1369,37 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         }
       ],
-      "mvps": [],
+      "mvps": [
+        {
+          "id": "2019:gseevolutionchampionshipiiminor",
+          "title": "GSE | Evolution Championship II MINOR",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetoc",
+          "title": "GSE | TOC 3.0",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "evps": [
+        {
+          "id": "2019:gseevolutionchampionshipii",
+          "title": "GSE | Evolution Championship II",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetuess2",
+          "title": "GSE | TUES Season 2",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2019:tslcbbs30",
           "title": "TSL | CBBS 3.0",
@@ -1721,15 +1836,15 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
-          "id": "fenix",
-          "name": "FENIX",
+          "id": "csl",
+          "name": "CSL",
           "years": [
             2024
           ]
         },
         {
-          "id": "csl",
-          "name": "CSL",
+          "id": "fenix",
+          "name": "FENIX",
           "years": [
             2024
           ]
@@ -2036,8 +2151,8 @@ window.HBSTV_DATABASE = {
           "source": "hall-of-fame"
         },
         {
-          "id": "2019:gsetoc",
-          "title": "GSE | TOC 2019",
+          "id": "hof:2019:GSE:toc",
+          "title": "GSE | TOC  2019",
           "year": 2019,
           "organizer": "GSE",
           "major": false,
@@ -2068,8 +2183,8 @@ window.HBSTV_DATABASE = {
           "source": "hall-of-fame"
         },
         {
-          "id": "2019:gseproleague",
-          "title": "GSE | Pro League 2019",
+          "id": "hof:2019:GSE:proleague",
+          "title": "GSE | PRO LEAGUE 2019",
           "year": 2019,
           "organizer": "GSE",
           "major": false,
@@ -2261,6 +2376,29 @@ window.HBSTV_DATABASE = {
       "topFiveTeams": []
     },
     {
+      "id": "another",
+      "name": "AnotheR",
+      "aliases": [
+        "AnotheR"
+      ],
+      "realNames": [],
+      "teams": [],
+      "titles": [],
+      "mvps": [],
+      "evps": [
+        {
+          "id": "2021:suvohloftuscups3",
+          "title": "SUVOH | LOFTUS CUP S3",
+          "year": 2021,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
       "id": "arrow",
       "name": "ArroW",
       "aliases": [
@@ -2269,15 +2407,15 @@ window.HBSTV_DATABASE = {
       "realNames": [],
       "teams": [
         {
-          "id": "v7",
-          "name": "V7",
+          "id": "sp3t",
+          "name": "SP3T",
           "years": [
             2020
           ]
         },
         {
-          "id": "sp3t",
-          "name": "SP3T",
+          "id": "v7",
+          "name": "V7",
           "years": [
             2020
           ]
@@ -2292,6 +2430,15 @@ window.HBSTV_DATABASE = {
           "team": "V7",
           "major": false,
           "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:tslworldproleague",
+          "title": "TSL | WORLD PRO LEAGUE 2020",
+          "year": 2020,
+          "teamId": "sp3t",
+          "team": "SP3T",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -2299,6 +2446,13 @@ window.HBSTV_DATABASE = {
         {
           "id": "2020:tslsupercopaleaders",
           "title": "TSL | SUPERCOPA LEADERS",
+          "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:tslworldproleague",
+          "title": "TSL | WORLD PRO LEAGUE 2020",
           "year": 2020,
           "major": false,
           "source": "owner-confirmed"
@@ -2344,7 +2498,15 @@ window.HBSTV_DATABASE = {
         }
       ],
       "mvps": [],
-      "evps": [],
+      "evps": [
+        {
+          "id": "2019:gselocstarsleaguei",
+          "title": "GSE | LoC Stars League I",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "rankings": [
         {
           "year": 2020,
@@ -2682,7 +2844,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2020:gseevolutionchampionship",
-          "title": "GSE | Evolution Championship 2020",
+          "title": "GSE | Evolution Championship III",
           "year": 2020,
           "teamId": "vanx",
           "team": "VANX",
@@ -2718,7 +2880,22 @@ window.HBSTV_DATABASE = {
         }
       ],
       "mvps": [],
-      "evps": [],
+      "evps": [
+        {
+          "id": "2020:gseproleague",
+          "title": "GSE | Pro League Season 3",
+          "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gseevolutionchampionshipiiminor",
+          "title": "GSE | Evolution Championship II MINOR",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "rankings": [
         {
           "year": 2020,
@@ -2994,6 +3171,52 @@ window.HBSTV_DATABASE = {
           "rank": 2
         }
       ]
+    },
+    {
+      "id": "bezia",
+      "name": "Bezia",
+      "aliases": [
+        "Bezia"
+      ],
+      "realNames": [],
+      "teams": [],
+      "titles": [],
+      "mvps": [],
+      "evps": [
+        {
+          "id": "2020:gseproleague",
+          "title": "GSE | Pro League Season 3",
+          "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
+      "id": "biceps",
+      "name": "Biceps",
+      "aliases": [
+        "Biceps"
+      ],
+      "realNames": [],
+      "teams": [],
+      "titles": [],
+      "mvps": [],
+      "evps": [
+        {
+          "id": "2019:gsetuess2",
+          "title": "GSE | TUES Season 2",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
     },
     {
       "id": "biondi",
@@ -3514,8 +3737,8 @@ window.HBSTV_DATABASE = {
           "source": "hall-of-fame-3"
         },
         {
-          "id": "2019:gseproleague",
-          "title": "GSE | Pro League 2019",
+          "id": "hof:2019:GSE:proleague",
+          "title": "GSE | PRO LEAGUE 2019",
           "year": 2019,
           "organizer": "GSE",
           "major": false,
@@ -3659,7 +3882,15 @@ window.HBSTV_DATABASE = {
         }
       ],
       "mvps": [],
-      "evps": [],
+      "evps": [
+        {
+          "id": "2021:suvohloftuscups3",
+          "title": "SUVOH | LOFTUS CUP S3",
+          "year": 2021,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "rankings": [],
       "awards": [],
       "nationality": "BR",
@@ -3939,6 +4170,13 @@ window.HBSTV_DATABASE = {
         {
           "id": "2021:pnlpeninsulacup",
           "title": "PNL | Peninsula Cup",
+          "year": 2021,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2021:suvohloftuscups3",
+          "title": "SUVOH | LOFTUS CUP S3",
           "year": 2021,
           "major": false,
           "source": "owner-confirmed"
@@ -4231,6 +4469,15 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         },
         {
+          "id": "2019:gseproleagues1",
+          "title": "GSE | Pro League Season 1",
+          "year": 2019,
+          "teamId": "primeirocomando",
+          "team": "PRIMEIRO COMANDO",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2019:tslnodusleague",
           "title": "TSL | NODUS LEAGUE",
           "year": 2019,
@@ -4246,6 +4493,13 @@ window.HBSTV_DATABASE = {
           "id": "2020:tslsupercopaleaders",
           "title": "TSL | SUPERCOPA LEADERS",
           "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetoc",
+          "title": "GSE | TOC 3.0",
+          "year": 2019,
           "major": false,
           "source": "owner-confirmed"
         },
@@ -4378,6 +4632,7 @@ window.HBSTV_DATABASE = {
         "Cheaprain",
         "Lucas",
         "CheapRaiN",
+        "LucasTZ",
         "CheapRain"
       ],
       "realNames": [
@@ -4410,6 +4665,13 @@ window.HBSTV_DATABASE = {
           "name": "FENIX",
           "years": [
             2024
+          ]
+        },
+        {
+          "id": "go",
+          "name": "GO",
+          "years": [
+            2019
           ]
         }
       ],
@@ -4458,6 +4720,15 @@ window.HBSTV_DATABASE = {
           "team": "FENIX",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2019:gseevolutionchampionshipiiminor",
+          "title": "GSE | Evolution Championship II MINOR",
+          "year": 2019,
+          "teamId": "go",
+          "team": "GO",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [
@@ -4480,6 +4751,34 @@ window.HBSTV_DATABASE = {
           "title": "GBL | STARS CUP SEASON 2",
           "year": 2024,
           "source": "events-2024"
+        },
+        {
+          "id": "2019:gseevolutionchampionshipii",
+          "title": "GSE | Evolution Championship II",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gseevolutionchampionshipiiminor",
+          "title": "GSE | Evolution Championship II MINOR",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetoc",
+          "title": "GSE | TOC 3.0",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetuess2",
+          "title": "GSE | TUES Season 2",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2019:tslcbbs30",
@@ -4880,6 +5179,29 @@ window.HBSTV_DATABASE = {
       ]
     },
     {
+      "id": "dekoh",
+      "name": "DekoH",
+      "aliases": [
+        "DekoH"
+      ],
+      "realNames": [],
+      "teams": [],
+      "titles": [],
+      "mvps": [],
+      "evps": [
+        {
+          "id": "2020:gsemastersinverno",
+          "title": "GSE | Masters Inverno",
+          "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
       "id": "demzo",
       "name": "Demzo",
       "aliases": [
@@ -4960,6 +5282,20 @@ window.HBSTV_DATABASE = {
           "major": true
         },
         {
+          "id": "2019:gseproleague",
+          "title": "GSE | Pro League Season 2",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetoc",
+          "title": "GSE | TOC 3.0",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2019:tslapsleague",
           "title": "TSL | APS Pro Series",
           "year": 2019,
@@ -4993,6 +5329,84 @@ window.HBSTV_DATABASE = {
       "rankings": [],
       "awards": [],
       "topFiveTeams": []
+    },
+    {
+      "id": "dolar",
+      "name": "Dolar",
+      "aliases": [
+        "Dolar"
+      ],
+      "realNames": [],
+      "teams": [],
+      "titles": [],
+      "mvps": [],
+      "evps": [
+        {
+          "id": "2019:gseevolutionchampionshipii",
+          "title": "GSE | Evolution Championship II",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
+      "id": "dolly",
+      "name": "Dolly",
+      "aliases": [
+        "Dolly"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "thunderzgaming",
+          "name": "THUNDERZ GAMING",
+          "years": [
+            2019
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2019:gsetuess2",
+          "title": "GSE | TUES Season 2",
+          "year": 2019,
+          "teamId": "thunderzgaming",
+          "team": "THUNDERZ GAMING",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [
+        {
+          "id": "2019:gseproleague",
+          "title": "GSE | Pro League Season 2",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetoc",
+          "title": "GSE | TOC 3.0",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": [
+        {
+          "teamId": "thunderzgaming",
+          "name": "THUNDERZ GAMING",
+          "year": 2019,
+          "rank": 4
+        }
+      ]
     },
     {
       "id": "dollyn",
@@ -5304,6 +5718,13 @@ window.HBSTV_DATABASE = {
       ],
       "mvps": [],
       "evps": [
+        {
+          "id": "2019:gseproleague",
+          "title": "GSE | Pro League Season 2",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2019:tslforcefield",
           "title": "TSL | Force Field League",
@@ -5968,7 +6389,7 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2019:gseproleague",
-          "title": "GSE | Pro League 2019",
+          "title": "GSE | Pro League Season 2",
           "year": 2019,
           "teamId": "tsy2019",
           "team": "TSY",
@@ -5977,7 +6398,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2019:gsetoc",
-          "title": "GSE | TOC 2019",
+          "title": "GSE | TOC 3.0",
           "year": 2019,
           "teamId": "tsy2019",
           "team": "TSY",
@@ -6135,15 +6556,15 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
-          "id": "tecz2019",
-          "name": "TECZ 2019",
+          "id": "gc2019",
+          "name": "GC 2019",
           "years": [
             2019
           ]
         },
         {
-          "id": "gc2019",
-          "name": "GC 2019",
+          "id": "tecz2019",
+          "name": "TECZ 2019",
           "years": [
             2019
           ]
@@ -6170,7 +6591,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2019:gseproleague",
-          "title": "GSE | Pro League 2019",
+          "title": "GSE | Pro League Season 2",
           "year": 2019,
           "teamId": "tsy2019",
           "team": "TSY",
@@ -6179,7 +6600,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2019:gsetoc",
-          "title": "GSE | TOC 2019",
+          "title": "GSE | TOC 3.0",
           "year": 2019,
           "teamId": "tsy2019",
           "team": "TSY",
@@ -6461,6 +6882,46 @@ window.HBSTV_DATABASE = {
       ]
     },
     {
+      "id": "flusha",
+      "name": "Flusha",
+      "aliases": [
+        "Flusha"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "primeirocomando",
+          "name": "PRIMEIRO COMANDO",
+          "years": [
+            2019
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2019:gseproleagues1",
+          "title": "GSE | Pro League Season 1",
+          "year": 2019,
+          "teamId": "primeirocomando",
+          "team": "PRIMEIRO COMANDO",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": [
+        {
+          "teamId": "primeirocomando",
+          "name": "PRIMEIRO COMANDO",
+          "year": 2019,
+          "rank": 3
+        }
+      ]
+    },
+    {
       "id": "fnx",
       "name": "FNX",
       "aliases": [
@@ -6663,10 +7124,18 @@ window.HBSTV_DATABASE = {
       "id": "fomezero",
       "name": "Fomezero",
       "aliases": [
-        "Fomezero"
+        "Fomezero",
+        "Fome"
       ],
       "realNames": [],
       "teams": [
+        {
+          "id": "go",
+          "name": "GO",
+          "years": [
+            2019
+          ]
+        },
         {
           "id": "crazyshadows",
           "name": "CRAZY SHADOWS",
@@ -6677,6 +7146,15 @@ window.HBSTV_DATABASE = {
       ],
       "titles": [
         {
+          "id": "2019:gseevolutionchampionshipiiminor",
+          "title": "GSE | Evolution Championship II MINOR",
+          "year": 2019,
+          "teamId": "go",
+          "team": "GO",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2018:tslmajorcupoctober",
           "title": "TSL | MAJOR CUP OCTOBER",
           "year": 2018,
@@ -6686,11 +7164,40 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         }
       ],
-      "mvps": [],
+      "mvps": [
+        {
+          "id": "2019:gseevolutionchampionshipii",
+          "title": "GSE | Evolution Championship II",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "evps": [
+        {
+          "id": "2019:gseevolutionchampionshipiiminor",
+          "title": "GSE | Evolution Championship II MINOR",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2019:gsehpls3",
           "title": "GSE | Hardness Pro League Season 3",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gseproleague",
+          "title": "GSE | Pro League Season 2",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetoc",
+          "title": "GSE | TOC 3.0",
           "year": 2019,
           "major": false,
           "source": "owner-confirmed"
@@ -6760,6 +7267,13 @@ window.HBSTV_DATABASE = {
       ],
       "mvps": [],
       "evps": [
+        {
+          "id": "2019:gselocstarsleaguei",
+          "title": "GSE | LoC Stars League I",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2019:tslforcefield",
           "title": "TSL | Force Field League",
@@ -6837,6 +7351,13 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
+          "id": "crz",
+          "name": "CRZ",
+          "years": [
+            2020
+          ]
+        },
+        {
           "id": "selecaobr2020",
           "name": "SELEÇÃO BR 2020",
           "years": [
@@ -6856,10 +7377,19 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2020:gseevolutionchampionship",
-          "title": "GSE | Evolution Championship 2020",
+          "title": "GSE | Evolution Championship III",
           "year": 2020,
           "teamId": "vanx",
           "team": "VANX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:gsemastersinverno",
+          "title": "GSE | Masters Inverno",
+          "year": 2020,
+          "teamId": "crz",
+          "team": "CRZ",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -6921,6 +7451,20 @@ window.HBSTV_DATABASE = {
           "title": "GSE | MAJOR Adrenaline",
           "year": 2020,
           "major": true,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:gsemastersinverno",
+          "title": "GSE | Masters Inverno",
+          "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:gseproleague",
+          "title": "GSE | Pro League Season 3",
+          "year": 2020,
+          "major": false,
           "source": "owner-confirmed"
         }
       ],
@@ -7022,7 +7566,22 @@ window.HBSTV_DATABASE = {
           "source": "major-history"
         }
       ],
-      "mvps": [],
+      "mvps": [
+        {
+          "id": "2020:gselocstarsleagueii",
+          "title": "GSE | LoC Stars League II",
+          "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetuess2",
+          "title": "GSE | TUES Season 2",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "evps": [
         {
           "id": "2023:whlesls2",
@@ -7043,6 +7602,13 @@ window.HBSTV_DATABASE = {
           "source": "major-history",
           "sourceImage": "assets/archive/007759b02a7d7543b0a1.jpeg",
           "major": true
+        },
+        {
+          "id": "2020:gseproleague",
+          "title": "GSE | Pro League Season 3",
+          "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "rankings": [
@@ -7073,16 +7639,8 @@ window.HBSTV_DATABASE = {
           "source": "hall-of-fame"
         },
         {
-          "id": "2019:gsetoc",
+          "id": "hof:2019:GSE:toc",
           "title": "GSE | TOC 2019",
-          "year": 2019,
-          "organizer": "GSE",
-          "major": false,
-          "source": "hall-of-fame"
-        },
-        {
-          "id": "hof:2019:GSE:tuesseason2",
-          "title": "GSE | TUES SEASON 2 2019",
           "year": 2019,
           "organizer": "GSE",
           "major": false,
@@ -7750,6 +8308,46 @@ window.HBSTV_DATABASE = {
           "name": "SDP Interlude",
           "year": 2024,
           "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "gowther",
+      "name": "gowther",
+      "aliases": [
+        "gowther"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "thunderzgaming",
+          "name": "THUNDERZ GAMING",
+          "years": [
+            2019
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2019:gsetuess2",
+          "title": "GSE | TUES Season 2",
+          "year": 2019,
+          "teamId": "thunderzgaming",
+          "team": "THUNDERZ GAMING",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": [
+        {
+          "teamId": "thunderzgaming",
+          "name": "THUNDERZ GAMING",
+          "year": 2019,
+          "rank": 4
         }
       ]
     },
@@ -8845,8 +9443,26 @@ window.HBSTV_DATABASE = {
         "HITLERZINHO"
       ],
       "realNames": [],
-      "teams": [],
-      "titles": [],
+      "teams": [
+        {
+          "id": "primeirocomando",
+          "name": "PRIMEIRO COMANDO",
+          "years": [
+            2019
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2019:gseproleagues1",
+          "title": "GSE | Pro League Season 1",
+          "year": 2019,
+          "teamId": "primeirocomando",
+          "team": "PRIMEIRO COMANDO",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "mvps": [],
       "evps": [
         {
@@ -8861,7 +9477,14 @@ window.HBSTV_DATABASE = {
       "rankings": [],
       "awards": [],
       "nationality": "BR",
-      "topFiveTeams": []
+      "topFiveTeams": [
+        {
+          "teamId": "primeirocomando",
+          "name": "PRIMEIRO COMANDO",
+          "year": 2019,
+          "rank": 3
+        }
+      ]
     },
     {
       "id": "inovate",
@@ -8916,7 +9539,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2020:gseevolutionchampionship",
-          "title": "GSE | Evolution Championship 2020",
+          "title": "GSE | Evolution Championship III",
           "year": 2020,
           "teamId": "vanx",
           "team": "VANX",
@@ -10139,6 +10762,29 @@ window.HBSTV_DATABASE = {
       "topFiveTeams": []
     },
     {
+      "id": "kermit",
+      "name": "Kermit",
+      "aliases": [
+        "Kermit"
+      ],
+      "realNames": [],
+      "teams": [],
+      "titles": [],
+      "mvps": [],
+      "evps": [
+        {
+          "id": "2019:gsetoc",
+          "title": "GSE | TOC 3.0",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
       "id": "kjaerbye",
       "name": "Kjaerbye",
       "aliases": [
@@ -10754,6 +11400,29 @@ window.HBSTV_DATABASE = {
       "topFiveTeams": []
     },
     {
+      "id": "l1nk",
+      "name": "L1NK",
+      "aliases": [
+        "L1NK"
+      ],
+      "realNames": [],
+      "teams": [],
+      "titles": [],
+      "mvps": [],
+      "evps": [
+        {
+          "id": "2020:tslworldproleague",
+          "title": "TSL | WORLD PRO LEAGUE 2020",
+          "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
       "id": "lako",
       "name": "Lako",
       "aliases": [
@@ -10828,6 +11497,46 @@ window.HBSTV_DATABASE = {
       "topFiveTeams": []
     },
     {
+      "id": "laranjo",
+      "name": "Laranjo",
+      "aliases": [
+        "Laranjo"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "primeirocomando",
+          "name": "PRIMEIRO COMANDO",
+          "years": [
+            2019
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2019:gseproleagues1",
+          "title": "GSE | Pro League Season 1",
+          "year": 2019,
+          "teamId": "primeirocomando",
+          "team": "PRIMEIRO COMANDO",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": [
+        {
+          "teamId": "primeirocomando",
+          "name": "PRIMEIRO COMANDO",
+          "year": 2019,
+          "rank": 3
+        }
+      ]
+    },
+    {
       "id": "ler1x",
       "name": "Ler1x",
       "aliases": [
@@ -10843,6 +11552,29 @@ window.HBSTV_DATABASE = {
           "title": "RANK S | WORLDS 2023",
           "year": 2023,
           "source": "events-2023"
+        }
+      ],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
+      "id": "licky",
+      "name": "Licky",
+      "aliases": [
+        "Licky"
+      ],
+      "realNames": [],
+      "teams": [],
+      "titles": [],
+      "mvps": [],
+      "evps": [
+        {
+          "id": "2019:gsetoc",
+          "title": "GSE | TOC 3.0",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "rankings": [],
@@ -10940,6 +11672,29 @@ window.HBSTV_DATABASE = {
           "source": "major-history",
           "sourceImage": "assets/archive/7713f3c1b8fa50d7e849.jpeg",
           "major": true
+        }
+      ],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
+      "id": "lothbrock",
+      "name": "Lothbrock",
+      "aliases": [
+        "Lothbrock"
+      ],
+      "realNames": [],
+      "teams": [],
+      "titles": [],
+      "mvps": [],
+      "evps": [
+        {
+          "id": "2019:gsetoc",
+          "title": "GSE | TOC 3.0",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "rankings": [],
@@ -11518,6 +12273,13 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "major": true,
           "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gselocstarsleaguei",
+          "title": "GSE | LoC Stars League I",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "rankings": [],
@@ -11633,6 +12395,39 @@ window.HBSTV_DATABASE = {
           "source": "events-2023"
         }
       ],
+      "evps": [],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
+      "id": "mineiro",
+      "name": "Mineiro",
+      "aliases": [
+        "Mineiro"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "crz",
+          "name": "CRZ",
+          "years": [
+            2020
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2020:gsemastersinverno",
+          "title": "GSE | Masters Inverno",
+          "year": 2020,
+          "teamId": "crz",
+          "team": "CRZ",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
       "evps": [],
       "rankings": [],
       "awards": [],
@@ -12197,6 +12992,13 @@ window.HBSTV_DATABASE = {
       "mvps": [],
       "evps": [
         {
+          "id": "2019:gsetoc",
+          "title": "GSE | TOC 3.0",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2018:tslmajorcupoctober",
           "title": "TSL | MAJOR CUP OCTOBER",
           "year": 2018,
@@ -12224,6 +13026,46 @@ window.HBSTV_DATABASE = {
           "teamId": "real",
           "name": "REAL",
           "year": 2017,
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "monstter",
+      "name": "Monstter",
+      "aliases": [
+        "Monstter"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "primeirocomando",
+          "name": "PRIMEIRO COMANDO",
+          "years": [
+            2019
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2019:gseproleagues1",
+          "title": "GSE | Pro League Season 1",
+          "year": 2019,
+          "teamId": "primeirocomando",
+          "team": "PRIMEIRO COMANDO",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": [
+        {
+          "teamId": "primeirocomando",
+          "name": "PRIMEIRO COMANDO",
+          "year": 2019,
           "rank": 3
         }
       ]
@@ -12631,15 +13473,15 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
-          "id": "pentaesports",
-          "name": "PENTA eSports",
+          "id": "sp3t",
+          "name": "SP3T",
           "years": [
             2020
           ]
         },
         {
-          "id": "sp3t",
-          "name": "SP3T",
+          "id": "pentaesports",
+          "name": "PENTA eSports",
           "years": [
             2020
           ]
@@ -12670,6 +13512,15 @@ window.HBSTV_DATABASE = {
           "team": "SELEÇÃO BR 2020",
           "major": false,
           "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:tslworldproleague",
+          "title": "TSL | WORLD PRO LEAGUE 2020",
+          "year": 2020,
+          "teamId": "sp3t",
+          "team": "SP3T",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -12677,6 +13528,13 @@ window.HBSTV_DATABASE = {
         {
           "id": "2020:tslrenovatedgameleague",
           "title": "TSL | Renovated Game League",
+          "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:tslworldproleague",
+          "title": "TSL | WORLD PRO LEAGUE 2020",
           "year": 2020,
           "major": false,
           "source": "owner-confirmed"
@@ -12695,18 +13553,6 @@ window.HBSTV_DATABASE = {
         {
           "id": "2020:acecup",
           "title": "ACE | Cup Season 1",
-          "year": 2020,
-          "team": "PENTA eSports"
-        },
-        {
-          "id": "2020:gseproleague",
-          "title": "GSE | 1.PRO LEAGUE 2020",
-          "year": 2020,
-          "team": "PENTA eSports"
-        },
-        {
-          "id": "2020:gsetour",
-          "title": "GSE | Tour",
           "year": 2020,
           "team": "PENTA eSports"
         },
@@ -13486,6 +14332,29 @@ window.HBSTV_DATABASE = {
       ]
     },
     {
+      "id": "noty",
+      "name": "Noty",
+      "aliases": [
+        "Noty"
+      ],
+      "realNames": [],
+      "teams": [],
+      "titles": [],
+      "mvps": [
+        {
+          "id": "2019:gselocstarsleaguei",
+          "title": "GSE | LoC Stars League I",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "evps": [],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
       "id": "noway",
       "name": "Noway",
       "aliases": [
@@ -13535,6 +14404,13 @@ window.HBSTV_DATABASE = {
           "title": "WHL | ELETRONIC SPORTS LEAGUE SEASON 2",
           "year": 2023,
           "source": "events-2023"
+        },
+        {
+          "id": "2021:suvohloftuscups3",
+          "title": "SUVOH | LOFTUS CUP S3",
+          "year": 2021,
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "rankings": [],
@@ -13750,7 +14626,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2020:gseevolutionchampionship",
-          "title": "GSE | Evolution Championship 2020",
+          "title": "GSE | Evolution Championship III",
           "year": 2020,
           "teamId": "vanx",
           "team": "VANX",
@@ -13928,6 +14804,13 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "major": true,
           "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:gsetour",
+          "title": "GSE | Tour III",
+          "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "rankings": [
@@ -13993,8 +14876,8 @@ window.HBSTV_DATABASE = {
           "source": "hall-of-fame"
         },
         {
-          "id": "2020:gseevolutionchampionship",
-          "title": "GSE | Evolution Championship 2020",
+          "id": "hof:2020:GSE:evolutionchampionship",
+          "title": "GSE  | Evolution Championship 2020",
           "year": 2020,
           "organizer": "GSE",
           "major": false,
@@ -14302,6 +15185,15 @@ window.HBSTV_DATABASE = {
       ],
       "titles": [
         {
+          "id": "2020:tslworldproleague",
+          "title": "TSL | WORLD PRO LEAGUE 2020",
+          "year": 2020,
+          "teamId": "sp3t",
+          "team": "SP3T",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2017:tslmajorcup",
           "title": "TSL | MAJOR CUP",
           "year": 2017,
@@ -14426,7 +15318,15 @@ window.HBSTV_DATABASE = {
         }
       ],
       "mvps": [],
-      "evps": [],
+      "evps": [
+        {
+          "id": "2020:gselocstarsleagueii",
+          "title": "GSE | LoC Stars League II",
+          "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "rankings": [],
       "awards": [],
       "nationality": "BR",
@@ -14630,10 +15530,34 @@ window.HBSTV_DATABASE = {
           "team": "SAINTS TEAM",
           "major": false,
           "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:tslworldproleague",
+          "title": "TSL | WORLD PRO LEAGUE 2020",
+          "year": 2020,
+          "teamId": "sp3t",
+          "team": "SP3T",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
-      "evps": [],
+      "evps": [
+        {
+          "id": "2020:tslworldproleague",
+          "title": "TSL | WORLD PRO LEAGUE 2020",
+          "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gselocstarsleaguei",
+          "title": "GSE | LoC Stars League I",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "rankings": [],
       "awards": [],
       "nationality": "BR",
@@ -15659,15 +16583,15 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
-          "id": "tecz2019",
-          "name": "TECZ 2019",
+          "id": "gc2019",
+          "name": "GC 2019",
           "years": [
             2019
           ]
         },
         {
-          "id": "gc2019",
-          "name": "GC 2019",
+          "id": "tecz2019",
+          "name": "TECZ 2019",
           "years": [
             2019
           ]
@@ -15781,6 +16705,24 @@ window.HBSTV_DATABASE = {
           "source": "major-history"
         },
         {
+          "id": "2020:gseproleague",
+          "title": "GSE | Pro League Season 3",
+          "year": 2020,
+          "teamId": "pentaesports",
+          "team": "PENTA eSports",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:gsetour",
+          "title": "GSE | Tour III",
+          "year": 2020,
+          "teamId": "pentaesports",
+          "team": "PENTA eSports",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2020:tslmundial",
           "title": "TSL | MUNDIAL 2020",
           "year": 2020,
@@ -15809,7 +16751,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2019:gseproleague",
-          "title": "GSE | Pro League 2019",
+          "title": "GSE | Pro League Season 2",
           "year": 2019,
           "teamId": "tsy2019",
           "team": "TSY",
@@ -15818,7 +16760,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2019:gsetoc",
-          "title": "GSE | TOC 2019",
+          "title": "GSE | TOC 3.0",
           "year": 2019,
           "teamId": "tsy2019",
           "team": "TSY",
@@ -15864,20 +16806,6 @@ window.HBSTV_DATABASE = {
         {
           "id": "2019:gsehpls3",
           "title": "GSE | Hardness Pro League Season 3",
-          "year": 2019,
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2019:gseproleague",
-          "title": "GSE | Pro League 2019",
-          "year": 2019,
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2019:gsetoc",
-          "title": "GSE | TOC 2019",
           "year": 2019,
           "major": false,
           "source": "owner-confirmed"
@@ -15964,6 +16892,20 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         },
         {
+          "id": "2020:gseproleague",
+          "title": "GSE | Pro League Season 3",
+          "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:gsetour",
+          "title": "GSE | Tour III",
+          "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2020:lcbproleague",
           "title": "LCB | Pro League",
           "year": 2020,
@@ -15974,6 +16916,13 @@ window.HBSTV_DATABASE = {
           "id": "2020:tslrenovatedgameleague",
           "title": "TSL | Renovated Game League",
           "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gseevolutionchampionshipii",
+          "title": "GSE | Evolution Championship II",
+          "year": 2019,
           "major": false,
           "source": "owner-confirmed"
         },
@@ -16051,8 +17000,8 @@ window.HBSTV_DATABASE = {
           "source": "hall-of-fame"
         },
         {
-          "id": "2019:gsetoc",
-          "title": "GSE | TOC 2019",
+          "id": "hof:2019:GSE:toc",
+          "title": "GSE | TOC  2019",
           "year": 2019,
           "organizer": "GSE",
           "major": false,
@@ -16075,8 +17024,8 @@ window.HBSTV_DATABASE = {
           "source": "hall-of-fame"
         },
         {
-          "id": "2019:gseproleague",
-          "title": "GSE | Pro League 2019",
+          "id": "hof:2019:GSE:proleague",
+          "title": "GSE | PRO LEAGUE 2019",
           "year": 2019,
           "organizer": "GSE",
           "major": false,
@@ -16132,7 +17081,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2020:gsetour",
-          "title": "GSE | Tour",
+          "title": "GSE | Tour III",
           "year": 2020,
           "organizer": "GSE",
           "major": false,
@@ -16496,6 +17445,15 @@ window.HBSTV_DATABASE = {
           "source": "major-history"
         },
         {
+          "id": "2020:gsetour",
+          "title": "GSE | Tour III",
+          "year": 2020,
+          "teamId": "pentaesports",
+          "team": "PENTA eSports",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2020:tslmundial",
           "title": "TSL | MUNDIAL 2020",
           "year": 2020,
@@ -16521,6 +17479,13 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "major": false,
           "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:gsetour",
+          "title": "GSE | Tour III",
+          "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "evps": [
@@ -16539,6 +17504,20 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         },
         {
+          "id": "2020:gsemastersinverno",
+          "title": "GSE | Masters Inverno",
+          "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:gseproleague",
+          "title": "GSE | Pro League Season 3",
+          "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2020:tslrenovatedgameleague",
           "title": "TSL | Renovated Game League",
           "year": 2020,
@@ -16546,8 +17525,29 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         },
         {
+          "id": "2019:gseevolutionchampionshipii",
+          "title": "GSE | Evolution Championship II",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2019:gsehpls3",
           "title": "GSE | Hardness Pro League Season 3",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gseproleague",
+          "title": "GSE | Pro League Season 2",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetoc",
+          "title": "GSE | TOC 3.0",
           "year": 2019,
           "major": false,
           "source": "owner-confirmed"
@@ -16598,8 +17598,8 @@ window.HBSTV_DATABASE = {
           "source": "hall-of-fame"
         },
         {
-          "id": "2019:gseproleague",
-          "title": "GSE | Pro League 2019",
+          "id": "hof:2019:GSE:proleague",
+          "title": "GSE | PRO LEAGUE 2019",
           "year": 2019,
           "organizer": "GSE",
           "major": false,
@@ -16623,7 +17623,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2020:gsetour",
-          "title": "GSE | Tour",
+          "title": "GSE | Tour III",
           "year": 2020,
           "organizer": "GSE",
           "major": false,
@@ -17187,7 +18187,15 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         }
       ],
-      "mvps": [],
+      "mvps": [
+        {
+          "id": "2019:gseevolutionchampionshipi",
+          "title": "GSE | Evolution Championship I",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "evps": [
         {
           "id": "2019:tslcbbs30",
@@ -17572,15 +18580,15 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
-          "id": "tsy2019",
-          "name": "TSY",
+          "id": "thunderzgaming",
+          "name": "THUNDERZ GAMING",
           "years": [
             2019
           ]
         },
         {
-          "id": "thunderzgaming",
-          "name": "THUNDERZ GAMING",
+          "id": "tsy2019",
+          "name": "TSY",
           "years": [
             2019
           ]
@@ -17629,11 +18637,29 @@ window.HBSTV_DATABASE = {
           "source": "major-history"
         },
         {
+          "id": "2020:gseproleague",
+          "title": "GSE | Pro League Season 3",
+          "year": 2020,
+          "teamId": "pentaesports",
+          "team": "PENTA eSports",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2020:tslmundial",
           "title": "TSL | MUNDIAL 2020",
           "year": 2020,
           "teamId": "selecaobr2020",
           "team": "SELEÇÃO BR 2020",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetuess2",
+          "title": "GSE | TUES Season 2",
+          "year": 2019,
+          "teamId": "thunderzgaming",
+          "team": "THUNDERZ GAMING",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -17689,6 +18715,27 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "major": true,
           "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:gseproleague",
+          "title": "GSE | Pro League Season 3",
+          "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetoc",
+          "title": "GSE | TOC 3.0",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetuess2",
+          "title": "GSE | TUES Season 2",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "rankings": [
@@ -17719,7 +18766,7 @@ window.HBSTV_DATABASE = {
           "source": "hall-of-fame"
         },
         {
-          "id": "2019:gsetoc",
+          "id": "hof:2019:GSE:toc",
           "title": "GSE | TOC 2019",
           "year": 2019,
           "organizer": "GSE",
@@ -17727,8 +18774,8 @@ window.HBSTV_DATABASE = {
           "source": "hall-of-fame"
         },
         {
-          "id": "hof:2019:GSE:tuesseason2",
-          "title": "GSE | TUES SEASON 2  2019",
+          "id": "2019:gsetuess2",
+          "title": "GSE | TUES Season 2",
           "year": 2019,
           "organizer": "GSE",
           "major": false,
@@ -17792,7 +18839,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2020:gsetour",
-          "title": "GSE | Tour",
+          "title": "GSE | Tour III",
           "year": 2020,
           "organizer": "GSE",
           "major": false,
@@ -17941,6 +18988,13 @@ window.HBSTV_DATABASE = {
           "years": [
             2020
           ]
+        },
+        {
+          "id": "crz",
+          "name": "CRZ",
+          "years": [
+            2020
+          ]
         }
       ],
       "titles": [
@@ -17964,7 +19018,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2020:gseevolutionchampionship",
-          "title": "GSE | Evolution Championship 2020",
+          "title": "GSE | Evolution Championship III",
           "year": 2020,
           "teamId": "vanx",
           "team": "VANX",
@@ -17979,6 +19033,15 @@ window.HBSTV_DATABASE = {
           "team": "AST 2020",
           "major": true,
           "source": "major-history"
+        },
+        {
+          "id": "2020:gsemastersinverno",
+          "title": "GSE | Masters Inverno",
+          "year": 2020,
+          "teamId": "crz",
+          "team": "CRZ",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2020:gsetuescup",
@@ -18022,6 +19085,20 @@ window.HBSTV_DATABASE = {
           "title": "GSE | MAJOR Adrenaline",
           "year": 2020,
           "major": true,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:gsemastersinverno",
+          "title": "GSE | Masters Inverno",
+          "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:gseproleague",
+          "title": "GSE | Pro League Season 3",
+          "year": 2020,
+          "major": false,
           "source": "owner-confirmed"
         }
       ],
@@ -18077,6 +19154,13 @@ window.HBSTV_DATABASE = {
           "name": "GT 2023",
           "years": [
             2023
+          ]
+        },
+        {
+          "id": "crz",
+          "name": "CRZ",
+          "years": [
+            2020
           ]
         }
       ],
@@ -18143,6 +19227,15 @@ window.HBSTV_DATABASE = {
           "team": "GT 2023",
           "major": true,
           "source": "events-2023"
+        },
+        {
+          "id": "2020:gsemastersinverno",
+          "title": "GSE | Masters Inverno",
+          "year": 2020,
+          "teamId": "crz",
+          "team": "CRZ",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -18152,6 +19245,13 @@ window.HBSTV_DATABASE = {
           "title": "LLP | STRIKE ONE SEASON 4",
           "year": 2024,
           "source": "events-2024"
+        },
+        {
+          "id": "2020:gsemastersinverno",
+          "title": "GSE | Masters Inverno",
+          "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "rankings": [],
@@ -18212,6 +19312,13 @@ window.HBSTV_DATABASE = {
           "years": [
             2020
           ]
+        },
+        {
+          "id": "pentaesports",
+          "name": "PENTA eSports",
+          "years": [
+            2020
+          ]
         }
       ],
       "titles": [
@@ -18261,6 +19368,15 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         },
         {
+          "id": "2020:gseproleague",
+          "title": "GSE | Pro League Season 3",
+          "year": 2020,
+          "teamId": "pentaesports",
+          "team": "PENTA eSports",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2020:tslmundial",
           "title": "TSL | MUNDIAL 2020",
           "year": 2020,
@@ -18288,13 +19404,6 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2020:gseproleague",
-          "title": "GSE | 1.PRO LEAGUE 2020",
-          "year": 2020,
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "2020:gse2proleague",
           "title": "GSE | 2.PRO LEAGUE 2020",
           "year": 2020,
@@ -18302,8 +19411,8 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2020:gsetour",
-          "title": "GSE | Tour",
+          "id": "2020:gseproleague",
+          "title": "GSE | Pro League Season 3",
           "year": 2020,
           "major": false,
           "source": "owner-confirmed"
@@ -18346,6 +19455,13 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         },
         {
+          "id": "2020:gsetour",
+          "title": "GSE | Tour III",
+          "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2020:mawares",
           "title": "MAWARE | Season",
           "year": 2020,
@@ -18366,6 +19482,13 @@ window.HBSTV_DATABASE = {
           "source": "major-history",
           "sourceImage": "assets/archive/7713f3c1b8fa50d7e849.jpeg",
           "major": true
+        },
+        {
+          "id": "2019:gseevolutionchampionshipiiminor",
+          "title": "GSE | Evolution Championship II MINOR",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "rankings": [
@@ -18481,6 +19604,12 @@ window.HBSTV_DATABASE = {
           "name": "LUVV",
           "year": 2021,
           "rank": 4
+        },
+        {
+          "teamId": "pentaesports",
+          "name": "PENTA eSports",
+          "year": 2020,
+          "rank": 1
         },
         {
           "teamId": "st",
@@ -18880,7 +20009,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2020:gsetour",
-          "title": "GSE | Tour",
+          "title": "GSE | Tour III",
           "year": 2020,
           "organizer": "GSE",
           "major": false,
@@ -19515,7 +20644,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2020:gseevolutionchampionship",
-          "title": "GSE | Evolution Championship 2020",
+          "title": "GSE | Evolution Championship III",
           "year": 2020,
           "teamId": "vanx",
           "team": "VANX",
@@ -19845,10 +20974,34 @@ window.HBSTV_DATABASE = {
       "topFiveTeams": []
     },
     {
+      "id": "sunny",
+      "name": "Sunny",
+      "aliases": [
+        "Sunny"
+      ],
+      "realNames": [],
+      "teams": [],
+      "titles": [],
+      "mvps": [],
+      "evps": [
+        {
+          "id": "2019:gsetuess2",
+          "title": "GSE | TUES Season 2",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
       "id": "surf",
       "name": "Surf",
       "aliases": [
-        "Surf"
+        "Surf",
+        "SurF"
       ],
       "realNames": [],
       "teams": [
@@ -19909,7 +21062,15 @@ window.HBSTV_DATABASE = {
         }
       ],
       "mvps": [],
-      "evps": [],
+      "evps": [
+        {
+          "id": "2019:gselocstarsleaguei",
+          "title": "GSE | LoC Stars League I",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "rankings": [],
       "awards": [],
       "nationality": "BR",
@@ -20272,6 +21433,13 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
+          "id": "crz",
+          "name": "CRZ",
+          "years": [
+            2020
+          ]
+        },
+        {
           "id": "mouz",
           "name": "MOUZ",
           "years": [
@@ -20378,6 +21546,15 @@ window.HBSTV_DATABASE = {
           "team": "PURE",
           "major": false,
           "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:gsemastersinverno",
+          "title": "GSE | Masters Inverno",
+          "year": 2020,
+          "teamId": "crz",
+          "team": "CRZ",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [
@@ -20421,6 +21598,13 @@ window.HBSTV_DATABASE = {
           "id": "2024:gzalphacup",
           "title": "GZ | ALPHA CUP",
           "year": 2024,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:gsemastersinverno",
+          "title": "GSE | Masters Inverno",
+          "year": 2020,
           "major": false,
           "source": "owner-confirmed"
         }
@@ -20572,8 +21756,8 @@ window.HBSTV_DATABASE = {
       ],
       "historicalTitles": [
         {
-          "id": "hof:2020:GSE:mastersinverno",
-          "title": "GSE | MASTERS INVERNO 2020",
+          "id": "2020:gsemastersinverno",
+          "title": "GSE | Masters Inverno",
           "year": 2020,
           "organizer": "GSE",
           "major": false,
@@ -21297,13 +22481,62 @@ window.HBSTV_DATABASE = {
       "id": "teco",
       "name": "Teco",
       "aliases": [
-        "Teco"
+        "Teco",
+        "Kioshima"
       ],
       "realNames": [],
-      "teams": [],
-      "titles": [],
+      "teams": [
+        {
+          "id": "go",
+          "name": "GO",
+          "years": [
+            2019
+          ]
+        },
+        {
+          "id": "thunderzgaming",
+          "name": "THUNDERZ GAMING",
+          "years": [
+            2019
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2019:gseevolutionchampionshipiiminor",
+          "title": "GSE | Evolution Championship II MINOR",
+          "year": 2019,
+          "teamId": "go",
+          "team": "GO",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetuess2",
+          "title": "GSE | TUES Season 2",
+          "year": 2019,
+          "teamId": "thunderzgaming",
+          "team": "THUNDERZ GAMING",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "mvps": [],
       "evps": [
+        {
+          "id": "2019:gseevolutionchampionshipiiminor",
+          "title": "GSE | Evolution Championship II MINOR",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gseproleague",
+          "title": "GSE | Pro League Season 2",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2018:tslhardnessproleagues2",
           "title": "TSL | Hardness Pro League Season 2",
@@ -21315,7 +22548,14 @@ window.HBSTV_DATABASE = {
       "rankings": [],
       "awards": [],
       "nationality": "BR",
-      "topFiveTeams": []
+      "topFiveTeams": [
+        {
+          "teamId": "thunderzgaming",
+          "name": "THUNDERZ GAMING",
+          "year": 2019,
+          "rank": 4
+        }
+      ]
     },
     {
       "id": "tenz",
@@ -21380,6 +22620,13 @@ window.HBSTV_DATABASE = {
           "title": "WHL | LEAGUE 2023",
           "year": 2023,
           "source": "events-2023"
+        },
+        {
+          "id": "2020:gselocstarsleagueii",
+          "title": "GSE | LoC Stars League II",
+          "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "rankings": [
@@ -21802,6 +23049,29 @@ window.HBSTV_DATABASE = {
       ]
     },
     {
+      "id": "twistzz",
+      "name": "Twistzz",
+      "aliases": [
+        "Twistzz"
+      ],
+      "realNames": [],
+      "teams": [],
+      "titles": [],
+      "mvps": [],
+      "evps": [
+        {
+          "id": "2019:gsetoc",
+          "title": "GSE | TOC 3.0",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
       "id": "uch",
       "name": "UCH",
       "aliases": [
@@ -21980,6 +23250,13 @@ window.HBSTV_DATABASE = {
           "title": "RANK S | INVITATIONAL LEAGUE 2023",
           "year": 2023,
           "source": "events-2023"
+        },
+        {
+          "id": "2021:suvohloftuscups3",
+          "title": "SUVOH | LOFTUS CUP S3",
+          "year": 2021,
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "evps": [
@@ -22631,15 +23908,15 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
-          "id": "tecz2019",
-          "name": "TECZ 2019",
+          "id": "gc2019",
+          "name": "GC 2019",
           "years": [
             2019
           ]
         },
         {
-          "id": "gc2019",
-          "name": "GC 2019",
+          "id": "tecz2019",
+          "name": "TECZ 2019",
           "years": [
             2019
           ]
@@ -22797,8 +24074,8 @@ window.HBSTV_DATABASE = {
           "source": "hall-of-fame-3"
         },
         {
-          "id": "2019:gseproleague",
-          "title": "GSE | Pro League 2019",
+          "id": "hof:2019:GSE:proleague",
+          "title": "GSE | PRO LEAGUE 2019",
           "year": 2019,
           "organizer": "GSE",
           "major": false,
@@ -23022,6 +24299,20 @@ window.HBSTV_DATABASE = {
           "source": "major-history",
           "sourceImage": "assets/archive/7713f3c1b8fa50d7e849.jpeg",
           "major": true
+        },
+        {
+          "id": "2019:gseproleague",
+          "title": "GSE | Pro League Season 2",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetoc",
+          "title": "GSE | TOC 3.0",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "rankings": [
@@ -23075,6 +24366,39 @@ window.HBSTV_DATABASE = {
       ]
     },
     {
+      "id": "yagam",
+      "name": "YaGaM",
+      "aliases": [
+        "YaGaM"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "go",
+          "name": "GO",
+          "years": [
+            2019
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2019:gseevolutionchampionshipiiminor",
+          "title": "GSE | Evolution Championship II MINOR",
+          "year": 2019,
+          "teamId": "go",
+          "team": "GO",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
       "id": "yoda",
       "name": "Yoda",
       "aliases": [
@@ -23090,6 +24414,13 @@ window.HBSTV_DATABASE = {
             2020,
             2019
           ]
+        },
+        {
+          "id": "go",
+          "name": "GO",
+          "years": [
+            2019
+          ]
         }
       ],
       "titles": [
@@ -23099,6 +24430,15 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "teamId": "st",
           "team": "SAINTS TEAM",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gseevolutionchampionshipiiminor",
+          "title": "GSE | Evolution Championship II MINOR",
+          "year": 2019,
+          "teamId": "go",
+          "team": "GO",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -23114,6 +24454,13 @@ window.HBSTV_DATABASE = {
       ],
       "mvps": [],
       "evps": [
+        {
+          "id": "2019:gseevolutionchampionshipii",
+          "title": "GSE | Evolution Championship II",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2019:tslcbbs30",
           "title": "TSL | CBBS 3.0",
@@ -23198,6 +24545,29 @@ window.HBSTV_DATABASE = {
           "rank": 1
         }
       ]
+    },
+    {
+      "id": "zangado",
+      "name": "Zangado",
+      "aliases": [
+        "Zangado"
+      ],
+      "realNames": [],
+      "teams": [],
+      "titles": [],
+      "mvps": [],
+      "evps": [
+        {
+          "id": "2020:gselocstarsleagueii",
+          "title": "GSE | LoC Stars League II",
+          "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
     },
     {
       "id": "zdr",
@@ -23686,6 +25056,15 @@ window.HBSTV_DATABASE = {
           "source": "major-history"
         },
         {
+          "id": "2020:gsetour",
+          "title": "GSE | Tour III",
+          "year": 2020,
+          "teamId": "pentaesports",
+          "team": "PENTA eSports",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2017:tslmajorcup",
           "title": "TSL | MAJOR CUP",
           "year": 2017,
@@ -23747,6 +25126,13 @@ window.HBSTV_DATABASE = {
           "title": "GSE | MAJOR Adrenaline",
           "year": 2020,
           "major": true,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:gsetour",
+          "title": "GSE | Tour III",
+          "year": 2020,
+          "major": false,
           "source": "owner-confirmed"
         },
         {
@@ -23841,7 +25227,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2020:gsetour",
-          "title": "GSE | Tour",
+          "title": "GSE | Tour III",
           "year": 2020,
           "organizer": "GSE",
           "major": false,
@@ -23994,7 +25380,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2020:gseevolutionchampionship",
-          "title": "GSE | Evolution Championship 2020",
+          "title": "GSE | Evolution Championship III",
           "year": 2020,
           "teamId": "vanx",
           "team": "VANX",
@@ -24036,6 +25422,13 @@ window.HBSTV_DATABASE = {
           "title": "LHA | WORLD CUP OF CLANS",
           "year": 2023,
           "source": "events-2023"
+        },
+        {
+          "id": "2020:gseproleague",
+          "title": "GSE | Pro League Season 3",
+          "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "rankings": [],
@@ -24100,6 +25493,29 @@ window.HBSTV_DATABASE = {
       "retired": true
     },
     {
+      "id": "zpomba",
+      "name": "zPomba",
+      "aliases": [
+        "zPomba"
+      ],
+      "realNames": [],
+      "teams": [],
+      "titles": [],
+      "mvps": [],
+      "evps": [
+        {
+          "id": "2019:gsetoc",
+          "title": "GSE | TOC 3.0",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
       "id": "zunhn",
       "name": "Zunhn",
       "aliases": [
@@ -24148,6 +25564,7 @@ window.HBSTV_DATABASE = {
     }
   ],
   "aliases": {
+    "420": "4i20",
     "arthur14io": "Arthur14o",
     "jeffin": "Jeff",
     "bigode": "Raul Bigode",
@@ -24223,7 +25640,26 @@ window.HBSTV_DATABASE = {
     "2good": "Bonjour",
     "invoke": "Invoke",
     "locas": "Invoke",
-    "nifty": "Ezeq"
+    "nifty": "Ezeq",
+    "dolly": "Dolly",
+    "foxy": "Twistzz",
+    "twistzz": "Twistzz",
+    "fer": "zPomba",
+    "zpomba": "zPomba",
+    "x6x9x": "Licky",
+    "carpdiem": "Carp3dieM",
+    "fome": "Fomezero",
+    "cau3": "AdreN",
+    "paidaf4k": "Yoda",
+    "kioshima": "Teco",
+    "timao": "zWill",
+    "m1obsessed": "Mary",
+    "passarinho": "Passarin",
+    "arthur": "Arthur14o",
+    "helcurt": "ry0ta",
+    "mat": "zMAT",
+    "cr7": "Bale",
+    "lucastz": "CheapRain"
   },
   "events": [
     {
@@ -26718,33 +28154,28 @@ window.HBSTV_DATABASE = {
       "organizer": "SUVOH",
       "major": false,
       "winners": [
-        "gt2021"
+        "csl"
       ],
       "roster": [],
-      "mvps": [],
-      "evps": [],
+      "mvps": [
+        "valknut"
+      ],
+      "evps": [
+        "another",
+        "bronkz",
+        "conjure",
+        "4i2o",
+        "noway"
+      ],
       "sources": [
         "owner-confirmed"
       ],
       "notes": [
-        "Títulos da GT em 2021 confirmados pelo responsável pelo site."
+        "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+        "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "rosterReference": {
-        "players": [
-          "4i2o",
-          "4kkp",
-          "alfa",
-          "ezeq",
-          "insani",
-          "niko",
-          "valknut",
-          "zenn"
-        ],
-        "year": 2021,
-        "source": "Elenco anual da equipe em 2021",
-        "kind": "annual-team"
-      }
+      "mvs": []
     },
     {
       "id": "major:007759b02a7d7543b0a1",
@@ -27007,46 +28438,6 @@ window.HBSTV_DATABASE = {
       "mvs": []
     },
     {
-      "id": "2020:gseproleague",
-      "title": "GSE | 1.PRO LEAGUE 2020",
-      "year": 2020,
-      "organizer": "GSE",
-      "major": false,
-      "winners": [
-        "pentaesports"
-      ],
-      "roster": [],
-      "mvps": [
-        "sharp"
-      ],
-      "evps": [],
-      "sources": [
-        "top-1-teams-of-years",
-        "owner-confirmed"
-      ],
-      "notes": [
-        "Premiações individuais confirmadas pelo responsável pelo site."
-      ],
-      "images": [],
-      "mvs": [],
-      "rosterReference": {
-        "players": [
-          "shelzz",
-          "ryota",
-          "scream",
-          "nescau",
-          "zenn",
-          "rn",
-          "adren",
-          "conjure",
-          "fugly"
-        ],
-        "year": 2020,
-        "source": "Elenco anual da equipe em 2020",
-        "kind": "annual-team"
-      }
-    },
-    {
       "id": "2020:gse2proleague",
       "title": "GSE | 2.PRO LEAGUE 2020",
       "year": 2020,
@@ -27069,7 +28460,7 @@ window.HBSTV_DATABASE = {
     },
     {
       "id": "2020:gseevolutionchampionship",
-      "title": "GSE | Evolution Championship 2020",
+      "title": "GSE | Evolution Championship III",
       "year": 2020,
       "organizer": "GSE",
       "major": false,
@@ -27091,9 +28482,35 @@ window.HBSTV_DATABASE = {
         "owner-confirmed"
       ],
       "notes": [
-        "Títulos e elenco de 2020 informados pelo responsável pelo site."
+        "Edição, campeão e elenco corrigidos pelo responsável pelo site."
       ],
-      "images": []
+      "images": [],
+      "mvs": []
+    },
+    {
+      "id": "2020:gselocstarsleagueii",
+      "title": "GSE | LoC Stars League II",
+      "year": 2020,
+      "organizer": "GSE",
+      "major": false,
+      "winners": [],
+      "roster": [],
+      "mvps": [
+        "fugly"
+      ],
+      "evps": [
+        "tenz",
+        "pao",
+        "zangado"
+      ],
+      "sources": [
+        "owner-confirmed"
+      ],
+      "notes": [
+        "Premiações individuais confirmadas pelo responsável pelo site."
+      ],
+      "images": [],
+      "mvs": []
     },
     {
       "id": "major:4ed7f41456f8697e77c6",
@@ -27140,8 +28557,44 @@ window.HBSTV_DATABASE = {
       "mvs": []
     },
     {
-      "id": "2020:gsetour",
-      "title": "GSE | Tour",
+      "id": "2020:gsemastersinverno",
+      "title": "GSE | Masters Inverno",
+      "year": 2020,
+      "organizer": "GSE",
+      "major": false,
+      "winners": [
+        "crz"
+      ],
+      "roster": [
+        "force",
+        "mineiro",
+        "scuba",
+        "seven",
+        "tabsenn"
+      ],
+      "mvps": [
+        "tabsenn"
+      ],
+      "evps": [
+        "force",
+        "scuba",
+        "dekoh",
+        "seven",
+        "ryota"
+      ],
+      "sources": [
+        "owner-confirmed"
+      ],
+      "notes": [
+        "Campeã e elenco da Masters Inverno 2020 confirmados pelo responsável pelo site.",
+        "Premiações individuais confirmadas pelo responsável pelo site."
+      ],
+      "images": [],
+      "mvs": []
+    },
+    {
+      "id": "2020:gseproleague",
+      "title": "GSE | Pro League Season 3",
       "year": 2020,
       "organizer": "GSE",
       "major": false,
@@ -27152,12 +28605,67 @@ window.HBSTV_DATABASE = {
       "mvps": [
         "sharp"
       ],
-      "evps": [],
+      "evps": [
+        "rn",
+        "bezia",
+        "force",
+        "4i2o",
+        "ryota",
+        "bale",
+        "scream",
+        "fugly",
+        "zmat",
+        "scuba"
+      ],
       "sources": [
-        "top-1-teams-of-years",
         "owner-confirmed"
       ],
       "notes": [
+        "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+        "Premiações individuais confirmadas pelo responsável pelo site."
+      ],
+      "images": [],
+      "mvs": [],
+      "rosterReference": {
+        "players": [
+          "shelzz",
+          "scream",
+          "nescau",
+          "zenn",
+          "rn",
+          "adren",
+          "conjure",
+          "sharp"
+        ],
+        "year": 2020,
+        "source": "Elenco anual da equipe em 2020",
+        "kind": "annual-team"
+      }
+    },
+    {
+      "id": "2020:gsetour",
+      "title": "GSE | Tour III",
+      "year": 2020,
+      "organizer": "GSE",
+      "major": false,
+      "winners": [
+        "pentaesports"
+      ],
+      "roster": [],
+      "mvps": [
+        "ryota"
+      ],
+      "evps": [
+        "zenn",
+        "sharp",
+        "rn",
+        "oskar"
+      ],
+      "sources": [
+        "owner-confirmed"
+      ],
+      "notes": [
+        "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
@@ -27569,6 +29077,43 @@ window.HBSTV_DATABASE = {
       "mvs": []
     },
     {
+      "id": "2020:tslworldproleague",
+      "title": "TSL | WORLD PRO LEAGUE 2020",
+      "year": 2020,
+      "organizer": "TSL",
+      "major": false,
+      "winners": [
+        "sp3t"
+      ],
+      "roster": [
+        "4i2o",
+        "4kkp",
+        "arrow",
+        "passarin",
+        "nescau",
+        "page"
+      ],
+      "mvps": [
+        "4i2o"
+      ],
+      "evps": [
+        "nescau",
+        "passarin",
+        "4kkp",
+        "arrow",
+        "l1nk"
+      ],
+      "sources": [
+        "owner-confirmed"
+      ],
+      "notes": [
+        "Campeão confirmado pelo responsável; elenco SP3T 2020 informado anteriormente.",
+        "Premiações individuais confirmadas pelo responsável pelo site."
+      ],
+      "images": [],
+      "mvs": []
+    },
+    {
       "id": "major:7713f3c1b8fa50d7e849",
       "title": "GSE | Brasil Extreme Masters MAJOR",
       "year": 2019,
@@ -27613,6 +29158,133 @@ window.HBSTV_DATABASE = {
       "mvs": []
     },
     {
+      "id": "2019:gseevolutionchampionshipi",
+      "title": "GSE | Evolution Championship I",
+      "year": 2019,
+      "organizer": "GSE",
+      "major": false,
+      "winners": [
+        "gc2019"
+      ],
+      "roster": [],
+      "mvps": [
+        "sansey"
+      ],
+      "evps": [],
+      "sources": [
+        "owner-confirmed"
+      ],
+      "notes": [
+        "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+        "Premiações individuais confirmadas pelo responsável pelo site."
+      ],
+      "images": [],
+      "mvs": [],
+      "rosterReference": {
+        "players": [
+          "amz",
+          "brizado",
+          "feeh",
+          "felps",
+          "hardzera",
+          "jhow",
+          "nesk",
+          "rn",
+          "sansey",
+          "sick",
+          "vamp",
+          "whezz",
+          "xacau",
+          "zori"
+        ],
+        "year": 2019,
+        "source": "Elenco anual da equipe em 2019",
+        "kind": "annual-team"
+      }
+    },
+    {
+      "id": "2019:gseevolutionchampionshipii",
+      "title": "GSE | Evolution Championship II",
+      "year": 2019,
+      "organizer": "GSE",
+      "major": false,
+      "winners": [
+        "go"
+      ],
+      "roster": [],
+      "mvps": [
+        "fomezero"
+      ],
+      "evps": [
+        "rn",
+        "ryota",
+        "adren",
+        "yoda",
+        "dolar",
+        "cheaprain",
+        "aerial"
+      ],
+      "sources": [
+        "owner-confirmed"
+      ],
+      "notes": [
+        "Campeão confirmado pelo responsável pelo site. Escalação campeã ainda não informada.",
+        "Premiações individuais confirmadas pelo responsável pelo site."
+      ],
+      "images": [],
+      "mvs": [],
+      "rosterReference": {
+        "players": [
+          "aerial",
+          "cheaprain",
+          "fomezero",
+          "teco",
+          "yagam",
+          "yoda"
+        ],
+        "year": 2019,
+        "source": "Elenco anual da equipe em 2019",
+        "kind": "annual-team"
+      }
+    },
+    {
+      "id": "2019:gseevolutionchampionshipiiminor",
+      "title": "GSE | Evolution Championship II MINOR",
+      "year": 2019,
+      "organizer": "GSE",
+      "major": false,
+      "winners": [
+        "go"
+      ],
+      "roster": [
+        "aerial",
+        "fomezero",
+        "yoda",
+        "cheaprain",
+        "teco",
+        "yagam"
+      ],
+      "mvps": [
+        "aerial"
+      ],
+      "evps": [
+        "fomezero",
+        "cheaprain",
+        "teco",
+        "bale",
+        "sharp"
+      ],
+      "sources": [
+        "owner-confirmed"
+      ],
+      "notes": [
+        "Edição MINOR distinta da Evolution Championship II; campeão e elenco confirmados pelo responsável pelo site.",
+        "Premiações individuais confirmadas pelo responsável pelo site."
+      ],
+      "images": [],
+      "mvs": []
+    },
+    {
       "id": "2019:gsehpls3",
       "title": "GSE | Hardness Pro League Season 3",
       "year": 2019,
@@ -27652,6 +29324,33 @@ window.HBSTV_DATABASE = {
       "mvs": []
     },
     {
+      "id": "2019:gselocstarsleaguei",
+      "title": "GSE | LoC Stars League I",
+      "year": 2019,
+      "organizer": "GSE",
+      "major": false,
+      "winners": [],
+      "roster": [],
+      "mvps": [
+        "noty"
+      ],
+      "evps": [
+        "arthur14o",
+        "passarin",
+        "surf",
+        "fooxy",
+        "mary"
+      ],
+      "sources": [
+        "owner-confirmed"
+      ],
+      "notes": [
+        "Premiações individuais confirmadas pelo responsável pelo site."
+      ],
+      "images": [],
+      "mvs": []
+    },
+    {
       "id": "2019:gseminor",
       "title": "GSE | MINOR 2019",
       "year": 2019,
@@ -27673,8 +29372,36 @@ window.HBSTV_DATABASE = {
       "mvs": []
     },
     {
+      "id": "2019:gseproleagues1",
+      "title": "GSE | Pro League Season 1",
+      "year": 2019,
+      "organizer": "GSE",
+      "major": false,
+      "winners": [
+        "primeirocomando"
+      ],
+      "roster": [
+        "hitlerzinho",
+        "monstter",
+        "flusha",
+        "laranjo",
+        "carp3diem"
+      ],
+      "mvps": [],
+      "evps": [],
+      "sources": [
+        "owner-confirmed"
+      ],
+      "notes": [
+        "Campeão confirmado pelo responsável pelo site. Elenco confirmado.",
+        "Premiações individuais confirmadas pelo responsável pelo site."
+      ],
+      "images": [],
+      "mvs": []
+    },
+    {
       "id": "2019:gseproleague",
-      "title": "GSE | Pro League 2019",
+      "title": "GSE | Pro League Season 2",
       "year": 2019,
       "organizer": "GSE",
       "major": false,
@@ -27683,14 +29410,22 @@ window.HBSTV_DATABASE = {
       ],
       "roster": [],
       "mvps": [
-        "rn"
+        "adren"
       ],
-      "evps": [],
+      "evps": [
+        "ryota",
+        "teco",
+        "xdroid",
+        "fomezero",
+        "draken",
+        "doctor",
+        "dolly"
+      ],
       "sources": [
-        "top-1-teams-of-years",
         "owner-confirmed"
       ],
       "notes": [
+        "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
@@ -27717,7 +29452,7 @@ window.HBSTV_DATABASE = {
     },
     {
       "id": "2019:gsetoc",
-      "title": "GSE | TOC 2019",
+      "title": "GSE | TOC 3.0",
       "year": 2019,
       "organizer": "GSE",
       "major": false,
@@ -27726,14 +29461,29 @@ window.HBSTV_DATABASE = {
       ],
       "roster": [],
       "mvps": [
-        "rn"
+        "aerial"
       ],
-      "evps": [],
+      "evps": [
+        "cheaprain",
+        "fomezero",
+        "ryota",
+        "xdroid",
+        "dolly",
+        "doctor",
+        "monster",
+        "zpomba",
+        "twistzz",
+        "carp3diem",
+        "lothbrock",
+        "scream",
+        "licky",
+        "kermit"
+      ],
       "sources": [
-        "top-1-teams-of-years",
         "owner-confirmed"
       ],
       "notes": [
+        "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
@@ -27800,6 +29550,42 @@ window.HBSTV_DATABASE = {
         "source": "Elenco anual da equipe em 2019",
         "kind": "annual-team"
       }
+    },
+    {
+      "id": "2019:gsetuess2",
+      "title": "GSE | TUES Season 2",
+      "year": 2019,
+      "organizer": "GSE",
+      "major": false,
+      "winners": [
+        "thunderzgaming"
+      ],
+      "roster": [
+        "aerial",
+        "scream",
+        "gowther",
+        "teco",
+        "dolly"
+      ],
+      "mvps": [
+        "fugly"
+      ],
+      "evps": [
+        "aerial",
+        "scream",
+        "biceps",
+        "sunny",
+        "cheaprain"
+      ],
+      "sources": [
+        "owner-confirmed"
+      ],
+      "notes": [
+        "Campeã e elenco confirmados pelo responsável pelo site.",
+        "Premiações individuais confirmadas pelo responsável pelo site."
+      ],
+      "images": [],
+      "mvs": []
     },
     {
       "id": "2019:gsetuessone",
@@ -29214,21 +31000,23 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2020:gseproleague",
-          "title": "GSE | 1.PRO LEAGUE 2020",
+          "title": "GSE | Pro League Season 3",
           "year": 2020,
-          "source": "top-1-teams-of-years",
+          "source": "owner-confirmed",
+          "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+          "manual": true,
           "major": false,
-          "roster": [],
-          "summary": true
+          "roster": []
         },
         {
           "id": "2020:gsetour",
-          "title": "GSE | Tour",
+          "title": "GSE | Tour III",
           "year": 2020,
-          "source": "top-1-teams-of-years",
+          "source": "owner-confirmed",
+          "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+          "manual": true,
           "major": false,
-          "roster": [],
-          "summary": true
+          "roster": []
         },
         {
           "id": "2020:lcbproleague",
@@ -29324,7 +31112,8 @@ window.HBSTV_DATABASE = {
             2020
           ],
           "sources": [
-            "top-1-teams-of-years"
+            "top-1-teams-of-years",
+            "owner-confirmed"
           ]
         },
         {
@@ -29334,7 +31123,8 @@ window.HBSTV_DATABASE = {
             2020
           ],
           "sources": [
-            "top-1-teams-of-years"
+            "top-1-teams-of-years",
+            "owner-confirmed"
           ]
         },
         {
@@ -29344,7 +31134,8 @@ window.HBSTV_DATABASE = {
             2020
           ],
           "sources": [
-            "top-1-teams-of-years"
+            "top-1-teams-of-years",
+            "owner-confirmed"
           ]
         },
         {
@@ -29364,7 +31155,18 @@ window.HBSTV_DATABASE = {
             2020
           ],
           "sources": [
-            "top-1-teams-of-years"
+            "top-1-teams-of-years",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "sharp",
+          "name": "SharP",
+          "years": [
+            2020
+          ],
+          "sources": [
+            "owner-confirmed"
           ]
         }
       ],
@@ -31062,207 +32864,6 @@ window.HBSTV_DATABASE = {
       }
     },
     {
-      "id": "gt2021",
-      "name": "GT 2021",
-      "aliases": [
-        "GT 2021",
-        "Legendary TeaM",
-        "gt",
-        "legendaryteam",
-        "gt2021",
-        "legendaryteam2021"
-      ],
-      "titles": [
-        {
-          "id": "2021:glbsgameleague",
-          "title": "GLBS | GAME LEAGUE",
-          "year": 2021,
-          "source": "owner-confirmed",
-          "sourceNote": "Títulos da GT em 2021 confirmados pelo responsável pelo site.",
-          "manual": true,
-          "major": false,
-          "roster": []
-        },
-        {
-          "id": "2021:suvohloftuscups3",
-          "title": "SUVOH | LOFTUS CUP S3",
-          "year": 2021,
-          "source": "owner-confirmed",
-          "sourceNote": "Títulos da GT em 2021 confirmados pelo responsável pelo site.",
-          "manual": true,
-          "major": false,
-          "roster": []
-        },
-        {
-          "id": "major:86ed67893904be137a59",
-          "title": "TSL | MAJOR",
-          "year": 2021,
-          "source": "major-history",
-          "major": true,
-          "roster": [
-            "4i20",
-            "NIKO",
-            "Ezeq",
-            "Zenn",
-            "Valknut",
-            "Alfa",
-            "Insani"
-          ],
-          "blocks": [
-            {
-              "type": "heading",
-              "text": "TSL | MAJOR [2021]",
-              "level": 4
-            },
-            {
-              "type": "heading",
-              "text": "SUVOH | MAJOR [2021]",
-              "level": 4
-            },
-            {
-              "type": "image",
-              "src": "assets/archive/86ed67893904be137a59.jpeg",
-              "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-02-23%20at%2019.18.43.jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:388,cg:true",
-              "alt": ""
-            },
-            {
-              "type": "text",
-              "text": "CAMPEÃO [Legendary TeaM]"
-            },
-            {
-              "type": "text",
-              "text": "FINAL [GT Vs QNTS]"
-            }
-          ],
-          "legacyEventId": "2021:tslmajor",
-          "rosterSourceImage": "assets/archive/86ed67893904be137a59.jpeg"
-        },
-        {
-          "id": "2021:tslsone",
-          "title": "TSL | SEASON ONE",
-          "year": 2021,
-          "source": "owner-confirmed",
-          "sourceNote": "Títulos da GT em 2021 confirmados pelo responsável pelo site.",
-          "manual": true,
-          "major": false,
-          "roster": []
-        },
-        {
-          "id": "2021:tslsmack",
-          "title": "TSL | SMACK",
-          "year": 2021,
-          "source": "owner-confirmed",
-          "sourceNote": "Títulos da GT em 2021 confirmados pelo responsável pelo site.",
-          "manual": true,
-          "major": false,
-          "roster": []
-        }
-      ],
-      "members": [
-        {
-          "id": "4i2o",
-          "name": "4i20",
-          "years": [
-            2021
-          ],
-          "sources": [
-            "major-history"
-          ]
-        },
-        {
-          "id": "4kkp",
-          "name": "4kkp",
-          "years": [
-            2021
-          ],
-          "sources": [
-            "Passagem pela GT 2021 confirmada pelo proprietário do site."
-          ]
-        },
-        {
-          "id": "alfa",
-          "name": "Alfa",
-          "years": [
-            2021
-          ],
-          "sources": [
-            "major-history"
-          ]
-        },
-        {
-          "id": "ezeq",
-          "name": "Ezeq",
-          "years": [
-            2021
-          ],
-          "sources": [
-            "major-history"
-          ]
-        },
-        {
-          "id": "insani",
-          "name": "Insani",
-          "years": [
-            2021
-          ],
-          "sources": [
-            "major-history"
-          ]
-        },
-        {
-          "id": "niko",
-          "name": "NIKO",
-          "years": [
-            2021
-          ],
-          "sources": [
-            "major-history"
-          ]
-        },
-        {
-          "id": "valknut",
-          "name": "Valknut",
-          "years": [
-            2021
-          ],
-          "sources": [
-            "major-history"
-          ]
-        },
-        {
-          "id": "zenn",
-          "name": "zenn",
-          "years": [
-            2021
-          ],
-          "sources": [
-            "major-history"
-          ]
-        }
-      ],
-      "rankings": [
-        {
-          "year": 2021,
-          "rank": 2
-        }
-      ],
-      "logo": {
-        "src": "assets/archive/fe536df0c4f9d35c5061.jpg",
-        "crop": {
-          "x": 0.17274167987321712,
-          "y": 0.2315202231520223,
-          "w": 0.1774960380348653,
-          "h": 0.15620641562064155
-        }
-      },
-      "searchAliases": [
-        "gt",
-        "legendaryteam",
-        "gt2021",
-        "legendaryteam2021"
-      ]
-    },
-    {
       "id": "luvv",
       "name": "LUVV",
       "aliases": [
@@ -31767,21 +33368,23 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2019:gseproleague",
-          "title": "GSE | Pro League 2019",
+          "title": "GSE | Pro League Season 2",
           "year": 2019,
-          "source": "top-1-teams-of-years",
+          "source": "owner-confirmed",
+          "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+          "manual": true,
           "major": false,
-          "roster": [],
-          "summary": true
+          "roster": []
         },
         {
           "id": "2019:gsetoc",
-          "title": "GSE | TOC 2019",
+          "title": "GSE | TOC 3.0",
           "year": 2019,
-          "source": "top-1-teams-of-years",
+          "source": "owner-confirmed",
+          "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+          "manual": true,
           "major": false,
-          "roster": [],
-          "summary": true
+          "roster": []
         },
         {
           "id": "2019:gsetourii",
@@ -31967,6 +33570,197 @@ window.HBSTV_DATABASE = {
           "h": 0.15796897038081806
         }
       }
+    },
+    {
+      "id": "gt2021",
+      "name": "GT 2021",
+      "aliases": [
+        "GT 2021",
+        "Legendary TeaM",
+        "gt",
+        "legendaryteam",
+        "gt2021",
+        "legendaryteam2021"
+      ],
+      "titles": [
+        {
+          "id": "2021:glbsgameleague",
+          "title": "GLBS | GAME LEAGUE",
+          "year": 2021,
+          "source": "owner-confirmed",
+          "sourceNote": "Títulos da GT em 2021 confirmados pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": []
+        },
+        {
+          "id": "major:86ed67893904be137a59",
+          "title": "TSL | MAJOR",
+          "year": 2021,
+          "source": "major-history",
+          "major": true,
+          "roster": [
+            "4i20",
+            "NIKO",
+            "Ezeq",
+            "Zenn",
+            "Valknut",
+            "Alfa",
+            "Insani"
+          ],
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "TSL | MAJOR [2021]",
+              "level": 4
+            },
+            {
+              "type": "heading",
+              "text": "SUVOH | MAJOR [2021]",
+              "level": 4
+            },
+            {
+              "type": "image",
+              "src": "assets/archive/86ed67893904be137a59.jpeg",
+              "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-02-23%20at%2019.18.43.jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:388,cg:true",
+              "alt": ""
+            },
+            {
+              "type": "text",
+              "text": "CAMPEÃO [Legendary TeaM]"
+            },
+            {
+              "type": "text",
+              "text": "FINAL [GT Vs QNTS]"
+            }
+          ],
+          "legacyEventId": "2021:tslmajor",
+          "rosterSourceImage": "assets/archive/86ed67893904be137a59.jpeg"
+        },
+        {
+          "id": "2021:tslsone",
+          "title": "TSL | SEASON ONE",
+          "year": 2021,
+          "source": "owner-confirmed",
+          "sourceNote": "Títulos da GT em 2021 confirmados pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": []
+        },
+        {
+          "id": "2021:tslsmack",
+          "title": "TSL | SMACK",
+          "year": 2021,
+          "source": "owner-confirmed",
+          "sourceNote": "Títulos da GT em 2021 confirmados pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": []
+        }
+      ],
+      "members": [
+        {
+          "id": "4i2o",
+          "name": "4i20",
+          "years": [
+            2021
+          ],
+          "sources": [
+            "major-history"
+          ]
+        },
+        {
+          "id": "4kkp",
+          "name": "4kkp",
+          "years": [
+            2021
+          ],
+          "sources": [
+            "Passagem pela GT 2021 confirmada pelo proprietário do site."
+          ]
+        },
+        {
+          "id": "alfa",
+          "name": "Alfa",
+          "years": [
+            2021
+          ],
+          "sources": [
+            "major-history"
+          ]
+        },
+        {
+          "id": "ezeq",
+          "name": "Ezeq",
+          "years": [
+            2021
+          ],
+          "sources": [
+            "major-history"
+          ]
+        },
+        {
+          "id": "insani",
+          "name": "Insani",
+          "years": [
+            2021
+          ],
+          "sources": [
+            "major-history"
+          ]
+        },
+        {
+          "id": "niko",
+          "name": "NIKO",
+          "years": [
+            2021
+          ],
+          "sources": [
+            "major-history"
+          ]
+        },
+        {
+          "id": "valknut",
+          "name": "Valknut",
+          "years": [
+            2021
+          ],
+          "sources": [
+            "major-history"
+          ]
+        },
+        {
+          "id": "zenn",
+          "name": "zenn",
+          "years": [
+            2021
+          ],
+          "sources": [
+            "major-history"
+          ]
+        }
+      ],
+      "rankings": [
+        {
+          "year": 2021,
+          "rank": 2
+        }
+      ],
+      "logo": {
+        "src": "assets/archive/fe536df0c4f9d35c5061.jpg",
+        "crop": {
+          "x": 0.17274167987321712,
+          "y": 0.2315202231520223,
+          "w": 0.1774960380348653,
+          "h": 0.15620641562064155
+        }
+      },
+      "searchAliases": [
+        "gt",
+        "legendaryteam",
+        "gt2021",
+        "legendaryteam2021"
+      ]
     },
     {
       "id": "miracle",
@@ -33047,10 +34841,10 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2020:gseevolutionchampionship",
-          "title": "GSE | Evolution Championship 2020",
+          "title": "GSE | Evolution Championship III",
           "year": 2020,
           "source": "owner-confirmed",
-          "sourceNote": "Títulos e elenco de 2020 informados pelo responsável pelo site.",
+          "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
           "manual": true,
           "major": false,
           "roster": [
@@ -33108,7 +34902,8 @@ window.HBSTV_DATABASE = {
             2020
           ],
           "sources": [
-            "Títulos e elenco de 2020 informados pelo responsável pelo site."
+            "Títulos e elenco de 2020 informados pelo responsável pelo site.",
+            "owner-confirmed"
           ]
         },
         {
@@ -33118,7 +34913,8 @@ window.HBSTV_DATABASE = {
             2020
           ],
           "sources": [
-            "Títulos e elenco de 2020 informados pelo responsável pelo site."
+            "Títulos e elenco de 2020 informados pelo responsável pelo site.",
+            "owner-confirmed"
           ]
         },
         {
@@ -33128,7 +34924,8 @@ window.HBSTV_DATABASE = {
             2020
           ],
           "sources": [
-            "Títulos e elenco de 2020 informados pelo responsável pelo site."
+            "Títulos e elenco de 2020 informados pelo responsável pelo site.",
+            "owner-confirmed"
           ]
         },
         {
@@ -33138,7 +34935,8 @@ window.HBSTV_DATABASE = {
             2020
           ],
           "sources": [
-            "Títulos e elenco de 2020 informados pelo responsável pelo site."
+            "Títulos e elenco de 2020 informados pelo responsável pelo site.",
+            "owner-confirmed"
           ]
         },
         {
@@ -33148,7 +34946,8 @@ window.HBSTV_DATABASE = {
             2020
           ],
           "sources": [
-            "Títulos e elenco de 2020 informados pelo responsável pelo site."
+            "Títulos e elenco de 2020 informados pelo responsável pelo site.",
+            "owner-confirmed"
           ]
         },
         {
@@ -33158,7 +34957,8 @@ window.HBSTV_DATABASE = {
             2020
           ],
           "sources": [
-            "Títulos e elenco de 2020 informados pelo responsável pelo site."
+            "Títulos e elenco de 2020 informados pelo responsável pelo site.",
+            "owner-confirmed"
           ]
         },
         {
@@ -33168,7 +34968,8 @@ window.HBSTV_DATABASE = {
             2020
           ],
           "sources": [
-            "Títulos e elenco de 2020 informados pelo responsável pelo site."
+            "Títulos e elenco de 2020 informados pelo responsável pelo site.",
+            "owner-confirmed"
           ]
         }
       ],
@@ -35054,6 +36855,187 @@ window.HBSTV_DATABASE = {
       ]
     },
     {
+      "id": "csl",
+      "name": "CSL",
+      "aliases": [
+        "CSL"
+      ],
+      "titles": [
+        {
+          "id": "2024:bsgchallengersprotour",
+          "title": "BS:G | CHALLENGERS PRO TOUR [TIER S]",
+          "year": 2024,
+          "source": "events-2024",
+          "major": false,
+          "roster": [
+            "Amber",
+            "Shiver",
+            "Aspen",
+            "4i20",
+            "h0pe",
+            "Neguin"
+          ],
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "CHALLENGERS PRO TOUR",
+              "level": 2
+            },
+            {
+              "type": "heading",
+              "text": "BS:G | CHALLENGERS PRO TOUR [TIER S]",
+              "level": 4
+            },
+            {
+              "type": "text",
+              "text": "🏅MVP | Leonardo´´4i20´´"
+            },
+            {
+              "type": "text",
+              "text": "🎖️ EVP´S"
+            },
+            {
+              "type": "text",
+              "text": "´´Invoke´´"
+            },
+            {
+              "type": "text",
+              "text": "´´h0pe´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Amber´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Mistery´´"
+            },
+            {
+              "type": "text",
+              "text": "🏆CAMPEÃO [CSL]"
+            },
+            {
+              "type": "text",
+              "text": "PLAYERS"
+            },
+            {
+              "type": "text",
+              "text": "´´Amber´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Shiver´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Aspen´´"
+            },
+            {
+              "type": "text",
+              "text": "´´4i20´´"
+            },
+            {
+              "type": "text",
+              "text": "´´h0pe´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Neguin´´"
+            },
+            {
+              "type": "image",
+              "src": "assets/archive/a460df15824f347cf65c.jpeg",
+              "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-10-14%20at%2011.17.48.jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
+              "alt": ""
+            }
+          ]
+        },
+        {
+          "id": "2021:suvohloftuscups3",
+          "title": "SUVOH | LOFTUS CUP S3",
+          "year": 2021,
+          "source": "owner-confirmed",
+          "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": []
+        }
+      ],
+      "members": [
+        {
+          "id": "4i2o",
+          "name": "4i20",
+          "years": [
+            2024
+          ],
+          "sources": [
+            "events-2024"
+          ]
+        },
+        {
+          "id": "amber",
+          "name": "Amber",
+          "years": [
+            2024
+          ],
+          "sources": [
+            "events-2024"
+          ]
+        },
+        {
+          "id": "aspen",
+          "name": "Aspen",
+          "years": [
+            2024
+          ],
+          "sources": [
+            "events-2024"
+          ]
+        },
+        {
+          "id": "hope",
+          "name": "h0pe",
+          "years": [
+            2024
+          ],
+          "sources": [
+            "events-2024"
+          ]
+        },
+        {
+          "id": "neguin",
+          "name": "Neguin",
+          "years": [
+            2024
+          ],
+          "sources": [
+            "events-2024"
+          ]
+        },
+        {
+          "id": "shiver",
+          "name": "Shiver",
+          "years": [
+            2024
+          ],
+          "sources": [
+            "events-2024"
+          ]
+        }
+      ],
+      "rankings": [],
+      "searchAliases": [],
+      "logo": {
+        "src": "assets/csl-logo.png",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        }
+      }
+    },
+    {
       "id": "exeteam",
       "name": "EXE Team",
       "aliases": [
@@ -35746,6 +37728,344 @@ window.HBSTV_DATABASE = {
       "searchAliases": []
     },
     {
+      "id": "gc2019",
+      "name": "GC 2019",
+      "aliases": [
+        "GC 2019",
+        "Goblins Cheating",
+        "GC",
+        "gc",
+        "gc2019",
+        "goblinscheating",
+        "goblinscheating2019"
+      ],
+      "titles": [
+        {
+          "id": "major:7713f3c1b8fa50d7e849",
+          "title": "GSE | Brasil Extreme Masters MAJOR",
+          "year": 2019,
+          "source": "major-history",
+          "major": true,
+          "roster": [
+            "rN",
+            "Amz",
+            "FeeH",
+            "JhowW",
+            "Sansey",
+            "WhezZ",
+            "XACAU",
+            "NESK"
+          ],
+          "summary": true,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "GSE | MAJOR [2019]",
+              "level": 4
+            },
+            {
+              "type": "image",
+              "src": "assets/archive/7713f3c1b8fa50d7e849.jpeg",
+              "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-03-01%20at%2010.45.18.jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:388,cg:true",
+              "alt": ""
+            },
+            {
+              "type": "text",
+              "text": "CAMPEÃO [Goblins Cheating]"
+            },
+            {
+              "type": "text",
+              "text": "FINAL [GC Vs VE]"
+            }
+          ],
+          "legacyEventId": "2019:gsebrasilextrememasters",
+          "rosterSourceImage": "assets/archive/7713f3c1b8fa50d7e849.jpeg"
+        },
+        {
+          "id": "2019:gseevolutionchampionshipi",
+          "title": "GSE | Evolution Championship I",
+          "year": 2019,
+          "source": "owner-confirmed",
+          "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": []
+        }
+      ],
+      "members": [
+        {
+          "id": "amz",
+          "name": "Amz",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "major-history",
+            "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "brizado",
+          "name": "Brizado",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Passagem pela GC 2019 confirmada pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "feeh",
+          "name": "FeeH",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "major-history",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "felps",
+          "name": "Felps",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Passagem pela GC 2019 confirmada pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "hardzera",
+          "name": "Hardzera",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Passagem pela GC 2019 confirmada pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "jhow",
+          "name": "Jhow",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "major-history",
+            "Passagem pela GC 2019 confirmada pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "nesk",
+          "name": "NESK",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "major-history"
+          ]
+        },
+        {
+          "id": "rn",
+          "name": "RN",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "major-history",
+            "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "sansey",
+          "name": "Sansey",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "major-history"
+          ]
+        },
+        {
+          "id": "sick",
+          "name": "Sick",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "Passagem pela GC 2019 confirmada pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "vamp",
+          "name": "Vamp",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Passagem pela GC 2019 confirmada pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "whezz",
+          "name": "Whezz",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "major-history",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "xacau",
+          "name": "Xacau",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "major-history"
+          ]
+        },
+        {
+          "id": "zori",
+          "name": "Zori",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Passagem pela GC 2019 confirmada pelo responsável pelo site."
+          ]
+        }
+      ],
+      "rankings": [],
+      "logo": {
+        "src": "assets/archive/450cbb3f1a617981795b.jpg",
+        "crop": {
+          "x": 0.16719745222929935,
+          "y": 0.42715700141442714,
+          "w": 0.17834394904458598,
+          "h": 0.15841584158415842
+        }
+      },
+      "searchAliases": [
+        "gc",
+        "gc2019",
+        "goblinscheating",
+        "goblinscheating2019"
+      ]
+    },
+    {
+      "id": "go",
+      "name": "GO",
+      "aliases": [
+        "GO"
+      ],
+      "titles": [
+        {
+          "id": "2019:gseevolutionchampionshipii",
+          "title": "GSE | Evolution Championship II",
+          "year": 2019,
+          "source": "owner-confirmed",
+          "sourceNote": "Campeão confirmado pelo responsável pelo site. Escalação campeã ainda não informada.",
+          "manual": true,
+          "major": false,
+          "roster": []
+        },
+        {
+          "id": "2019:gseevolutionchampionshipiiminor",
+          "title": "GSE | Evolution Championship II MINOR",
+          "year": 2019,
+          "source": "owner-confirmed",
+          "sourceNote": "Edição MINOR distinta da Evolution Championship II; campeão e elenco confirmados pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": [
+            "Aerial",
+            "Fomezero",
+            "Yoda",
+            "Lucas",
+            "Teco",
+            "YaGaM"
+          ]
+        }
+      ],
+      "members": [
+        {
+          "id": "aerial",
+          "name": "Aerial",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Edição MINOR distinta da Evolution Championship II; campeão e elenco confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "cheaprain",
+          "name": "CheapRain",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Edição MINOR distinta da Evolution Championship II; campeão e elenco confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "fomezero",
+          "name": "Fomezero",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Edição MINOR distinta da Evolution Championship II; campeão e elenco confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "teco",
+          "name": "Teco",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Edição MINOR distinta da Evolution Championship II; campeão e elenco confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "yagam",
+          "name": "YaGaM",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Edição MINOR distinta da Evolution Championship II; campeão e elenco confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "yoda",
+          "name": "Yoda",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Edição MINOR distinta da Evolution Championship II; campeão e elenco confirmados pelo responsável pelo site."
+          ]
+        }
+      ],
+      "rankings": [],
+      "searchAliases": []
+    },
+    {
       "id": "gt2023",
       "name": "GT 2023",
       "aliases": [
@@ -36139,6 +38459,160 @@ window.HBSTV_DATABASE = {
         "legendaryteam",
         "gt2023",
         "legendaryteam2023"
+      ]
+    },
+    {
+      "id": "primeirocomando",
+      "name": "PRIMEIRO COMANDO",
+      "aliases": [
+        "PRIMEIRO COMANDO",
+        "PC",
+        "pc"
+      ],
+      "titles": [
+        {
+          "id": "2019:gseproleagues1",
+          "title": "GSE | Pro League Season 1",
+          "year": 2019,
+          "source": "owner-confirmed",
+          "sourceNote": "Campeão confirmado pelo responsável pelo site. Elenco confirmado.",
+          "manual": true,
+          "major": false,
+          "roster": [
+            "HITLERZINHO",
+            "Monstter",
+            "Flusha",
+            "Laranjo",
+            "Carp3dieM"
+          ]
+        },
+        {
+          "id": "2019:tslnodusleague",
+          "title": "TSL | NODUS LEAGUE",
+          "year": 2019,
+          "source": "owner-confirmed",
+          "sourceNote": "Campeão e elenco confirmados pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": [
+            "Sk4rpier",
+            "PoweR",
+            "Carp3dieM",
+            "Knustjex",
+            "Mambo"
+          ]
+        }
+      ],
+      "members": [
+        {
+          "id": "carp3diem",
+          "name": "Carp3dieM",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Campeão e elenco confirmados pelo responsável pelo site.",
+            "Campeão confirmado pelo responsável pelo site. Elenco confirmado."
+          ]
+        },
+        {
+          "id": "flusha",
+          "name": "Flusha",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Campeão confirmado pelo responsável pelo site. Elenco confirmado."
+          ]
+        },
+        {
+          "id": "hitlerzinho",
+          "name": "HITLERZINHO",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Campeão confirmado pelo responsável pelo site. Elenco confirmado."
+          ]
+        },
+        {
+          "id": "knustjex",
+          "name": "Knustjex",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Campeão e elenco confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "laranjo",
+          "name": "Laranjo",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Campeão confirmado pelo responsável pelo site. Elenco confirmado."
+          ]
+        },
+        {
+          "id": "mambo",
+          "name": "Mambo",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Campeão e elenco confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "monstter",
+          "name": "Monstter",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Campeão confirmado pelo responsável pelo site. Elenco confirmado."
+          ]
+        },
+        {
+          "id": "power",
+          "name": "PoweR",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Campeão e elenco confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "sk4rpier",
+          "name": "Sk4rpier",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Campeão e elenco confirmados pelo responsável pelo site."
+          ]
+        }
+      ],
+      "rankings": [
+        {
+          "year": 2019,
+          "rank": 3
+        }
+      ],
+      "logo": {
+        "src": "assets/archive/11cb7cafd00935923831.jpg",
+        "crop": {
+          "x": 0.16401273885350318,
+          "y": 0.4231311706629055,
+          "w": 0.17834394904458598,
+          "h": 0.15796897038081806
+        }
+      },
+      "searchAliases": [
+        "pc"
       ]
     },
     {
@@ -37528,175 +40002,83 @@ window.HBSTV_DATABASE = {
       }
     },
     {
-      "id": "csl",
-      "name": "CSL",
+      "id": "crz",
+      "name": "CRZ",
       "aliases": [
-        "CSL"
+        "CRZ"
       ],
       "titles": [
         {
-          "id": "2024:bsgchallengersprotour",
-          "title": "BS:G | CHALLENGERS PRO TOUR [TIER S]",
-          "year": 2024,
-          "source": "events-2024",
+          "id": "2020:gsemastersinverno",
+          "title": "GSE | Masters Inverno",
+          "year": 2020,
+          "source": "owner-confirmed",
+          "sourceNote": "Campeã e elenco da Masters Inverno 2020 confirmados pelo responsável pelo site.",
+          "manual": true,
           "major": false,
           "roster": [
-            "Amber",
-            "Shiver",
-            "Aspen",
-            "4i20",
-            "h0pe",
-            "Neguin"
-          ],
-          "blocks": [
-            {
-              "type": "heading",
-              "text": "CHALLENGERS PRO TOUR",
-              "level": 2
-            },
-            {
-              "type": "heading",
-              "text": "BS:G | CHALLENGERS PRO TOUR [TIER S]",
-              "level": 4
-            },
-            {
-              "type": "text",
-              "text": "🏅MVP | Leonardo´´4i20´´"
-            },
-            {
-              "type": "text",
-              "text": "🎖️ EVP´S"
-            },
-            {
-              "type": "text",
-              "text": "´´Invoke´´"
-            },
-            {
-              "type": "text",
-              "text": "´´h0pe´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Amber´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Mistery´´"
-            },
-            {
-              "type": "text",
-              "text": "🏆CAMPEÃO [CSL]"
-            },
-            {
-              "type": "text",
-              "text": "PLAYERS"
-            },
-            {
-              "type": "text",
-              "text": "´´Amber´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Shiver´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Aspen´´"
-            },
-            {
-              "type": "text",
-              "text": "´´4i20´´"
-            },
-            {
-              "type": "text",
-              "text": "´´h0pe´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Neguin´´"
-            },
-            {
-              "type": "image",
-              "src": "assets/archive/a460df15824f347cf65c.jpeg",
-              "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-10-14%20at%2011.17.48.jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
-              "alt": ""
-            }
+            "Force",
+            "Mineiro",
+            "Scuba",
+            "Seven",
+            "Tabsenn"
           ]
         }
       ],
       "members": [
         {
-          "id": "4i2o",
-          "name": "4i20",
+          "id": "force",
+          "name": "Force",
           "years": [
-            2024
+            2020
           ],
           "sources": [
-            "events-2024"
+            "Campeã e elenco da Masters Inverno 2020 confirmados pelo responsável pelo site."
           ]
         },
         {
-          "id": "amber",
-          "name": "Amber",
+          "id": "mineiro",
+          "name": "Mineiro",
           "years": [
-            2024
+            2020
           ],
           "sources": [
-            "events-2024"
+            "Campeã e elenco da Masters Inverno 2020 confirmados pelo responsável pelo site."
           ]
         },
         {
-          "id": "aspen",
-          "name": "Aspen",
+          "id": "scuba",
+          "name": "Scuba",
           "years": [
-            2024
+            2020
           ],
           "sources": [
-            "events-2024"
+            "Campeã e elenco da Masters Inverno 2020 confirmados pelo responsável pelo site."
           ]
         },
         {
-          "id": "hope",
-          "name": "h0pe",
+          "id": "seven",
+          "name": "Seven",
           "years": [
-            2024
+            2020
           ],
           "sources": [
-            "events-2024"
+            "Campeã e elenco da Masters Inverno 2020 confirmados pelo responsável pelo site."
           ]
         },
         {
-          "id": "neguin",
-          "name": "Neguin",
+          "id": "tabsenn",
+          "name": "Tabsenn",
           "years": [
-            2024
+            2020
           ],
           "sources": [
-            "events-2024"
-          ]
-        },
-        {
-          "id": "shiver",
-          "name": "Shiver",
-          "years": [
-            2024
-          ],
-          "sources": [
-            "events-2024"
+            "Campeã e elenco da Masters Inverno 2020 confirmados pelo responsável pelo site."
           ]
         }
       ],
       "rankings": [],
-      "searchAliases": [],
-      "logo": {
-        "src": "assets/csl-logo.png",
-        "crop": {
-          "x": 0,
-          "y": 0,
-          "w": 1,
-          "h": 1
-        }
-      }
+      "searchAliases": []
     },
     {
       "id": "gc2018",
@@ -37831,234 +40213,6 @@ window.HBSTV_DATABASE = {
         "gc2018",
         "goblinscheating",
         "goblinscheating2018"
-      ]
-    },
-    {
-      "id": "gc2019",
-      "name": "GC 2019",
-      "aliases": [
-        "GC 2019",
-        "Goblins Cheating",
-        "GC",
-        "gc",
-        "gc2019",
-        "goblinscheating",
-        "goblinscheating2019"
-      ],
-      "titles": [
-        {
-          "id": "major:7713f3c1b8fa50d7e849",
-          "title": "GSE | Brasil Extreme Masters MAJOR",
-          "year": 2019,
-          "source": "major-history",
-          "major": true,
-          "roster": [
-            "rN",
-            "Amz",
-            "FeeH",
-            "JhowW",
-            "Sansey",
-            "WhezZ",
-            "XACAU",
-            "NESK"
-          ],
-          "summary": true,
-          "blocks": [
-            {
-              "type": "heading",
-              "text": "GSE | MAJOR [2019]",
-              "level": 4
-            },
-            {
-              "type": "image",
-              "src": "assets/archive/7713f3c1b8fa50d7e849.jpeg",
-              "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-03-01%20at%2010.45.18.jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:388,cg:true",
-              "alt": ""
-            },
-            {
-              "type": "text",
-              "text": "CAMPEÃO [Goblins Cheating]"
-            },
-            {
-              "type": "text",
-              "text": "FINAL [GC Vs VE]"
-            }
-          ],
-          "legacyEventId": "2019:gsebrasilextrememasters",
-          "rosterSourceImage": "assets/archive/7713f3c1b8fa50d7e849.jpeg"
-        }
-      ],
-      "members": [
-        {
-          "id": "amz",
-          "name": "Amz",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "major-history",
-            "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
-            "owner-confirmed"
-          ]
-        },
-        {
-          "id": "brizado",
-          "name": "Brizado",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "Passagem pela GC 2019 confirmada pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "feeh",
-          "name": "FeeH",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "major-history",
-            "owner-confirmed"
-          ]
-        },
-        {
-          "id": "felps",
-          "name": "Felps",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "Passagem pela GC 2019 confirmada pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "hardzera",
-          "name": "Hardzera",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "Passagem pela GC 2019 confirmada pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "jhow",
-          "name": "Jhow",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "major-history",
-            "Passagem pela GC 2019 confirmada pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "nesk",
-          "name": "NESK",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "major-history"
-          ]
-        },
-        {
-          "id": "rn",
-          "name": "RN",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "major-history",
-            "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
-            "owner-confirmed"
-          ]
-        },
-        {
-          "id": "sansey",
-          "name": "Sansey",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "major-history"
-          ]
-        },
-        {
-          "id": "sick",
-          "name": "Sick",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "Passagem pela GC 2019 confirmada pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "vamp",
-          "name": "Vamp",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "Passagem pela GC 2019 confirmada pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "whezz",
-          "name": "Whezz",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "major-history",
-            "owner-confirmed"
-          ]
-        },
-        {
-          "id": "xacau",
-          "name": "Xacau",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "major-history"
-          ]
-        },
-        {
-          "id": "zori",
-          "name": "Zori",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "Passagem pela GC 2019 confirmada pelo responsável pelo site."
-          ]
-        }
-      ],
-      "rankings": [],
-      "logo": {
-        "src": "assets/archive/450cbb3f1a617981795b.jpg",
-        "crop": {
-          "x": 0.16719745222929935,
-          "y": 0.42715700141442714,
-          "w": 0.17834394904458598,
-          "h": 0.15841584158415842
-        }
-      },
-      "searchAliases": [
-        "gc",
-        "gc2019",
-        "goblinscheating",
-        "goblinscheating2019"
       ]
     },
     {
@@ -38783,103 +40937,6 @@ window.HBSTV_DATABASE = {
       ]
     },
     {
-      "id": "primeirocomando",
-      "name": "PRIMEIRO COMANDO",
-      "aliases": [
-        "PRIMEIRO COMANDO",
-        "PC",
-        "pc"
-      ],
-      "titles": [
-        {
-          "id": "2019:tslnodusleague",
-          "title": "TSL | NODUS LEAGUE",
-          "year": 2019,
-          "source": "owner-confirmed",
-          "sourceNote": "Campeão e elenco confirmados pelo responsável pelo site.",
-          "manual": true,
-          "major": false,
-          "roster": [
-            "Sk4rpier",
-            "PoweR",
-            "Carp3dieM",
-            "Knustjex",
-            "Mambo"
-          ]
-        }
-      ],
-      "members": [
-        {
-          "id": "carp3diem",
-          "name": "Carp3dieM",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "Campeão e elenco confirmados pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "knustjex",
-          "name": "Knustjex",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "Campeão e elenco confirmados pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "mambo",
-          "name": "Mambo",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "Campeão e elenco confirmados pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "power",
-          "name": "PoweR",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "Campeão e elenco confirmados pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "sk4rpier",
-          "name": "Sk4rpier",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "Campeão e elenco confirmados pelo responsável pelo site."
-          ]
-        }
-      ],
-      "rankings": [
-        {
-          "year": 2019,
-          "rank": 3
-        }
-      ],
-      "logo": {
-        "src": "assets/archive/11cb7cafd00935923831.jpg",
-        "crop": {
-          "x": 0.16401273885350318,
-          "y": 0.4231311706629055,
-          "w": 0.17834394904458598,
-          "h": 0.15796897038081806
-        }
-      },
-      "searchAliases": [
-        "pc"
-      ]
-    },
-    {
       "id": "pure",
       "name": "PURE",
       "aliases": [
@@ -39507,6 +41564,117 @@ window.HBSTV_DATABASE = {
       }
     },
     {
+      "id": "sp3t",
+      "name": "SP3T",
+      "aliases": [
+        "SP3T"
+      ],
+      "titles": [
+        {
+          "id": "2020:tslworldproleague",
+          "title": "TSL | WORLD PRO LEAGUE 2020",
+          "year": 2020,
+          "source": "owner-confirmed",
+          "sourceNote": "Campeão confirmado pelo responsável; elenco SP3T 2020 informado anteriormente.",
+          "manual": true,
+          "major": false,
+          "roster": [
+            "4i20",
+            "4kkp",
+            "ArroW",
+            "Passarin",
+            "Nescau",
+            "PaGe"
+          ]
+        }
+      ],
+      "members": [
+        {
+          "id": "4i2o",
+          "name": "4i20",
+          "years": [
+            2020
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "Campeão confirmado pelo responsável; elenco SP3T 2020 informado anteriormente."
+          ]
+        },
+        {
+          "id": "4kkp",
+          "name": "4kkp",
+          "years": [
+            2020
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "Passagem e temporada confirmadas pelo responsável pelo site.",
+            "Campeão confirmado pelo responsável; elenco SP3T 2020 informado anteriormente."
+          ]
+        },
+        {
+          "id": "arrow",
+          "name": "ArroW",
+          "years": [
+            2020
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "Campeão confirmado pelo responsável; elenco SP3T 2020 informado anteriormente."
+          ]
+        },
+        {
+          "id": "nescau",
+          "name": "Nescau",
+          "years": [
+            2020
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "Campeão confirmado pelo responsável; elenco SP3T 2020 informado anteriormente."
+          ]
+        },
+        {
+          "id": "page",
+          "name": "PaGe",
+          "years": [
+            2020
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "Campeão confirmado pelo responsável; elenco SP3T 2020 informado anteriormente."
+          ]
+        },
+        {
+          "id": "passarin",
+          "name": "Passarin",
+          "years": [
+            2020
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "Campeão confirmado pelo responsável; elenco SP3T 2020 informado anteriormente."
+          ]
+        }
+      ],
+      "rankings": [
+        {
+          "year": 2020,
+          "rank": 5
+        }
+      ],
+      "logo": {
+        "src": "assets/sp3t-logo-updated.png",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        }
+      },
+      "searchAliases": []
+    },
+    {
       "id": "stompatopteam",
       "name": "STOMPA TOP TEAM",
       "aliases": [
@@ -39993,6 +42161,107 @@ window.HBSTV_DATABASE = {
           "h": 1
         }
       }
+    },
+    {
+      "id": "thunderzgaming",
+      "name": "THUNDERZ GAMING",
+      "aliases": [
+        "THUNDERZ GAMING",
+        "TZ",
+        "thunder",
+        "tz"
+      ],
+      "titles": [
+        {
+          "id": "2019:gsetuess2",
+          "title": "GSE | TUES Season 2",
+          "year": 2019,
+          "source": "owner-confirmed",
+          "sourceNote": "Campeã e elenco confirmados pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": [
+            "Aerial",
+            "ScreaM",
+            "gowther",
+            "Kioshima",
+            "Dolly"
+          ]
+        }
+      ],
+      "members": [
+        {
+          "id": "aerial",
+          "name": "Aerial",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Passagem pela THUNDER (TZ) em 2019 confirmada pelo responsável pelo site.",
+            "Campeã e elenco confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "dolly",
+          "name": "Dolly",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Campeã e elenco confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "gowther",
+          "name": "gowther",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Campeã e elenco confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "scream",
+          "name": "ScreaM",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Passagem pela THUNDER (TZ) em 2019 confirmada pelo responsável pelo site.",
+            "Campeã e elenco confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "teco",
+          "name": "Teco",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Campeã e elenco confirmados pelo responsável pelo site."
+          ]
+        }
+      ],
+      "rankings": [
+        {
+          "year": 2019,
+          "rank": 4
+        }
+      ],
+      "logo": {
+        "src": "assets/archive/11cb7cafd00935923831.jpg",
+        "crop": {
+          "x": 0.16401273885350318,
+          "y": 0.6205923836389281,
+          "w": 0.17834394904458598,
+          "h": 0.15796897038081806
+        }
+      },
+      "searchAliases": [
+        "thunder",
+        "tz"
+      ]
     },
     {
       "id": "v13",
@@ -40916,93 +43185,6 @@ window.HBSTV_DATABASE = {
       ]
     },
     {
-      "id": "sp3t",
-      "name": "SP3T",
-      "aliases": [
-        "SP3T"
-      ],
-      "titles": [],
-      "members": [
-        {
-          "id": "4i2o",
-          "name": "4i20",
-          "years": [
-            2020
-          ],
-          "sources": [
-            "top-1-teams-of-years"
-          ]
-        },
-        {
-          "id": "4kkp",
-          "name": "4kkp",
-          "years": [
-            2020
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "Passagem e temporada confirmadas pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "arrow",
-          "name": "ArroW",
-          "years": [
-            2020
-          ],
-          "sources": [
-            "top-1-teams-of-years"
-          ]
-        },
-        {
-          "id": "nescau",
-          "name": "Nescau",
-          "years": [
-            2020
-          ],
-          "sources": [
-            "top-1-teams-of-years"
-          ]
-        },
-        {
-          "id": "page",
-          "name": "PaGe",
-          "years": [
-            2020
-          ],
-          "sources": [
-            "top-1-teams-of-years"
-          ]
-        },
-        {
-          "id": "passarin",
-          "name": "Passarin",
-          "years": [
-            2020
-          ],
-          "sources": [
-            "top-1-teams-of-years"
-          ]
-        }
-      ],
-      "rankings": [
-        {
-          "year": 2020,
-          "rank": 5
-        }
-      ],
-      "logo": {
-        "src": "assets/sp3t-logo-updated.png",
-        "crop": {
-          "x": 0,
-          "y": 0,
-          "w": 1,
-          "h": 1
-        }
-      },
-      "searchAliases": []
-    },
-    {
       "id": "sy",
       "name": "SY",
       "aliases": [
@@ -41043,57 +43225,6 @@ window.HBSTV_DATABASE = {
       ],
       "rankings": [],
       "searchAliases": []
-    },
-    {
-      "id": "thunderzgaming",
-      "name": "THUNDERZ GAMING",
-      "aliases": [
-        "THUNDERZ GAMING",
-        "thunder",
-        "tz"
-      ],
-      "titles": [],
-      "members": [
-        {
-          "id": "aerial",
-          "name": "Aerial",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "Passagem pela THUNDER (TZ) em 2019 confirmada pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "scream",
-          "name": "ScreaM",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "Passagem pela THUNDER (TZ) em 2019 confirmada pelo responsável pelo site."
-          ]
-        }
-      ],
-      "rankings": [
-        {
-          "year": 2019,
-          "rank": 4
-        }
-      ],
-      "logo": {
-        "src": "assets/archive/11cb7cafd00935923831.jpg",
-        "crop": {
-          "x": 0.16401273885350318,
-          "y": 0.6205923836389281,
-          "w": 0.17834394904458598,
-          "h": 0.15796897038081806
-        }
-      },
-      "searchAliases": [
-        "thunder",
-        "tz"
-      ]
     },
     {
       "id": "vanguardelite",

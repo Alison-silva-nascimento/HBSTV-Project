@@ -177,7 +177,17 @@
       "RN"
     ],
     "mvp": [
-      "RN"
+      "AdreN"
+    ],
+    "title": "GSE | Pro League Season 2",
+    "evps": [
+      "ry0ta",
+      "Teco",
+      "XDROID",
+      "Fomezero",
+      "Draken",
+      "DOCTOR",
+      "Dolly"
     ]
   },
   {
@@ -189,7 +199,24 @@
       "RN"
     ],
     "mvp": [
-      "RN"
+      "Aerial"
+    ],
+    "title": "GSE | TOC 3.0",
+    "evps": [
+      "Lucas",
+      "Fomezero",
+      "ry0ta",
+      "XDROID",
+      "Dolly",
+      "DOCTOR",
+      "MonsteR",
+      "zPomba",
+      "Twistzz",
+      "Carp3dieM",
+      "Lothbrock",
+      "ScreaM",
+      "Licky",
+      "Kermit"
     ]
   },
   {
@@ -334,12 +361,32 @@
   },
   {
     "id": "2020:gseproleague",
-    "title": "GSE | 1.PRO LEAGUE 2020",
+    "title": "GSE | Pro League Season 3",
     "year": 2020,
     "mvp": [
       "SharP"
     ],
-    "evps": []
+    "evps": [
+      "RN",
+      "Bezia",
+      "Force",
+      "4i20",
+      "ry0ta",
+      "Bale",
+      "ScreaM",
+      "FugLY",
+      "zMAT",
+      "Scuba"
+    ],
+    "confirmedRoster": [
+      "SharP",
+      "RN",
+      "ScreaM"
+    ],
+    "excludedRoster": [
+      "ry0ta",
+      "FugLY"
+    ]
   },
   {
     "id": "2020:tslrenovatedgameleague",
@@ -367,9 +414,23 @@
     "id": "2020:gsetour",
     "year": 2020,
     "mvp": [
-      "SharP"
+      "ry0ta"
     ],
-    "evps": []
+    "evps": [
+      "zenn",
+      "SharP",
+      "RN",
+      "Oskar"
+    ],
+    "title": "GSE | Tour III",
+    "confirmedRoster": [
+      "ry0ta",
+      "zenn",
+      "RN"
+    ],
+    "excludedRoster": [
+      "SharP"
+    ]
   },
   {
     "id": "2020:mawares",
@@ -520,5 +581,146 @@
     "year": 2018,
     "mvp": [],
     "evps": []
+  },
+  {
+    "id": "2021:suvohloftuscups3",
+    "title": "SUVOH | LOFTUS CUP S3",
+    "year": 2021,
+    "mvp": [
+      "Valknut"
+    ],
+    "evps": [
+      "AnotheR",
+      "Bronkz",
+      "c0njure",
+      "4i20",
+      "Noway"
+    ]
+  },
+  {
+    "id": "2019:gseevolutionchampionshipi",
+    "title": "GSE | Evolution Championship I",
+    "year": 2019,
+    "mvp": [
+      "SanSey"
+    ],
+    "evps": []
+  },
+  {
+    "id": "2019:gseevolutionchampionshipii",
+    "title": "GSE | Evolution Championship II",
+    "year": 2019,
+    "mvp": [
+      "Fomezero"
+    ],
+    "evps": [
+      "RN",
+      "ry0ta",
+      "AdreN",
+      "Yoda",
+      "Dolar",
+      "Lucas",
+      "Aerial"
+    ]
+  },
+  {
+    "id": "2019:gseproleagues1",
+    "title": "GSE | Pro League Season 1",
+    "year": 2019,
+    "mvp": [],
+    "evps": []
+  },
+  {
+    "id": "2019:gsetuess2",
+    "title": "GSE | TUES Season 2",
+    "year": 2019,
+    "mvp": [
+      "FugLY"
+    ],
+    "evps": [
+      "Aerial",
+      "ScreaM",
+      "Biceps",
+      "Sunny",
+      "LucasTZ"
+    ]
+  },
+  {
+    "id": "2019:gselocstarsleaguei",
+    "title": "GSE | LoC Stars League I",
+    "year": 2019,
+    "mvp": [
+      "Noty"
+    ],
+    "evps": [
+      "Arthur14o",
+      "Passarin",
+      "SurF",
+      "FooXy",
+      "Mary"
+    ]
+  },
+  {
+    "id": "2020:gselocstarsleagueii",
+    "title": "GSE | LoC Stars League II",
+    "year": 2020,
+    "mvp": [
+      "FugLY"
+    ],
+    "evps": [
+      "TENZ",
+      "Pão",
+      "Zangado"
+    ]
+  },
+  {
+    "id": "2020:tslworldproleague",
+    "title": "TSL | WORLD PRO LEAGUE 2020",
+    "year": 2020,
+    "mvp": [
+      "4i20"
+    ],
+    "evps": [
+      "Nescau",
+      "Passarin",
+      "4kkp",
+      "ArroW",
+      "L1NK"
+    ]
+  },
+  {
+    "id": "2020:gsemastersinverno",
+    "title": "GSE | Masters Inverno",
+    "year": 2020,
+    "mvp": [
+      "Tabsenn"
+    ],
+    "evps": [
+      "Force",
+      "Scuba",
+      "DekoH",
+      "Seven",
+      "ry0ta"
+    ]
+  },
+  {
+    "id": "2019:gseevolutionchampionshipiiminor",
+    "title": "GSE | Evolution Championship II MINOR",
+    "year": 2019,
+    "mvp": [
+      "Aerial"
+    ],
+    "evps": [
+      "Fome",
+      "LucasTZ",
+      "Teco",
+      "Bale",
+      "SharP"
+    ]
+  },
+  {
+    "id": "2020:gseevolutionchampionship",
+    "title": "GSE | Evolution Championship III",
+    "year": 2020
   }
 ]
