@@ -18060,7 +18060,9 @@ window.HBSTV_PLAYER_INDEX = {
         "Zenn",
         "zenn"
       ],
-      "realNames": [],
+      "realNames": [
+        "Ryan"
+      ],
       "teams": [
         {
           "id": "gt2021",
