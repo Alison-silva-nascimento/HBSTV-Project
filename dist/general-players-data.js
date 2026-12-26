@@ -96,7 +96,8 @@ window.HBSTV_PLAYER_INDEX = {
     "cr7": "Bale",
     "lucastz": "CheapRain",
     "hazz": "Insani",
-    "marvywnm": "Marvywn"
+    "marvywnm": "Marvywn",
+    "nxs": "Noxis"
   },
   "players": [
     {

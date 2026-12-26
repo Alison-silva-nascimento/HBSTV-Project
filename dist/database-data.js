@@ -26000,7 +26000,8 @@ window.HBSTV_DATABASE = {
     "cr7": "Bale",
     "lucastz": "CheapRain",
     "hazz": "Insani",
-    "marvywnm": "Marvywn"
+    "marvywnm": "Marvywn",
+    "nxs": "Noxis"
   },
   "events": [
     {
