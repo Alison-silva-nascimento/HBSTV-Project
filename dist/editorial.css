@@ -80,4 +80,4 @@
  .editorial-top1-figure{margin-bottom:16px}
 }
 
-@media(max-width:700px){.editorial-controls{display:none}}
+@media(max-width:700px){.editorial-carousel .editorial-controls{display:none}}
