@@ -510,9 +510,15 @@
     "titles": [
       "GSE | Evolution Championship II 2019"
     ],
-    "players": [],
-    "rosterConfirmed": false,
-    "source": "Campeão confirmado pelo responsável pelo site. Escalação campeã ainda não informada."
+    "players": [
+      "LucasTZ",
+      "Fomezero",
+      "s1mple",
+      "Aerial",
+      "Yoda"
+    ],
+    "rosterConfirmed": true,
+    "source": "Campeã e escalação da Evolution Championship II 2019 confirmadas pelo responsável pelo site. Edição distinta da EC II MINOR."
   },
   {
     "team": "PC",
@@ -627,5 +633,21 @@
     ],
     "rosterConfirmed": true,
     "source": "Campeã e escalação da TOBS Season 3 de 2019 confirmadas pelo responsável pelo site."
+  },
+  {
+    "team": "S8",
+    "year": 2019,
+    "titles": [
+      "GSE | LoC Stars League I"
+    ],
+    "players": [
+      "Arthurr14o",
+      "Cemiterio",
+      "Noty",
+      "fear",
+      "ry0ta"
+    ],
+    "rosterConfirmed": true,
+    "source": "Campeã e elenco da LoC Stars League I 2019 confirmados pelo responsável pelo site."
   }
 ]

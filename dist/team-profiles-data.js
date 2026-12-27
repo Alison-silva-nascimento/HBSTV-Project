@@ -7565,10 +7565,16 @@ window.HBSTV_TEAMS = [
         "title": "GSE | Evolution Championship II 2019",
         "year": 2019,
         "source": "owner-confirmed",
-        "sourceNote": "Campeão confirmado pelo responsável pelo site. Escalação campeã ainda não informada.",
+        "sourceNote": "Campeã e escalação da Evolution Championship II 2019 confirmadas pelo responsável pelo site. Edição distinta da EC II MINOR.",
         "manual": true,
         "major": false,
-        "roster": []
+        "roster": [
+          "LucasTZ",
+          "Fomezero",
+          "s1mple",
+          "Aerial",
+          "Yoda"
+        ]
       },
       {
         "id": "2019:gseevolutionchampionshipiiminor",
@@ -7596,6 +7602,7 @@ window.HBSTV_TEAMS = [
           2019
         ],
         "sources": [
+          "Campeã e escalação da Evolution Championship II 2019 confirmadas pelo responsável pelo site. Edição distinta da EC II MINOR.",
           "Edição MINOR distinta da Evolution Championship II; campeão e elenco confirmados pelo responsável pelo site."
         ]
       },
@@ -7606,6 +7613,7 @@ window.HBSTV_TEAMS = [
           2019
         ],
         "sources": [
+          "Campeã e escalação da Evolution Championship II 2019 confirmadas pelo responsável pelo site. Edição distinta da EC II MINOR.",
           "Edição MINOR distinta da Evolution Championship II; campeão e elenco confirmados pelo responsável pelo site."
         ]
       },
@@ -7616,7 +7624,18 @@ window.HBSTV_TEAMS = [
           2019
         ],
         "sources": [
+          "Campeã e escalação da Evolution Championship II 2019 confirmadas pelo responsável pelo site. Edição distinta da EC II MINOR.",
           "Edição MINOR distinta da Evolution Championship II; campeão e elenco confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "s1mple",
+        "name": "s1mple",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "Campeã e escalação da Evolution Championship II 2019 confirmadas pelo responsável pelo site. Edição distinta da EC II MINOR."
         ]
       },
       {
@@ -7646,6 +7665,7 @@ window.HBSTV_TEAMS = [
           2019
         ],
         "sources": [
+          "Campeã e escalação da Evolution Championship II 2019 confirmadas pelo responsável pelo site. Edição distinta da EC II MINOR.",
           "Edição MINOR distinta da Evolution Championship II; campeão e elenco confirmados pelo responsável pelo site."
         ]
       }
@@ -11289,6 +11309,90 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "events-2024"
+        ]
+      }
+    ],
+    "rankings": [],
+    "searchAliases": []
+  },
+  {
+    "id": "s8",
+    "name": "S8",
+    "aliases": [
+      "S8"
+    ],
+    "titles": [
+      {
+        "id": "2019:gselocstarsleaguei",
+        "title": "GSE | LoC Stars League I",
+        "year": 2019,
+        "source": "owner-confirmed",
+        "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "Arthurr14o",
+          "Cemiterio",
+          "Noty",
+          "fear",
+          "ry0ta"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "id": "arthur14o",
+        "name": "Arthur14o",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "Campeã e elenco da LoC Stars League I 2019 confirmados pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "cemiterio",
+        "name": "Cemiterio",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "Campeã e elenco da LoC Stars League I 2019 confirmados pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "fear",
+        "name": "fear",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "Campeã e elenco da LoC Stars League I 2019 confirmados pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "noty",
+        "name": "Noty",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "Campeã e elenco da LoC Stars League I 2019 confirmados pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "ryota",
+        "name": "ry0ta",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "Campeã e elenco da LoC Stars League I 2019 confirmados pelo responsável pelo site.",
+          "owner-confirmed"
         ]
       }
     ],

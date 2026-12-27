@@ -1206,6 +1206,13 @@ window.HBSTV_DATABASE = {
           "year": 2019,
           "major": false,
           "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetourii",
+          "title": "GSE | Tour II 2019",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "rankings": [
@@ -1357,6 +1364,15 @@ window.HBSTV_DATABASE = {
         }
       ],
       "titles": [
+        {
+          "id": "2019:gseevolutionchampionshipii",
+          "title": "GSE | Evolution Championship II",
+          "year": 2019,
+          "teamId": "go",
+          "team": "GO",
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2019:gseevolutionchampionshipiiminor",
           "title": "GSE | Evolution Championship II MINOR",
@@ -2535,6 +2551,7 @@ window.HBSTV_DATABASE = {
       "name": "Arthur14o",
       "aliases": [
         "Arthur14o",
+        "Arthurr14o",
         "Arthur14io"
       ],
       "realNames": [],
@@ -2544,6 +2561,13 @@ window.HBSTV_DATABASE = {
           "name": "AST 2020",
           "years": [
             2020
+          ]
+        },
+        {
+          "id": "s8",
+          "name": "S8",
+          "years": [
+            2019
           ]
         }
       ],
@@ -2556,6 +2580,15 @@ window.HBSTV_DATABASE = {
           "team": "AST 2020",
           "major": true,
           "source": "major-history"
+        },
+        {
+          "id": "2019:gselocstarsleaguei",
+          "title": "GSE | LoC Stars League I",
+          "year": 2019,
+          "teamId": "s8",
+          "team": "S8",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -4701,6 +4734,39 @@ window.HBSTV_DATABASE = {
       ]
     },
     {
+      "id": "cemiterio",
+      "name": "Cemiterio",
+      "aliases": [
+        "Cemiterio"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "s8",
+          "name": "S8",
+          "years": [
+            2019
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2019:gselocstarsleaguei",
+          "title": "GSE | LoC Stars League I",
+          "year": 2019,
+          "teamId": "s8",
+          "team": "S8",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
       "id": "chave",
       "name": "Chave",
       "aliases": [
@@ -6676,6 +6742,39 @@ window.HBSTV_DATABASE = {
       "retired": true
     },
     {
+      "id": "fear",
+      "name": "fear",
+      "aliases": [
+        "fear"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "s8",
+          "name": "S8",
+          "years": [
+            2019
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2019:gselocstarsleaguei",
+          "title": "GSE | LoC Stars League I",
+          "year": 2019,
+          "teamId": "s8",
+          "team": "S8",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
       "id": "feeh",
       "name": "FeeH",
       "aliases": [
@@ -7279,6 +7378,15 @@ window.HBSTV_DATABASE = {
       ],
       "titles": [
         {
+          "id": "2019:gseevolutionchampionshipii",
+          "title": "GSE | Evolution Championship II",
+          "year": 2019,
+          "teamId": "go",
+          "team": "GO",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2019:gseevolutionchampionshipiiminor",
           "title": "GSE | Evolution Championship II MINOR",
           "year": 2019,
@@ -7338,6 +7446,13 @@ window.HBSTV_DATABASE = {
         {
           "id": "2019:gsetoc",
           "title": "GSE | TOC 3.0",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetourii",
+          "title": "GSE | Tour II 2019",
           "year": 2019,
           "major": false,
           "source": "owner-confirmed"
@@ -12024,6 +12139,15 @@ window.HBSTV_DATABASE = {
       ],
       "titles": [
         {
+          "id": "2019:gseevolutionchampionshipii",
+          "title": "GSE | Evolution Championship II",
+          "year": 2019,
+          "teamId": "go",
+          "team": "GO",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2019:gseevolutionchampionshipiiminor",
           "title": "GSE | Evolution Championship II MINOR",
           "year": 2019,
@@ -14725,8 +14849,26 @@ window.HBSTV_DATABASE = {
         "Noty"
       ],
       "realNames": [],
-      "teams": [],
-      "titles": [],
+      "teams": [
+        {
+          "id": "s8",
+          "name": "S8",
+          "years": [
+            2019
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2019:gselocstarsleaguei",
+          "title": "GSE | LoC Stars League I",
+          "year": 2019,
+          "teamId": "s8",
+          "team": "S8",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "mvps": [
         {
           "id": "2019:gselocstarsleaguei",
@@ -17857,6 +17999,13 @@ window.HBSTV_DATABASE = {
           "years": [
             2019
           ]
+        },
+        {
+          "id": "s8",
+          "name": "S8",
+          "years": [
+            2019
+          ]
         }
       ],
       "titles": [
@@ -17902,6 +18051,15 @@ window.HBSTV_DATABASE = {
           "year": 2019,
           "teamId": "tsy2019",
           "team": "TSY",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gselocstarsleaguei",
+          "title": "GSE | LoC Stars League I",
+          "year": 2019,
+          "teamId": "s8",
+          "team": "S8",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -17982,6 +18140,13 @@ window.HBSTV_DATABASE = {
         {
           "id": "2019:gsetoc",
           "title": "GSE | TOC 3.0",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetourii",
+          "title": "GSE | Tour II 2019",
           "year": 2019,
           "major": false,
           "source": "owner-confirmed"
@@ -18193,6 +18358,13 @@ window.HBSTV_DATABASE = {
       ],
       "teams": [
         {
+          "id": "go",
+          "name": "GO",
+          "years": [
+            2019
+          ]
+        },
+        {
           "id": "crazyshadows2019",
           "name": "CSR 2019",
           "years": [
@@ -18215,6 +18387,15 @@ window.HBSTV_DATABASE = {
         }
       ],
       "titles": [
+        {
+          "id": "2019:gseevolutionchampionshipii",
+          "title": "GSE | Evolution Championship II",
+          "year": 2019,
+          "teamId": "go",
+          "team": "GO",
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2018:tslextrememasters",
           "title": "TSL | Brasil extreme Masters 2018",
@@ -24443,6 +24624,13 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         },
         {
+          "id": "2019:gsetourii",
+          "title": "GSE | Tour II 2019",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2019:tslcbbs30",
           "title": "TSL | CBBS 3.0",
           "year": 2019,
@@ -24622,6 +24810,13 @@ window.HBSTV_DATABASE = {
         {
           "id": "2019:gseproleagues1",
           "title": "GSE | Pro League Season 1",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetourii",
+          "title": "GSE | Tour II 2019",
           "year": 2019,
           "major": false,
           "source": "owner-confirmed"
@@ -25042,6 +25237,15 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "teamId": "st",
           "team": "SAINTS TEAM",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gseevolutionchampionshipii",
+          "title": "GSE | Evolution Championship II",
+          "year": 2019,
+          "teamId": "go",
+          "team": "GO",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -26232,7 +26436,8 @@ window.HBSTV_DATABASE = {
     "lucastz": "LucasTZ",
     "hazz": "Insani",
     "marvywnm": "Marvywn",
-    "nxs": "Noxis"
+    "nxs": "Noxis",
+    "arthurr14o": "Arthur14o"
   },
   "events": [
     {
@@ -29802,7 +30007,13 @@ window.HBSTV_DATABASE = {
       "winners": [
         "go"
       ],
-      "roster": [],
+      "roster": [
+        "lucastz",
+        "fomezero",
+        "s1mple",
+        "aerial",
+        "yoda"
+      ],
       "mvps": [
         "fomezero"
       ],
@@ -29819,24 +30030,11 @@ window.HBSTV_DATABASE = {
         "owner-confirmed"
       ],
       "notes": [
-        "Campeão confirmado pelo responsável pelo site. Escalação campeã ainda não informada.",
+        "Campeã e escalação da Evolution Championship II 2019 confirmadas pelo responsável pelo site. Edição distinta da EC II MINOR.",
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": [],
-      "rosterReference": {
-        "players": [
-          "aerial",
-          "fomezero",
-          "lucastz",
-          "teco",
-          "yagam",
-          "yoda"
-        ],
-        "year": 2019,
-        "source": "Elenco anual da equipe em 2019",
-        "kind": "annual-team"
-      }
+      "mvs": []
     },
     {
       "id": "2019:gseevolutionchampionshipiiminor",
@@ -29920,8 +30118,16 @@ window.HBSTV_DATABASE = {
       "year": 2019,
       "organizer": "GSE",
       "major": false,
-      "winners": [],
-      "roster": [],
+      "winners": [
+        "s8"
+      ],
+      "roster": [
+        "arthur14o",
+        "cemiterio",
+        "noty",
+        "fear",
+        "ryota"
+      ],
       "mvps": [
         "noty"
       ],
@@ -29936,6 +30142,7 @@ window.HBSTV_DATABASE = {
         "owner-confirmed"
       ],
       "notes": [
+        "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
@@ -30122,7 +30329,13 @@ window.HBSTV_DATABASE = {
       "mvps": [
         "rn"
       ],
-      "evps": [],
+      "evps": [
+        "whezz",
+        "adren",
+        "ryota",
+        "fomezero",
+        "whartog"
+      ],
       "sources": [
         "top-1-teams-of-years",
         "owner-confirmed"
@@ -38521,10 +38734,16 @@ window.HBSTV_DATABASE = {
           "title": "GSE | Evolution Championship II",
           "year": 2019,
           "source": "owner-confirmed",
-          "sourceNote": "Campeão confirmado pelo responsável pelo site. Escalação campeã ainda não informada.",
+          "sourceNote": "Campeã e escalação da Evolution Championship II 2019 confirmadas pelo responsável pelo site. Edição distinta da EC II MINOR.",
           "manual": true,
           "major": false,
-          "roster": []
+          "roster": [
+            "LucasTZ",
+            "Fomezero",
+            "s1mple",
+            "Aerial",
+            "Yoda"
+          ]
         },
         {
           "id": "2019:gseevolutionchampionshipiiminor",
@@ -38552,6 +38771,7 @@ window.HBSTV_DATABASE = {
             2019
           ],
           "sources": [
+            "Campeã e escalação da Evolution Championship II 2019 confirmadas pelo responsável pelo site. Edição distinta da EC II MINOR.",
             "Edição MINOR distinta da Evolution Championship II; campeão e elenco confirmados pelo responsável pelo site."
           ]
         },
@@ -38562,6 +38782,7 @@ window.HBSTV_DATABASE = {
             2019
           ],
           "sources": [
+            "Campeã e escalação da Evolution Championship II 2019 confirmadas pelo responsável pelo site. Edição distinta da EC II MINOR.",
             "Edição MINOR distinta da Evolution Championship II; campeão e elenco confirmados pelo responsável pelo site."
           ]
         },
@@ -38572,7 +38793,18 @@ window.HBSTV_DATABASE = {
             2019
           ],
           "sources": [
+            "Campeã e escalação da Evolution Championship II 2019 confirmadas pelo responsável pelo site. Edição distinta da EC II MINOR.",
             "Edição MINOR distinta da Evolution Championship II; campeão e elenco confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "s1mple",
+          "name": "s1mple",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Campeã e escalação da Evolution Championship II 2019 confirmadas pelo responsável pelo site. Edição distinta da EC II MINOR."
           ]
         },
         {
@@ -38602,6 +38834,7 @@ window.HBSTV_DATABASE = {
             2019
           ],
           "sources": [
+            "Campeã e escalação da Evolution Championship II 2019 confirmadas pelo responsável pelo site. Edição distinta da EC II MINOR.",
             "Edição MINOR distinta da Evolution Championship II; campeão e elenco confirmados pelo responsável pelo site."
           ]
         }
@@ -42279,6 +42512,90 @@ window.HBSTV_DATABASE = {
           ],
           "sources": [
             "events-2024"
+          ]
+        }
+      ],
+      "rankings": [],
+      "searchAliases": []
+    },
+    {
+      "id": "s8",
+      "name": "S8",
+      "aliases": [
+        "S8"
+      ],
+      "titles": [
+        {
+          "id": "2019:gselocstarsleaguei",
+          "title": "GSE | LoC Stars League I",
+          "year": 2019,
+          "source": "owner-confirmed",
+          "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": [
+            "Arthurr14o",
+            "Cemiterio",
+            "Noty",
+            "fear",
+            "ry0ta"
+          ]
+        }
+      ],
+      "members": [
+        {
+          "id": "arthur14o",
+          "name": "Arthur14o",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Campeã e elenco da LoC Stars League I 2019 confirmados pelo responsável pelo site.",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "cemiterio",
+          "name": "Cemiterio",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Campeã e elenco da LoC Stars League I 2019 confirmados pelo responsável pelo site.",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "fear",
+          "name": "fear",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Campeã e elenco da LoC Stars League I 2019 confirmados pelo responsável pelo site.",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "noty",
+          "name": "Noty",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Campeã e elenco da LoC Stars League I 2019 confirmados pelo responsável pelo site.",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "ryota",
+          "name": "ry0ta",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Campeã e elenco da LoC Stars League I 2019 confirmados pelo responsável pelo site.",
+            "owner-confirmed"
           ]
         }
       ],
