@@ -113,5 +113,31 @@
       "fear",
       "ry0ta"
     ]
+  },
+  {
+    "previousId": "2019:gsetuessone",
+    "id": "2019:gsetuessone",
+    "title": "GSE | TUES Season 1",
+    "year": 2019,
+    "teamId": "tsy2019",
+    "roster": []
+  },
+  {
+    "previousId": "2022:llpstrikeonesfive",
+    "id": "2022:llpstrikeonesfive",
+    "title": "LLP | STRIKE ONE SEASON 3",
+    "year": 2022,
+    "teamId": "luvv",
+    "roster": [
+      "RN",
+      "Mary",
+      "Felpera",
+      "Roggers",
+      "Whezz",
+      "SharP",
+      "Helix",
+      "Surf",
+      "Ezeq"
+    ]
   }
 ]

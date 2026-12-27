@@ -4647,7 +4647,7 @@ window.HBSTV_PLAYER_INDEX = {
         },
         {
           "id": "2022:llpstrikeonesfive",
-          "title": "LLP | STRIKE ONE SEASON FIVE",
+          "title": "LLP | STRIKE ONE SEASON 3",
           "year": 2022,
           "teamId": "luvv",
           "team": "LUVV",
@@ -4957,7 +4957,7 @@ window.HBSTV_PLAYER_INDEX = {
       "titles": [
         {
           "id": "2022:llpstrikeonesfive",
-          "title": "LLP | STRIKE ONE SEASON FIVE",
+          "title": "LLP | STRIKE ONE SEASON 3",
           "year": 2022,
           "teamId": "luvv",
           "team": "LUVV",
@@ -6717,7 +6717,7 @@ window.HBSTV_PLAYER_INDEX = {
         },
         {
           "id": "2022:llpstrikeonesfive",
-          "title": "LLP | STRIKE ONE SEASON FIVE",
+          "title": "LLP | STRIKE ONE SEASON 3",
           "year": 2022,
           "teamId": "luvv",
           "team": "LUVV",
@@ -9224,7 +9224,7 @@ window.HBSTV_PLAYER_INDEX = {
       "titles": [
         {
           "id": "2022:llpstrikeonesfive",
-          "title": "LLP | STRIKE ONE SEASON FIVE",
+          "title": "LLP | STRIKE ONE SEASON 3",
           "year": 2022,
           "teamId": "luvv",
           "team": "LUVV",
@@ -12662,7 +12662,7 @@ window.HBSTV_PLAYER_INDEX = {
         },
         {
           "id": "2022:llpstrikeonesfive",
-          "title": "LLP | STRIKE ONE SEASON FIVE",
+          "title": "LLP | STRIKE ONE SEASON 3",
           "year": 2022,
           "teamId": "luvv",
           "team": "LUVV",
@@ -12931,7 +12931,7 @@ window.HBSTV_PLAYER_INDEX = {
         },
         {
           "id": "2022:llpstrikeonesfive",
-          "title": "LLP | STRIKE ONE SEASON FIVE",
+          "title": "LLP | STRIKE ONE SEASON 3",
           "year": 2022,
           "teamId": "luvv",
           "team": "LUVV",
@@ -14384,7 +14384,7 @@ window.HBSTV_PLAYER_INDEX = {
       "titles": [
         {
           "id": "2022:llpstrikeonesfive",
-          "title": "LLP | STRIKE ONE SEASON FIVE",
+          "title": "LLP | STRIKE ONE SEASON 3",
           "year": 2022,
           "teamId": "luvv",
           "team": "LUVV",
@@ -15493,7 +15493,7 @@ window.HBSTV_PLAYER_INDEX = {
       "titles": [
         {
           "id": "2022:llpstrikeonesfive",
-          "title": "LLP | STRIKE ONE SEASON FIVE",
+          "title": "LLP | STRIKE ONE SEASON 3",
           "year": 2022,
           "teamId": "luvv",
           "team": "LUVV",
@@ -17732,7 +17732,7 @@ window.HBSTV_PLAYER_INDEX = {
       "titles": [
         {
           "id": "2022:llpstrikeonesfive",
-          "title": "LLP | STRIKE ONE SEASON FIVE",
+          "title": "LLP | STRIKE ONE SEASON 3",
           "year": 2022,
           "teamId": "luvv",
           "team": "LUVV",

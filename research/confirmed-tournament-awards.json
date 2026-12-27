@@ -243,7 +243,8 @@
     ],
     "mvp": [
       "RN"
-    ]
+    ],
+    "title": "GSE | TUES Season 1"
   },
   {
     "id": "2019:tslapsleague",
@@ -749,6 +750,30 @@
       "FugLY",
       "Bezia",
       "Teco"
+    ]
+  },
+  {
+    "id": "2022:seltournament",
+    "year": 2022,
+    "title": "SEL | TOURNAMENT",
+    "mvp": [
+      "RN"
+    ]
+  },
+  {
+    "id": "2021:clutcherssone",
+    "year": 2021,
+    "title": "CLUTCHERS | SEASON ONE",
+    "mvp": [
+      "RN"
+    ]
+  },
+  {
+    "id": "2022:llpstrikeonesfive",
+    "year": 2022,
+    "title": "LLP | STRIKE ONE SEASON 3",
+    "mvp": [
+      "RN"
     ]
   }
 ]

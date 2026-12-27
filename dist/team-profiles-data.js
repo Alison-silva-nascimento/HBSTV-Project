@@ -2566,10 +2566,10 @@ window.HBSTV_TEAMS = [
     "titles": [
       {
         "id": "2022:llpstrikeonesfive",
-        "title": "LLP | STRIKE ONE SEASON FIVE",
+        "title": "LLP | STRIKE ONE SEASON 3",
         "year": 2022,
         "source": "owner-confirmed",
-        "sourceNote": "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site.",
+        "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
         "manual": true,
         "major": false,
         "roster": [
@@ -2675,7 +2675,8 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site.",
-          "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site."
+          "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site.",
+          "owner-confirmed"
         ]
       },
       {
@@ -2688,7 +2689,8 @@ window.HBSTV_TEAMS = [
         "sources": [
           "Passagem pela LUVV confirmada pelo responsável pelo site.",
           "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site.",
-          "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site."
+          "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site.",
+          "owner-confirmed"
         ]
       },
       {
@@ -2700,7 +2702,8 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site.",
-          "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site."
+          "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site.",
+          "owner-confirmed"
         ]
       },
       {
@@ -2712,7 +2715,8 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site.",
-          "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site."
+          "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site.",
+          "owner-confirmed"
         ]
       },
       {
@@ -2724,7 +2728,8 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site.",
-          "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site."
+          "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site.",
+          "owner-confirmed"
         ]
       },
       {
@@ -2736,7 +2741,8 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site.",
-          "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site."
+          "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site.",
+          "owner-confirmed"
         ]
       },
       {
@@ -2748,7 +2754,8 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site.",
-          "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site."
+          "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site.",
+          "owner-confirmed"
         ]
       },
       {
@@ -2760,7 +2767,8 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site.",
-          "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site."
+          "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site.",
+          "owner-confirmed"
         ]
       },
       {
@@ -2772,7 +2780,8 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site.",
-          "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site."
+          "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site.",
+          "owner-confirmed"
         ]
       }
     ],
@@ -4303,12 +4312,13 @@ window.HBSTV_TEAMS = [
       },
       {
         "id": "2019:gsetuessone",
-        "title": "GSE | TUES Season One 2019",
+        "title": "GSE | TUES Season 1",
         "year": 2019,
-        "source": "top-1-teams-of-years",
+        "source": "owner-confirmed",
+        "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+        "manual": true,
         "major": false,
-        "roster": [],
-        "summary": true
+        "roster": []
       }
     ],
     "members": [

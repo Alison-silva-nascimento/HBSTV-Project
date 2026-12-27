@@ -2216,7 +2216,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2019:gsetuessone",
-          "title": "GSE | TUES Season One 2019",
+          "title": "GSE | TUES Season 1",
           "year": 2019,
           "organizer": "GSE",
           "major": false,
@@ -6371,7 +6371,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2022:llpstrikeonesfive",
-          "title": "LLP | STRIKE ONE SEASON FIVE",
+          "title": "LLP | STRIKE ONE SEASON 3",
           "year": 2022,
           "teamId": "luvv",
           "team": "LUVV",
@@ -6617,7 +6617,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2019:gsetuessone",
-          "title": "GSE | TUES Season One 2019",
+          "title": "GSE | TUES Season 1",
           "year": 2019,
           "teamId": "tsy2019",
           "team": "TSY",
@@ -6843,7 +6843,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2019:gsetuessone",
-          "title": "GSE | TUES Season One 2019",
+          "title": "GSE | TUES Season 1",
           "year": 2019,
           "teamId": "tsy2019",
           "team": "TSY",
@@ -6909,7 +6909,7 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2022:llpstrikeonesfive",
-          "title": "LLP | STRIKE ONE SEASON FIVE",
+          "title": "LLP | STRIKE ONE SEASON 3",
           "year": 2022,
           "teamId": "luvv",
           "team": "LUVV",
@@ -9483,7 +9483,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2022:llpstrikeonesfive",
-          "title": "LLP | STRIKE ONE SEASON FIVE",
+          "title": "LLP | STRIKE ONE SEASON 3",
           "year": 2022,
           "teamId": "luvv",
           "team": "LUVV",
@@ -12710,7 +12710,7 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2022:llpstrikeonesfive",
-          "title": "LLP | STRIKE ONE SEASON FIVE",
+          "title": "LLP | STRIKE ONE SEASON 3",
           "year": 2022,
           "teamId": "luvv",
           "team": "LUVV",
@@ -17222,7 +17222,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2022:llpstrikeonesfive",
-          "title": "LLP | STRIKE ONE SEASON FIVE",
+          "title": "LLP | STRIKE ONE SEASON 3",
           "year": 2022,
           "teamId": "luvv",
           "team": "LUVV",
@@ -17348,7 +17348,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2019:gsetuessone",
-          "title": "GSE | TUES Season One 2019",
+          "title": "GSE | TUES Season 1",
           "year": 2019,
           "teamId": "tsy2019",
           "team": "TSY",
@@ -17366,6 +17366,27 @@ window.HBSTV_DATABASE = {
         }
       ],
       "mvps": [
+        {
+          "id": "2022:llpstrikeonesfive",
+          "title": "LLP | STRIKE ONE SEASON 3",
+          "year": 2022,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2022:seltournament",
+          "title": "SEL | TOURNAMENT",
+          "year": 2022,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2021:clutcherssone",
+          "title": "CLUTCHERS | SEASON ONE",
+          "year": 2021,
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "major:7713f3c1b8fa50d7e849",
           "title": "GSE | Brasil Extreme Masters MAJOR",
@@ -17389,7 +17410,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2019:gsetuessone",
-          "title": "GSE | TUES Season One 2019",
+          "title": "GSE | TUES Season 1",
           "year": 2019,
           "major": false,
           "source": "owner-confirmed"
@@ -17577,7 +17598,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2019:gsetuessone",
-          "title": "GSE | TUES Season One 2019",
+          "title": "GSE | TUES Season 1",
           "year": 2019,
           "organizer": "GSE",
           "major": false,
@@ -17851,7 +17872,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2022:llpstrikeonesfive",
-          "title": "LLP | STRIKE ONE SEASON FIVE",
+          "title": "LLP | STRIKE ONE SEASON 3",
           "year": 2022,
           "teamId": "luvv",
           "team": "LUVV",
@@ -19986,7 +20007,7 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2022:llpstrikeonesfive",
-          "title": "LLP | STRIKE ONE SEASON FIVE",
+          "title": "LLP | STRIKE ONE SEASON 3",
           "year": 2022,
           "teamId": "luvv",
           "team": "LUVV",
@@ -21730,7 +21751,7 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2022:llpstrikeonesfive",
-          "title": "LLP | STRIKE ONE SEASON FIVE",
+          "title": "LLP | STRIKE ONE SEASON 3",
           "year": 2022,
           "teamId": "luvv",
           "team": "LUVV",
@@ -24718,7 +24739,7 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2022:llpstrikeonesfive",
-          "title": "LLP | STRIKE ONE SEASON FIVE",
+          "title": "LLP | STRIKE ONE SEASON 3",
           "year": 2022,
           "teamId": "luvv",
           "team": "LUVV",
@@ -28556,7 +28577,7 @@ window.HBSTV_DATABASE = {
     },
     {
       "id": "2022:llpstrikeonesfive",
-      "title": "LLP | STRIKE ONE SEASON FIVE",
+      "title": "LLP | STRIKE ONE SEASON 3",
       "year": 2022,
       "organizer": "LLP",
       "major": false,
@@ -28574,15 +28595,19 @@ window.HBSTV_DATABASE = {
         "surf",
         "ezeq"
       ],
-      "mvps": [],
+      "mvps": [
+        "rn"
+      ],
       "evps": [],
       "sources": [
         "owner-confirmed"
       ],
       "notes": [
-        "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site."
+        "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+        "Premiações individuais confirmadas pelo responsável pelo site."
       ],
-      "images": []
+      "images": [],
+      "mvs": []
     },
     {
       "id": "2022:seltournament",
@@ -28604,15 +28629,19 @@ window.HBSTV_DATABASE = {
         "surf",
         "ezeq"
       ],
-      "mvps": [],
+      "mvps": [
+        "rn"
+      ],
       "evps": [],
       "sources": [
         "owner-confirmed"
       ],
       "notes": [
-        "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site."
+        "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site.",
+        "Premiações individuais confirmadas pelo responsável pelo site."
       ],
-      "images": []
+      "images": [],
+      "mvs": []
     },
     {
       "id": "2021:clutcherssone",
@@ -28634,15 +28663,19 @@ window.HBSTV_DATABASE = {
         "surf",
         "ezeq"
       ],
-      "mvps": [],
+      "mvps": [
+        "rn"
+      ],
       "evps": [],
       "sources": [
         "owner-confirmed"
       ],
       "notes": [
-        "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site."
+        "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site.",
+        "Premiações individuais confirmadas pelo responsável pelo site."
       ],
-      "images": []
+      "images": [],
+      "mvs": []
     },
     {
       "id": "2021:glbsgameleague",
@@ -30366,6 +30399,49 @@ window.HBSTV_DATABASE = {
       }
     },
     {
+      "id": "2019:gsetuessone",
+      "title": "GSE | TUES Season 1",
+      "year": 2019,
+      "organizer": "GSE",
+      "major": false,
+      "winners": [
+        "tsy2019"
+      ],
+      "roster": [],
+      "mvps": [
+        "rn"
+      ],
+      "evps": [],
+      "sources": [
+        "owner-confirmed"
+      ],
+      "notes": [
+        "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+        "Premiações individuais confirmadas pelo responsável pelo site."
+      ],
+      "images": [],
+      "mvs": [],
+      "rosterReference": {
+        "players": [
+          "rn",
+          "amz",
+          "whezz",
+          "ryota",
+          "xacau",
+          "draken",
+          "feeh",
+          "adren",
+          "fabri",
+          "scream",
+          "jhow",
+          "sick"
+        ],
+        "year": 2019,
+        "source": "Elenco anual da equipe em 2019",
+        "kind": "annual-team"
+      }
+    },
+    {
       "id": "2019:gsetuess2",
       "title": "GSE | TUES Season 2",
       "year": 2019,
@@ -30400,49 +30476,6 @@ window.HBSTV_DATABASE = {
       ],
       "images": [],
       "mvs": []
-    },
-    {
-      "id": "2019:gsetuessone",
-      "title": "GSE | TUES Season One 2019",
-      "year": 2019,
-      "organizer": "GSE",
-      "major": false,
-      "winners": [
-        "tsy2019"
-      ],
-      "roster": [],
-      "mvps": [
-        "rn"
-      ],
-      "evps": [],
-      "sources": [
-        "top-1-teams-of-years",
-        "owner-confirmed"
-      ],
-      "notes": [
-        "Premiações individuais confirmadas pelo responsável pelo site."
-      ],
-      "images": [],
-      "mvs": [],
-      "rosterReference": {
-        "players": [
-          "rn",
-          "amz",
-          "whezz",
-          "ryota",
-          "xacau",
-          "draken",
-          "feeh",
-          "adren",
-          "fabri",
-          "scream",
-          "jhow",
-          "sick"
-        ],
-        "year": 2019,
-        "source": "Elenco anual da equipe em 2019",
-        "kind": "annual-team"
-      }
     },
     {
       "id": "2019:tslapsleague",
@@ -33690,10 +33723,10 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2022:llpstrikeonesfive",
-          "title": "LLP | STRIKE ONE SEASON FIVE",
+          "title": "LLP | STRIKE ONE SEASON 3",
           "year": 2022,
           "source": "owner-confirmed",
-          "sourceNote": "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site.",
+          "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
           "manual": true,
           "major": false,
           "roster": [
@@ -33799,7 +33832,8 @@ window.HBSTV_DATABASE = {
           ],
           "sources": [
             "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site.",
-            "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site."
+            "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site.",
+            "owner-confirmed"
           ]
         },
         {
@@ -33812,7 +33846,8 @@ window.HBSTV_DATABASE = {
           "sources": [
             "Passagem pela LUVV confirmada pelo responsável pelo site.",
             "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site.",
-            "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site."
+            "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site.",
+            "owner-confirmed"
           ]
         },
         {
@@ -33824,7 +33859,8 @@ window.HBSTV_DATABASE = {
           ],
           "sources": [
             "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site.",
-            "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site."
+            "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site.",
+            "owner-confirmed"
           ]
         },
         {
@@ -33836,7 +33872,8 @@ window.HBSTV_DATABASE = {
           ],
           "sources": [
             "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site.",
-            "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site."
+            "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site.",
+            "owner-confirmed"
           ]
         },
         {
@@ -33848,7 +33885,8 @@ window.HBSTV_DATABASE = {
           ],
           "sources": [
             "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site.",
-            "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site."
+            "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site.",
+            "owner-confirmed"
           ]
         },
         {
@@ -33860,7 +33898,8 @@ window.HBSTV_DATABASE = {
           ],
           "sources": [
             "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site.",
-            "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site."
+            "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site.",
+            "owner-confirmed"
           ]
         },
         {
@@ -33872,7 +33911,8 @@ window.HBSTV_DATABASE = {
           ],
           "sources": [
             "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site.",
-            "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site."
+            "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site.",
+            "owner-confirmed"
           ]
         },
         {
@@ -33884,7 +33924,8 @@ window.HBSTV_DATABASE = {
           ],
           "sources": [
             "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site.",
-            "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site."
+            "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site.",
+            "owner-confirmed"
           ]
         },
         {
@@ -33896,7 +33937,8 @@ window.HBSTV_DATABASE = {
           ],
           "sources": [
             "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site.",
-            "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site."
+            "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site.",
+            "owner-confirmed"
           ]
         }
       ],
@@ -35452,12 +35494,13 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2019:gsetuessone",
-          "title": "GSE | TUES Season One 2019",
+          "title": "GSE | TUES Season 1",
           "year": 2019,
-          "source": "top-1-teams-of-years",
+          "source": "owner-confirmed",
+          "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+          "manual": true,
           "major": false,
-          "roster": [],
-          "summary": true
+          "roster": []
         }
       ],
       "members": [
