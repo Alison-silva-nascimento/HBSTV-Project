@@ -48,3 +48,5 @@
 #team-profile-screen.is-top-team .club-source-note{border-left-color:#b69a5f}
 #team-profile-screen.is-top-team .club-captain-badge{background:#8a6a2d;color:#fff5d6}
 @media(max-width:600px){.club-top-honour{gap:5px}.club-top-honour strong{font-size:8px;letter-spacing:1px}.club-top-honour small{font-size:9px}.club-top-honour>span{width:20px;height:20px}}
+
+@media(max-width:700px){.club-lineup-player{flex:0 0 20%;min-width:0;max-width:none}.club-lineup-photo{height:128px}.club-lineup-name{left:1px;right:1px;padding:12px 1px 6px;min-height:32px}.club-lineup-name strong{font-size:clamp(8px,2.25vw,10px);line-height:1.2;overflow-wrap:anywhere}.club-lineup-track{overflow-x:auto;scrollbar-width:thin;scrollbar-color:#89afc8 #24333f;padding-bottom:5px}.club-lineup-track::-webkit-scrollbar{height:5px}.club-lineup-track::-webkit-scrollbar-thumb{background:#89afc8;border-radius:4px}.club-lineup-track::-webkit-scrollbar-track{background:#24333f}.club-captain-badge{top:6px;left:4px;width:17px;height:17px}.club-captain-badge svg{width:13px;height:13px}}
