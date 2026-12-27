@@ -193,17 +193,12 @@
   {
     "id": "2019:gsetoc",
     "year": 2019,
-    "confirmedRoster": [
-      "Fabri",
-      "FeeH",
-      "RN"
-    ],
     "mvp": [
       "Aerial"
     ],
     "title": "GSE | TOC 3.0",
     "evps": [
-      "Lucas",
+      "LucasTZ",
       "Fomezero",
       "ry0ta",
       "XDROID",
@@ -493,7 +488,7 @@
       "Daster",
       "amz",
       "SanSey",
-      "Lucas",
+      "LucasTZ",
       "Aerial"
     ]
   },
@@ -607,7 +602,7 @@
       "AdreN",
       "Yoda",
       "Dolar",
-      "Lucas",
+      "LucasTZ",
       "Aerial"
     ]
   },
@@ -616,9 +611,15 @@
     "title": "GSE | Pro League Season 1",
     "year": 2019,
     "mvp": [
-      "RN"
+      "MonstteR"
     ],
-    "evps": []
+    "evps": [
+      "WhezZ",
+      "Hitlerzinho",
+      "LaN",
+      "amz",
+      "Carp3dieM"
+    ]
   },
   {
     "id": "2019:gsetuess2",

@@ -3011,245 +3011,6 @@ window.HBSTV_TEAMS = [
     "captainId": "shelzz"
   },
   {
-    "id": "tsy2019",
-    "name": "TSY",
-    "aliases": [
-      "Temp Stormy",
-      "TSY",
-      "Temp Stormy / GC 2019",
-      "Temp Stormy / Goblins Cheating"
-    ],
-    "searchAliases": [
-      "tempstormy",
-      "tsy",
-      "tsy2019"
-    ],
-    "titles": [
-      {
-        "id": "2019:gsehpls3",
-        "title": "GSE | Hardness Pro League Season 3",
-        "year": 2019,
-        "source": "owner-confirmed",
-        "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
-        "manual": true,
-        "major": false,
-        "roster": [
-          "RN",
-          "amz",
-          "WhezZ",
-          "SanSey",
-          "Draken",
-          "ry0ta",
-          "AdreN",
-          "FeeH"
-        ]
-      },
-      {
-        "id": "2019:gseproleague",
-        "title": "GSE | Pro League Season 2",
-        "year": 2019,
-        "source": "owner-confirmed",
-        "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
-        "manual": true,
-        "major": false,
-        "roster": []
-      },
-      {
-        "id": "2019:gsetoc",
-        "title": "GSE | TOC 3.0",
-        "year": 2019,
-        "source": "owner-confirmed",
-        "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
-        "manual": true,
-        "major": false,
-        "roster": []
-      },
-      {
-        "id": "2019:gsetourii",
-        "title": "GSE | Tour II 2019",
-        "year": 2019,
-        "source": "top-1-teams-of-years",
-        "major": false,
-        "roster": [],
-        "summary": true
-      },
-      {
-        "id": "2019:gsetuessone",
-        "title": "GSE | TUES Season One 2019",
-        "year": 2019,
-        "source": "top-1-teams-of-years",
-        "major": false,
-        "roster": [],
-        "summary": true
-      }
-    ],
-    "members": [
-      {
-        "id": "adren",
-        "name": "AdreN",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "amz",
-        "name": "Amz",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "major-history",
-          "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "draken",
-        "name": "Draken",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "fabri",
-        "name": "Fabri",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years"
-        ]
-      },
-      {
-        "id": "feeh",
-        "name": "FeeH",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "major-history",
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "jhow",
-        "name": "Jhow",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "major-history",
-          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "rn",
-        "name": "RN",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "major-history",
-          "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "ryota",
-        "name": "ry0ta",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "scream",
-        "name": "ScreaM",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years"
-        ]
-      },
-      {
-        "id": "sick",
-        "name": "Sick",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "whezz",
-        "name": "Whezz",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "major-history",
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "xacau",
-        "name": "Xacau",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "major-history"
-        ]
-      },
-      {
-        "id": "sansey",
-        "name": "SanSey",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "owner-confirmed"
-        ]
-      }
-    ],
-    "rankings": [
-      {
-        "year": 2019,
-        "rank": 1
-      }
-    ],
-    "logo": {
-      "src": "assets/archive/11cb7cafd00935923831.jpg",
-      "crop": {
-        "x": 0.027070063694267517,
-        "y": 0.031029619181946404,
-        "w": 0.17834394904458598,
-        "h": 0.15796897038081806
-      }
-    },
-    "captainId": "amz"
-  },
-  {
     "id": "gt2021",
     "name": "GT 2021",
     "aliases": [
@@ -4486,6 +4247,235 @@ window.HBSTV_TEAMS = [
       "sdpinterlude"
     ],
     "captainId": "jhou"
+  },
+  {
+    "id": "tsy2019",
+    "name": "TSY",
+    "aliases": [
+      "Temp Stormy",
+      "TSY",
+      "Temp Stormy / GC 2019",
+      "Temp Stormy / Goblins Cheating"
+    ],
+    "searchAliases": [
+      "tempstormy",
+      "tsy",
+      "tsy2019"
+    ],
+    "titles": [
+      {
+        "id": "2019:gsehpls3",
+        "title": "GSE | Hardness Pro League Season 3",
+        "year": 2019,
+        "source": "owner-confirmed",
+        "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "RN",
+          "amz",
+          "WhezZ",
+          "SanSey",
+          "Draken",
+          "ry0ta",
+          "AdreN",
+          "FeeH"
+        ]
+      },
+      {
+        "id": "2019:gseproleague",
+        "title": "GSE | Pro League Season 2",
+        "year": 2019,
+        "source": "owner-confirmed",
+        "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": []
+      },
+      {
+        "id": "2019:gsetourii",
+        "title": "GSE | Tour II 2019",
+        "year": 2019,
+        "source": "top-1-teams-of-years",
+        "major": false,
+        "roster": [],
+        "summary": true
+      },
+      {
+        "id": "2019:gsetuessone",
+        "title": "GSE | TUES Season One 2019",
+        "year": 2019,
+        "source": "top-1-teams-of-years",
+        "major": false,
+        "roster": [],
+        "summary": true
+      }
+    ],
+    "members": [
+      {
+        "id": "adren",
+        "name": "AdreN",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "amz",
+        "name": "Amz",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "major-history",
+          "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "draken",
+        "name": "Draken",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "fabri",
+        "name": "Fabri",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years"
+        ]
+      },
+      {
+        "id": "feeh",
+        "name": "FeeH",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "major-history",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "jhow",
+        "name": "Jhow",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "major-history",
+          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "rn",
+        "name": "RN",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "major-history",
+          "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "ryota",
+        "name": "ry0ta",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "scream",
+        "name": "ScreaM",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years"
+        ]
+      },
+      {
+        "id": "sick",
+        "name": "Sick",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "whezz",
+        "name": "Whezz",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "major-history",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "xacau",
+        "name": "Xacau",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "major-history"
+        ]
+      },
+      {
+        "id": "sansey",
+        "name": "SanSey",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      }
+    ],
+    "rankings": [
+      {
+        "year": 2019,
+        "rank": 1
+      }
+    ],
+    "logo": {
+      "src": "assets/archive/11cb7cafd00935923831.jpg",
+      "crop": {
+        "x": 0.027070063694267517,
+        "y": 0.031029619181946404,
+        "w": 0.17834394904458598,
+        "h": 0.15796897038081806
+      }
+    },
+    "captainId": "amz"
   },
   {
     "id": "vanx",
@@ -7423,7 +7413,7 @@ window.HBSTV_TEAMS = [
           "Aerial",
           "Fomezero",
           "Yoda",
-          "Lucas",
+          "LucasTZ",
           "Teco",
           "YaGaM"
         ]
@@ -7441,8 +7431,8 @@ window.HBSTV_TEAMS = [
         ]
       },
       {
-        "id": "cheaprain",
-        "name": "CheapRain",
+        "id": "fomezero",
+        "name": "Fomezero",
         "years": [
           2019
         ],
@@ -7451,8 +7441,8 @@ window.HBSTV_TEAMS = [
         ]
       },
       {
-        "id": "fomezero",
-        "name": "Fomezero",
+        "id": "lucastz",
+        "name": "LucasTZ",
         "years": [
           2019
         ],
@@ -8657,6 +8647,136 @@ window.HBSTV_TEAMS = [
         "h": 1
       }
     }
+  },
+  {
+    "id": "thunderzgaming",
+    "name": "THUNDERZ GAMING",
+    "aliases": [
+      "THUNDERZ GAMING",
+      "TZ"
+    ],
+    "titles": [
+      {
+        "id": "2019:gsetoc",
+        "title": "GSE | TOC 3.0",
+        "year": 2019,
+        "source": "owner-confirmed",
+        "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "Aerial",
+          "ScreaM",
+          "Teco",
+          "LucasTZ",
+          "Dolly"
+        ]
+      },
+      {
+        "id": "2019:gsetuess2",
+        "title": "GSE | TUES Season 2",
+        "year": 2019,
+        "source": "owner-confirmed",
+        "sourceNote": "Campeã e elenco confirmados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "Aerial",
+          "ScreaM",
+          "gowther",
+          "Kioshima",
+          "Dolly"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "id": "aerial",
+        "name": "Aerial",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "Passagem pela THUNDER (TZ) em 2019 confirmada pelo responsável pelo site.",
+          "Campeã e elenco confirmados pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "dolly",
+        "name": "Dolly",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "Campeã e elenco confirmados pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "gowther",
+        "name": "gowther",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "Campeã e elenco confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "scream",
+        "name": "ScreaM",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "Passagem pela THUNDER (TZ) em 2019 confirmada pelo responsável pelo site.",
+          "Campeã e elenco confirmados pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "teco",
+        "name": "Teco",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "Campeã e elenco confirmados pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "lucastz",
+        "name": "LucasTZ",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      }
+    ],
+    "rankings": [
+      {
+        "year": 2019,
+        "rank": 4
+      }
+    ],
+    "logo": {
+      "src": "assets/archive/11cb7cafd00935923831.jpg",
+      "crop": {
+        "x": 0.16401273885350318,
+        "y": 0.6205923836389281,
+        "w": 0.17834394904458598,
+        "h": 0.15796897038081806
+      }
+    },
+    "searchAliases": [
+      "thunder",
+      "tz"
+    ],
+    "captainId": "aerial"
   },
   {
     "id": "00",
@@ -12051,106 +12171,6 @@ window.HBSTV_TEAMS = [
         "h": 1
       }
     }
-  },
-  {
-    "id": "thunderzgaming",
-    "name": "THUNDERZ GAMING",
-    "aliases": [
-      "THUNDERZ GAMING",
-      "TZ"
-    ],
-    "titles": [
-      {
-        "id": "2019:gsetuess2",
-        "title": "GSE | TUES Season 2",
-        "year": 2019,
-        "source": "owner-confirmed",
-        "sourceNote": "Campeã e elenco confirmados pelo responsável pelo site.",
-        "manual": true,
-        "major": false,
-        "roster": [
-          "Aerial",
-          "ScreaM",
-          "gowther",
-          "Kioshima",
-          "Dolly"
-        ]
-      }
-    ],
-    "members": [
-      {
-        "id": "aerial",
-        "name": "Aerial",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "Passagem pela THUNDER (TZ) em 2019 confirmada pelo responsável pelo site.",
-          "Campeã e elenco confirmados pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "dolly",
-        "name": "Dolly",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "Campeã e elenco confirmados pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "gowther",
-        "name": "gowther",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "Campeã e elenco confirmados pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "scream",
-        "name": "ScreaM",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "Passagem pela THUNDER (TZ) em 2019 confirmada pelo responsável pelo site.",
-          "Campeã e elenco confirmados pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "teco",
-        "name": "Teco",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "Campeã e elenco confirmados pelo responsável pelo site."
-        ]
-      }
-    ],
-    "rankings": [
-      {
-        "year": 2019,
-        "rank": 4
-      }
-    ],
-    "logo": {
-      "src": "assets/archive/11cb7cafd00935923831.jpg",
-      "crop": {
-        "x": 0.16401273885350318,
-        "y": 0.6205923836389281,
-        "w": 0.17834394904458598,
-        "h": 0.15796897038081806
-      }
-    },
-    "searchAliases": [
-      "thunder",
-      "tz"
-    ],
-    "captainId": "aerial"
   },
   {
     "id": "v13",

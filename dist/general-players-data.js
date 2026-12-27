@@ -94,7 +94,7 @@ window.HBSTV_PLAYER_INDEX = {
     "helcurt": "ry0ta",
     "mat": "zMAT",
     "cr7": "Bale",
-    "lucastz": "CheapRain",
+    "lucastz": "LucasTZ",
     "hazz": "Insani",
     "marvywnm": "Marvywn",
     "nxs": "Noxis"
@@ -854,6 +854,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2019,
           "teamId": "st",
           "team": "SAINTS TEAM",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetoc",
+          "title": "GSE | TOC 3.0",
+          "year": 2019,
+          "teamId": "thunderzgaming",
+          "team": "THUNDERZ GAMING",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -3268,8 +3277,7 @@ window.HBSTV_PLAYER_INDEX = {
         "Jean",
         "Cheaprain",
         "Lucas",
-        "CheapRaiN",
-        "LucasTZ"
+        "CheapRaiN"
       ],
       "realNames": [
         "Jean"
@@ -3301,13 +3309,6 @@ window.HBSTV_PLAYER_INDEX = {
           "name": "FENIX",
           "years": [
             2024
-          ]
-        },
-        {
-          "id": "go",
-          "name": "GO",
-          "years": [
-            2019
           ]
         }
       ],
@@ -3356,15 +3357,6 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "FENIX",
           "major": false,
           "source": "events-2024"
-        },
-        {
-          "id": "2019:gseevolutionchampionshipiiminor",
-          "title": "GSE | Evolution Championship II MINOR",
-          "year": 2019,
-          "teamId": "go",
-          "team": "GO",
-          "major": false,
-          "source": "owner-confirmed"
         }
       ],
       "mvps": [
@@ -3849,6 +3841,15 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "titles": [
+        {
+          "id": "2019:gsetoc",
+          "title": "GSE | TOC 3.0",
+          "year": 2019,
+          "teamId": "thunderzgaming",
+          "team": "THUNDERZ GAMING",
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2019:gsetuess2",
           "title": "GSE | TUES Season 2",
@@ -6752,7 +6753,8 @@ window.HBSTV_PLAYER_INDEX = {
       "id": "hitlerzinho",
       "name": "HITLERZINHO",
       "aliases": [
-        "HITLERZINHO"
+        "HITLERZINHO",
+        "Hitlerzinho"
       ],
       "realNames": [],
       "teams": [
@@ -8607,6 +8609,54 @@ window.HBSTV_PLAYER_INDEX = {
       "awards": []
     },
     {
+      "id": "lucastz",
+      "name": "LucasTZ",
+      "aliases": [
+        "LucasTZ"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "go",
+          "name": "GO",
+          "years": [
+            2019
+          ]
+        },
+        {
+          "id": "thunderzgaming",
+          "name": "THUNDERZ GAMING",
+          "years": [
+            2019
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2019:gseevolutionchampionshipiiminor",
+          "title": "GSE | Evolution Championship II MINOR",
+          "year": 2019,
+          "teamId": "go",
+          "team": "GO",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetoc",
+          "title": "GSE | TOC 3.0",
+          "year": 2019,
+          "teamId": "thunderzgaming",
+          "team": "THUNDERZ GAMING",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
       "id": "lucky",
       "name": "Lucky",
       "aliases": [
@@ -9664,7 +9714,8 @@ window.HBSTV_PLAYER_INDEX = {
       "id": "monstter",
       "name": "Monstter",
       "aliases": [
-        "Monstter"
+        "Monstter",
+        "MonstteR"
       ],
       "realNames": [],
       "teams": [
@@ -13722,6 +13773,15 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         },
         {
+          "id": "2019:gsetoc",
+          "title": "GSE | TOC 3.0",
+          "year": 2019,
+          "teamId": "thunderzgaming",
+          "team": "THUNDERZ GAMING",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2019:gsetuess2",
           "title": "GSE | TUES Season 2",
           "year": 2019,
@@ -16344,6 +16404,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2019,
           "teamId": "go",
           "team": "GO",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetoc",
+          "title": "GSE | TOC 3.0",
+          "year": 2019,
+          "teamId": "thunderzgaming",
+          "team": "THUNDERZ GAMING",
           "major": false,
           "source": "owner-confirmed"
         },
