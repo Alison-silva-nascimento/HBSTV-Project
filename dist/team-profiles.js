@@ -20,7 +20,8 @@ const niceTitle=s=>s.replace(/\s*\[TIER[^\]]*\]/gi,'').replace(/\s*\|\s*/g,' | '
 function tournament(r){return `<button class="club-title ${r.major?'club-major':''}" data-club-tournament="${esc(r.id)}">${window.renderEventEmblem?.(window.HBSTV.event(r.id)||r)||'<span aria-hidden="true">♜</span>'}<strong>${esc(niceTitle(r.title))}</strong><span>${r.year}</span>${r.major?'<b>MAJOR</b>':'<i>↗</i>'}</button>`;}
 function memberCard(m){const p=hof(m.name);return `<button class="club-member" data-entity-player="${esc(m.id)}">${window.renderPlayerAvatar(m.name,'club-member-initial')}<strong>${esc(window.HBSTV.name(m.name))}</strong><small>${m.years.join(' · ')}</small><span class="club-member-label">${p?'Hall of Fame ↗':'Ver histórico ↗'}</span></button>`;}
 function clubLineup(t,years){
- const year=Number(clubYear||years[0]),records=t.titles.filter(r=>r.year===year&&r.roster.length),record=records[0];
+ const rosterYears=t.titles.filter(r=>r.roster.length).map(r=>r.year).sort((a,b)=>b-a);
+ const year=Number(clubYear||t.seasonLineup?.year||rosterYears[0]||years[0]),records=t.titles.filter(r=>r.year===year&&r.roster.length),record=records[0];
  const seasonMembers=t.members.filter(m=>m.years.includes(year)).map(m=>m.name);
  const names=t.seasonLineup?.year===year?[...t.seasonLineup.players]:seasonMembers.length?seasonMembers:record?[...record.roster]:[];
  const captainMember=t.members.find(m=>m.id===t.captainId&&m.years.includes(year));

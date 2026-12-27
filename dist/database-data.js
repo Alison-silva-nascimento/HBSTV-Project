@@ -38883,7 +38883,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "rankings": [],
-      "searchAliases": []
+      "searchAliases": [],
+      "captainId": "yoda"
     },
     {
       "id": "gt2023",
@@ -39603,7 +39604,8 @@ window.HBSTV_DATABASE = {
       "searchAliases": [
         "st",
         "saintsteam"
-      ]
+      ],
+      "captainId": "yoda"
     },
     {
       "id": "svicious",

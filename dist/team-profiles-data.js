@@ -7681,7 +7681,8 @@ window.HBSTV_TEAMS = [
       }
     ],
     "rankings": [],
-    "searchAliases": []
+    "searchAliases": [],
+    "captainId": "yoda"
   },
   {
     "id": "gt2023",
@@ -8394,7 +8395,8 @@ window.HBSTV_TEAMS = [
     "searchAliases": [
       "st",
       "saintsteam"
-    ]
+    ],
+    "captainId": "yoda"
   },
   {
     "id": "svicious",
