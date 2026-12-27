@@ -343,15 +343,6 @@
     "evps": []
   },
   {
-    "id": "2019:gseminor",
-    "title": "GSE | MINOR 2019",
-    "year": 2019,
-    "mvp": [
-      "SharP"
-    ],
-    "evps": []
-  },
-  {
     "id": "2020:tslmundialclubs",
     "year": 2020,
     "mvp": [
@@ -595,7 +586,13 @@
     "mvp": [
       "SanSey"
     ],
-    "evps": []
+    "evps": [
+      "RN",
+      "Fomezero",
+      "Whartog",
+      "VamP",
+      "Kmblack"
+    ]
   },
   {
     "id": "2019:gseevolutionchampionshipii",

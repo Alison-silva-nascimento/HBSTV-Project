@@ -4782,15 +4782,15 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
-          "id": "gc2019",
-          "name": "GC 2019",
+          "id": "tecz2019",
+          "name": "TECZ 2019",
           "years": [
             2019
           ]
         },
         {
-          "id": "tecz2019",
-          "name": "TECZ 2019",
+          "id": "gc2019",
+          "name": "GC 2019",
           "years": [
             2019
           ]
@@ -4807,15 +4807,6 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         },
         {
-          "id": "major:7713f3c1b8fa50d7e849",
-          "title": "GSE | Brasil Extreme Masters MAJOR",
-          "year": 2019,
-          "teamId": "gc2019",
-          "team": "GC 2019",
-          "major": true,
-          "source": "major-history"
-        },
-        {
           "id": "2019:tslapsleague",
           "title": "TSL | APS Pro Series 2019",
           "year": 2019,
@@ -4823,6 +4814,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "TECZ 2019",
           "major": false,
           "source": "owner-confirmed"
+        },
+        {
+          "id": "major:7713f3c1b8fa50d7e849",
+          "title": "GSE | Brasil Extreme Masters MAJOR",
+          "year": 2019,
+          "teamId": "gc2019",
+          "team": "GC 2019",
+          "major": true,
+          "source": "major-history"
         }
       ],
       "mvps": [],
@@ -12383,15 +12383,15 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
-          "id": "gc2019",
-          "name": "GC 2019",
+          "id": "tecz2019",
+          "name": "TECZ 2019",
           "years": [
             2019
           ]
         },
         {
-          "id": "tecz2019",
-          "name": "TECZ 2019",
+          "id": "gc2019",
+          "name": "GC 2019",
           "years": [
             2019
           ]
@@ -12507,15 +12507,6 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         },
         {
-          "id": "major:7713f3c1b8fa50d7e849",
-          "title": "GSE | Brasil Extreme Masters MAJOR",
-          "year": 2019,
-          "teamId": "gc2019",
-          "team": "GC 2019",
-          "major": true,
-          "source": "major-history"
-        },
-        {
           "id": "2019:tslforcefield",
           "title": "TSL | Force Field League 2019",
           "year": 2019,
@@ -12523,6 +12514,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "TECZ 2019",
           "major": false,
           "source": "owner-confirmed"
+        },
+        {
+          "id": "major:7713f3c1b8fa50d7e849",
+          "title": "GSE | Brasil Extreme Masters MAJOR",
+          "year": 2019,
+          "teamId": "gc2019",
+          "team": "GC 2019",
+          "major": true,
+          "source": "major-history"
         }
       ],
       "mvps": [
@@ -17412,15 +17412,15 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
-          "id": "gc2019",
-          "name": "GC 2019",
+          "id": "tecz2019",
+          "name": "TECZ 2019",
           "years": [
             2019
           ]
         },
         {
-          "id": "tecz2019",
-          "name": "TECZ 2019",
+          "id": "gc2019",
+          "name": "GC 2019",
           "years": [
             2019
           ]
@@ -17482,15 +17482,6 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         },
         {
-          "id": "major:7713f3c1b8fa50d7e849",
-          "title": "GSE | Brasil Extreme Masters MAJOR",
-          "year": 2019,
-          "teamId": "gc2019",
-          "team": "GC 2019",
-          "major": true,
-          "source": "major-history"
-        },
-        {
           "id": "2019:tslapsleague",
           "title": "TSL | APS Pro Series 2019",
           "year": 2019,
@@ -17507,6 +17498,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "TECZ 2019",
           "major": false,
           "source": "owner-confirmed"
+        },
+        {
+          "id": "major:7713f3c1b8fa50d7e849",
+          "title": "GSE | Brasil Extreme Masters MAJOR",
+          "year": 2019,
+          "teamId": "gc2019",
+          "team": "GC 2019",
+          "major": true,
+          "source": "major-history"
         }
       ],
       "mvps": [],

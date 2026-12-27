@@ -3,5 +3,20 @@
     "playerId": "rn",
     "titleId": "hof:2021:LLP:strikeoneseasonfive",
     "reason": "O responsável pelo site confirmou que esta edição não existiu em 2021; preservar apenas LLP Strike One Season Five 2022."
+  },
+  {
+    "playerId": "sharp",
+    "titleId": "2019:gseminor",
+    "reason": "SharP não foi campeão da Evolution Championship II MINOR 2019, conforme correção do responsável."
+  },
+  {
+    "playerId": "sharp",
+    "titleId": "hof:2019:GSE:minor",
+    "reason": "SharP não foi campeão da Evolution Championship II MINOR 2019, conforme correção do responsável."
+  },
+  {
+    "playerId": "sharp",
+    "titleId": "2019:gseevolutionchampionshipiiminor",
+    "reason": "SharP não foi campeão da Evolution Championship II MINOR 2019, conforme correção do responsável."
   }
 ]

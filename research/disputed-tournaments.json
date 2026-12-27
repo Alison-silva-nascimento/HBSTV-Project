@@ -9,5 +9,17 @@
     "evps": [],
     "status": "unconfirmed",
     "reason": "Responsável questionou a existência da edição e o MVP de SharP. Retirado da exibição pública até confirmação."
+  },
+  {
+    "id": "2019:gseminor",
+    "title": "GSE | MINOR 2019",
+    "year": 2019,
+    "mvp": [
+      "SharP"
+    ],
+    "evps": [],
+    "status": "merged",
+    "replacementId": "2019:gseevolutionchampionshipiiminor",
+    "reason": "Responsável confirmou que GSE MINOR 2019 é a Evolution Championship II MINOR. GO campeã, Aerial MVP; SharP não venceu nem foi MVP."
   }
 ]
