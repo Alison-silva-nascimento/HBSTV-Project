@@ -1335,6 +1335,13 @@ window.HBSTV_DATABASE = {
       "realNames": [],
       "teams": [
         {
+          "id": "thunderzgaming",
+          "name": "THUNDERZ GAMING",
+          "years": [
+            2019
+          ]
+        },
+        {
           "id": "go",
           "name": "GO",
           "years": [
@@ -1347,13 +1354,6 @@ window.HBSTV_DATABASE = {
           "years": [
             2019
           ]
-        },
-        {
-          "id": "thunderzgaming",
-          "name": "THUNDERZ GAMING",
-          "years": [
-            2019
-          ]
         }
       ],
       "titles": [
@@ -1363,6 +1363,15 @@ window.HBSTV_DATABASE = {
           "year": 2019,
           "teamId": "go",
           "team": "GO",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetobss3",
+          "title": "GSE | TOBS Season 3",
+          "year": 2019,
+          "teamId": "thunderzgaming",
+          "team": "THUNDERZ GAMING",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -1398,6 +1407,13 @@ window.HBSTV_DATABASE = {
         {
           "id": "2019:gseevolutionchampionshipiiminor",
           "title": "GSE | Evolution Championship II MINOR",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetobss3",
+          "title": "GSE | TOBS Season 3",
           "year": 2019,
           "major": false,
           "source": "owner-confirmed"
@@ -3259,6 +3275,13 @@ window.HBSTV_DATABASE = {
           "id": "2020:gseproleague",
           "title": "GSE | Pro League Season 3",
           "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetobss3",
+          "title": "GSE | TOBS Season 3",
+          "year": 2019,
           "major": false,
           "source": "owner-confirmed"
         }
@@ -7688,6 +7711,13 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
+          "id": "thunderzgaming",
+          "name": "THUNDERZ GAMING",
+          "years": [
+            2019
+          ]
+        },
+        {
           "id": "wa",
           "name": "wA",
           "years": [
@@ -7704,6 +7734,15 @@ window.HBSTV_DATABASE = {
           "team": "Team Infinity",
           "major": true,
           "source": "major-history"
+        },
+        {
+          "id": "2019:gsetobss3",
+          "title": "GSE | TOBS Season 3",
+          "year": 2019,
+          "teamId": "thunderzgaming",
+          "team": "THUNDERZ GAMING",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [
@@ -7749,6 +7788,13 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "major": false,
           "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetobss3",
+          "title": "GSE | TOBS Season 3",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "rankings": [
@@ -7773,6 +7819,22 @@ window.HBSTV_DATABASE = {
         {
           "id": "hof:2019:GSE:evolutionchampionship",
           "title": "GSE | Evolution Championship 2019",
+          "year": 2019,
+          "organizer": "GSE",
+          "major": false,
+          "source": "hall-of-fame"
+        },
+        {
+          "id": "2019:gsetoc",
+          "title": "GSE | TOC 3.0",
+          "year": 2019,
+          "organizer": "GSE",
+          "major": false,
+          "source": "hall-of-fame"
+        },
+        {
+          "id": "2019:gsetuess2",
+          "title": "GSE | TUES Season 2",
           "year": 2019,
           "organizer": "GSE",
           "major": false,
@@ -7855,6 +7917,12 @@ window.HBSTV_DATABASE = {
           "name": "PENTA eSports",
           "year": 2020,
           "rank": 1
+        },
+        {
+          "teamId": "thunderzgaming",
+          "name": "THUNDERZ GAMING",
+          "year": 2019,
+          "rank": 4
         }
       ]
     },
@@ -11940,15 +12008,15 @@ window.HBSTV_DATABASE = {
       "realNames": [],
       "teams": [
         {
-          "id": "go",
-          "name": "GO",
+          "id": "thunderzgaming",
+          "name": "THUNDERZ GAMING",
           "years": [
             2019
           ]
         },
         {
-          "id": "thunderzgaming",
-          "name": "THUNDERZ GAMING",
+          "id": "go",
+          "name": "GO",
           "years": [
             2019
           ]
@@ -16341,6 +16409,54 @@ window.HBSTV_DATABASE = {
       ]
     },
     {
+      "id": "rachunali",
+      "name": "Rachunali",
+      "aliases": [
+        "Rachunali"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "thunderzgaming",
+          "name": "THUNDERZ GAMING",
+          "years": [
+            2019
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2019:gsetobss3",
+          "title": "GSE | TOBS Season 3",
+          "year": 2019,
+          "teamId": "thunderzgaming",
+          "team": "THUNDERZ GAMING",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [
+        {
+          "id": "2019:gsetobss3",
+          "title": "GSE | TOBS Season 3",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": [
+        {
+          "teamId": "thunderzgaming",
+          "name": "THUNDERZ GAMING",
+          "year": 2019,
+          "rank": 4
+        }
+      ]
+    },
+    {
       "id": "rainfall",
       "name": "rainfall",
       "aliases": [
@@ -18988,6 +19104,15 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         },
         {
+          "id": "2019:gsetobss3",
+          "title": "GSE | TOBS Season 3",
+          "year": 2019,
+          "teamId": "thunderzgaming",
+          "team": "THUNDERZ GAMING",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2019:gsetoc",
           "title": "GSE | TOC 3.0",
           "year": 2019,
@@ -19069,6 +19194,13 @@ window.HBSTV_DATABASE = {
           "id": "2020:gseproleague",
           "title": "GSE | Pro League Season 3",
           "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetobss3",
+          "title": "GSE | TOBS Season 3",
+          "year": 2019,
           "major": false,
           "source": "owner-confirmed"
         },
@@ -22893,15 +23025,15 @@ window.HBSTV_DATABASE = {
       "realNames": [],
       "teams": [
         {
-          "id": "go",
-          "name": "GO",
+          "id": "thunderzgaming",
+          "name": "THUNDERZ GAMING",
           "years": [
             2019
           ]
         },
         {
-          "id": "thunderzgaming",
-          "name": "THUNDERZ GAMING",
+          "id": "go",
+          "name": "GO",
           "years": [
             2019
           ]
@@ -22914,6 +23046,15 @@ window.HBSTV_DATABASE = {
           "year": 2019,
           "teamId": "go",
           "team": "GO",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetobss3",
+          "title": "GSE | TOBS Season 3",
+          "year": 2019,
+          "teamId": "thunderzgaming",
+          "team": "THUNDERZ GAMING",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -22948,6 +23089,13 @@ window.HBSTV_DATABASE = {
         {
           "id": "2019:gseproleague",
           "title": "GSE | Pro League Season 2",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetobss3",
+          "title": "GSE | TOBS Season 3",
           "year": 2019,
           "major": false,
           "source": "owner-confirmed"
@@ -29881,6 +30029,42 @@ window.HBSTV_DATABASE = {
       }
     },
     {
+      "id": "2019:gsetobss3",
+      "title": "GSE | TOBS Season 3",
+      "year": 2019,
+      "organizer": "GSE",
+      "major": false,
+      "winners": [
+        "thunderzgaming"
+      ],
+      "roster": [
+        "aerial",
+        "scream",
+        "rachunali",
+        "teco",
+        "fugly"
+      ],
+      "mvps": [
+        "aerial"
+      ],
+      "evps": [
+        "scream",
+        "rachunali",
+        "fugly",
+        "bezia",
+        "teco"
+      ],
+      "sources": [
+        "owner-confirmed"
+      ],
+      "notes": [
+        "Campeã e escalação da TOBS Season 3 de 2019 confirmadas pelo responsável pelo site.",
+        "Premiações individuais confirmadas pelo responsável pelo site."
+      ],
+      "images": [],
+      "mvs": []
+    },
+    {
       "id": "2019:gsetoc",
       "title": "GSE | TOC 3.0",
       "year": 2019,
@@ -36200,6 +36384,177 @@ window.HBSTV_DATABASE = {
       "captainId": "strong"
     },
     {
+      "id": "thunderzgaming",
+      "name": "THUNDERZ GAMING",
+      "aliases": [
+        "THUNDERZ GAMING",
+        "TZ",
+        "thunder",
+        "tz"
+      ],
+      "titles": [
+        {
+          "id": "2019:gsetobss3",
+          "title": "GSE | TOBS Season 3",
+          "year": 2019,
+          "source": "owner-confirmed",
+          "sourceNote": "Campeã e escalação da TOBS Season 3 de 2019 confirmadas pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": [
+            "Aerial",
+            "ScreaM",
+            "Rachunali",
+            "Teco",
+            "FugLY"
+          ]
+        },
+        {
+          "id": "2019:gsetoc",
+          "title": "GSE | TOC 3.0",
+          "year": 2019,
+          "source": "owner-confirmed",
+          "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": [
+            "Aerial",
+            "ScreaM",
+            "Teco",
+            "LucasTZ",
+            "Dolly"
+          ]
+        },
+        {
+          "id": "2019:gsetuess2",
+          "title": "GSE | TUES Season 2",
+          "year": 2019,
+          "source": "owner-confirmed",
+          "sourceNote": "Campeã e elenco confirmados pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": [
+            "Aerial",
+            "ScreaM",
+            "gowther",
+            "Kioshima",
+            "Dolly"
+          ]
+        }
+      ],
+      "members": [
+        {
+          "id": "aerial",
+          "name": "Aerial",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Passagem pela THUNDER (TZ) em 2019 confirmada pelo responsável pelo site.",
+            "Campeã e elenco confirmados pelo responsável pelo site.",
+            "Campeã e escalação da TOBS Season 3 de 2019 confirmadas pelo responsável pelo site.",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "dolly",
+          "name": "Dolly",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Campeã e elenco confirmados pelo responsável pelo site.",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "fugly",
+          "name": "FugLY",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Campeã e escalação da TOBS Season 3 de 2019 confirmadas pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "gowther",
+          "name": "gowther",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Campeã e elenco confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "rachunali",
+          "name": "Rachunali",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Campeã e escalação da TOBS Season 3 de 2019 confirmadas pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "scream",
+          "name": "ScreaM",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Passagem pela THUNDER (TZ) em 2019 confirmada pelo responsável pelo site.",
+            "Campeã e elenco confirmados pelo responsável pelo site.",
+            "Campeã e escalação da TOBS Season 3 de 2019 confirmadas pelo responsável pelo site.",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "teco",
+          "name": "Teco",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "Campeã e elenco confirmados pelo responsável pelo site.",
+            "Campeã e escalação da TOBS Season 3 de 2019 confirmadas pelo responsável pelo site.",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "lucastz",
+          "name": "LucasTZ",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "owner-confirmed"
+          ]
+        }
+      ],
+      "rankings": [
+        {
+          "year": 2019,
+          "rank": 4
+        }
+      ],
+      "logo": {
+        "src": "assets/archive/11cb7cafd00935923831.jpg",
+        "crop": {
+          "x": 0.16401273885350318,
+          "y": 0.6205923836389281,
+          "w": 0.17834394904458598,
+          "h": 0.15796897038081806
+        }
+      },
+      "searchAliases": [
+        "thunder",
+        "tz"
+      ],
+      "captainId": "aerial"
+    },
+    {
       "id": "vissionary",
       "name": "Vissionary",
       "aliases": [
@@ -39426,138 +39781,6 @@ window.HBSTV_DATABASE = {
           "h": 1
         }
       }
-    },
-    {
-      "id": "thunderzgaming",
-      "name": "THUNDERZ GAMING",
-      "aliases": [
-        "THUNDERZ GAMING",
-        "TZ",
-        "thunder",
-        "tz"
-      ],
-      "titles": [
-        {
-          "id": "2019:gsetoc",
-          "title": "GSE | TOC 3.0",
-          "year": 2019,
-          "source": "owner-confirmed",
-          "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
-          "manual": true,
-          "major": false,
-          "roster": [
-            "Aerial",
-            "ScreaM",
-            "Teco",
-            "LucasTZ",
-            "Dolly"
-          ]
-        },
-        {
-          "id": "2019:gsetuess2",
-          "title": "GSE | TUES Season 2",
-          "year": 2019,
-          "source": "owner-confirmed",
-          "sourceNote": "Campeã e elenco confirmados pelo responsável pelo site.",
-          "manual": true,
-          "major": false,
-          "roster": [
-            "Aerial",
-            "ScreaM",
-            "gowther",
-            "Kioshima",
-            "Dolly"
-          ]
-        }
-      ],
-      "members": [
-        {
-          "id": "aerial",
-          "name": "Aerial",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "Passagem pela THUNDER (TZ) em 2019 confirmada pelo responsável pelo site.",
-            "Campeã e elenco confirmados pelo responsável pelo site.",
-            "owner-confirmed"
-          ]
-        },
-        {
-          "id": "dolly",
-          "name": "Dolly",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "Campeã e elenco confirmados pelo responsável pelo site.",
-            "owner-confirmed"
-          ]
-        },
-        {
-          "id": "gowther",
-          "name": "gowther",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "Campeã e elenco confirmados pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "scream",
-          "name": "ScreaM",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "Passagem pela THUNDER (TZ) em 2019 confirmada pelo responsável pelo site.",
-            "Campeã e elenco confirmados pelo responsável pelo site.",
-            "owner-confirmed"
-          ]
-        },
-        {
-          "id": "teco",
-          "name": "Teco",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "Campeã e elenco confirmados pelo responsável pelo site.",
-            "owner-confirmed"
-          ]
-        },
-        {
-          "id": "lucastz",
-          "name": "LucasTZ",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "owner-confirmed"
-          ]
-        }
-      ],
-      "rankings": [
-        {
-          "year": 2019,
-          "rank": 4
-        }
-      ],
-      "logo": {
-        "src": "assets/archive/11cb7cafd00935923831.jpg",
-        "crop": {
-          "x": 0.16401273885350318,
-          "y": 0.6205923836389281,
-          "w": 0.17834394904458598,
-          "h": 0.15796897038081806
-        }
-      },
-      "searchAliases": [
-        "thunder",
-        "tz"
-      ],
-      "captainId": "aerial"
     },
     {
       "id": "00",
