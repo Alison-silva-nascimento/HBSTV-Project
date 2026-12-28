@@ -8,11 +8,11 @@ const first=document.querySelector('.editorial-banner');
 const carousel=document.createElement('section');carousel.className='editorial-carousel';carousel.setAttribute('aria-label','Matérias em destaque');carousel.setAttribute('aria-roledescription','carrossel');
 const track=document.createElement('div');track.className='editorial-track';
 first.before(carousel);track.append(first);carousel.append(track);
-const second=document.createElement('a');second.className='editorial-banner ik-banner';second.href='#noticia/ik-legends-2025';second.style.setProperty('--ik-cover',`url(${ikCover})`);second.innerHTML=`<div class="editorial-copy"><span class="eyebrow">DESTAQUE · EQUIPES DO ANO</span><h2>IK em 2025.<br>Sete títulos. Um ano no topo.</h2><p>Quatro conquistas na BCN, duas na LCS e uma na XMS. Conheça a campanha da equipe #1 do ano.</p><strong>Ler a matéria ↗</strong></div><div class="editorial-years"><span><small>BCN</small><b>4 títulos</b></span><span><small>LCS</small><b>2 títulos</b></span><span><small>XMS</small><b>1 título</b></span></div>`;track.append(second);
+const second=document.createElement('a');second.className='editorial-banner ik-banner editorial-team-cover';second.href='#noticia/ik-legends-2025';second.style.setProperty('--team-cover',`url(${ikCover})`);second.innerHTML=`<div class="editorial-copy"><span class="eyebrow">DESTAQUE · EQUIPES DO ANO</span><h2>IK em 2025.<br>Sete títulos. Um ano no topo.</h2><p>Quatro conquistas na BCN, duas na LCS e uma na XMS. Conheça a campanha da equipe #1 do ano.</p><strong>Ler a matéria ↗</strong></div><div class="editorial-years"><span><small>BCN</small><b>4 títulos</b></span><span><small>LCS</small><b>2 títulos</b></span><span><small>XMS</small><b>1 título</b></span></div>`;track.append(second);
 const slides=[first,second,...window.HBSTV_EDITORIAL_FEATURES.map(feature=>{
   const slide=document.createElement('a');
-  slide.className='editorial-banner'+(feature.teamCoverRatio?' editorial-team-cover':feature.image?' editorial-image-banner':'');
-  if(feature.teamCoverRatio) slide.style.setProperty('--team-cover-ratio',feature.teamCoverRatio);
+  slide.className='editorial-banner'+(feature.carouselCover?' editorial-team-cover':feature.image?' editorial-image-banner':'');
+  if(feature.carouselCover) slide.style.setProperty('--team-cover',`url(${feature.carouselCover})`);
   else if(feature.image) slide.style.setProperty('--editorial-image', 'url('+feature.image+')');
   const featureTeam=H.db.teams.find(t=>t.id===feature.teamId);
   let art=`<b>${esc(feature.mark)}</b>`;
@@ -21,9 +21,8 @@ const slides=[first,second,...window.HBSTV_EDITORIAL_FEATURES.map(feature=>{
     const {src,crop}=featureTeam.logo;
     art=`<span class="ik-cropped-logo"><img src="${esc(src)}" alt="" style="width:${100/crop.w}%;height:${100/crop.h}%;left:${-100*crop.x/crop.w}%;top:${-100*crop.y/crop.h}%"></span>`;
   }
-  if(feature.teamCoverRatio) art=`<img src="${esc(feature.image)}" alt="" decoding="async">`;
   slide.href='#noticia/'+feature.id;
-  slide.innerHTML=`<div class="editorial-copy"><span class="eyebrow">${esc(feature.category)} · ${feature.season}</span><h2>${esc(feature.title)}</h2><p>${esc(feature.text)}</p><strong>Ler a matéria ↗</strong></div><div class="editorial-art ${featureTeam?.logo ? 'ik-art' : ''}" aria-hidden="true">${art}</div><div class="editorial-years">${feature.stats.map(([label,value])=>`<span><small>${esc(label)}</small><b>${esc(value)}</b></span>`).join('')}</div>`;
+  slide.innerHTML=`<div class="editorial-copy"><span class="eyebrow">${esc(feature.category)} · ${feature.season}</span><h2>${esc(feature.title)}</h2><p>${esc(feature.text)}</p><strong>Ler a matéria ↗</strong></div>${feature.carouselCover ? "" : `<div class="editorial-art ${featureTeam?.logo ? 'ik-art' : ''}" aria-hidden="true">${art}</div>`}<div class="editorial-years">${feature.stats.map(([label,value])=>`<span><small>${esc(label)}</small><b>${esc(value)}</b></span>`).join('')}</div>`;
   track.append(slide);
   return slide;
 })];

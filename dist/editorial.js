@@ -116,7 +116,7 @@ window.HBSTV_EDITORIAL_FEATURES = [
   {
     id: 'pir4tas-primeiro-titulo-2017', category: 'História', season: 2017,
     title: 'P4: A primeira campeã do Block Strike brasileiro — 2017', mark: 'P4', teamId: 'pir4tas',
-    teamCoverRatio: '1774 / 609',
+    carouselCover: 'assets/pir4tas-carousel.png',
     image: 'assets/pir4tas-major-cup-2017.png',
     imageAlt: 'Arte editorial da PIR4TAS, primeira campeã brasileira de Block Strike, na TSL Major Cup de 2017.',
     imageCaption: 'PIR4TAS · Campeã da TSL Major Cup 2017.',
@@ -132,7 +132,7 @@ window.HBSTV_EDITORIAL_FEATURES = [
   {
     id: 'rz3r-primeira-campea-major-2018', category: 'Major History', season: 2018,
     title: 'RZ3R: A primeira campeã de Major da TSL — 2018', mark: 'RZ3R', teamId: 'razer',
-    teamCoverRatio: '1402 / 810',
+    carouselCover: 'assets/rz3r-carousel.png',
     image: 'assets/razer-major-premiere-2018.jpeg',
     imageAlt: 'Arte da Razer Team celebrando a conquista da TSL Major Premiere 2018.',
     imageCaption: 'Razer Team · Campeã da TSL Major Premiere 2018.',

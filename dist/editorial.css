@@ -80,27 +80,6 @@
  .editorial-top1-figure{margin-bottom:16px}
 }
 
-.editorial-track > .editorial-team-cover{
-  grid-template-columns:minmax(0,1fr) minmax(0,56%);
-  grid-template-rows:1fr auto;
-  align-items:center;
-}
-.editorial-team-cover .editorial-art{
-  width:100%;
-  aspect-ratio:var(--team-cover-ratio);
-  min-height:0;
-  margin:0;
-  background:none;
-}
-.editorial-team-cover .editorial-art img{
-  position:static;
-  display:block;
-  width:100%;
-  height:auto;
-  max-width:none;
-  opacity:1;
-}
-.editorial-team-cover .editorial-years{align-self:end}
 .editorial-carousel .ik-art .ik-cropped-logo{
   width:88px;
   height:88px;
@@ -126,47 +105,10 @@
 .editorial-controls button[data-slide][aria-pressed=true]::before{background:#c3e9ff}
 .editorial-controls button[data-slide]:focus-visible{outline:2px solid #c3e9ff;outline-offset:-2px}
 @media(max-width:700px){
-  .editorial-track > .editorial-team-cover{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr auto}
-  .editorial-team-cover .editorial-art{grid-row:1}
-  .editorial-team-cover .editorial-copy{padding:16px}
-  .editorial-team-cover .editorial-years b{font-size:13px}
   .editorial-carousel .ik-art .ik-cropped-logo{width:52px;height:52px}
   .editorial-carousel .editorial-controls{display:flex;gap:4px;padding:6px}
   .editorial-controls > div{display:flex;flex-wrap:wrap;justify-content:center}
   .editorial-controls .editorial-slide-status{display:none}
-}
-
-.editorial-track > .ik-banner {
-  grid-template-columns: minmax(0, 1fr);
-  grid-template-rows: 1fr auto;
-  background:
-    linear-gradient(90deg, #080e1a 0%, #080e1af2 24%, #080e1a12 48%, transparent 65%),
-    var(--ik-cover) right center / 76% auto no-repeat,
-    #080e1a;
-}
-.ik-banner .editorial-copy {
-  align-self: center;
-  max-width: 38%;
-}
-.ik-banner .editorial-years {
-  background: #080e1ac9;
-}
-@media (max-width: 700px) {
-  .editorial-track > .ik-banner {
-    grid-template-rows: auto 1fr auto;
-    background:
-      linear-gradient(90deg, #080e1a5c, transparent 32%),
-      var(--ik-cover) center top / 100% auto no-repeat,
-      #080e1a;
-  }
-  .ik-banner::before {
-    content: "";
-    aspect-ratio: 2 / 1;
-  }
-  .ik-banner .editorial-copy {
-    max-width: none;
-    padding: 16px;
-  }
 }
 
 /* Keep the copy and artwork in one stage, with the stats pinned to its foot. */
@@ -185,44 +127,37 @@
   min-width: 0;
   text-align: center;
 }
+
 .editorial-track > .editorial-team-cover {
-  grid-template-columns: minmax(0, 38%) minmax(0, 62%);
-  background: #080e1a;
+  grid-template-columns: minmax(0, 1fr);
+  background:
+    linear-gradient(90deg, #080b12 0%, #080b12 28%, transparent 44%),
+    var(--team-cover) right top / contain no-repeat,
+    #080b12;
 }
-.editorial-team-cover .editorial-art {
-  align-self: center;
-  mask-image: linear-gradient(90deg, transparent, #000 12%);
+.editorial-team-cover .editorial-copy {
+  box-sizing: border-box;
+  max-width: 31%;
+  padding-inline: clamp(14px, 2vw, 30px);
+}
+.editorial-team-cover .editorial-copy h2 {
+  font-size: clamp(19px, 2.1vw, 31px);
 }
 .editorial-team-cover .editorial-years {
-  background: #080e1ac9;
+  background: #080b12cf;
 }
 @media (max-width: 700px) {
-  .editorial-track > :is(.editorial-team-cover, .ik-banner) {
-    grid-template-columns: minmax(0, 1fr);
+  .editorial-track > .editorial-team-cover {
     grid-template-rows: auto minmax(min-content, 1fr) auto;
+    background: var(--team-cover) center top / 100% auto no-repeat, #080b12;
   }
-  .editorial-team-cover .editorial-art {
-    grid-row: 1;
-    mask-image: none;
-  }
-  .editorial-track > .ik-banner {
-    background:
-      linear-gradient(90deg, #080e1a5c, transparent 32%),
-      var(--ik-cover) center top / 100% auto no-repeat,
-      #080e1a;
-  }
-  .ik-banner::before {
+  .editorial-team-cover::before {
     content: "";
     aspect-ratio: 2 / 1;
   }
-  .editorial-track :is(.editorial-team-cover, .ik-banner) .editorial-copy {
+  .editorial-team-cover .editorial-copy {
     max-width: none;
     padding: 16px;
-  }
-}
-@media (max-width: 700px) {
-  .editorial-track > .editorial-banner:not(.editorial-team-cover, .ik-banner) {
-    grid-template-rows: minmax(min-content, 1fr) auto;
   }
   .editorial-track .editorial-copy h2 {
     font-size: clamp(20px, 5.3vw, 25px);
