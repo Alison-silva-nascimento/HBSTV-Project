@@ -10,8 +10,9 @@ first.before(carousel);track.append(first);carousel.append(track);
 const second=document.createElement('a');second.className='editorial-banner ik-banner';second.href='#noticia/ik-legends-2025';second.innerHTML=`<div class="editorial-copy"><span class="eyebrow">DESTAQUE · EQUIPES DO ANO</span><h2>IK em 2025.<br>Sete títulos. Um ano no topo.</h2><p>Quatro conquistas na BCN, duas na LCS e uma na XMS. Conheça a campanha da equipe #1 do ano.</p><strong>Ler a matéria ↗</strong></div><div class="editorial-art ik-art" aria-hidden="true">${logoHtml}<span>#1 · EQUIPE DO ANO</span></div><div class="editorial-years"><span><small>BCN</small><b>4 títulos</b></span><span><small>LCS</small><b>2 títulos</b></span><span><small>XMS</small><b>1 título</b></span></div>`;track.append(second);
 const slides=[first,second,...window.HBSTV_EDITORIAL_FEATURES.map(feature=>{
   const slide=document.createElement('a');
-  slide.className='editorial-banner'+(feature.image?' editorial-image-banner':'');
-  if(feature.image) slide.style.setProperty('--editorial-image', 'url('+feature.image+')');
+  slide.className='editorial-banner'+(feature.teamCoverRatio?' editorial-team-cover':feature.image?' editorial-image-banner':'');
+  if(feature.teamCoverRatio) slide.style.setProperty('--team-cover-ratio',feature.teamCoverRatio);
+  else if(feature.image) slide.style.setProperty('--editorial-image', 'url('+feature.image+')');
   const featureTeam=H.db.teams.find(t=>t.id===feature.teamId);
   let art=`<b>${esc(feature.mark)}</b>`;
   if(feature.portrait)art=`<img class="editorial-top1-photo" src="${esc(feature.portrait)}" alt="" decoding="async"><b>${esc(feature.mark)}</b>`;
@@ -19,6 +20,7 @@ const slides=[first,second,...window.HBSTV_EDITORIAL_FEATURES.map(feature=>{
     const {src,crop}=featureTeam.logo;
     art=`<span class="ik-cropped-logo"><img src="${esc(src)}" alt="" style="width:${100/crop.w}%;height:${100/crop.h}%;left:${-100*crop.x/crop.w}%;top:${-100*crop.y/crop.h}%"></span>`;
   }
+  if(feature.teamCoverRatio) art=`<img src="${esc(feature.image)}" alt="" decoding="async">`;
   slide.href='#noticia/'+feature.id;
   slide.innerHTML=`<div class="editorial-copy"><span class="eyebrow">${esc(feature.category)} · ${feature.season}</span><h2>${esc(feature.title)}</h2><p>${esc(feature.text)}</p><strong>Ler a matéria ↗</strong></div><div class="editorial-art ${featureTeam?.logo ? 'ik-art' : ''}" aria-hidden="true">${art}</div><div class="editorial-years">${feature.stats.map(([label,value])=>`<span><small>${esc(label)}</small><b>${esc(value)}</b></span>`).join('')}</div>`;
   track.append(slide);
@@ -26,7 +28,7 @@ const slides=[first,second,...window.HBSTV_EDITORIAL_FEATURES.map(feature=>{
 })];
 const featuredIndex=slides.findIndex(slide=>slide.getAttribute('href')==='#noticia/'+window.HBSTV_EDITORIAL_FEATURES.find(feature=>feature.featured)?.id);
 if(featuredIndex>0){const [featured]=slides.splice(featuredIndex,1);slides.unshift(featured);track.prepend(featured);}
-const slideButtons=slides.map((slide,i)=>`<button type="button" data-slide="${i}" aria-label="${esc(slide.querySelector('h2').textContent)}">${i+1}</button>`).join('');
+const slideButtons=slides.map((slide,i)=>`<button type="button" data-slide="${i}" aria-label="${esc(slide.querySelector('h2').textContent)}"></button>`).join('');
 carousel.insertAdjacentHTML('beforeend',`<div class="editorial-controls"><button type="button" data-slide-prev aria-label="Matéria anterior">←</button><div role="group" aria-label="Escolher matéria">${slideButtons}</div><button type="button" data-slide-next aria-label="Próxima matéria">→</button><button type="button" data-slide-pause aria-pressed="false">Pausar</button><span class="editorial-slide-status" aria-live="off"></span></div>`);
 let current=0,paused=false,hover=false,focused=false;
 function show(i){current=(i+slides.length)%slides.length;track.style.setProperty('--slide',current);slides.forEach((s,n)=>{s.hidden=false;s.inert=n!==current;s.setAttribute('aria-hidden',String(n!==current));});carousel.querySelectorAll('[data-slide]').forEach((b,n)=>b.setAttribute('aria-pressed',String(n===current)));carousel.querySelector('.editorial-slide-status').textContent=(current+1)+' / '+slides.length;}

@@ -55,7 +55,7 @@ window.HBSTV_EDITORIAL_FEATURES = [
   "id": "why-is-goat",
   "category": "Debate",
   "season": "2017–2025",
-  "title": "WHY IS GOAT?",
+  "title": "Who is GOAT",
   "mark": "GOAT?",
   "text": "Quem é o melhor jogador da história do Block Strike? Quatro trajetórias, diferentes gerações e um debate que atravessa o competitivo.",
   "stats": [
@@ -115,7 +115,8 @@ window.HBSTV_EDITORIAL_FEATURES = [
 },
   {
     id: 'pir4tas-primeiro-titulo-2017', category: 'História', season: 2017,
-    title: 'P4 a primeira campeã da história do Block Strike', mark: 'P4', teamId: 'pir4tas',
+    title: 'P4: A primeira campeã do Block Strike brasileiro — 2017', mark: 'P4', teamId: 'pir4tas',
+    teamCoverRatio: '1774 / 609',
     image: 'assets/pir4tas-major-cup-2017.png',
     imageAlt: 'Arte editorial da PIR4TAS, primeira campeã brasileira de Block Strike, na TSL Major Cup de 2017.',
     imageCaption: 'PIR4TAS · Campeã da TSL Major Cup 2017.',
@@ -127,6 +128,22 @@ window.HBSTV_EDITORIAL_FEATURES = [
       ['Do torneio ao ranking', 'SanSey liderou a classificação anual, com 4i20 em segundo lugar. zenn ficou em sétimo e OveR em nono. A P4 também aparece em segundo lugar no ranking anual de equipes de 2017.']
     ],
     links: [[H.eventHref('2017:tslmajorcup'), 'Ver a ficha do torneio'], ['#time/pir4tas', 'Explorar a PIR4TAS'], ['#acervo/top-20-players', 'Consultar o Top 20']]
+  },
+  {
+    id: 'rz3r-primeira-campea-major-2018', category: 'Major History', season: 2018,
+    title: 'RZ3R: A primeira campeã de Major da TSL — 2018', mark: 'RZ3R', teamId: 'razer',
+    teamCoverRatio: '1402 / 810',
+    image: 'assets/razer-major-premiere-2018.jpeg',
+    imageAlt: 'Arte da Razer Team celebrando a conquista da TSL Major Premiere 2018.',
+    imageCaption: 'Razer Team · Campeã da TSL Major Premiere 2018.',
+    text: 'A Razer venceu a HeaD por 2–0 na final da TSL Major Premiere de 2018, com StronG eleito MVP.',
+    stats: [['Final', 'RZ3R 2–0 HeaD'], ['Sequência', '50–0'], ['MVP', 'StronG']],
+    sections: [
+      ['A final que fez história', 'Em 2018, a Razer Team se tornou a primeira campeã de Major do Block Strike ao vencer a HeaD por 2–0 na final da TSL Major Premiere. O troféu foi o ponto alto de uma temporada em que a RZ3R chegou a 50 vitórias consecutivas.'],
+      ['O capitão eleito MVP', 'Victor “StronG” comandou a Razer dentro do jogo e foi eleito o MVP do torneio. Com o prêmio, tornou-se o primeiro capitão e IGL a receber a premiação de MVP em um Major de Block Strike.'],
+      ['O elenco da RZ3R em 2018', 'Victor “StronG”, Alysson “Pasha”, Alysson “ShelzZ”, Leonardo “4i20”, João “4kkp”, Pedro “YonK”, Rafael “PoweR”, Erick “KNS”, Gabriel “Casta” e Matheus “theuzz”.']
+    ],
+    links: [[H.eventHref('major:ba4b48dba7cb6e5526a7'), 'Ver a ficha da TSL Major Premiere'], ['#time/razer', 'Ver o perfil da Razer']]
   },
   {
     id: 'dois-majors-2021', category: 'Major History', season: 2021,
