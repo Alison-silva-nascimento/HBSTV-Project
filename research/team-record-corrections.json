@@ -649,5 +649,13 @@
     ],
     "rosterConfirmed": true,
     "source": "Campeã e elenco da LoC Stars League I 2019 confirmados pelo responsável pelo site."
+  },
+  {
+    "team": "SKL",
+    "year": 2022,
+    "titles": ["SEL | Tournoment Season 2"],
+    "players": ["bondrewd", "trex", "tenz", "exotic", "kunta"],
+    "rosterConfirmed": true,
+    "source": "Campeã e elenco da SEL Season 2 de 2022 confirmados pelo responsável pelo site."
   }
 ]

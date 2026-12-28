@@ -3496,7 +3496,8 @@ window.HBSTV_DATABASE = {
       "id": "bondrewd",
       "name": "Bondrewd",
       "aliases": [
-        "Bondrewd"
+        "Bondrewd",
+        "bondrewd"
       ],
       "realNames": [],
       "teams": [
@@ -3505,6 +3506,13 @@ window.HBSTV_DATABASE = {
           "name": "Svicious",
           "years": [
             2023
+          ]
+        },
+        {
+          "id": "skl",
+          "name": "SKL",
+          "years": [
+            2022
           ]
         }
       ],
@@ -3517,6 +3525,15 @@ window.HBSTV_DATABASE = {
           "team": "Svicious",
           "major": false,
           "source": "events-2023"
+        },
+        {
+          "id": "2022:seltournoments2",
+          "title": "SEL | Tournoment Season 2",
+          "year": 2022,
+          "teamId": "skl",
+          "team": "SKL",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -6237,7 +6254,8 @@ window.HBSTV_DATABASE = {
       "id": "exotic",
       "name": "Ex0tic",
       "aliases": [
-        "Ex0tic"
+        "Ex0tic",
+        "exotic"
       ],
       "realNames": [],
       "teams": [
@@ -6253,6 +6271,13 @@ window.HBSTV_DATABASE = {
           "name": "CONTROL Z",
           "years": [
             2023
+          ]
+        },
+        {
+          "id": "skl",
+          "name": "SKL",
+          "years": [
+            2022
           ]
         }
       ],
@@ -6274,10 +6299,27 @@ window.HBSTV_DATABASE = {
           "team": "CONTROL Z",
           "major": false,
           "source": "owner-confirmed"
+        },
+        {
+          "id": "2022:seltournoments2",
+          "title": "SEL | Tournoment Season 2",
+          "year": 2022,
+          "teamId": "skl",
+          "team": "SKL",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
-      "evps": [],
+      "evps": [
+        {
+          "id": "2022:seltournoments2",
+          "title": "SEL | Tournoment Season 2",
+          "year": 2022,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "rankings": [],
       "awards": [],
       "nationality": "BR",
@@ -8340,6 +8382,13 @@ window.HBSTV_DATABASE = {
           "title": "RANK S | Major",
           "year": 2023,
           "source": "events-2023"
+        },
+        {
+          "id": "2022:seltournoments2",
+          "title": "SEL | Tournoment Season 2",
+          "year": 2022,
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "rankings": [
@@ -11707,6 +11756,39 @@ window.HBSTV_DATABASE = {
       ]
     },
     {
+      "id": "kunta",
+      "name": "kunta",
+      "aliases": [
+        "kunta"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "skl",
+          "name": "SKL",
+          "years": [
+            2022
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2022:seltournoments2",
+          "title": "SEL | Tournoment Season 2",
+          "year": 2022,
+          "teamId": "skl",
+          "team": "SKL",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
       "id": "kurt",
       "name": "Kurt",
       "aliases": [
@@ -13217,7 +13299,15 @@ window.HBSTV_DATABASE = {
           "source": "events-2023"
         }
       ],
-      "mvps": [],
+      "mvps": [
+        {
+          "id": "2022:seltournoments2",
+          "title": "SEL | Tournoment Season 2",
+          "year": 2022,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "evps": [
         {
           "id": "2025:bcnchampionship20",
@@ -18645,6 +18735,29 @@ window.HBSTV_DATABASE = {
       ]
     },
     {
+      "id": "salsicha",
+      "name": "salsicha",
+      "aliases": [
+        "salsicha"
+      ],
+      "realNames": [],
+      "teams": [],
+      "titles": [],
+      "mvps": [],
+      "evps": [
+        {
+          "id": "2022:seltournoments2",
+          "title": "SEL | Tournoment Season 2",
+          "year": 2022,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
       "id": "salty",
       "name": "Salty",
       "aliases": [
@@ -21199,6 +21312,29 @@ window.HBSTV_DATABASE = {
       "topFiveTeams": []
     },
     {
+      "id": "sledge",
+      "name": "sledge",
+      "aliases": [
+        "sledge"
+      ],
+      "realNames": [],
+      "teams": [],
+      "titles": [],
+      "mvps": [],
+      "evps": [
+        {
+          "id": "2022:seltournoments2",
+          "title": "SEL | Tournoment Season 2",
+          "year": 2022,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
       "id": "solitude",
       "name": "solitude",
       "aliases": [
@@ -21898,7 +22034,8 @@ window.HBSTV_DATABASE = {
       "id": "t1o",
       "name": "T10",
       "aliases": [
-        "T10"
+        "T10",
+        "t10"
       ],
       "realNames": [
         "Vitor"
@@ -22065,6 +22202,13 @@ window.HBSTV_DATABASE = {
           "title": "RANK S | WORLDS 2023",
           "year": 2023,
           "source": "events-2023"
+        },
+        {
+          "id": "2022:seltournoments2",
+          "title": "SEL | Tournoment Season 2",
+          "year": 2022,
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "rankings": [
@@ -23327,6 +23471,7 @@ window.HBSTV_DATABASE = {
       "name": "TENZ",
       "aliases": [
         "Mainya",
+        "tenz",
         "downbad",
         "Downbad",
         "Tenz",
@@ -23341,6 +23486,13 @@ window.HBSTV_DATABASE = {
           "years": [
             2023
           ]
+        },
+        {
+          "id": "skl",
+          "name": "SKL",
+          "years": [
+            2022
+          ]
         }
       ],
       "titles": [
@@ -23352,6 +23504,15 @@ window.HBSTV_DATABASE = {
           "team": "Svicious",
           "major": false,
           "source": "events-2023"
+        },
+        {
+          "id": "2022:seltournoments2",
+          "title": "SEL | Tournoment Season 2",
+          "year": 2022,
+          "teamId": "skl",
+          "team": "SKL",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -23713,6 +23874,39 @@ window.HBSTV_DATABASE = {
           "source": "events-2024"
         }
       ],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
+      "id": "trex",
+      "name": "trex",
+      "aliases": [
+        "trex"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "skl",
+          "name": "SKL",
+          "years": [
+            2022
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2022:seltournoments2",
+          "title": "SEL | Tournoment Season 2",
+          "year": 2022,
+          "teamId": "skl",
+          "team": "SKL",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
       "rankings": [],
       "awards": [],
       "topFiveTeams": []
@@ -28638,6 +28832,42 @@ window.HBSTV_DATABASE = {
       ],
       "notes": [
         "Títulos da SEL Tournament e LLP Strike One Season Five atribuídos à LUVV em 2022 pelo responsável pelo site.",
+        "Premiações individuais confirmadas pelo responsável pelo site."
+      ],
+      "images": [],
+      "mvs": []
+    },
+    {
+      "id": "2022:seltournoments2",
+      "title": "SEL | Tournoment Season 2",
+      "year": 2022,
+      "organizer": "SEL",
+      "major": false,
+      "winners": [
+        "skl"
+      ],
+      "roster": [
+        "bondrewd",
+        "trex",
+        "tenz",
+        "exotic",
+        "kunta"
+      ],
+      "mvps": [
+        "misuuta"
+      ],
+      "evps": [
+        "gah",
+        "t1o",
+        "sledge",
+        "exotic",
+        "salsicha"
+      ],
+      "sources": [
+        "owner-confirmed"
+      ],
+      "notes": [
+        "Campeã e elenco da SEL Season 2 de 2022 confirmados pelo responsável pelo site.",
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
@@ -42958,6 +43188,94 @@ window.HBSTV_DATABASE = {
       "searchAliases": [],
       "logo": {
         "src": "assets/selecao-br-logo.png",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        }
+      }
+    },
+    {
+      "id": "skl",
+      "name": "SKL",
+      "aliases": [
+        "SKL"
+      ],
+      "titles": [
+        {
+          "id": "2022:seltournoments2",
+          "title": "SEL | Tournoment Season 2",
+          "year": 2022,
+          "source": "owner-confirmed",
+          "sourceNote": "Campeã e elenco da SEL Season 2 de 2022 confirmados pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": [
+            "bondrewd",
+            "trex",
+            "tenz",
+            "exotic",
+            "kunta"
+          ]
+        }
+      ],
+      "members": [
+        {
+          "id": "bondrewd",
+          "name": "bondrewd",
+          "years": [
+            2022
+          ],
+          "sources": [
+            "Campeã e elenco da SEL Season 2 de 2022 confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "exotic",
+          "name": "exotic",
+          "years": [
+            2022
+          ],
+          "sources": [
+            "Campeã e elenco da SEL Season 2 de 2022 confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "kunta",
+          "name": "kunta",
+          "years": [
+            2022
+          ],
+          "sources": [
+            "Campeã e elenco da SEL Season 2 de 2022 confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "tenz",
+          "name": "TENZ",
+          "years": [
+            2022
+          ],
+          "sources": [
+            "Campeã e elenco da SEL Season 2 de 2022 confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "trex",
+          "name": "trex",
+          "years": [
+            2022
+          ],
+          "sources": [
+            "Campeã e elenco da SEL Season 2 de 2022 confirmados pelo responsável pelo site."
+          ]
+        }
+      ],
+      "rankings": [],
+      "searchAliases": [],
+      "logo": {
+        "src": "assets/skl-logo.png",
         "crop": {
           "x": 0,
           "y": 0,

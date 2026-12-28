@@ -59,6 +59,7 @@ if (teams.has('fanatic')) teams.get('fanatic').logo = {src:'assets/fanatic-logo.
 if (teams.has('chaos2020') && teams.has('chaos')) teams.get('chaos2020').logo = teams.get('chaos').logo;
 if (teams.has('pentaesports2018') && teams.has('pentaesports')) teams.get('pentaesports2018').logo = teams.get('pentaesports').logo;
 if (teams.has('ibp')) teams.get('ibp').logo = {src:'assets/ibp-logo.png', crop:{x:0,y:0,w:1,h:1}};
+if (teams.has('skl')) teams.get('skl').logo = {src:'assets/skl-logo.png', crop:{x:0,y:0,w:1,h:1}};
 if (teams.has('selecaobr2020')) teams.get('selecaobr2020').logo = {src:'assets/selecao-br-logo.png', crop:{x:0,y:0,w:1,h:1}};
 if (teams.has('selecaobr2018')) teams.get('selecaobr2018').logo = {src:'assets/selecao-br-logo.png', crop:{x:0,y:0,w:1,h:1}};
 if (teams.has('selecaobr2021')) teams.get('selecaobr2021').logo = {src:'assets/selecao-br-logo.png', crop:{x:0,y:0,w:1,h:1}};

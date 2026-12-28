@@ -2500,7 +2500,8 @@ window.HBSTV_PLAYER_INDEX = {
       "id": "bondrewd",
       "name": "Bondrewd",
       "aliases": [
-        "Bondrewd"
+        "Bondrewd",
+        "bondrewd"
       ],
       "realNames": [],
       "teams": [
@@ -2509,6 +2510,13 @@ window.HBSTV_PLAYER_INDEX = {
           "name": "Svicious",
           "years": [
             2023
+          ]
+        },
+        {
+          "id": "skl",
+          "name": "SKL",
+          "years": [
+            2022
           ]
         }
       ],
@@ -2521,6 +2529,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "Svicious",
           "major": false,
           "source": "events-2023"
+        },
+        {
+          "id": "2022:seltournoments2",
+          "title": "SEL | Tournoment Season 2",
+          "year": 2022,
+          "teamId": "skl",
+          "team": "SKL",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -4522,7 +4539,8 @@ window.HBSTV_PLAYER_INDEX = {
       "id": "exotic",
       "name": "Ex0tic",
       "aliases": [
-        "Ex0tic"
+        "Ex0tic",
+        "exotic"
       ],
       "realNames": [],
       "teams": [
@@ -4538,6 +4556,13 @@ window.HBSTV_PLAYER_INDEX = {
           "name": "CONTROL Z",
           "years": [
             2023
+          ]
+        },
+        {
+          "id": "skl",
+          "name": "SKL",
+          "years": [
+            2022
           ]
         }
       ],
@@ -4557,6 +4582,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2023,
           "teamId": "controlz",
           "team": "CONTROL Z",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2022:seltournoments2",
+          "title": "SEL | Tournoment Season 2",
+          "year": 2022,
+          "teamId": "skl",
+          "team": "SKL",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -8398,6 +8432,38 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "awards"
         }
       ]
+    },
+    {
+      "id": "kunta",
+      "name": "kunta",
+      "aliases": [
+        "kunta"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "skl",
+          "name": "SKL",
+          "years": [
+            2022
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2022:seltournoments2",
+          "title": "SEL | Tournoment Season 2",
+          "year": 2022,
+          "teamId": "skl",
+          "team": "SKL",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
     },
     {
       "id": "kurt",
@@ -13417,6 +13483,20 @@ window.HBSTV_PLAYER_INDEX = {
       "awards": []
     },
     {
+      "id": "salsicha",
+      "name": "salsicha",
+      "aliases": [
+        "salsicha"
+      ],
+      "realNames": [],
+      "teams": [],
+      "titles": [],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
       "id": "salty",
       "name": "Salty",
       "aliases": [
@@ -15050,6 +15130,20 @@ window.HBSTV_PLAYER_INDEX = {
       "awards": []
     },
     {
+      "id": "sledge",
+      "name": "sledge",
+      "aliases": [
+        "sledge"
+      ],
+      "realNames": [],
+      "teams": [],
+      "titles": [],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
       "id": "solitude",
       "name": "solitude",
       "aliases": [
@@ -15613,7 +15707,8 @@ window.HBSTV_PLAYER_INDEX = {
       "id": "t1o",
       "name": "T10",
       "aliases": [
-        "T10"
+        "T10",
+        "t10"
       ],
       "realNames": [
         "Vitor"
@@ -16671,6 +16766,7 @@ window.HBSTV_PLAYER_INDEX = {
       "name": "TENZ",
       "aliases": [
         "Mainya",
+        "tenz",
         "downbad",
         "Downbad",
         "Tenz",
@@ -16685,6 +16781,13 @@ window.HBSTV_PLAYER_INDEX = {
           "years": [
             2023
           ]
+        },
+        {
+          "id": "skl",
+          "name": "SKL",
+          "years": [
+            2022
+          ]
         }
       ],
       "titles": [
@@ -16696,6 +16799,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "Svicious",
           "major": false,
           "source": "events-2023"
+        },
+        {
+          "id": "2022:seltournoments2",
+          "title": "SEL | Tournoment Season 2",
+          "year": 2022,
+          "teamId": "skl",
+          "team": "SKL",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -16961,6 +17073,38 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "events-2024"
         }
       ],
+      "rankings": [],
+      "awards": []
+    },
+    {
+      "id": "trex",
+      "name": "trex",
+      "aliases": [
+        "trex"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "skl",
+          "name": "SKL",
+          "years": [
+            2022
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2022:seltournoments2",
+          "title": "SEL | Tournoment Season 2",
+          "year": 2022,
+          "teamId": "skl",
+          "team": "SKL",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
       "rankings": [],
       "awards": []
     },

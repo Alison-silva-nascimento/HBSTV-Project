@@ -11731,6 +11731,94 @@ window.HBSTV_TEAMS = [
     }
   },
   {
+    "id": "skl",
+    "name": "SKL",
+    "aliases": [
+      "SKL"
+    ],
+    "titles": [
+      {
+        "id": "2022:seltournoments2",
+        "title": "SEL | Tournoment Season 2",
+        "year": 2022,
+        "source": "owner-confirmed",
+        "sourceNote": "Campeã e elenco da SEL Season 2 de 2022 confirmados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "bondrewd",
+          "trex",
+          "tenz",
+          "exotic",
+          "kunta"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "id": "bondrewd",
+        "name": "bondrewd",
+        "years": [
+          2022
+        ],
+        "sources": [
+          "Campeã e elenco da SEL Season 2 de 2022 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "exotic",
+        "name": "exotic",
+        "years": [
+          2022
+        ],
+        "sources": [
+          "Campeã e elenco da SEL Season 2 de 2022 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "kunta",
+        "name": "kunta",
+        "years": [
+          2022
+        ],
+        "sources": [
+          "Campeã e elenco da SEL Season 2 de 2022 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "tenz",
+        "name": "TENZ",
+        "years": [
+          2022
+        ],
+        "sources": [
+          "Campeã e elenco da SEL Season 2 de 2022 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "trex",
+        "name": "trex",
+        "years": [
+          2022
+        ],
+        "sources": [
+          "Campeã e elenco da SEL Season 2 de 2022 confirmados pelo responsável pelo site."
+        ]
+      }
+    ],
+    "rankings": [],
+    "searchAliases": [],
+    "logo": {
+      "src": "assets/skl-logo.png",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      }
+    }
+  },
+  {
     "id": "sp3t",
     "name": "SP3T",
     "aliases": [
