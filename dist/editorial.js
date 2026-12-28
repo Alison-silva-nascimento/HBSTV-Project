@@ -147,7 +147,8 @@ window.HBSTV_EDITORIAL_FEATURES = [
   },
   {
     id: 'dois-majors-2021', category: 'Major History', season: 2021,
-    title: '2021: O ano da rivalidade histórica entre FY x GT, dois MAJORS, dois campeões', mark: '2021',
+    title: '2021: O ano da rivalidade histórica entre FY x GT, dois MAJORS, dois campeões',
+    carouselCover: 'assets/fy-gt-2021-carousel.png',
     text: 'Um ano marcado por duas equipes que dominaram o cenário em 2021, conquistando juntas 9 títulos no ano.',
     stats: [['SUVOH', 'Team Infinity'], ['TSL', 'GT 2021']],
     sections: [
