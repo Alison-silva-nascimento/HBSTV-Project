@@ -59,3 +59,104 @@
  .ps-ratings{grid-column:2;padding:10px 8px 14px}
  .ps-metrics{grid-column:1/-1;grid-template-columns:repeat(3,minmax(0,1fr));padding:12px 9px;gap:14px 8px;border-top:1px solid #52616a}
 }
+[data-competitive-summary] label {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-block: 12px;
+  color: #bacdd8;
+  font-size: 12px;
+  font-weight: 650;
+}
+[data-competitive-summary] select {
+  --recorte-bg: #1c303e;
+  --recorte-line: #536f81;
+  --recorte-text: #d7e9f4;
+  --recorte-accent: #9cc6df;
+  appearance: none;
+  color-scheme: dark;
+  width: auto;
+  min-width: min(100%, 13rem);
+  max-width: 100%;
+  min-height: 42px;
+  padding: 9px 34px 9px 12px;
+  border: 1px solid var(--recorte-line);
+  border-radius: 8px;
+  color: var(--recorte-text);
+  background:
+    linear-gradient(45deg, transparent 50%, var(--recorte-accent) 50%) right 17px center / 5px 5px no-repeat,
+    linear-gradient(135deg, var(--recorte-accent) 50%, transparent 50%) right 12px center / 5px 5px no-repeat,
+    var(--recorte-bg);
+  font: inherit;
+  cursor: pointer;
+}
+.is-hall-of-fame [data-competitive-summary] select {
+  --recorte-bg: #29251c;
+  --recorte-line: #78633e;
+  --recorte-text: #f0dfb4;
+  --recorte-accent: #dfbd76;
+}
+[data-competitive-summary] select:hover {
+  border-color: var(--recorte-accent);
+}
+[data-competitive-summary] select:focus-visible {
+  outline: 2px solid var(--recorte-accent);
+  outline-offset: 2px;
+}
+[data-competitive-summary] option {
+  background: var(--recorte-bg);
+  color: var(--recorte-text);
+}
+[data-competitive-summary] .ps-career div > b {
+  overflow-wrap: anywhere;
+}
+.ps-unavailable{opacity:.85}
+@media(max-width:700px){
+  .hof-player-stats{padding-bottom:calc(80px + env(safe-area-inset-bottom, 0px))}
+  .hof-player-stats :is(button,select,summary){scroll-margin-bottom:90px}
+  [data-competitive-summary] .ps-career>div{grid-template-columns:repeat(3,minmax(0,1fr))}
+  [data-competitive-summary] .ps-career>div>div{gap:2px}
+  [data-competitive-summary] .ps-career b{font-size:17px}
+  [data-competitive-summary] select{min-height:44px}
+}
+.ps-rating-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:12px}
+.ps-rating-pair>div{min-width:0;text-align:center;padding:12px 6px;border:1px solid #496878;border-radius:7px;background:#182e39;color:#b4dcee}
+.ps-rating-pair>div:first-child{background:#26333b}
+.is-hall-of-fame .ps-rating-pair>div:first-child{background:#2b271d;color:#ead29a;border-color:#806a3f}
+.ps-rating-pair h4{font-size:12px;margin:0}
+.ps-rating-pair b{display:block;font-size:clamp(24px,5vw,36px);margin:8px auto 4px;border:3px solid currentColor;border-bottom-color:transparent;border-radius:70px 70px 0 0;max-width:140px;padding:9px 4px 0}
+.ps-rating-pair small{font-size:10px}
+.ps-account-metrics>div{grid-template-columns:repeat(3,minmax(0,1fr))}
+.ps-account-form{margin:12px 0;border:1px solid #52616a;padding:10px;border-radius:6px}
+.ps-account-form summary{cursor:pointer}
+.ps-account-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:10px 0}
+.ps-account-form label,.ps-account-fields label{display:grid;gap:4px;font-size:12px;min-width:0}
+.ps-account-form input,.ps-account-fields input{width:100%;min-width:0}
+.ps-account-form button{margin-top:8px}
+.ps-account-status{margin-top:12px}
+.ps-evidence-preview{width:auto;max-width:100%;max-height:440px;object-fit:contain}
+.ps-account-form [role=status]{overflow-wrap:anywhere}
+.ps-main{min-width:0;padding:14px}
+.ps-main .ps-rating-pair{gap:0;margin:0}
+.ps-main .ps-rating-pair>div{border:0;border-radius:0;background:transparent}
+.ps-main .ps-rating-pair>div+div{border-left:1px solid #52616a}
+.ps-all-time-gauge{position:relative;max-width:140px;margin:8px auto 4px}
+.ps-all-time-gauge svg{display:block;width:100%;fill:none;stroke:currentColor;stroke-width:4}
+.ps-all-time-gauge path:first-child{opacity:.25}
+.ps-rating-pair .ps-all-time-gauge b{position:absolute;inset:auto 0 4px;border:0;margin:0;padding:0;line-height:1}
+.ps-current-rating [data-current-rating]{font-size:clamp(21px,5vw,33px);font-variant-numeric:tabular-nums;letter-spacing:-.04em}
+.ps-current-rating [data-current-arc]{stroke-linecap:round}
+.ps-main .ps-account-metrics{margin-top:10px}
+.ps-main .ps-account-metrics>div>div{background:transparent;border:0;text-align:center}
+.ps-main .ps-account-metrics b{font-size:clamp(14px,3vw,20px)}
+.ps-competitive{margin-top:14px;min-width:0}
+.ps-competitive .ps-ratings{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:700px){
+  .hof-player-stats .ps-dashboard{grid-template-columns:1fr;grid-template-rows:auto auto}
+  .hof-player-stats .ps-dashboard .ps-portrait{grid-row:auto;min-height:104px;border-right:0;border-bottom:1px solid #52616a}
+  .hof-player-stats .ps-portrait>img{width:110px;left:auto}
+  .hof-player-stats .ps-player-name{right:100px}
+  .hof-player-stats .ps-competitive .ps-performance{display:block}
+  .ps-main{padding:8px}
+}

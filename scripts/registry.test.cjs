@@ -11,8 +11,8 @@ function fixture(){
  const sql=new DatabaseSync(':memory:');sql.exec(fs.readFileSync('migrations/0001_registry.sql','utf8'));
  const prepare=query=>{let args=[];const statement=sql.prepare(query);return {bind(...values){args=values;return this;},async first(){return statement.get(...args)||null;},async all(){return {results:statement.all(...args)};},async run(){const result=statement.run(...args);return {meta:{changes:Number(result.changes)}};}};};
  const DB={prepare,async batch(statements){sql.exec('BEGIN');try{const results=[];for(const s of statements)results.push(await s.run());sql.exec('COMMIT');return results;}catch(e){sql.exec('ROLLBACK');throw e;}}};
- const code=fs.readFileSync('functions/api/[[path]].js','utf8').replace(/^import .*;\s*/,'').replace('export async function onRequest','async function onRequest');
- const handle=new Function(code+';return onRequest;')(),secret='local-test-only-abcdefghijklmnopqrstuvwxyz',env={DB,ADMIN_TOKEN:secret};
+ const {onRequest:handle}=require('../functions/api/[[path]].js');
+ const secret='local-test-only-abcdefghijklmnopqrstuvwxyz',env={DB,ADMIN_TOKEN:secret};
  const req=async(path,method='GET',data,auth=false,origin='https://test.local')=>handle({request:new Request('https://test.local/api/'+path,{method,headers:{Origin:origin,'Content-Type':'application/json',...(auth?{Authorization:'Bearer '+secret}:{})},...(data?{body:JSON.stringify(data)}:{})}),env});
  return {req,sql};
 }

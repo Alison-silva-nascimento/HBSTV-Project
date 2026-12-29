@@ -1,0 +1,25 @@
+{
+  "source": "StrikeHub/Aetherium",
+  "records": [
+    {
+      "playerId": "<id-canônico-confirmado>",
+      "externalId": null,
+      "nick": "<nick-na-fonte>",
+      "mode": "queue",
+      "scope": "monthly",
+      "period": "AAAA-MM",
+      "collectedAt": "AAAA-MM-DD",
+      "ratingVersion": null,
+      "rating": null,
+      "matches": null,
+      "kills": null,
+      "deaths": null,
+      "wins": null,
+      "losses": null,
+      "kd": null,
+      "winRate": null,
+      "mmr": null,
+      "level": null
+    }
+  ]
+}

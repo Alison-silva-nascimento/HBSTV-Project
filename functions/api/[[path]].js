@@ -1,4 +1,6 @@
 import '../../dist/registry-core.js';
+import {statsRequest} from './player-statistics.mjs';
+import {accountStatsRequest} from './account-statistics.mjs';
 
 const json=(value,status=200)=>new Response(JSON.stringify(value),{status,headers:{'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store','X-Content-Type-Options':'nosniff'}});
 const digest=async value=>new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(value)));
@@ -26,6 +28,18 @@ export async function onRequest({request,env}){
       return new Response('window.HBSTV_APPROVED='+JSON.stringify(rows).replace(/</g,'\\u003c')+';',{headers:{'Content-Type':'application/javascript; charset=utf-8','Cache-Control':'no-store','X-Content-Type-Options':'nosniff'}});
     }
     if(request.method==='POST'&&request.headers.get('Origin')!==url.origin)return json({error:'Origem inválida.'},403);
+    if(path==='account-stats'||path.startsWith('account-stats/')){
+      const rateLimit=async()=>{
+        const day=new Date().toISOString().slice(0,10),ip=request.headers.get('CF-Connecting-IP')||'local';
+        const hash=Array.from(await digest('account-stats:'+ip+day),n=>n.toString(16).padStart(2,'0')).join('');
+        const result=await env.DB.prepare('INSERT INTO submission_limits(bucket,count) VALUES (?,1) ON CONFLICT(bucket) DO UPDATE SET count=count+1 RETURNING count').bind(day+':'+hash).first();
+        return result.count<=5;
+      };
+      return await accountStatsRequest({request,env,path,json,readBody:()=>body(request),authorize:()=>admin(request,env),rateLimit});
+    }
+    if(path==='player-stats'||path.startsWith('player-stats/')){
+      return await statsRequest({request,db:env.DB,path,json,readBody:()=>body(request),authorize:()=>admin(request,env)});
+    }
     if(path==='submissions'&&request.method==='POST'){
       const input=await body(request);if(input.website)return json({error:'Cadastro inválido.'},400);
       const payload=globalThis.HBSTV_REGISTRY.validate(input);
