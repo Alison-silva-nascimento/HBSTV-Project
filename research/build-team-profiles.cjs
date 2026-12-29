@@ -21,6 +21,7 @@ for(const row of JSON.parse(fs.readFileSync('research/player-career-corrections.
 for (const row of JSON.parse(fs.readFileSync('research/team-record-corrections.json','utf8'))) {
   if(row.exclusiveWinner)for(const existingTeam of teams.values())existingTeam.titles=existingTeam.titles.filter(record=>!row.titles.some(title=>record.id===titleKey(title,row.year)));
   const t = team(row.team,row.year);
+  if (row.seasonLineup) t.seasonLineup = {year:row.year,players:row.players};
   for (const name of row.players) member(t,name,row.year,row.source);
   for (const title of row.titles) {
     const existing = t.titles.find(record => record.id === titleKey(title,row.year));
@@ -60,6 +61,7 @@ if (teams.has('chaos2020') && teams.has('chaos')) teams.get('chaos2020').logo = 
 if (teams.has('pentaesports2018') && teams.has('pentaesports')) teams.get('pentaesports2018').logo = teams.get('pentaesports').logo;
 if (teams.has('ibp')) teams.get('ibp').logo = {src:'assets/ibp-logo.png', crop:{x:0,y:0,w:1,h:1}};
 if (teams.has('skl')) teams.get('skl').logo = {src:'assets/skl-logo.png', crop:{x:0,y:0,w:1,h:1}};
+if (teams.has('trs')) teams.get('trs').logo = {src:'assets/trs-logo.png', crop:{x:0,y:0,w:1,h:1}};
 if (teams.has('selecaobr2020')) teams.get('selecaobr2020').logo = {src:'assets/selecao-br-logo.png', crop:{x:0,y:0,w:1,h:1}};
 if (teams.has('selecaobr2018')) teams.get('selecaobr2018').logo = {src:'assets/selecao-br-logo.png', crop:{x:0,y:0,w:1,h:1}};
 if (teams.has('selecaobr2021')) teams.get('selecaobr2021').logo = {src:'assets/selecao-br-logo.png', crop:{x:0,y:0,w:1,h:1}};

@@ -2169,7 +2169,16 @@ window.HBSTV_TEAMS = [
       }
     ],
     "rankings": [],
-    "searchAliases": []
+    "searchAliases": [],
+    "logo": {
+      "src": "assets/trs-logo.png",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      }
+    }
   },
   {
     "id": "d2w",
@@ -5510,7 +5519,18 @@ window.HBSTV_TEAMS = [
           2023
         ],
         "sources": [
-          "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site."
+          "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site.",
+          "Elenco principal da FNX em 2023 corrigido pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "conjure",
+        "name": "c0njure",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Elenco principal da FNX em 2023 corrigido pelo responsável pelo site."
         ]
       },
       {
@@ -5520,7 +5540,28 @@ window.HBSTV_TEAMS = [
           2023
         ],
         "sources": [
-          "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site."
+          "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site.",
+          "Elenco principal da FNX em 2023 corrigido pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "ezeq",
+        "name": "Ezeq",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Elenco principal da FNX em 2023 corrigido pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "fugly",
+        "name": "FugLY",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Elenco principal da FNX em 2023 corrigido pelo responsável pelo site."
         ]
       },
       {
@@ -5530,7 +5571,8 @@ window.HBSTV_TEAMS = [
           2023
         ],
         "sources": [
-          "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site."
+          "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site.",
+          "Elenco principal da FNX em 2023 corrigido pelo responsável pelo site."
         ]
       },
       {
@@ -5550,7 +5592,8 @@ window.HBSTV_TEAMS = [
           2023
         ],
         "sources": [
-          "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site."
+          "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site.",
+          "Elenco principal da FNX em 2023 corrigido pelo responsável pelo site."
         ]
       },
       {
@@ -5560,7 +5603,18 @@ window.HBSTV_TEAMS = [
           2023
         ],
         "sources": [
-          "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site."
+          "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site.",
+          "Elenco principal da FNX em 2023 corrigido pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "niko",
+        "name": "NIKO",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Elenco principal da FNX em 2023 corrigido pelo responsável pelo site."
         ]
       },
       {
@@ -5570,7 +5624,18 @@ window.HBSTV_TEAMS = [
           2023
         ],
         "sources": [
-          "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site."
+          "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site.",
+          "Elenco principal da FNX em 2023 corrigido pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "ryota",
+        "name": "ry0ta",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Elenco principal da FNX em 2023 corrigido pelo responsável pelo site."
         ]
       },
       {
@@ -5580,13 +5645,31 @@ window.HBSTV_TEAMS = [
           2023
         ],
         "sources": [
-          "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site."
+          "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site.",
+          "Elenco principal da FNX em 2023 corrigido pelo responsável pelo site."
         ]
       }
     ],
     "rankings": [],
+    "seasonLineup": {
+      "year": 2023,
+      "players": [
+        "Gah",
+        "Misuuta",
+        "Seven",
+        "Almeida",
+        "c0njure",
+        "ry0ta",
+        "FugLY",
+        "Ezeq",
+        "Jhou",
+        "Doria",
+        "NIKO",
+        "Raku"
+      ]
+    },
     "searchAliases": [],
-    "captainId": "almeida"
+    "captainId": "jhou"
   },
   {
     "id": "razer",

@@ -317,6 +317,14 @@
     "source": "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site."
   },
   {
+    "team": "FNX",
+    "year": 2023,
+    "titles": [],
+    "players": ["Gah", "Misuuta", "Seven", "Almeida", "c0njure", "ry0ta", "FugLY", "Ezeq", "Jhou", "Doria", "NIKO", "Raku"],
+    "seasonLineup": true,
+    "source": "Elenco principal da FNX em 2023 corrigido pelo responsável pelo site."
+  },
+  {
     "team": "CSR",
     "year": 2018,
     "titles": [

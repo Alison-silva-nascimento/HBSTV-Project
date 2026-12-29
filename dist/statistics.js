@@ -79,8 +79,19 @@ function matches(record, useOrganizer = true) {
     (!useOrganizer || !organizer || (record.organizer || H.event(record.id)?.organizer) === organizer);
 }
 
+function matchesCompetitiveEvent(record) {
+  const event = H.event(record.id);
+  // Unclassified historical records retain their legacy Tier S treatment.
+  const excluded = [record,event].some(entry => entry && (
+    /\btier[\s:_-]*2\b/i.test(entry.title || '') ||
+    /tier2$/i.test(entry.id || '') ||
+    (entry.tier != null && !/^(?:tier[\s:_-]*)?s\+?$/i.test(String(entry.tier).trim()))
+  ));
+  return !excluded && matches(record);
+}
+
 function playerTitleRecords(player) {
-  return player.allTitles.filter(record => matches(record) &&
+  return player.allTitles.filter(record => matchesCompetitiveEvent(record) &&
     (metric !== 'majors' || window.isPlayerMajorTitle(record)));
 }
 
@@ -108,10 +119,10 @@ function playerValue(player) {
     case 'titles':
     case 'majors': return playerTitleRecords(player).length;
     case 'mvps': {
-      return window.getPlayerAwardRecords(player,'mvps').filter(record => matches(record)).length;
+      return window.getPlayerAwardRecords(player,'mvps').filter(matchesCompetitiveEvent).length;
     }
-    case 'evps': return window.getPlayerAwardRecords(player,'evps').filter(record => matches(record)).length;
-    case 'mvs': return distinct(player.mvs || []).filter(record => matches(record)).length;
+    case 'evps': return window.getPlayerAwardRecords(player,'evps').filter(matchesCompetitiveEvent).length;
+    case 'mvs': return distinct(player.mvs || []).filter(matchesCompetitiveEvent).length;
     case 'awards': return distinct(player.awards).filter(record => matches(record, false)).length;
     case 'top20': return new Set(player.rankings.filter(record => matches(record, false)).map(record => record.year)).size;
     case 'teams': return (player.topFiveTeams || []).filter(record => matches(record, false)).length;
@@ -121,7 +132,7 @@ function playerValue(player) {
 
 function teamRecords(team) {
   if (metric === 'trophies' || metric === 'majors') {
-    return team.trophies.filter(event => (metric === 'trophies' || event.major) && matches(event));
+    return team.trophies.filter(event => (metric === 'trophies' || event.major) && matchesCompetitiveEvent(event));
   }
   const maxRank = metric === 'first' ? 1 : 5;
   const placements = team.rankings.filter(record =>
@@ -212,7 +223,7 @@ function render() {
       <label>Buscar ${category === 'players' ? 'jogador' : 'equipe'}<input id="stats-search" class="entity-field" type="search" value="${esc(query)}"></label>
     </div>
     <div class="stats-ranking-head"><h3>${esc(label)}</h3><span id="stats-count" aria-live="polite"></span></div>
-    <p class="stats-description">${esc(description)}</p>
+    <p class="stats-description">${esc(description)}${scope === 'event' ? ' Tier 2 fica fora desta contagem. Majors são Tier S+.' : ''}</p>
     <nav class="stats-pagination" aria-label="Páginas do ranking">
       <button id="stats-prev">← Anterior</button><span id="stats-page-label" aria-live="polite"></span><button id="stats-next">Próxima →</button>
     </nav>

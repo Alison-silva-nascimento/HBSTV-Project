@@ -3119,6 +3119,13 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "fnx",
+          "name": "FNX",
+          "years": [
+            2023
+          ]
+        },
+        {
           "id": "trs",
           "name": "TRS",
           "years": [
@@ -4996,6 +5003,13 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "fnx",
+          "name": "FNX",
+          "years": [
+            2023
+          ]
+        },
+        {
           "id": "luvv",
           "name": "LUVV",
           "years": [
@@ -6022,6 +6036,13 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "realNames": [],
       "teams": [
+        {
+          "id": "fnx",
+          "name": "FNX",
+          "years": [
+            2023
+          ]
+        },
         {
           "id": "teaminfinity",
           "name": "Team Infinity",
@@ -7100,8 +7121,8 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "awards": [],
       "nationality": "BR",
-      "retired": false,
-      "active": true
+      "retired": true,
+      "active": false
     },
     {
       "id": "hawkeye",
@@ -11133,6 +11154,13 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "fnx",
+          "name": "FNX",
+          "years": [
+            2023
+          ]
+        },
+        {
           "id": "trs",
           "name": "TRS",
           "years": [
@@ -13890,6 +13918,13 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "realNames": [],
       "teams": [
+        {
+          "id": "fnx",
+          "name": "FNX",
+          "years": [
+            2023
+          ]
+        },
         {
           "id": "trs",
           "name": "TRS",
