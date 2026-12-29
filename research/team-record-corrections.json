@@ -798,9 +798,33 @@
   {
     "team": "G3X",
     "year": 2023,
-    "titles": ["BSC | BSC CUP Season 2 - Tier 2"],
+    "titles": ["BSC | Brazil Storm Season 2 - Tier 2 (2023)"],
     "players": ["Emize", "Tabsenn", "Alfa", "Yunna", "Brizado", "FooXy", "Rez"],
     "rosterConfirmed": true,
     "source": "Campeã e elenco informados pelo responsável pelo site."
+  },
+  {
+    "team": "GT 2021", "year": 2021,
+    "titles": ["LCB | Masters Season 2"],
+    "players": ["4i20"], "rosterConfirmed": false,
+    "source": "Campeã e MVP confirmados pelo responsável. Elenco campeão a confirmar."
+  },
+  {
+    "team": "ENCE",
+    "year": 2022,
+    "titles": ["SUVOH | Revelations Cup"],
+    "players": ["Gah", "Bordon", "rbz", "Nezuko", "zunhn"],
+    "rosterConfirmed": true,
+    "source": "Campeã e elenco confirmados pelo responsável pelo site."
+  }
+  ,
+  {
+    "team": "D2W",
+    "year": 2024,
+    "titles": ["GAMEZONE | BRASIL GAMING ELITE"],
+    "players": ["4i20", "Tamashi", "Tabsenn", "Hardzera", "ShelzZ", "T10", "Dollyn"],
+    "rosterConfirmed": true,
+    "replaceRoster": true,
+    "source": "Campeã e elenco corrigidos pelo responsável pelo site."
   }
 ]

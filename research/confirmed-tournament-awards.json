@@ -812,7 +812,81 @@
   {
     "id": "2023:bscbsccups2tier2",
     "year": 2023,
-    "title": "BSC | BSC CUP Season 2 - Tier 2",
+    "title": "BSC | Brazil Storm Season 2 - Tier 2 (2023)",
     "mvp": ["Tabsenn"]
+  },
+  {
+    "id": "2021:tslsmack",
+    "year": 2021,
+    "title": "TSL | Smack",
+    "mvp": [
+      "4i20"
+    ],
+    "excludedRoster": [
+      "4i20"
+    ]
+  },
+  {
+    "id": "2021:tslsone",
+    "year": 2021,
+    "title": "TSL | Season One",
+    "mvp": [
+      "4i20"
+    ],
+    "excludedRoster": [
+      "4i20"
+    ]
+  },
+  {
+    "id": "2021:glbsgameleague",
+    "year": 2021,
+    "title": "GLBS | Game League",
+    "mvp": [
+      "4i20"
+    ],
+    "excludedRoster": [
+      "4i20"
+    ]
+  },
+  {
+    "id": "2023:g3xcups2",
+    "year": 2023,
+    "title": "G3X | CUP Season 2 2023",
+    "mvp": [
+      "4i20"
+    ],
+    "excludedRoster": [
+      "4i20"
+    ]
+  },
+  {
+    "id": "2021:lcbmasterss2",
+    "year": 2021,
+    "title": "LCB | Masters Season 2",
+    "mvp": [
+      "4i20"
+    ]
+  },
+  {
+    "id": "2021:lcbmasters",
+    "year": 2021,
+    "title": "LCB | Masters Season 1",
+    "excludedRoster": [
+      "4i20"
+    ]
+  },
+  {
+    "id": "2022:suvohrevelationscup",
+    "year": 2022,
+    "title": "SUVOH | Revelations Cup",
+    "mvp": ["Gah"]
+  }
+  ,
+  {
+    "id": "2024:gzgamingelite",
+    "year": 2024,
+    "title": "GZ | Brasil Gaming Elite",
+    "mvp": ["Tabsenn"],
+    "evps": ["Hardzera", "Oskar", "NIKO", "ZDR"]
   }
 ]

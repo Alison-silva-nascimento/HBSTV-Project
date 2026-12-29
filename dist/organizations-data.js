@@ -1,4 +1,5 @@
 window.RANKS_ORGANIZATIONS = {
+  "STRIKEHUB": {"src":"assets/org-strikehub.png","name":"StrikeHub"},
   "TSL": {
     "src": "assets/org-tsl.svg",
     "sourcePage": "ak-de-ouro-awards",

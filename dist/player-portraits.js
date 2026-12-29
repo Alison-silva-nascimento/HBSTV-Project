@@ -23,7 +23,7 @@
     return `<nav class="player-achievement-ribbon" aria-label="Conquistas de ${escapeHtml(player.name)}">${rows.map(record=>{
       const event=window.HBSTV.event(record.id),label=escapeHtml(record.title+' · '+record.year),major=window.isPlayerMajorTitle?.(record);
       const icon=window.renderEventEmblem?.(event||record)||window.renderOrganizationEmblem?.(record.title)||'';
-      const contents=icon+`<small>${record.year}</small>`+(major?'<b class="achievement-major" aria-label="Major">★</b>':'');
+      const contents=icon+`<small>${record.year}</small>`+(window.renderTournamentTier?.(event?.tier??record.tier)||'')+(major?'<b class="achievement-major" aria-label="Major">★</b>':'');
       return event?`<a class="player-achievement${major?' is-major':''}" href="${window.HBSTV.eventHref(event.id)}" data-entity-close title="${label}" aria-label="${label}">${contents}</a>`:`<span class="player-achievement${major?' is-major':''}" title="${label}" aria-label="${label}">${contents}</span>`;
     }).join('')}</nav>`;
   };

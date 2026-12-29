@@ -21,3 +21,7 @@
    return `<span class="hof-org-logo${crop?' is-cropped':''}" role="img" aria-label="Logo ${esc(org.label)}"${style}>${crop?'<span class="hof-org-frame">'+img+'</span>':img}</span>`;
  };
 })();
+window.renderTournamentTier = tier => {
+  const color = {'S+':'gold','S':'purple','1':'blue','2':'gray'}[tier];
+  return color && typeof color === 'string' ? `<span class="tournament-tier tournament-tier--${color}">Tier ${tier}</span>` : '';
+};

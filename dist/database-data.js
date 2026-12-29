@@ -17,7 +17,9 @@ window.HBSTV_DATABASE = {
           "id": "2024:llpstrikeones4",
           "title": "LLP | STRIKE ONE SEASON 4",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "LLP",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -139,7 +141,9 @@ window.HBSTV_DATABASE = {
           "teamId": "d2w",
           "team": "D2W",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S+"
         },
         {
           "id": "2025:bcnstrikecup20",
@@ -148,7 +152,9 @@ window.HBSTV_DATABASE = {
           "teamId": "exeteam",
           "team": "EXE Team",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bsgbpl",
@@ -157,7 +163,9 @@ window.HBSTV_DATABASE = {
           "teamId": "vissionary",
           "team": "Vissionary",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BSG",
+          "tier": "S"
         },
         {
           "id": "2025:whlleagues2",
@@ -166,7 +174,9 @@ window.HBSTV_DATABASE = {
           "teamId": "exeteam",
           "team": "EXE Team",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "WHL",
+          "tier": "S"
         },
         {
           "id": "2024:bsgchallengersprotour",
@@ -175,7 +185,9 @@ window.HBSTV_DATABASE = {
           "teamId": "csl",
           "team": "CSL",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BSG",
+          "tier": "S"
         },
         {
           "id": "2024:bstvinsanitys1",
@@ -184,16 +196,9 @@ window.HBSTV_DATABASE = {
           "teamId": "miracle",
           "team": "Miracle",
           "major": false,
-          "source": "events-2024"
-        },
-        {
-          "id": "2024:gzgamingelite",
-          "title": "GAMEZONE | BRASIL GAMING ELITE",
-          "year": 2024,
-          "teamId": "d2w",
-          "team": "D2W",
-          "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BSTV",
+          "tier": "S+"
         },
         {
           "id": "2024:gzproseriesleague",
@@ -202,7 +207,9 @@ window.HBSTV_DATABASE = {
           "teamId": "miracle",
           "team": "Miracle",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2024:gzproseriesleagues3",
@@ -211,7 +218,20 @@ window.HBSTV_DATABASE = {
           "teamId": "vissionary",
           "team": "Vissionary",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
+        },
+        {
+          "id": "2024:gzgamingelite",
+          "title": "GZ | Brasil Gaming Elite",
+          "year": 2024,
+          "teamId": "d2w",
+          "team": "D2W",
+          "major": false,
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2024:whlworldrankings2",
@@ -220,7 +240,9 @@ window.HBSTV_DATABASE = {
           "teamId": "d2w",
           "team": "D2W",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "WHL",
+          "tier": "S"
         },
         {
           "id": "2024:xmsxbstvdreammastersstarss2",
@@ -229,16 +251,9 @@ window.HBSTV_DATABASE = {
           "teamId": "vissionary",
           "team": "Vissionary",
           "major": false,
-          "source": "events-2024"
-        },
-        {
-          "id": "2023:g3xcups2",
-          "title": "G3X | CUP SEASON 2 2023",
-          "year": 2023,
-          "teamId": "controlz",
-          "team": "CONTROL Z",
-          "major": false,
-          "source": "owner-confirmed"
+          "source": "events-2024",
+          "organizer": "XMS x BSTV",
+          "tier": "S"
         },
         {
           "id": "2023:gtrnationalleague",
@@ -247,7 +262,20 @@ window.HBSTV_DATABASE = {
           "teamId": "pure",
           "team": "PURE",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GTR",
+          "tier": "1"
+        },
+        {
+          "id": "2021:lcbmasterss2",
+          "title": "LCB | Masters Season 2",
+          "year": 2021,
+          "teamId": "gt2021",
+          "team": "GT 2021",
+          "major": false,
+          "source": "owner-confirmed",
+          "organizer": "LCB",
+          "tier": "S"
         },
         {
           "id": "major:86ed67893904be137a59",
@@ -256,7 +284,9 @@ window.HBSTV_DATABASE = {
           "teamId": "gt2021",
           "team": "GT 2021",
           "major": true,
-          "source": "major-history"
+          "source": "major-history",
+          "organizer": "TSL",
+          "tier": "S+"
         },
         {
           "id": "major:4ed7f41456f8697e77c6",
@@ -265,7 +295,9 @@ window.HBSTV_DATABASE = {
           "teamId": "astralis",
           "team": "AST 2020",
           "major": true,
-          "source": "major-history"
+          "source": "major-history",
+          "organizer": "GSE",
+          "tier": "S+"
         },
         {
           "id": "2020:tslworldproleague",
@@ -274,7 +306,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sp3t",
           "team": "SP3T",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "major:ba4b48dba7cb6e5526a7",
@@ -283,7 +317,9 @@ window.HBSTV_DATABASE = {
           "teamId": "razer",
           "team": "RAZER",
           "major": true,
-          "source": "major-history"
+          "source": "major-history",
+          "organizer": "TSL",
+          "tier": "S+"
         },
         {
           "id": "2018:tslmundial",
@@ -292,7 +328,9 @@ window.HBSTV_DATABASE = {
           "teamId": "selecaobr2018",
           "team": "SELEÇÃO BR 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2017:tslmajorcup",
@@ -301,7 +339,9 @@ window.HBSTV_DATABASE = {
           "teamId": "pir4tas",
           "team": "PIR4TAS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "mvps": [
@@ -309,19 +349,52 @@ window.HBSTV_DATABASE = {
           "id": "2025:bsgbpl",
           "title": "BSG | BPL",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BSG",
+          "tier": "S"
         },
         {
           "id": "2025:whlleagues2",
           "title": "WHL | LEAGUE S2",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "WHL",
+          "tier": "S"
         },
         {
           "id": "2024:bsgchallengersprotour",
           "title": "BS:G | CHALLENGERS PRO TOUR",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BSG",
+          "tier": "S"
+        },
+        {
+          "id": "2023:g3xcups2",
+          "title": "G3X | CUP Season 2 2023",
+          "year": 2023,
+          "major": false,
+          "source": "owner-confirmed",
+          "organizer": "G3X",
+          "tier": "1"
+        },
+        {
+          "id": "2021:glbsgameleague",
+          "title": "GLBS | Game League",
+          "year": 2021,
+          "major": false,
+          "source": "owner-confirmed",
+          "organizer": "GLBS",
+          "tier": "1"
+        },
+        {
+          "id": "2021:lcbmasterss2",
+          "title": "LCB | Masters Season 2",
+          "year": 2021,
+          "major": false,
+          "source": "owner-confirmed",
+          "organizer": "LCB",
+          "tier": "S"
         },
         {
           "id": "major:007759b02a7d7543b0a1",
@@ -329,7 +402,9 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "source": "major-history",
           "sourceImage": "assets/archive/007759b02a7d7543b0a1.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "SUVOH",
+          "tier": "S+"
         },
         {
           "id": "major:86ed67893904be137a59",
@@ -337,14 +412,36 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "source": "major-history",
           "sourceImage": "assets/archive/86ed67893904be137a59.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "TSL",
+          "tier": "S+"
+        },
+        {
+          "id": "2021:tslsone",
+          "title": "TSL | Season One",
+          "year": 2021,
+          "major": false,
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "1"
+        },
+        {
+          "id": "2021:tslsmack",
+          "title": "TSL | Smack",
+          "year": 2021,
+          "major": false,
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "1"
         },
         {
           "id": "2020:elgbschampionship",
           "title": "ELG | BS Championship",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "ELG",
+          "tier": "S"
         },
         {
           "id": "major:4ed7f41456f8697e77c6",
@@ -352,35 +449,45 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "source": "major-history",
           "sourceImage": "assets/archive/4ed7f41456f8697e77c6.jpg",
-          "major": true
+          "major": true,
+          "organizer": "GSE",
+          "tier": "S+"
         },
         {
           "id": "2020:tslrenovatedgameleague",
           "title": "TSL | Renovated Game League",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2020:tslworldproleague",
           "title": "TSL | WORLD PRO LEAGUE 2020",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2018:tslhardnesleague",
           "title": "TSL | Hardness Pro League",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2018:tslmajorcup",
           "title": "TSL | MAJOR CUP",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "evps": [
@@ -389,130 +496,172 @@ window.HBSTV_DATABASE = {
           "title": "StrikeHub | Masters 2026",
           "year": 2026,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "StrikeHub",
+          "tier": "S"
         },
         {
           "id": "2025:bcnemulabilecup",
           "title": "BCN | EMULABILE CUP",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S+"
         },
         {
           "id": "2025:bcnfinals",
           "title": "BCN | FINALS 25",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnimpactleague",
           "title": "BCN | IMPACT LEAGUE",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnstrikecup20",
           "title": "BCN | STRIKE CUP 2.0",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:bcnchallengers",
           "title": "BCN | CHALLENGERS BRAZIL",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:bcnyallacompass",
           "title": "BCN | YALLA COMPASS 2024",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:bstvinsanitys1",
           "title": "BSTV | INSANITY SEASON 1",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BSTV",
+          "tier": "S+"
         },
         {
           "id": "2024:gznewage",
           "title": "GAMEZONE | NEW AGE",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2024:gzproseriesleague",
           "title": "GAMEZONE | PRO SERIES LEAGUE",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2024:gzproseriesleagues2",
           "title": "GAMEZONE | PRO SERIES LEAGUE SEASON 2",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2024:gzproseriesleagues3",
           "title": "GAMEZONE | PRO SERIES LEAGUE SEASON 3",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2024:xmsextrememasters",
           "title": "XMS | EXTREME MASTERS",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS",
+          "tier": "S"
         },
         {
           "id": "2024:xmsxbstvdreammastersstarss2",
           "title": "XMS x BSTV | DREAM MASTERS STARS S2",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS x BSTV",
+          "tier": "S"
         },
         {
           "id": "2023:ranksdreamhack",
           "title": "RANK S | DREAM HACK BRAZIL",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         },
         {
           "id": "2023:ranksinvitational",
           "title": "RANK S | INVITATIONAL LEAGUE 2023",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         },
         {
           "id": "2023:tslblaststrikeleague",
           "title": "TSL | BLAST STRIKE LEAGUE",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2023:whlztournoment",
           "title": "WHL | Z TOURNOMENT",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         },
         {
           "id": "2021:suvohloftuscups3",
           "title": "SUVOH | LOFTUS CUP S3",
           "year": 2021,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "SUVOH",
+          "tier": "S"
         },
         {
           "id": "2020:gseproleague",
           "title": "GSE | Pro League Season 3",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2018:tslcbbs20",
           "title": "TSL | CBBS 2.0",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         },
         {
           "id": "major:ba4b48dba7cb6e5526a7",
@@ -520,7 +669,9 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "source": "major-history",
           "sourceImage": "assets/archive/ba4b48dba7cb6e5526a7.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "TSL",
+          "tier": "S+"
         },
         {
           "id": "major:188f48896736e07cbe4d",
@@ -528,7 +679,9 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "source": "major-history",
           "sourceImage": "assets/archive/188f48896736e07cbe4d.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "rankings": [
@@ -603,7 +756,8 @@ window.HBSTV_DATABASE = {
           "year": 2017,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S+"
         },
         {
           "id": "2018:tslhardnesleague",
@@ -611,7 +765,8 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2018:tslmajorcup",
@@ -619,7 +774,8 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "major:ba4b48dba7cb6e5526a7",
@@ -627,7 +783,8 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "organizer": "TSL",
           "major": true,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S+"
         },
         {
           "id": "2018:tslmundial",
@@ -635,7 +792,8 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "major:4ed7f41456f8697e77c6",
@@ -643,63 +801,17 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "organizer": "GSE",
           "major": true,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S+"
         },
         {
-          "id": "hof:2021:GSE:mastersverao",
-          "title": "GSE | MASTERS VERÃO 2021",
+          "id": "2021:gsemasters",
+          "title": "GSE | Masters Inverno 2021",
           "year": 2021,
           "organizer": "GSE",
           "major": false,
-          "source": "hall-of-fame"
-        },
-        {
-          "id": "hof:2021:LCB:blockstrikeleague",
-          "title": "LCB | BLOCK STRIKE LEAGUE 2021",
-          "year": 2021,
-          "organizer": "LCB",
-          "major": false,
-          "source": "hall-of-fame"
-        },
-        {
-          "id": "2021:lcbmasters",
-          "title": "LCB | Masters",
-          "year": 2021,
-          "organizer": "LCB",
-          "major": false,
-          "source": "hall-of-fame"
-        },
-        {
-          "id": "2021:suvohloftuscups3",
-          "title": "SUVOH | LOFTUS CUP S3",
-          "year": 2021,
-          "organizer": "SUVOH",
-          "major": false,
-          "source": "hall-of-fame"
-        },
-        {
-          "id": "2021:glbsgameleague",
-          "title": "GLBS | GAME LEAGUE",
-          "year": 2021,
-          "organizer": "GLBS",
-          "major": false,
-          "source": "hall-of-fame"
-        },
-        {
-          "id": "hof:2021:TSL:suzuka",
-          "title": "TSL | SUZUKA 2021",
-          "year": 2021,
-          "organizer": "TSL",
-          "major": false,
-          "source": "hall-of-fame"
-        },
-        {
-          "id": "2021:tslsone",
-          "title": "TSL | SEASON ONE",
-          "year": 2021,
-          "organizer": "TSL",
-          "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "major:86ed67893904be137a59",
@@ -707,7 +819,8 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "organizer": "TSL",
           "major": true,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S+"
         },
         {
           "id": "2024:whlworldranking",
@@ -715,15 +828,17 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "organizer": "WHL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2024:gzgamingelite",
-          "title": "GAMEZONE | BRASIL GAMING ELITE",
+          "title": "GZ | Brasil Gaming Elite",
           "year": 2024,
           "organizer": "GAMEZONE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2024:gzproseriesleague",
@@ -731,7 +846,8 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "organizer": "GAMEZONE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2024:bstvinsanitys1",
@@ -739,7 +855,8 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "organizer": "BSTV",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S+"
         },
         {
           "id": "hof:2024:FX:copafx",
@@ -755,7 +872,8 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "organizer": "BSG",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "hof:2024:XMS:dreammastersstar",
@@ -771,7 +889,8 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "organizer": "GAMEZONE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "hof:2025:BPL:brazilproleague",
@@ -787,7 +906,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "BCN",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S+"
         },
         {
           "id": "2025:whlleagues2",
@@ -795,7 +915,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "WHL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2025:bcnstrikecup20",
@@ -803,7 +924,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "BCN",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         }
       ],
       "topFiveTeams": [
@@ -937,7 +1059,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sp3t",
           "team": "SP3T",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2018:tslcbbs10",
@@ -946,7 +1070,9 @@ window.HBSTV_DATABASE = {
           "teamId": "tecz",
           "team": "TECZ 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         },
         {
           "id": "major:ba4b48dba7cb6e5526a7",
@@ -955,7 +1081,9 @@ window.HBSTV_DATABASE = {
           "teamId": "razer",
           "team": "RAZER",
           "major": true,
-          "source": "major-history"
+          "source": "major-history",
+          "organizer": "TSL",
+          "tier": "S+"
         },
         {
           "id": "2018:tslproleague",
@@ -964,7 +1092,9 @@ window.HBSTV_DATABASE = {
           "teamId": "pentaesports2018",
           "team": "PENTA eSports 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2017:tslmajorcup",
@@ -973,7 +1103,9 @@ window.HBSTV_DATABASE = {
           "teamId": "pir4tas",
           "team": "PIR4TAS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -983,21 +1115,27 @@ window.HBSTV_DATABASE = {
           "title": "TSL | WORLD PRO LEAGUE 2020",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2018:tslmajorcup",
           "title": "TSL | MAJOR CUP",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2018:tslproleague",
           "title": "TSL | PRO LEAGUE",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "rankings": [
@@ -1015,7 +1153,8 @@ window.HBSTV_DATABASE = {
           "year": 2017,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "S+"
         },
         {
           "id": "2018:tslcbbs10",
@@ -1023,7 +1162,8 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "S+"
         },
         {
           "id": "2018:tslmajorcup",
@@ -1031,7 +1171,8 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "S"
         },
         {
           "id": "major:ba4b48dba7cb6e5526a7",
@@ -1039,7 +1180,8 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "organizer": "TSL",
           "major": true,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "S+"
         },
         {
           "id": "2020:tslworldproleague",
@@ -1047,19 +1189,12 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "S"
         },
         {
           "id": "hof:2021:LCB:blockstrikeleague",
           "title": "LCB | BLOCK STRIKE LEAGUE 2021",
-          "year": 2021,
-          "organizer": "LCB",
-          "major": false,
-          "source": "hall-of-fame-3"
-        },
-        {
-          "id": "2021:lcbmasters",
-          "title": "LCB | Masters",
           "year": 2021,
           "organizer": "LCB",
           "major": false,
@@ -1071,31 +1206,35 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "organizer": "SUVOH",
           "major": false,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "S"
         },
         {
           "id": "2021:glbsgameleague",
-          "title": "GLBS | GAME LEAGUE",
+          "title": "GLBS | Game League",
           "year": 2021,
           "organizer": "GLBS",
           "major": false,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "1"
         },
         {
           "id": "2021:tslsmack",
-          "title": "TSL | SMACK",
+          "title": "TSL | Smack",
           "year": 2021,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "1"
         },
         {
           "id": "2021:tslsone",
-          "title": "TSL | SEASON ONE",
+          "title": "TSL | Season One",
           "year": 2021,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "1"
         },
         {
           "id": "major:86ed67893904be137a59",
@@ -1103,7 +1242,8 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "organizer": "TSL",
           "major": true,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "S+"
         }
       ],
       "topFiveTeams": [
@@ -1157,7 +1297,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "BZ",
+          "tier": "2"
         },
         {
           "id": "2020:pcpredatorchampionstier2",
@@ -1166,7 +1308,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "PC",
+          "tier": "2"
         }
       ],
       "mvps": [],
@@ -1215,7 +1359,9 @@ window.HBSTV_DATABASE = {
           "teamId": "tsy2019",
           "team": "TSY",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         }
       ],
       "mvps": [
@@ -1224,7 +1370,9 @@ window.HBSTV_DATABASE = {
           "title": "GSE | Pro League Season 2",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         }
       ],
       "evps": [
@@ -1233,35 +1381,45 @@ window.HBSTV_DATABASE = {
           "title": "ACE | Cup Season 1",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "ACE",
+          "tier": "S"
         },
         {
           "id": "2020:elgbschampionship",
           "title": "ELG | BS Championship",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "ELG",
+          "tier": "S"
         },
         {
           "id": "2020:lcbproleague",
           "title": "LCB | Pro League",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LCB",
+          "tier": "S"
         },
         {
           "id": "2019:gseevolutionchampionshipii",
           "title": "GSE | Evolution Championship II",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:gsetourii",
           "title": "GSE | Tour II 2019",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         }
       ],
       "rankings": [
@@ -1292,7 +1450,8 @@ window.HBSTV_DATABASE = {
           "year": 2019,
           "organizer": "GSE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "hof:2019:GSE:proleague",
@@ -1308,7 +1467,8 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2020:tslrenovatedgameleague",
@@ -1316,15 +1476,17 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2020:mawares",
-          "title": "MAWARE | Season",
+          "title": "MAWARE | Season ONE",
           "year": 2020,
           "organizer": "MAWARE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "hof:2020:GSE:proleague",
@@ -1340,7 +1502,8 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "organizer": "ACE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2020:lcbproleague",
@@ -1348,7 +1511,8 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "organizer": "LCB",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2020:gsetour",
@@ -1356,7 +1520,8 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "organizer": "GSE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2020:tslmjonircup",
@@ -1364,7 +1529,8 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         }
       ],
       "topFiveTeams": [
@@ -1420,7 +1586,9 @@ window.HBSTV_DATABASE = {
           "teamId": "go",
           "team": "GO",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:gseevolutionchampionshipiiminor",
@@ -1429,7 +1597,9 @@ window.HBSTV_DATABASE = {
           "teamId": "go",
           "team": "GO",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         },
         {
           "id": "2019:gsetobss3",
@@ -1438,7 +1608,9 @@ window.HBSTV_DATABASE = {
           "teamId": "thunderzgaming",
           "team": "THUNDERZ GAMING",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         },
         {
           "id": "2019:gsetoc",
@@ -1447,7 +1619,9 @@ window.HBSTV_DATABASE = {
           "teamId": "thunderzgaming",
           "team": "THUNDERZ GAMING",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         },
         {
           "id": "2019:gsetuess2",
@@ -1456,7 +1630,9 @@ window.HBSTV_DATABASE = {
           "teamId": "thunderzgaming",
           "team": "THUNDERZ GAMING",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:tslcbbs30",
@@ -1465,7 +1641,9 @@ window.HBSTV_DATABASE = {
           "teamId": "st",
           "team": "SAINTS TEAM",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "mvps": [
@@ -1474,21 +1652,27 @@ window.HBSTV_DATABASE = {
           "title": "GSE | Evolution Championship II MINOR",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         },
         {
           "id": "2019:gsetobss3",
           "title": "GSE | TOBS Season 3",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         },
         {
           "id": "2019:gsetoc",
           "title": "GSE | TOC 3.0",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         }
       ],
       "evps": [
@@ -1497,21 +1681,27 @@ window.HBSTV_DATABASE = {
           "title": "GSE | Evolution Championship II",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:gsetuess2",
           "title": "GSE | TUES Season 2",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:tslcbbs30",
           "title": "TSL | CBBS 3.0",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "rankings": [
@@ -1566,7 +1756,9 @@ window.HBSTV_DATABASE = {
           "teamId": "bm",
           "team": "BM",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "LHA",
+          "tier": "S+"
         },
         {
           "id": "2023:whlleague",
@@ -1575,7 +1767,9 @@ window.HBSTV_DATABASE = {
           "teamId": "v13",
           "team": "V13",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -1585,19 +1779,25 @@ window.HBSTV_DATABASE = {
           "title": "BCN | Strike Cup 2026",
           "year": 2026,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:xmsextrememasters",
           "title": "XMS | EXTREME MASTERS",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS",
+          "tier": "S"
         },
         {
           "id": "2023:lhaworldcupofclans",
           "title": "LHA | WORLD CUP OF CLANS",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "LHA",
+          "tier": "S+"
         }
       ],
       "rankings": [],
@@ -1638,12 +1838,14 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2023:bscbsccups2tier2",
-          "title": "BSC | BSC CUP Season 2 - Tier 2",
+          "title": "BSC | Brazil Storm Cup",
           "year": 2023,
           "teamId": "g3x",
           "team": "G3X",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "BSC",
+          "tier": "2"
         },
         {
           "id": "2022:esleslcuptier2",
@@ -1652,7 +1854,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "ESL",
+          "tier": "2"
         },
         {
           "id": "2022:lcleaguecups2tier2",
@@ -1661,7 +1865,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LC",
+          "tier": "2"
         },
         {
           "id": "major:86ed67893904be137a59",
@@ -1670,7 +1876,9 @@ window.HBSTV_DATABASE = {
           "teamId": "gt2021",
           "team": "GT 2021",
           "major": true,
-          "source": "major-history"
+          "source": "major-history",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -1679,13 +1887,17 @@ window.HBSTV_DATABASE = {
           "id": "2023:ranksinvitational",
           "title": "RANK S | INVITATIONAL LEAGUE 2023",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         },
         {
           "id": "2023:tslblaststrikeleague",
           "title": "TSL | BLAST STRIKE LEAGUE",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "major:86ed67893904be137a59",
@@ -1693,7 +1905,9 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "source": "major-history",
           "sourceImage": "assets/archive/86ed67893904be137a59.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "rankings": [
@@ -1772,7 +1986,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sx",
           "team": "SX",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnleague",
@@ -1781,7 +1997,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnstrikecup",
@@ -1790,7 +2008,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnyallacompass",
@@ -1799,7 +2019,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2023:gtrsuperleague",
@@ -1808,7 +2030,9 @@ window.HBSTV_DATABASE = {
           "teamId": "fnx",
           "team": "FNX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GTR",
+          "tier": "1"
         },
         {
           "id": "2023:lcbchampionship",
@@ -1817,7 +2041,9 @@ window.HBSTV_DATABASE = {
           "teamId": "fnx",
           "team": "FNX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LCB",
+          "tier": "S"
         },
         {
           "id": "2023:lnelancup",
@@ -1826,7 +2052,9 @@ window.HBSTV_DATABASE = {
           "teamId": "fnx",
           "team": "FNX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LNE",
+          "tier": "S"
         },
         {
           "id": "2022:esleslcuptier2",
@@ -1835,7 +2063,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "ESL",
+          "tier": "2"
         },
         {
           "id": "2022:lcleaguecups2tier2",
@@ -1844,7 +2074,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LC",
+          "tier": "2"
         },
         {
           "id": "2022:lhatorneiolatino",
@@ -1853,7 +2085,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LHA",
+          "tier": "1"
         },
         {
           "id": "2021:brbrasileirotier2",
@@ -1862,7 +2096,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "BR",
+          "tier": "2"
         },
         {
           "id": "2021:cpchampionspremiertier2",
@@ -1871,7 +2107,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "CP",
+          "tier": "2"
         },
         {
           "id": "2020:bzblackzonetier2",
@@ -1880,7 +2118,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "BZ",
+          "tier": "2"
         },
         {
           "id": "2020:pcpredatorchampionstier2",
@@ -1889,7 +2129,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "PC",
+          "tier": "2"
         }
       ],
       "mvps": [],
@@ -1955,7 +2197,9 @@ window.HBSTV_DATABASE = {
           "teamId": "i2n",
           "team": "I2N",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:gzproseriesleague",
@@ -1964,7 +2208,9 @@ window.HBSTV_DATABASE = {
           "teamId": "miracle",
           "team": "Miracle",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2024:whlworldrankings2",
@@ -1973,16 +2219,20 @@ window.HBSTV_DATABASE = {
           "teamId": "d2w",
           "team": "D2W",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "WHL",
+          "tier": "S"
         },
         {
           "id": "2023:g3xcups2",
-          "title": "G3X | CUP SEASON 2 2023",
+          "title": "G3X | CUP Season 2 2023",
           "year": 2023,
           "teamId": "controlz",
           "team": "CONTROL Z",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "G3X",
+          "tier": "1"
         }
       ],
       "mvps": [],
@@ -1992,13 +2242,17 @@ window.HBSTV_DATABASE = {
           "title": "BCN | Strike Cup 2026",
           "year": 2026,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:gzproseriesleagues2",
           "title": "GAMEZONE | PRO SERIES LEAGUE SEASON 2",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -2043,7 +2297,9 @@ window.HBSTV_DATABASE = {
           "teamId": "v13",
           "team": "V13",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -2052,7 +2308,9 @@ window.HBSTV_DATABASE = {
           "id": "2023:whlleague",
           "title": "WHL | LEAGUE 2023",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -2106,7 +2364,9 @@ window.HBSTV_DATABASE = {
           "teamId": "csl",
           "team": "CSL",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BSG",
+          "tier": "S"
         },
         {
           "id": "2024:gzproseriesleagues3",
@@ -2115,7 +2375,9 @@ window.HBSTV_DATABASE = {
           "teamId": "vissionary",
           "team": "Vissionary",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2024:gblstarscups2",
@@ -2124,7 +2386,9 @@ window.HBSTV_DATABASE = {
           "teamId": "fenix",
           "team": "FENIX",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GBL",
+          "tier": "1"
         },
         {
           "id": "2024:xmsxbstvdreammastersstars",
@@ -2133,7 +2397,9 @@ window.HBSTV_DATABASE = {
           "teamId": "fenix",
           "team": "FENIX",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS x BSTV",
+          "tier": "S"
         },
         {
           "id": "2024:xmsxbstvdreammastersstarss2",
@@ -2142,7 +2408,9 @@ window.HBSTV_DATABASE = {
           "teamId": "vissionary",
           "team": "Vissionary",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS x BSTV",
+          "tier": "S"
         },
         {
           "id": "2024:xmsxbstvewcproleague",
@@ -2151,7 +2419,9 @@ window.HBSTV_DATABASE = {
           "teamId": "rs4",
           "team": "RS4",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS x BSTV",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -2160,13 +2430,17 @@ window.HBSTV_DATABASE = {
           "id": "2024:bsgchallengersprotour",
           "title": "BS:G | CHALLENGERS PRO TOUR",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BSG",
+          "tier": "S"
         },
         {
           "id": "2024:xmsxbstvdreammastersstars",
           "title": "XMS x BSTV | DREAM MASTERS STARS",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS x BSTV",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -2248,7 +2522,9 @@ window.HBSTV_DATABASE = {
           "teamId": "kc",
           "team": "KC",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "XMS",
+          "tier": "S"
         },
         {
           "id": "major:7713f3c1b8fa50d7e849",
@@ -2257,7 +2533,9 @@ window.HBSTV_DATABASE = {
           "teamId": "gc2019",
           "team": "GC 2019",
           "major": true,
-          "source": "major-history"
+          "source": "major-history",
+          "organizer": "GSE",
+          "tier": "S+"
         },
         {
           "id": "2019:gsehpls3",
@@ -2266,7 +2544,9 @@ window.HBSTV_DATABASE = {
           "teamId": "tsy2019",
           "team": "TSY",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "major:188f48896736e07cbe4d",
@@ -2275,7 +2555,9 @@ window.HBSTV_DATABASE = {
           "teamId": "gc2018",
           "team": "GC 2018",
           "major": true,
-          "source": "major-history"
+          "source": "major-history",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -2284,13 +2566,17 @@ window.HBSTV_DATABASE = {
           "id": "2025:bsgbpl",
           "title": "BSG | BPL",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BSG",
+          "tier": "S"
         },
         {
           "id": "2025:xmszonaprotournoment",
           "title": "XMS | ZONA PRO TOURNOMENT",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "XMS",
+          "tier": "S"
         },
         {
           "id": "major:7713f3c1b8fa50d7e849",
@@ -2298,28 +2584,36 @@ window.HBSTV_DATABASE = {
           "year": 2019,
           "source": "major-history",
           "sourceImage": "assets/archive/7713f3c1b8fa50d7e849.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "GSE",
+          "tier": "S+"
         },
         {
           "id": "2019:gsehpls3",
           "title": "GSE | Hardness Pro League Season 3",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:gseproleagues1",
           "title": "GSE | Pro League Season 1",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:tslcbbs30",
           "title": "TSL | CBBS 3.0",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         },
         {
           "id": "major:188f48896736e07cbe4d",
@@ -2327,7 +2621,9 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "source": "major-history",
           "sourceImage": "assets/archive/188f48896736e07cbe4d.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "rankings": [
@@ -2388,7 +2684,8 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "organizer": "TSL",
           "major": true,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S+"
         },
         {
           "id": "2019:gsetuessone",
@@ -2396,7 +2693,8 @@ window.HBSTV_DATABASE = {
           "year": 2019,
           "organizer": "GSE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "major:7713f3c1b8fa50d7e849",
@@ -2404,7 +2702,8 @@ window.HBSTV_DATABASE = {
           "year": 2019,
           "organizer": "GSE",
           "major": true,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S+"
         },
         {
           "id": "hof:2019:GSE:hplseason3",
@@ -2420,7 +2719,8 @@ window.HBSTV_DATABASE = {
           "year": 2019,
           "organizer": "GSE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "hof:2019:GSE:proleague",
@@ -2436,7 +2736,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "XMS",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         }
       ],
       "topFiveTeams": [
@@ -2476,7 +2777,9 @@ window.HBSTV_DATABASE = {
           "id": "2023:whlleague",
           "title": "WHL | LEAGUE 2023",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -2524,7 +2827,9 @@ window.HBSTV_DATABASE = {
           "teamId": "crazyshadows",
           "team": "CSR 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2018:tslmajorcupoctober",
@@ -2533,7 +2838,9 @@ window.HBSTV_DATABASE = {
           "teamId": "crazyshadows",
           "team": "CSR 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2018:tslmundial",
@@ -2542,7 +2849,9 @@ window.HBSTV_DATABASE = {
           "teamId": "selecaobr2018",
           "team": "SELEÇÃO BR 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [
@@ -2551,7 +2860,9 @@ window.HBSTV_DATABASE = {
           "title": "TSL | Brasil extreme Masters 2018",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "evps": [
@@ -2560,21 +2871,27 @@ window.HBSTV_DATABASE = {
           "title": "TSL | Hardness Pro League",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2018:tslhardnessproleagues2",
           "title": "TSL | Hardness Pro League Season 2",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2018:tslmajorcup",
           "title": "TSL | MAJOR CUP",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "rankings": [
@@ -2620,7 +2937,9 @@ window.HBSTV_DATABASE = {
           "title": "TSL | APS Pro Series",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -2644,7 +2963,9 @@ window.HBSTV_DATABASE = {
           "title": "SUVOH | LOFTUS CUP S3",
           "year": 2021,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "SUVOH",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -2682,7 +3003,9 @@ window.HBSTV_DATABASE = {
           "teamId": "v7",
           "team": "V7",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "1"
         },
         {
           "id": "2020:tslworldproleague",
@@ -2691,7 +3014,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sp3t",
           "team": "SP3T",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -2701,14 +3026,18 @@ window.HBSTV_DATABASE = {
           "title": "TSL | SUPERCOPA LEADERS",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "1"
         },
         {
           "id": "2020:tslworldproleague",
           "title": "TSL | WORLD PRO LEAGUE 2020",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -2755,7 +3084,9 @@ window.HBSTV_DATABASE = {
           "teamId": "astralis",
           "team": "AST 2020",
           "major": true,
-          "source": "major-history"
+          "source": "major-history",
+          "organizer": "GSE",
+          "tier": "S+"
         },
         {
           "id": "2019:gselocstarsleaguei",
@@ -2764,7 +3095,9 @@ window.HBSTV_DATABASE = {
           "teamId": "s8",
           "team": "S8",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         }
       ],
       "mvps": [],
@@ -2774,7 +3107,9 @@ window.HBSTV_DATABASE = {
           "title": "GSE | LoC Stars League I",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         }
       ],
       "rankings": [
@@ -2820,7 +3155,9 @@ window.HBSTV_DATABASE = {
           "teamId": "csl",
           "team": "CSL",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BSG",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -2829,7 +3166,9 @@ window.HBSTV_DATABASE = {
           "id": "2024:llpstrikeones4",
           "title": "LLP | STRIKE ONE SEASON 4",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "LLP",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -2870,7 +3209,9 @@ window.HBSTV_DATABASE = {
           "teamId": "stompatopteam",
           "team": "STOMPA TOP TEAM",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -2880,14 +3221,18 @@ window.HBSTV_DATABASE = {
           "title": "TSL | CBBS 2.0",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         },
         {
           "id": "2018:tslhardnessproleagues2",
           "title": "TSL | Hardness Pro League Season 2",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "rankings": [
@@ -2942,7 +3287,9 @@ window.HBSTV_DATABASE = {
           "teamId": "astralis2018",
           "team": "AST 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -2976,7 +3323,9 @@ window.HBSTV_DATABASE = {
           "teamId": "c9",
           "team": "C9",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -3010,7 +3359,9 @@ window.HBSTV_DATABASE = {
           "teamId": "st",
           "team": "SAINTS TEAM",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -3053,7 +3404,9 @@ window.HBSTV_DATABASE = {
           "teamId": "astralis",
           "team": "AST 2020",
           "major": true,
-          "source": "major-history"
+          "source": "major-history",
+          "organizer": "GSE",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -3105,12 +3458,14 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2020:elitestrike",
-          "title": "? | Elite Strike 2020",
+          "title": "ES | Elite Strike 2020",
           "year": 2020,
           "teamId": "vanx",
           "team": "VANX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "ES",
+          "tier": "1"
         },
         {
           "id": "2020:gseevolutionchampionship",
@@ -3119,16 +3474,20 @@ window.HBSTV_DATABASE = {
           "teamId": "vanx",
           "team": "VANX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2020:gsetuescup",
-          "title": "GSE | TUES CUP 2020",
+          "title": "GSE | TUES 2020",
           "year": 2020,
           "teamId": "vanx",
           "team": "VANX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2020:suvohloftuscup",
@@ -3137,7 +3496,9 @@ window.HBSTV_DATABASE = {
           "teamId": "vanx",
           "team": "VANX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "SUVOH",
+          "tier": "S"
         },
         {
           "id": "2020:tslcbbs40",
@@ -3146,7 +3507,9 @@ window.HBSTV_DATABASE = {
           "teamId": "chaos2020",
           "team": "CHAOS 2020",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -3156,14 +3519,18 @@ window.HBSTV_DATABASE = {
           "title": "GSE | Pro League Season 3",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:gseevolutionchampionshipiiminor",
           "title": "GSE | Evolution Championship II MINOR",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         }
       ],
       "rankings": [
@@ -3208,7 +3575,9 @@ window.HBSTV_DATABASE = {
           "teamId": "chaos",
           "team": "Chaos",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -3266,7 +3635,9 @@ window.HBSTV_DATABASE = {
           "teamId": "exeteam",
           "team": "EXE Team",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:whlleagues2",
@@ -3275,7 +3646,9 @@ window.HBSTV_DATABASE = {
           "teamId": "exeteam",
           "team": "EXE Team",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "WHL",
+          "tier": "S"
         },
         {
           "id": "2024:xmsxbstvdreammastersstarss2",
@@ -3284,7 +3657,9 @@ window.HBSTV_DATABASE = {
           "teamId": "vissionary",
           "team": "Vissionary",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS x BSTV",
+          "tier": "S"
         },
         {
           "id": "2023:ranksworlds",
@@ -3293,7 +3668,9 @@ window.HBSTV_DATABASE = {
           "teamId": "svicious",
           "team": "Svicious",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -3302,7 +3679,9 @@ window.HBSTV_DATABASE = {
           "id": "major:67b535053e8ba3d242da",
           "title": "RANK S | Major",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S+"
         }
       ],
       "rankings": [],
@@ -3344,13 +3723,17 @@ window.HBSTV_DATABASE = {
           "id": "2023:ranksworlds",
           "title": "RANK S | WORLDS 2023",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         },
         {
           "id": "major:194c5f557f9f233ff918",
           "title": "WHL | Major",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S+"
         }
       ],
       "rankings": [],
@@ -3389,7 +3772,9 @@ window.HBSTV_DATABASE = {
           "teamId": "exeteam",
           "team": "EXE Team",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:whlleagues2",
@@ -3398,7 +3783,9 @@ window.HBSTV_DATABASE = {
           "teamId": "exeteam",
           "team": "EXE Team",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "WHL",
+          "tier": "S"
         },
         {
           "id": "2024:xmsxbstvewcproleague",
@@ -3407,7 +3794,9 @@ window.HBSTV_DATABASE = {
           "teamId": "rs4",
           "team": "RS4",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS x BSTV",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -3416,13 +3805,17 @@ window.HBSTV_DATABASE = {
           "id": "2025:bcnstrikecup",
           "title": "BCN | STRIKE CUP",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnyallacompass",
           "title": "BCN | YALLA COMPASS 2025",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         }
       ],
       "rankings": [
@@ -3468,7 +3861,9 @@ window.HBSTV_DATABASE = {
           "teamId": "dvl",
           "team": "DVL",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "ELG",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -3478,21 +3873,27 @@ window.HBSTV_DATABASE = {
           "title": "ELG | BS Championship",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "ELG",
+          "tier": "S"
         },
         {
           "id": "2020:gseproleague",
           "title": "GSE | Pro League Season 3",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:gsetobss3",
           "title": "GSE | TOBS Season 3",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         }
       ],
       "rankings": [],
@@ -3515,7 +3916,9 @@ window.HBSTV_DATABASE = {
           "title": "GSE | TUES Season 2",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -3554,7 +3957,9 @@ window.HBSTV_DATABASE = {
           "teamId": "stompatopteam",
           "team": "STOMPA TOP TEAM",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -3600,13 +4005,17 @@ window.HBSTV_DATABASE = {
           "title": "BCN | Strike Cup 2026",
           "year": 2026,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:xmsxbstvewcproleague",
           "title": "XMS x BSTV | EWC PRO LEAGUE",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS x BSTV",
+          "tier": "S+"
         }
       ],
       "rankings": [],
@@ -3667,7 +4076,9 @@ window.HBSTV_DATABASE = {
           "teamId": "bm",
           "team": "BM",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "LHA",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -3708,7 +4119,9 @@ window.HBSTV_DATABASE = {
           "teamId": "svicious",
           "team": "Svicious",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         },
         {
           "id": "2022:seltournoments2",
@@ -3717,7 +4130,9 @@ window.HBSTV_DATABASE = {
           "teamId": "skl",
           "team": "SKL",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "SEL",
+          "tier": "1"
         }
       ],
       "mvps": [],
@@ -3726,7 +4141,9 @@ window.HBSTV_DATABASE = {
           "id": "2023:ranksworlds",
           "title": "RANK S | WORLDS 2023",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -3788,7 +4205,9 @@ window.HBSTV_DATABASE = {
           "teamId": "d2w",
           "team": "D2W",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S+"
         },
         {
           "id": "2025:xmszonaprotournoment",
@@ -3797,7 +4216,9 @@ window.HBSTV_DATABASE = {
           "teamId": "kc",
           "team": "KC",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "XMS",
+          "tier": "S"
         },
         {
           "id": "2024:bstvinsanitys1",
@@ -3806,7 +4227,9 @@ window.HBSTV_DATABASE = {
           "teamId": "miracle",
           "team": "Miracle",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BSTV",
+          "tier": "S+"
         },
         {
           "id": "2024:whlworldrankings2",
@@ -3815,16 +4238,20 @@ window.HBSTV_DATABASE = {
           "teamId": "d2w",
           "team": "D2W",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "WHL",
+          "tier": "S"
         },
         {
           "id": "2023:g3xcups2",
-          "title": "G3X | CUP SEASON 2 2023",
+          "title": "G3X | CUP Season 2 2023",
           "year": 2023,
           "teamId": "controlz",
           "team": "CONTROL Z",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "G3X",
+          "tier": "1"
         }
       ],
       "mvps": [],
@@ -3833,19 +4260,25 @@ window.HBSTV_DATABASE = {
           "id": "2025:bcnemulabilecup",
           "title": "BCN | EMULABILE CUP",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S+"
         },
         {
           "id": "2024:bcnyallacompass",
           "title": "BCN | YALLA COMPASS 2024",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:bstvinsanitys1",
           "title": "BSTV | INSANITY SEASON 1",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BSTV",
+          "tier": "S+"
         }
       ],
       "rankings": [],
@@ -3864,6 +4297,41 @@ window.HBSTV_DATABASE = {
           "rank": 4
         }
       ]
+    },
+    {
+      "id": "bordon",
+      "name": "Bordon",
+      "aliases": [
+        "Bordon"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "ence",
+          "name": "ENCE",
+          "years": [
+            2022
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2022:suvohrevelationscup",
+          "title": "SUVOH | Revelations Cup",
+          "year": 2022,
+          "teamId": "ence",
+          "team": "ENCE",
+          "major": false,
+          "source": "owner-confirmed",
+          "organizer": "SUVOH",
+          "tier": "2"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
     },
     {
       "id": "brizado",
@@ -3943,7 +4411,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sx",
           "team": "SX",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:lcsleagues1",
@@ -3952,16 +4422,20 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "LCS",
+          "tier": "S"
         },
         {
           "id": "2023:bscbsccups2tier2",
-          "title": "BSC | BSC CUP Season 2 - Tier 2",
+          "title": "BSC | Brazil Storm Cup",
           "year": 2023,
           "teamId": "g3x",
           "team": "G3X",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "BSC",
+          "tier": "2"
         },
         {
           "id": "2019:tslforcefield",
@@ -3970,7 +4444,9 @@ window.HBSTV_DATABASE = {
           "teamId": "tecz2019",
           "team": "TECZ 2019",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2018:tslcbbs10",
@@ -3979,7 +4455,9 @@ window.HBSTV_DATABASE = {
           "teamId": "tecz",
           "team": "TECZ 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         },
         {
           "id": "major:188f48896736e07cbe4d",
@@ -3988,7 +4466,9 @@ window.HBSTV_DATABASE = {
           "teamId": "gc2018",
           "team": "GC 2018",
           "major": true,
-          "source": "major-history"
+          "source": "major-history",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -3997,25 +4477,33 @@ window.HBSTV_DATABASE = {
           "id": "2025:bcnchampionship20",
           "title": "BCN | CHAMPIONSHIP 2.0",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnemulabilecup",
           "title": "BCN | EMULABILE CUP",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S+"
         },
         {
           "id": "2025:bcnimpactleague",
           "title": "BCN | IMPACT LEAGUE",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:xmsmasterleague",
           "title": "XMS | MASTER LEAGUE",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "XMS",
+          "tier": "S"
         },
         {
           "id": "major:7713f3c1b8fa50d7e849",
@@ -4023,14 +4511,18 @@ window.HBSTV_DATABASE = {
           "year": 2019,
           "source": "major-history",
           "sourceImage": "assets/archive/7713f3c1b8fa50d7e849.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "GSE",
+          "tier": "S+"
         },
         {
           "id": "2018:tslmajorcupoctober",
           "title": "TSL | MAJOR CUP OCTOBER",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "rankings": [
@@ -4056,8 +4548,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
-      "retired": false,
-      "active": true,
+      "retired": true,
+      "active": false,
       "historicalTitles": [
         {
           "id": "major:188f48896736e07cbe4d",
@@ -4065,7 +4557,8 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "organizer": "TSL",
           "major": true,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "S+"
         },
         {
           "id": "2019:gsetourii",
@@ -4073,7 +4566,8 @@ window.HBSTV_DATABASE = {
           "year": 2019,
           "organizer": "GSE",
           "major": false,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "S"
         },
         {
           "id": "hof:2019:GSE:hplseason3",
@@ -4097,7 +4591,8 @@ window.HBSTV_DATABASE = {
           "year": 2019,
           "organizer": "GSE",
           "major": true,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "S+"
         },
         {
           "id": "hof:2019:GSE:tues",
@@ -4124,12 +4619,13 @@ window.HBSTV_DATABASE = {
           "source": "hall-of-fame-3"
         },
         {
-          "id": "hof:2023:BSC:brazilianstormcup",
-          "title": "BSC | BRAZILIAN STORM CUP 2023",
+          "id": "2023:bscbsccups2tier2",
+          "title": "BSC | Brazil Storm Cup",
           "year": 2023,
           "organizer": "BSC",
           "major": false,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "2"
         },
         {
           "id": "2025:lcsleagues1",
@@ -4137,7 +4633,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "LCS",
           "major": false,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "S"
         },
         {
           "id": "2025:bcnchampionship20",
@@ -4145,7 +4642,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "BCN",
           "major": false,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "S"
         }
       ],
       "topFiveTeams": [
@@ -4185,7 +4683,9 @@ window.HBSTV_DATABASE = {
           "title": "PNL | Peninsula Cup",
           "year": 2021,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "PNL",
+          "tier": "1"
         }
       ],
       "rankings": [],
@@ -4224,7 +4724,9 @@ window.HBSTV_DATABASE = {
           "teamId": "aura",
           "team": "AURA",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -4234,7 +4736,9 @@ window.HBSTV_DATABASE = {
           "title": "SUVOH | LOFTUS CUP S3",
           "year": 2021,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "SUVOH",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -4365,7 +4869,9 @@ window.HBSTV_DATABASE = {
           "teamId": "less",
           "team": "LESS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2026:strikehubmasters",
@@ -4374,7 +4880,9 @@ window.HBSTV_DATABASE = {
           "teamId": "less",
           "team": "LESS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "StrikeHub",
+          "tier": "S"
         },
         {
           "id": "2025:bcnchallengerschampionship",
@@ -4383,7 +4891,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sdpinterlude",
           "team": "SDP Interlude",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnchampionship20",
@@ -4392,7 +4902,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sx",
           "team": "SX",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnfinals",
@@ -4401,7 +4913,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnstrikecup",
@@ -4410,7 +4924,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:lcsleagues1",
@@ -4419,7 +4935,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "LCS",
+          "tier": "S"
         },
         {
           "id": "2024:bcnchallengers",
@@ -4428,7 +4946,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sdpinterlude",
           "team": "SDP Interlude",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:llpstrikeones4",
@@ -4437,7 +4957,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sdpinterlude",
           "team": "SDP Interlude",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "LLP",
+          "tier": "S"
         },
         {
           "id": "2024:premierpremierleaguea",
@@ -4446,7 +4968,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sdpinterlude",
           "team": "SDP Interlude",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "PREMIER",
+          "tier": "S"
         },
         {
           "id": "2023:gtrnationalleague",
@@ -4455,7 +4979,9 @@ window.HBSTV_DATABASE = {
           "teamId": "pure",
           "team": "PURE",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GTR",
+          "tier": "1"
         },
         {
           "id": "2022:esleslcuptier2",
@@ -4464,7 +4990,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "ESL",
+          "tier": "2"
         },
         {
           "id": "2022:lcleaguecups2tier2",
@@ -4473,7 +5001,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LC",
+          "tier": "2"
         },
         {
           "id": "2022:lhatorneiolatino",
@@ -4482,7 +5012,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LHA",
+          "tier": "1"
         },
         {
           "id": "2021:brbrasileirotier2",
@@ -4491,7 +5023,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "BR",
+          "tier": "2"
         },
         {
           "id": "2021:cpchampionspremiertier2",
@@ -4500,7 +5034,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "CP",
+          "tier": "2"
         },
         {
           "id": "major:007759b02a7d7543b0a1",
@@ -4509,7 +5045,9 @@ window.HBSTV_DATABASE = {
           "teamId": "teaminfinity",
           "team": "Team Infinity",
           "major": true,
-          "source": "major-history"
+          "source": "major-history",
+          "organizer": "SUVOH",
+          "tier": "S+"
         },
         {
           "id": "2020:tslmundial",
@@ -4518,7 +5056,9 @@ window.HBSTV_DATABASE = {
           "teamId": "selecaobr2020",
           "team": "SELEÇÃO BR 2020",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [
@@ -4526,13 +5066,17 @@ window.HBSTV_DATABASE = {
           "id": "2025:bcnchallengerschampionship",
           "title": "BCN | CHALLENGERS CHAMPIONSHIP",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnchampionship20",
           "title": "BCN | CHAMPIONSHIP 2.0",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         }
       ],
       "evps": [
@@ -4540,84 +5084,110 @@ window.HBSTV_DATABASE = {
           "id": "2025:bcnemulabilecup",
           "title": "BCN | EMULABILE CUP",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S+"
         },
         {
           "id": "2025:bcnfinals",
           "title": "BCN | FINALS 25",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnleague",
           "title": "BCN | LEAGUE 2025",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:lcsleagues1",
           "title": "LCS | LEAGUE S1",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "LCS",
+          "tier": "S"
         },
         {
           "id": "2024:bcnyallacompass",
           "title": "BCN | YALLA COMPASS 2024",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:gznewage",
           "title": "GAMEZONE | NEW AGE",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2024:gzalphacup",
           "title": "GZ | ALPHA CUP",
           "year": 2024,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GAMEZONE",
+          "tier": "1"
         },
         {
           "id": "2024:llpstrikeones4",
           "title": "LLP | STRIKE ONE SEASON 4",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "LLP",
+          "tier": "S"
         },
         {
           "id": "2024:xmsxbstvdreammastersstars",
           "title": "XMS x BSTV | DREAM MASTERS STARS",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS x BSTV",
+          "tier": "S"
         },
         {
           "id": "2021:gsemasters",
-          "title": "GSE | Masters Inverno",
+          "title": "GSE | Masters Inverno 2021",
           "year": 2021,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2021:pnlpeninsulacup",
           "title": "PNL | Peninsula Cup",
           "year": 2021,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "PNL",
+          "tier": "1"
         },
         {
           "id": "2021:suvohloftuscups3",
           "title": "SUVOH | LOFTUS CUP S3",
           "year": 2021,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "SUVOH",
+          "tier": "S"
         },
         {
           "id": "major:4ed7f41456f8697e77c6",
           "title": "GSE | MAJOR Adrenaline",
           "year": 2020,
           "major": true,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S+"
         }
       ],
       "rankings": [
@@ -4668,17 +5238,21 @@ window.HBSTV_DATABASE = {
       "mvs": [
         {
           "id": "2021:gsemasters",
-          "title": "GSE | Masters Inverno",
+          "title": "GSE | Masters Inverno 2021",
           "year": 2021,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2021:pnlpeninsulacup",
           "title": "PNL | Peninsula Cup",
           "year": 2021,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "PNL",
+          "tier": "1"
         }
       ],
       "historicalTitles": [
@@ -4688,15 +5262,17 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2021:gsemasters",
-          "title": "GSE | Masters Inverno",
+          "title": "GSE | Masters Inverno 2021",
           "year": 2021,
           "organizer": "GSE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2021:pnlpeninsulacup",
@@ -4704,7 +5280,8 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "organizer": "PNL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "1"
         },
         {
           "id": "2021:lcbproleague",
@@ -4712,15 +5289,17 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "organizer": "LCB",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
-          "id": "hof:2021:LCB:masters20",
-          "title": "LCB | MASTERS 2.0 2021",
+          "id": "2021:lcbmasterss2",
+          "title": "LCB | Masters Season 2",
           "year": 2021,
           "organizer": "LCB",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "major:007759b02a7d7543b0a1",
@@ -4728,7 +5307,8 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "organizer": "SUVOH",
           "major": true,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S+"
         },
         {
           "id": "hof:2023:LCB:summerchampioship",
@@ -4752,7 +5332,8 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "organizer": "GAMEZONE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "1"
         },
         {
           "id": "hof:2024:GS:copadoscampoes",
@@ -4768,7 +5349,8 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "organizer": "LLP",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2024:bcnchallengers",
@@ -4776,7 +5358,8 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "organizer": "BCN",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2024:premierpremierleaguea",
@@ -4784,7 +5367,8 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "organizer": "PREMIER",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2025:bcnchallengerschampionship",
@@ -4792,7 +5376,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "BCN",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2025:bcnstrikecup",
@@ -4800,7 +5385,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "BCN",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2025:bcnfinals",
@@ -4808,7 +5394,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "BCN",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2025:bcnchampionship20",
@@ -4816,7 +5403,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "BCN",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2025:lcsleagues1",
@@ -4824,7 +5412,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "LCS",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2025:lcsleagues2",
@@ -4832,7 +5421,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "LCS",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         }
       ],
       "topFiveTeams": [
@@ -4899,7 +5489,9 @@ window.HBSTV_DATABASE = {
           "teamId": "v7",
           "team": "V7",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "1"
         },
         {
           "id": "2019:gseproleagues1",
@@ -4908,7 +5500,9 @@ window.HBSTV_DATABASE = {
           "teamId": "primeirocomando",
           "team": "PRIMEIRO COMANDO",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:tslnodusleague",
@@ -4917,7 +5511,9 @@ window.HBSTV_DATABASE = {
           "teamId": "primeirocomando",
           "team": "PRIMEIRO COMANDO",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -4927,28 +5523,36 @@ window.HBSTV_DATABASE = {
           "title": "TSL | SUPERCOPA LEADERS",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "1"
         },
         {
           "id": "2019:gseproleagues1",
           "title": "GSE | Pro League Season 1",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:gsetoc",
           "title": "GSE | TOC 3.0",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         },
         {
           "id": "2019:tslnodusleague",
           "title": "TSL | NODUS LEAGUE",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -4987,7 +5591,9 @@ window.HBSTV_DATABASE = {
           "teamId": "razer",
           "team": "RAZER",
           "major": true,
-          "source": "major-history"
+          "source": "major-history",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -5059,7 +5665,9 @@ window.HBSTV_DATABASE = {
           "teamId": "s8",
           "team": "S8",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         }
       ],
       "mvps": [],
@@ -5100,7 +5708,6 @@ window.HBSTV_DATABASE = {
       "id": "cheaprain",
       "name": "CheapRain",
       "aliases": [
-        "luc6s",
         "Jean",
         "Cheaprain",
         "Lucas",
@@ -5112,13 +5719,6 @@ window.HBSTV_DATABASE = {
       ],
       "teams": [
         {
-          "id": "iklegends",
-          "name": "IK",
-          "years": [
-            2025
-          ]
-        },
-        {
           "id": "sdpinterlude",
           "name": "SDP Interlude",
           "years": [
@@ -5128,6 +5728,13 @@ window.HBSTV_DATABASE = {
         {
           "id": "sx",
           "name": "SX",
+          "years": [
+            2025
+          ]
+        },
+        {
+          "id": "iklegends",
+          "name": "IK",
           "years": [
             2025
           ]
@@ -5148,7 +5755,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sdpinterlude",
           "team": "SDP Interlude",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnchampionship20",
@@ -5157,16 +5766,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sx",
           "team": "SX",
           "major": false,
-          "source": "events-2025"
-        },
-        {
-          "id": "2025:lcsleagues1",
-          "title": "LCS | LEAGUE S1",
-          "year": 2025,
-          "teamId": "iklegends",
-          "team": "IK",
-          "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:gblstarscups2",
@@ -5175,7 +5777,9 @@ window.HBSTV_DATABASE = {
           "teamId": "fenix",
           "team": "FENIX",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GBL",
+          "tier": "1"
         },
         {
           "id": "2024:xmsxbstvdreammastersstars",
@@ -5184,7 +5788,9 @@ window.HBSTV_DATABASE = {
           "teamId": "fenix",
           "team": "FENIX",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS x BSTV",
+          "tier": "S"
         }
       ],
       "mvps": [
@@ -5192,13 +5798,17 @@ window.HBSTV_DATABASE = {
           "id": "2024:xmsxbstvdreammastersstars",
           "title": "XMS x BSTV | DREAM MASTERS STARS",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS x BSTV",
+          "tier": "S"
         },
         {
           "id": "2024:xmsxbstvdreammastersstarss2",
           "title": "XMS x BSTV | DREAM MASTERS STARS S2",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS x BSTV",
+          "tier": "S"
         }
       ],
       "evps": [
@@ -5206,7 +5816,9 @@ window.HBSTV_DATABASE = {
           "id": "2024:gblstarscups2",
           "title": "GBL | STARS CUP SEASON 2",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GBL",
+          "tier": "1"
         }
       ],
       "rankings": [
@@ -5262,7 +5874,9 @@ window.HBSTV_DATABASE = {
           "teamId": "tecz2019",
           "team": "TECZ 2019",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -5272,7 +5886,9 @@ window.HBSTV_DATABASE = {
           "title": "TSL | APS Pro Series",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -5296,7 +5912,9 @@ window.HBSTV_DATABASE = {
           "title": "BCN | Strike Cup 2026",
           "year": 2026,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "BCN",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -5334,7 +5952,9 @@ window.HBSTV_DATABASE = {
           "teamId": "crazyshadows",
           "team": "CSR 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -5391,7 +6011,9 @@ window.HBSTV_DATABASE = {
           "teamId": "crazyshadows",
           "team": "CSR 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2018:tslmajorcupoctober",
@@ -5400,7 +6022,9 @@ window.HBSTV_DATABASE = {
           "teamId": "crazyshadows",
           "team": "CSR 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -5456,7 +6080,9 @@ window.HBSTV_DATABASE = {
           "title": "TSL | MAJOR CUP DECEMBER",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -5488,7 +6114,9 @@ window.HBSTV_DATABASE = {
           "teamId": "fenix",
           "team": "FENIX",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS x BSTV",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -5497,7 +6125,9 @@ window.HBSTV_DATABASE = {
           "id": "2025:bcnchallengerschampionship",
           "title": "BCN | CHALLENGERS CHAMPIONSHIP",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -5603,7 +6233,9 @@ window.HBSTV_DATABASE = {
           "teamId": "st",
           "team": "SAINTS TEAM",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -5613,7 +6245,9 @@ window.HBSTV_DATABASE = {
           "title": "TSL | CBBS 3.0",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "rankings": [],
@@ -5662,10 +6296,12 @@ window.HBSTV_DATABASE = {
       "evps": [
         {
           "id": "2020:gsemastersinverno",
-          "title": "GSE | Masters Inverno",
+          "title": "GSE | Masters Inverno 2020",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -5696,7 +6332,9 @@ window.HBSTV_DATABASE = {
           "teamId": "d2w",
           "team": "D2W",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         },
         {
           "id": "2023:whlztournoment",
@@ -5705,7 +6343,9 @@ window.HBSTV_DATABASE = {
           "teamId": "d2w",
           "team": "D2W",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -5739,7 +6379,9 @@ window.HBSTV_DATABASE = {
           "teamId": "tecz2019",
           "team": "TECZ 2019",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -5750,28 +6392,36 @@ window.HBSTV_DATABASE = {
           "year": 2019,
           "source": "major-history",
           "sourceImage": "assets/archive/7713f3c1b8fa50d7e849.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "GSE",
+          "tier": "S+"
         },
         {
           "id": "2019:gseproleague",
           "title": "GSE | Pro League Season 2",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:gsetoc",
           "title": "GSE | TOC 3.0",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         },
         {
           "id": "2019:tslapsleague",
           "title": "TSL | APS Pro Series",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -5803,7 +6453,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "BR",
+          "tier": "2"
         }
       ],
       "mvps": [],
@@ -5812,7 +6464,9 @@ window.HBSTV_DATABASE = {
           "id": "2023:whlelectronicsportsleague",
           "title": "WHL | ELECTRONIC SPORTS LEAGUE",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -5835,7 +6489,9 @@ window.HBSTV_DATABASE = {
           "title": "GSE | Evolution Championship II",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -5866,7 +6522,9 @@ window.HBSTV_DATABASE = {
           "teamId": "thunderzgaming",
           "team": "THUNDERZ GAMING",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         },
         {
           "id": "2019:gsetuess2",
@@ -5875,7 +6533,9 @@ window.HBSTV_DATABASE = {
           "teamId": "thunderzgaming",
           "team": "THUNDERZ GAMING",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -5885,14 +6545,18 @@ window.HBSTV_DATABASE = {
           "title": "GSE | Pro League Season 2",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:gsetoc",
           "title": "GSE | TOC 3.0",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         }
       ],
       "rankings": [],
@@ -5945,16 +6609,20 @@ window.HBSTV_DATABASE = {
           "teamId": "vissionary",
           "team": "Vissionary",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BSG",
+          "tier": "S"
         },
         {
           "id": "2024:gzgamingelite",
-          "title": "GAMEZONE | BRASIL GAMING ELITE",
+          "title": "GZ | Brasil Gaming Elite",
           "year": 2024,
           "teamId": "d2w",
           "team": "D2W",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -5992,7 +6660,9 @@ window.HBSTV_DATABASE = {
           "id": "2023:whlztournoment",
           "title": "WHL | Z TOURNOMENT",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -6031,7 +6701,9 @@ window.HBSTV_DATABASE = {
           "teamId": "v13",
           "team": "V13",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         },
         {
           "id": "2023:whlworldrankings1",
@@ -6040,7 +6712,9 @@ window.HBSTV_DATABASE = {
           "teamId": "d2w",
           "team": "D2W",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         },
         {
           "id": "2023:whlztournoment",
@@ -6049,7 +6723,9 @@ window.HBSTV_DATABASE = {
           "teamId": "d2w",
           "team": "D2W",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -6058,7 +6734,9 @@ window.HBSTV_DATABASE = {
           "id": "2023:whlworldrankings1",
           "title": "WHL | WORLD RANKING SEASON 1",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -6111,7 +6789,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sdpinterlude",
           "team": "SDP Interlude",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "PREMIER",
+          "tier": "S"
         },
         {
           "id": "2023:gtrsuperleague",
@@ -6120,7 +6800,9 @@ window.HBSTV_DATABASE = {
           "teamId": "fnx",
           "team": "FNX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GTR",
+          "tier": "1"
         },
         {
           "id": "2023:lcbchampionship",
@@ -6129,7 +6811,9 @@ window.HBSTV_DATABASE = {
           "teamId": "fnx",
           "team": "FNX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LCB",
+          "tier": "S"
         },
         {
           "id": "2023:lnelancup",
@@ -6138,7 +6822,9 @@ window.HBSTV_DATABASE = {
           "teamId": "fnx",
           "team": "FNX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LNE",
+          "tier": "S"
         },
         {
           "id": "2023:tslblaststrikeleague",
@@ -6147,7 +6833,9 @@ window.HBSTV_DATABASE = {
           "teamId": "gt2023",
           "team": "GT 2023",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "major:194c5f557f9f233ff918",
@@ -6156,7 +6844,9 @@ window.HBSTV_DATABASE = {
           "teamId": "gt2023",
           "team": "GT 2023",
           "major": true,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S+"
         },
         {
           "id": "2022:esleslcuptier2",
@@ -6165,7 +6855,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "ESL",
+          "tier": "2"
         },
         {
           "id": "2022:lhatorneiolatino",
@@ -6174,7 +6866,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LHA",
+          "tier": "1"
         },
         {
           "id": "2021:cpchampionspremiertier2",
@@ -6183,7 +6877,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "CP",
+          "tier": "2"
         }
       ],
       "mvps": [],
@@ -6237,7 +6933,9 @@ window.HBSTV_DATABASE = {
           "teamId": "tsy2019",
           "team": "TSY",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:tslforcefield",
@@ -6246,7 +6944,9 @@ window.HBSTV_DATABASE = {
           "teamId": "tecz2019",
           "team": "TECZ 2019",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -6256,14 +6956,18 @@ window.HBSTV_DATABASE = {
           "title": "GSE | Pro League Season 2",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:tslforcefield",
           "title": "TSL | Force Field League",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -6293,7 +6997,9 @@ window.HBSTV_DATABASE = {
           "id": "2023:whlztournoment",
           "title": "WHL | Z TOURNOMENT",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -6362,7 +7068,9 @@ window.HBSTV_DATABASE = {
           "teamId": "dvl",
           "team": "DVL",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "ELG",
+          "tier": "S"
         },
         {
           "id": "2018:tslhardnessproleagues2",
@@ -6371,7 +7079,9 @@ window.HBSTV_DATABASE = {
           "teamId": "c9",
           "team": "C9",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -6407,7 +7117,9 @@ window.HBSTV_DATABASE = {
       "aliases": [
         "Emize"
       ],
-      "realNames": [],
+      "realNames": [
+        "Gabriel"
+      ],
       "teams": [
         {
           "id": "g3x",
@@ -6420,12 +7132,14 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2023:bscbsccups2tier2",
-          "title": "BSC | BSC CUP Season 2 - Tier 2",
+          "title": "BSC | Brazil Storm Cup",
           "year": 2023,
           "teamId": "g3x",
           "team": "G3X",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "BSC",
+          "tier": "2"
         }
       ],
       "mvps": [],
@@ -6452,7 +7166,9 @@ window.HBSTV_DATABASE = {
           "id": "2024:xmsxbstvewcproleague",
           "title": "XMS x BSTV | EWC PRO LEAGUE",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS x BSTV",
+          "tier": "S+"
         }
       ],
       "rankings": [],
@@ -6485,7 +7201,9 @@ window.HBSTV_DATABASE = {
           "teamId": "astralis",
           "team": "AST 2020",
           "major": true,
-          "source": "major-history"
+          "source": "major-history",
+          "organizer": "GSE",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -6495,7 +7213,9 @@ window.HBSTV_DATABASE = {
           "title": "GSE | MAJOR Adrenaline",
           "year": 2020,
           "major": true,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S+"
         }
       ],
       "rankings": [
@@ -6539,7 +7259,9 @@ window.HBSTV_DATABASE = {
           "teamId": "v13",
           "team": "V13",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -6564,7 +7286,9 @@ window.HBSTV_DATABASE = {
           "title": "TSL | NODUS LEAGUE",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -6596,7 +7320,9 @@ window.HBSTV_DATABASE = {
           "teamId": "st",
           "team": "SAINTS TEAM",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "mvps": [
@@ -6605,7 +7331,9 @@ window.HBSTV_DATABASE = {
           "title": "TSL | CBBS 3.0",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "evps": [],
@@ -6638,7 +7366,9 @@ window.HBSTV_DATABASE = {
           "teamId": "dvl",
           "team": "DVL",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "ELG",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -6686,16 +7416,20 @@ window.HBSTV_DATABASE = {
           "teamId": "d2w",
           "team": "D2W",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "WHL",
+          "tier": "S"
         },
         {
           "id": "2023:g3xcups2",
-          "title": "G3X | CUP SEASON 2 2023",
+          "title": "G3X | CUP Season 2 2023",
           "year": 2023,
           "teamId": "controlz",
           "team": "CONTROL Z",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "G3X",
+          "tier": "1"
         },
         {
           "id": "2022:seltournoments2",
@@ -6704,7 +7438,9 @@ window.HBSTV_DATABASE = {
           "teamId": "skl",
           "team": "SKL",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "SEL",
+          "tier": "1"
         }
       ],
       "mvps": [],
@@ -6714,7 +7450,9 @@ window.HBSTV_DATABASE = {
           "title": "SEL | Tournoment Season 2",
           "year": 2022,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "SEL",
+          "tier": "1"
         }
       ],
       "rankings": [],
@@ -6746,7 +7484,9 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "source": "major-history",
           "sourceImage": "assets/archive/86ed67893904be137a59.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "rankings": [],
@@ -6804,7 +7544,9 @@ window.HBSTV_DATABASE = {
           "teamId": "gt2023",
           "team": "GT 2023",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "major:194c5f557f9f233ff918",
@@ -6813,7 +7555,9 @@ window.HBSTV_DATABASE = {
           "teamId": "gt2023",
           "team": "GT 2023",
           "major": true,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S+"
         },
         {
           "id": "2022:llpstrikeonesfive",
@@ -6822,7 +7566,9 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LLP",
+          "tier": "1"
         },
         {
           "id": "2022:seltournament",
@@ -6831,7 +7577,9 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "SEL",
+          "tier": "1"
         },
         {
           "id": "2021:clutcherssone",
@@ -6840,7 +7588,9 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "CLUTCHERS",
+          "tier": "1"
         },
         {
           "id": "2021:riseleaderssone",
@@ -6849,7 +7599,9 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "RISE LEADERS",
+          "tier": "1"
         },
         {
           "id": "2021:suvohloftuscups2",
@@ -6858,7 +7610,9 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "SUVOH",
+          "tier": "S"
         },
         {
           "id": "major:86ed67893904be137a59",
@@ -6867,7 +7621,9 @@ window.HBSTV_DATABASE = {
           "teamId": "gt2021",
           "team": "GT 2021",
           "major": true,
-          "source": "major-history"
+          "source": "major-history",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -6878,7 +7634,9 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "source": "major-history",
           "sourceImage": "assets/archive/007759b02a7d7543b0a1.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "SUVOH",
+          "tier": "S+"
         },
         {
           "id": "major:86ed67893904be137a59",
@@ -6886,7 +7644,9 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "source": "major-history",
           "sourceImage": "assets/archive/86ed67893904be137a59.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "rankings": [
@@ -6915,7 +7675,8 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "organizer": "SUVOH",
           "major": false,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "S"
         },
         {
           "id": "hof:2021:LCB:blockstrikeleague",
@@ -6935,11 +7696,12 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2021:tslsmack",
-          "title": "TSL | SMACK",
+          "title": "TSL | Smack",
           "year": 2021,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "1"
         },
         {
           "id": "major:86ed67893904be137a59",
@@ -6947,7 +7709,8 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "organizer": "TSL",
           "major": true,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "S+"
         },
         {
           "id": "2022:seltournament",
@@ -6955,7 +7718,8 @@ window.HBSTV_DATABASE = {
           "year": 2022,
           "organizer": "SEL",
           "major": false,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "1"
         },
         {
           "id": "major:194c5f557f9f233ff918",
@@ -6963,7 +7727,8 @@ window.HBSTV_DATABASE = {
           "year": 2023,
           "organizer": "WHL",
           "major": true,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "S+"
         }
       ],
       "topFiveTeams": [
@@ -7050,7 +7815,9 @@ window.HBSTV_DATABASE = {
           "teamId": "tsy2019",
           "team": "TSY",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:gsetourii",
@@ -7059,7 +7826,9 @@ window.HBSTV_DATABASE = {
           "teamId": "tsy2019",
           "team": "TSY",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:gsetuessone",
@@ -7068,7 +7837,9 @@ window.HBSTV_DATABASE = {
           "teamId": "tsy2019",
           "team": "TSY",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:tslforcefield",
@@ -7077,7 +7848,9 @@ window.HBSTV_DATABASE = {
           "teamId": "tecz2019",
           "team": "TECZ 2019",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2018:tslextrememasters",
@@ -7086,7 +7859,9 @@ window.HBSTV_DATABASE = {
           "teamId": "crazyshadows",
           "team": "CSR 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2018:tslhardnesleague",
@@ -7095,7 +7870,9 @@ window.HBSTV_DATABASE = {
           "teamId": "razer",
           "team": "RAZER",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2018:tslmajorcup",
@@ -7104,7 +7881,9 @@ window.HBSTV_DATABASE = {
           "teamId": "razer",
           "team": "RAZER",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "major:ba4b48dba7cb6e5526a7",
@@ -7113,7 +7892,9 @@ window.HBSTV_DATABASE = {
           "teamId": "razer",
           "team": "RAZER",
           "major": true,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         },
         {
           "id": "2018:tslmundial",
@@ -7122,7 +7903,9 @@ window.HBSTV_DATABASE = {
           "teamId": "selecaobr2018",
           "team": "SELEÇÃO BR 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -7132,14 +7915,18 @@ window.HBSTV_DATABASE = {
           "title": "TSL | Hardness Pro League",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2018:tslmajorcup",
           "title": "TSL | MAJOR CUP",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "major:ba4b48dba7cb6e5526a7",
@@ -7147,7 +7934,9 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "source": "major-history",
           "sourceImage": "assets/archive/ba4b48dba7cb6e5526a7.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "rankings": [
@@ -7211,7 +8000,9 @@ window.HBSTV_DATABASE = {
           "teamId": "s8",
           "team": "S8",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         }
       ],
       "mvps": [],
@@ -7258,7 +8049,9 @@ window.HBSTV_DATABASE = {
           "teamId": "gc2019",
           "team": "GC 2019",
           "major": true,
-          "source": "major-history"
+          "source": "major-history",
+          "organizer": "GSE",
+          "tier": "S+"
         },
         {
           "id": "2019:gsehpls3",
@@ -7267,7 +8060,9 @@ window.HBSTV_DATABASE = {
           "teamId": "tsy2019",
           "team": "TSY",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:gseproleague",
@@ -7276,7 +8071,9 @@ window.HBSTV_DATABASE = {
           "teamId": "tsy2019",
           "team": "TSY",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:gsetourii",
@@ -7285,7 +8082,9 @@ window.HBSTV_DATABASE = {
           "teamId": "tsy2019",
           "team": "TSY",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:gsetuessone",
@@ -7294,7 +8093,9 @@ window.HBSTV_DATABASE = {
           "teamId": "tsy2019",
           "team": "TSY",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:tslapsleague",
@@ -7303,7 +8104,9 @@ window.HBSTV_DATABASE = {
           "teamId": "tecz2019",
           "team": "TECZ 2019",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -7313,7 +8116,9 @@ window.HBSTV_DATABASE = {
           "title": "TSL | APS Pro Series",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "rankings": [
@@ -7360,7 +8165,9 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LLP",
+          "tier": "1"
         },
         {
           "id": "2022:seltournament",
@@ -7369,7 +8176,9 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "SEL",
+          "tier": "1"
         },
         {
           "id": "2021:clutcherssone",
@@ -7378,7 +8187,9 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "CLUTCHERS",
+          "tier": "1"
         },
         {
           "id": "2021:riseleaderssone",
@@ -7387,7 +8198,9 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "RISE LEADERS",
+          "tier": "1"
         },
         {
           "id": "2021:suvohloftuscups2",
@@ -7396,7 +8209,9 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "SUVOH",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -7446,7 +8261,9 @@ window.HBSTV_DATABASE = {
           "teamId": "gc2018",
           "team": "GC 2018",
           "major": true,
-          "source": "major-history"
+          "source": "major-history",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -7456,7 +8273,9 @@ window.HBSTV_DATABASE = {
           "title": "TSL | MAJOR CUP OCTOBER",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "major:188f48896736e07cbe4d",
@@ -7464,7 +8283,9 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "source": "major-history",
           "sourceImage": "assets/archive/188f48896736e07cbe4d.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "rankings": [
@@ -7535,7 +8356,9 @@ window.HBSTV_DATABASE = {
           "teamId": "miracle",
           "team": "Miracle",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -7576,7 +8399,9 @@ window.HBSTV_DATABASE = {
           "teamId": "primeirocomando",
           "team": "PRIMEIRO COMANDO",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -7616,7 +8441,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "BZ",
+          "tier": "2"
         },
         {
           "id": "2020:pcpredatorchampionstier2",
@@ -7625,7 +8452,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "PC",
+          "tier": "2"
         }
       ],
       "mvps": [],
@@ -7667,7 +8496,9 @@ window.HBSTV_DATABASE = {
           "teamId": "aura",
           "team": "AURA",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:gznewage",
@@ -7676,7 +8507,9 @@ window.HBSTV_DATABASE = {
           "teamId": "aura",
           "team": "AURA",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2023:ranksdreamhack",
@@ -7685,7 +8518,9 @@ window.HBSTV_DATABASE = {
           "teamId": "chaos",
           "team": "Chaos",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         },
         {
           "id": "2023:ranksinvitational",
@@ -7694,7 +8529,9 @@ window.HBSTV_DATABASE = {
           "teamId": "chaos",
           "team": "Chaos",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         },
         {
           "id": "major:67b535053e8ba3d242da",
@@ -7703,7 +8540,9 @@ window.HBSTV_DATABASE = {
           "teamId": "chaos",
           "team": "Chaos",
           "major": true,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -7712,31 +8551,41 @@ window.HBSTV_DATABASE = {
           "id": "2024:bcnyallacompass",
           "title": "BCN | YALLA COMPASS 2024",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:gznewage",
           "title": "GAMEZONE | NEW AGE",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2024:gzproseriesleagues3",
           "title": "GAMEZONE | PRO SERIES LEAGUE SEASON 3",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2023:ranksdreamhack",
           "title": "RANK S | DREAM HACK BRAZIL",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         },
         {
           "id": "2023:ranksinvitational",
           "title": "RANK S | INVITATIONAL LEAGUE 2023",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         }
       ],
       "rankings": [
@@ -7783,7 +8632,8 @@ window.HBSTV_DATABASE = {
           "year": 2023,
           "organizer": "RANK S",
           "major": false,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "S"
         },
         {
           "id": "2023:ranksdreamhack",
@@ -7791,7 +8641,8 @@ window.HBSTV_DATABASE = {
           "year": 2023,
           "organizer": "RANK S",
           "major": false,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "S"
         },
         {
           "id": "major:67b535053e8ba3d242da",
@@ -7799,7 +8650,8 @@ window.HBSTV_DATABASE = {
           "year": 2023,
           "organizer": "RANK S",
           "major": true,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "S+"
         },
         {
           "id": "2024:gznewage",
@@ -7807,7 +8659,8 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "organizer": "GAMEZONE",
           "major": false,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "S"
         },
         {
           "id": "2024:bcnyallacompass",
@@ -7815,7 +8668,8 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "organizer": "BCN",
           "major": false,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "S"
         }
       ],
       "topFiveTeams": [
@@ -7872,7 +8726,9 @@ window.HBSTV_DATABASE = {
           "teamId": "go",
           "team": "GO",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:gseevolutionchampionshipiiminor",
@@ -7881,7 +8737,9 @@ window.HBSTV_DATABASE = {
           "teamId": "go",
           "team": "GO",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         },
         {
           "id": "2018:tslmajorcupoctober",
@@ -7890,7 +8748,9 @@ window.HBSTV_DATABASE = {
           "teamId": "crazyshadows",
           "team": "CSR 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [
@@ -7899,7 +8759,9 @@ window.HBSTV_DATABASE = {
           "title": "GSE | Evolution Championship II",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         }
       ],
       "evps": [
@@ -7908,49 +8770,63 @@ window.HBSTV_DATABASE = {
           "title": "GSE | Evolution Championship I",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:gseevolutionchampionshipiiminor",
           "title": "GSE | Evolution Championship II MINOR",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         },
         {
           "id": "2019:gsehpls3",
           "title": "GSE | Hardness Pro League Season 3",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:gseproleague",
           "title": "GSE | Pro League Season 2",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:gsetoc",
           "title": "GSE | TOC 3.0",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         },
         {
           "id": "2019:gsetourii",
           "title": "GSE | Tour II 2019",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:tslforcefield",
           "title": "TSL | Force Field League",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "rankings": [
@@ -8015,12 +8891,14 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2023:bscbsccups2tier2",
-          "title": "BSC | BSC CUP Season 2 - Tier 2",
+          "title": "BSC | Brazil Storm Cup",
           "year": 2023,
           "teamId": "g3x",
           "team": "G3X",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "BSC",
+          "tier": "2"
         },
         {
           "id": "2018:tslextrememasters",
@@ -8029,7 +8907,9 @@ window.HBSTV_DATABASE = {
           "teamId": "crazyshadows",
           "team": "CSR 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2018:tslmajorcupoctober",
@@ -8038,7 +8918,9 @@ window.HBSTV_DATABASE = {
           "teamId": "crazyshadows",
           "team": "CSR 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -8048,21 +8930,27 @@ window.HBSTV_DATABASE = {
           "title": "GSE | LoC Stars League I",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         },
         {
           "id": "2019:tslforcefield",
           "title": "TSL | Force Field League",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2018:tslmajorcupoctober",
           "title": "TSL | MAJOR CUP OCTOBER",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "major:ba4b48dba7cb6e5526a7",
@@ -8070,7 +8958,9 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "source": "major-history",
           "sourceImage": "assets/archive/ba4b48dba7cb6e5526a7.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "rankings": [
@@ -8150,12 +9040,14 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2020:elitestrike",
-          "title": "? | Elite Strike 2020",
+          "title": "ES | Elite Strike 2020",
           "year": 2020,
           "teamId": "vanx",
           "team": "VANX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "ES",
+          "tier": "1"
         },
         {
           "id": "2020:gseevolutionchampionship",
@@ -8164,25 +9056,31 @@ window.HBSTV_DATABASE = {
           "teamId": "vanx",
           "team": "VANX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2020:gsemastersinverno",
-          "title": "GSE | Masters Inverno",
+          "title": "GSE | Masters Inverno 2020",
           "year": 2020,
           "teamId": "crz",
           "team": "CRZ",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2020:gsetuescup",
-          "title": "GSE | TUES CUP 2020",
+          "title": "GSE | TUES 2020",
           "year": 2020,
           "teamId": "vanx",
           "team": "VANX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2020:suvohloftuscup",
@@ -8191,7 +9089,9 @@ window.HBSTV_DATABASE = {
           "teamId": "vanx",
           "team": "VANX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "SUVOH",
+          "tier": "S"
         },
         {
           "id": "2020:tslcbbs40",
@@ -8200,7 +9100,9 @@ window.HBSTV_DATABASE = {
           "teamId": "chaos2020",
           "team": "CHAOS 2020",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         },
         {
           "id": "2020:tslmundial",
@@ -8209,45 +9111,57 @@ window.HBSTV_DATABASE = {
           "teamId": "selecaobr2020",
           "team": "SELEÇÃO BR 2020",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [],
       "evps": [
         {
           "id": "2021:gsemasters",
-          "title": "GSE | Masters Inverno",
+          "title": "GSE | Masters Inverno 2021",
           "year": 2021,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2020:acecup",
           "title": "ACE | Cup Season 1",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "ACE",
+          "tier": "S"
         },
         {
           "id": "major:4ed7f41456f8697e77c6",
           "title": "GSE | MAJOR Adrenaline",
           "year": 2020,
           "major": true,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S+"
         },
         {
           "id": "2020:gsemastersinverno",
-          "title": "GSE | Masters Inverno",
+          "title": "GSE | Masters Inverno 2020",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2020:gseproleague",
           "title": "GSE | Pro League Season 3",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         }
       ],
       "rankings": [
@@ -8282,7 +9196,9 @@ window.HBSTV_DATABASE = {
           "id": "2024:xmsxbstvewcproleague",
           "title": "XMS x BSTV | EWC PRO LEAGUE",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS x BSTV",
+          "tier": "S+"
         }
       ],
       "rankings": [],
@@ -8359,7 +9275,9 @@ window.HBSTV_DATABASE = {
           "teamId": "teaminfinity",
           "team": "Team Infinity",
           "major": true,
-          "source": "major-history"
+          "source": "major-history",
+          "organizer": "SUVOH",
+          "tier": "S+"
         },
         {
           "id": "2019:gsetobss3",
@@ -8368,7 +9286,9 @@ window.HBSTV_DATABASE = {
           "teamId": "thunderzgaming",
           "team": "THUNDERZ GAMING",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         }
       ],
       "mvps": [
@@ -8377,14 +9297,18 @@ window.HBSTV_DATABASE = {
           "title": "GSE | LoC Stars League II",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         },
         {
           "id": "2019:gsetuess2",
           "title": "GSE | TUES Season 2",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         }
       ],
       "evps": [
@@ -8392,13 +9316,17 @@ window.HBSTV_DATABASE = {
           "id": "2023:whlesls2",
           "title": "WHL | ELETRONIC SPORTS LEAGUE SEASON 2",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         },
         {
           "id": "2023:whlztournoment",
           "title": "WHL | Z TOURNOMENT",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         },
         {
           "id": "major:007759b02a7d7543b0a1",
@@ -8406,21 +9334,27 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "source": "major-history",
           "sourceImage": "assets/archive/007759b02a7d7543b0a1.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "SUVOH",
+          "tier": "S+"
         },
         {
           "id": "2020:gseproleague",
           "title": "GSE | Pro League Season 3",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:gsetobss3",
           "title": "GSE | TOBS Season 3",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         }
       ],
       "rankings": [
@@ -8456,7 +9390,8 @@ window.HBSTV_DATABASE = {
           "year": 2019,
           "organizer": "GSE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "1"
         },
         {
           "id": "2019:gsetuess2",
@@ -8464,7 +9399,8 @@ window.HBSTV_DATABASE = {
           "year": 2019,
           "organizer": "GSE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "hof:2020:GSE:locstarsleague",
@@ -8480,15 +9416,17 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2021:gsemasters",
-          "title": "GSE | Masters Inverno",
+          "title": "GSE | Masters Inverno 2021",
           "year": 2021,
           "organizer": "GSE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2021:pnlpeninsulacup",
@@ -8496,7 +9434,8 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "organizer": "PNL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "1"
         },
         {
           "id": "2021:lcbproleague",
@@ -8504,15 +9443,17 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "organizer": "LCB",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
-          "id": "hof:2021:LCB:masters20",
-          "title": "LCB | MASTERS 2.0 2021",
+          "id": "2021:lcbmasterss2",
+          "title": "LCB | Masters Season 2",
           "year": 2021,
           "organizer": "LCB",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "major:007759b02a7d7543b0a1",
@@ -8520,7 +9461,8 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "organizer": "SUVOH",
           "major": true,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S+"
         },
         {
           "id": "hof:2023:LCB:summerchampioship",
@@ -8567,7 +9509,9 @@ window.HBSTV_DATABASE = {
           "id": "2023:whlesls2",
           "title": "WHL | ELETRONIC SPORTS LEAGUE SEASON 2",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -8608,7 +9552,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sdpinterlude",
           "team": "SDP Interlude",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "LLP",
+          "tier": "S"
         },
         {
           "id": "2024:premierpremierleaguea",
@@ -8617,7 +9563,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sdpinterlude",
           "team": "SDP Interlude",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "PREMIER",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -8626,31 +9574,41 @@ window.HBSTV_DATABASE = {
           "id": "2025:bcnchampionship20",
           "title": "BCN | CHAMPIONSHIP 2.0",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnstrikecup20",
           "title": "BCN | STRIKE CUP 2.0",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnyallacompass",
           "title": "BCN | YALLA COMPASS 2025",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:xmsmasterleague",
           "title": "XMS | MASTER LEAGUE",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "XMS",
+          "tier": "S"
         },
         {
           "id": "2024:premierpremierleaguea",
           "title": "PREMIER | PREMIER LEAGUE A",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "PREMIER",
+          "tier": "S"
         }
       ],
       "rankings": [
@@ -8740,6 +9698,13 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
+          "id": "ence",
+          "name": "ENCE",
+          "years": [
+            2022
+          ]
+        },
+        {
           "id": "ntc",
           "name": "NTC",
           "years": [
@@ -8755,7 +9720,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sdpinterlude",
           "team": "SDP Interlude",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnchampionship20",
@@ -8764,7 +9731,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sx",
           "team": "SX",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnleague",
@@ -8773,7 +9742,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnstrikecup",
@@ -8782,7 +9753,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:bcnchallengers",
@@ -8791,7 +9764,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sdpinterlude",
           "team": "SDP Interlude",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:llpstrikeones4",
@@ -8800,7 +9775,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sdpinterlude",
           "team": "SDP Interlude",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "LLP",
+          "tier": "S"
         },
         {
           "id": "2024:premierpremierleaguea",
@@ -8809,7 +9786,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sdpinterlude",
           "team": "SDP Interlude",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "PREMIER",
+          "tier": "S"
         },
         {
           "id": "2023:gtrsuperleague",
@@ -8818,7 +9797,9 @@ window.HBSTV_DATABASE = {
           "teamId": "fnx",
           "team": "FNX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GTR",
+          "tier": "1"
         },
         {
           "id": "2023:lcbchampionship",
@@ -8827,7 +9808,9 @@ window.HBSTV_DATABASE = {
           "teamId": "fnx",
           "team": "FNX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LCB",
+          "tier": "S"
         },
         {
           "id": "2023:lnelancup",
@@ -8836,7 +9819,9 @@ window.HBSTV_DATABASE = {
           "teamId": "fnx",
           "team": "FNX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LNE",
+          "tier": "S"
         },
         {
           "id": "2022:esleslcuptier2",
@@ -8845,7 +9830,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "ESL",
+          "tier": "2"
         },
         {
           "id": "2022:lcleaguecups2tier2",
@@ -8854,7 +9841,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LC",
+          "tier": "2"
         },
         {
           "id": "2022:lhatorneiolatino",
@@ -8863,7 +9852,20 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LHA",
+          "tier": "1"
+        },
+        {
+          "id": "2022:suvohrevelationscup",
+          "title": "SUVOH | Revelations Cup",
+          "year": 2022,
+          "teamId": "ence",
+          "team": "ENCE",
+          "major": false,
+          "source": "owner-confirmed",
+          "organizer": "SUVOH",
+          "tier": "2"
         },
         {
           "id": "2021:cpchampionspremiertier2",
@@ -8872,7 +9874,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "CP",
+          "tier": "2"
         }
       ],
       "mvps": [
@@ -8880,21 +9884,36 @@ window.HBSTV_DATABASE = {
           "id": "2023:whlztournoment",
           "title": "WHL | Z TOURNOMENT",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         },
         {
           "id": "2022:esleslcuptier2",
           "title": "ESL | ESL CUP - Tier 2",
           "year": 2022,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "ESL",
+          "tier": "2"
         },
         {
           "id": "2022:lhatorneiolatino",
           "title": "LHA | Torneio Latino",
           "year": 2022,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LHA",
+          "tier": "1"
+        },
+        {
+          "id": "2022:suvohrevelationscup",
+          "title": "SUVOH | Revelations Cup",
+          "year": 2022,
+          "major": false,
+          "source": "owner-confirmed",
+          "organizer": "SUVOH",
+          "tier": "2"
         }
       ],
       "evps": [
@@ -8902,20 +9921,26 @@ window.HBSTV_DATABASE = {
           "id": "2024:bcnchallengers",
           "title": "BCN | CHALLENGERS BRAZIL",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "major:67b535053e8ba3d242da",
           "title": "RANK S | Major",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S+"
         },
         {
           "id": "2022:seltournoments2",
           "title": "SEL | Tournoment Season 2",
           "year": 2022,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "SEL",
+          "tier": "1"
         }
       ],
       "rankings": [
@@ -8939,12 +9964,13 @@ window.HBSTV_DATABASE = {
           "source": "hall-of-fame-3"
         },
         {
-          "id": "hof:2022:SUVOH:revelationscup",
-          "title": "SUVOH | REVELATIONS CUP 2022",
+          "id": "2022:suvohrevelationscup",
+          "title": "SUVOH | Revelations Cup",
           "year": 2022,
           "organizer": "SUVOH",
           "major": false,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "2"
         },
         {
           "id": "hof:2023:LN:lancup",
@@ -8984,7 +10010,8 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "organizer": "PREMIER",
           "major": false,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "S"
         },
         {
           "id": "2024:llpstrikeones4",
@@ -8992,7 +10019,8 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "organizer": "LLP",
           "major": false,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "S"
         },
         {
           "id": "2024:bcnchallengers",
@@ -9000,7 +10028,8 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "organizer": "BCN",
           "major": false,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "S"
         },
         {
           "id": "hof:2025:BCN:challengers",
@@ -9016,7 +10045,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "BCN",
           "major": false,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "S"
         },
         {
           "id": "2025:bcnleague",
@@ -9024,7 +10054,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "BCN",
           "major": false,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "S"
         }
       ],
       "topFiveTeams": [
@@ -9079,7 +10110,9 @@ window.HBSTV_DATABASE = {
           "teamId": "stompatopteam",
           "team": "STOMPA TOP TEAM",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -9089,7 +10122,9 @@ window.HBSTV_DATABASE = {
           "title": "TSL | CBBS 2.0",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "rankings": [
@@ -9147,7 +10182,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sdpinterlude",
           "team": "SDP Interlude",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:llpstrikeones4",
@@ -9156,7 +10193,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sdpinterlude",
           "team": "SDP Interlude",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "LLP",
+          "tier": "S"
         },
         {
           "id": "2023:gtrsuperleague",
@@ -9165,7 +10204,9 @@ window.HBSTV_DATABASE = {
           "teamId": "fnx",
           "team": "FNX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GTR",
+          "tier": "1"
         },
         {
           "id": "2023:lcbchampionship",
@@ -9174,7 +10215,9 @@ window.HBSTV_DATABASE = {
           "teamId": "fnx",
           "team": "FNX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LCB",
+          "tier": "S"
         },
         {
           "id": "2023:lnelancup",
@@ -9183,7 +10226,9 @@ window.HBSTV_DATABASE = {
           "teamId": "fnx",
           "team": "FNX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LNE",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -9229,7 +10274,9 @@ window.HBSTV_DATABASE = {
           "teamId": "thunderzgaming",
           "team": "THUNDERZ GAMING",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -9269,7 +10316,9 @@ window.HBSTV_DATABASE = {
           "teamId": "astralis2018",
           "team": "AST 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -9279,7 +10328,9 @@ window.HBSTV_DATABASE = {
           "title": "TSL | MAJOR CUP DECEMBER",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -9303,14 +10354,18 @@ window.HBSTV_DATABASE = {
           "title": "TSL | Hardness Pro League",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2018:tslproleague",
           "title": "TSL | PRO LEAGUE",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -9351,7 +10406,9 @@ window.HBSTV_DATABASE = {
           "teamId": "vissionary",
           "team": "Vissionary",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BSG",
+          "tier": "S"
         },
         {
           "id": "2024:bsgchallengersprotour",
@@ -9360,7 +10417,9 @@ window.HBSTV_DATABASE = {
           "teamId": "csl",
           "team": "CSL",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BSG",
+          "tier": "S"
         },
         {
           "id": "2024:gzproseriesleagues3",
@@ -9369,7 +10428,9 @@ window.HBSTV_DATABASE = {
           "teamId": "vissionary",
           "team": "Vissionary",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2024:xmsxbstvdreammastersstarss2",
@@ -9378,7 +10439,9 @@ window.HBSTV_DATABASE = {
           "teamId": "vissionary",
           "team": "Vissionary",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS x BSTV",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -9387,25 +10450,33 @@ window.HBSTV_DATABASE = {
           "id": "2024:bcnyallacompass",
           "title": "BCN | YALLA COMPASS 2024",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:bsgchallengersprotour",
           "title": "BS:G | CHALLENGERS PRO TOUR",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BSG",
+          "tier": "S"
         },
         {
           "id": "2023:ranksinvitational",
           "title": "RANK S | INVITATIONAL LEAGUE 2023",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         },
         {
           "id": "2023:ranksworlds",
           "title": "RANK S | WORLDS 2023",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         }
       ],
       "rankings": [
@@ -9462,7 +10533,9 @@ window.HBSTV_DATABASE = {
           "teamId": "fenix",
           "team": "FENIX",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GBL",
+          "tier": "1"
         },
         {
           "id": "2024:xmsxbstvdreammastersstars",
@@ -9471,7 +10544,9 @@ window.HBSTV_DATABASE = {
           "teamId": "fenix",
           "team": "FENIX",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS x BSTV",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -9480,25 +10555,33 @@ window.HBSTV_DATABASE = {
           "id": "2025:bcnchallengerschampionship",
           "title": "BCN | CHALLENGERS CHAMPIONSHIP",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:gblstarscups2",
           "title": "GBL | STARS CUP SEASON 2",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GBL",
+          "tier": "1"
         },
         {
           "id": "2024:premierpremierleaguea",
           "title": "PREMIER | PREMIER LEAGUE A",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "PREMIER",
+          "tier": "S"
         },
         {
           "id": "2024:xmsxbstvdreammastersstars",
           "title": "XMS x BSTV | DREAM MASTERS STARS",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS x BSTV",
+          "tier": "S"
         }
       ],
       "rankings": [
@@ -9542,7 +10625,9 @@ window.HBSTV_DATABASE = {
           "teamId": "crazyshadows",
           "team": "CSR 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -9552,7 +10637,9 @@ window.HBSTV_DATABASE = {
           "title": "TSL | Brasil extreme Masters 2018",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -9667,7 +10754,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sx",
           "team": "SX",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnfinals",
@@ -9676,7 +10765,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnyallacompass",
@@ -9685,7 +10776,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:xmszonaprotournoment",
@@ -9694,16 +10787,20 @@ window.HBSTV_DATABASE = {
           "teamId": "kc",
           "team": "KC",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "XMS",
+          "tier": "S"
         },
         {
           "id": "2024:gzgamingelite",
-          "title": "GAMEZONE | BRASIL GAMING ELITE",
+          "title": "GZ | Brasil Gaming Elite",
           "year": 2024,
           "teamId": "d2w",
           "team": "D2W",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2018:tslcbbs20",
@@ -9712,7 +10809,9 @@ window.HBSTV_DATABASE = {
           "teamId": "stompatopteam",
           "team": "STOMPA TOP TEAM",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         },
         {
           "id": "2018:tslmajorcupoctober",
@@ -9721,7 +10820,9 @@ window.HBSTV_DATABASE = {
           "teamId": "crazyshadows",
           "team": "CSR 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2018:tslmundial",
@@ -9730,7 +10831,9 @@ window.HBSTV_DATABASE = {
           "teamId": "selecaobr2018",
           "team": "SELEÇÃO BR 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [
@@ -9739,7 +10842,9 @@ window.HBSTV_DATABASE = {
           "title": "TSL | Hardness Pro League Season 2",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "evps": [
@@ -9747,51 +10852,68 @@ window.HBSTV_DATABASE = {
           "id": "2025:bcnchampionship20",
           "title": "BCN | CHAMPIONSHIP 2.0",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:lcsleagues1",
           "title": "LCS | LEAGUE S1",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "LCS",
+          "tier": "S"
         },
         {
           "id": "2025:xmsmasterleague",
           "title": "XMS | MASTER LEAGUE",
           "year": 2025,
-          "source": "events-2025"
-        },
-        {
-          "id": "2024:gzgamingelite",
-          "title": "GAMEZONE | BRASIL GAMING ELITE",
-          "year": 2024,
-          "source": "events-2024"
+          "source": "events-2025",
+          "organizer": "XMS",
+          "tier": "S"
         },
         {
           "id": "2024:gznewage",
           "title": "GAMEZONE | NEW AGE",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2024:gzalphacup",
           "title": "GZ | ALPHA CUP",
           "year": 2024,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GAMEZONE",
+          "tier": "1"
+        },
+        {
+          "id": "2024:gzgamingelite",
+          "title": "GZ | Brasil Gaming Elite",
+          "year": 2024,
+          "major": false,
+          "source": "owner-confirmed",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "major:194c5f557f9f233ff918",
           "title": "WHL | Major",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S+"
         },
         {
           "id": "2018:tslcbbs20",
           "title": "TSL | CBBS 2.0",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "rankings": [
@@ -9817,7 +10939,8 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S+"
         },
         {
           "id": "hof:2018:TSL:majorcupoctuber",
@@ -9833,7 +10956,8 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "hof:2018:TSL:hardnessproleague20",
@@ -9865,15 +10989,17 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "organizer": "GAMEZONE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "1"
         },
         {
           "id": "2024:gzgamingelite",
-          "title": "GAMEZONE | BRASIL GAMING ELITE",
+          "title": "GZ | Brasil Gaming Elite",
           "year": 2024,
           "organizer": "GAMEZONE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2025:xmszonaprotournoment",
@@ -9881,7 +11007,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "XMS",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "hof:2025:LHA:mundial",
@@ -9905,7 +11032,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "BCN",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2025:lcsleagues2",
@@ -9913,7 +11041,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "LCS",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2025:bcnchampionship20",
@@ -9921,7 +11050,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "BCN",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2025:bcnyallacompass",
@@ -9929,7 +11059,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "BCN",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         }
       ],
       "topFiveTeams": [
@@ -9984,7 +11115,9 @@ window.HBSTV_DATABASE = {
           "teamId": "less",
           "team": "LESS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2026:strikehubmasters",
@@ -9993,7 +11126,9 @@ window.HBSTV_DATABASE = {
           "teamId": "less",
           "team": "LESS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "StrikeHub",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -10065,7 +11200,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "LCS",
+          "tier": "S"
         },
         {
           "id": "2025:xmsmasterleague",
@@ -10074,7 +11211,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "XMS",
+          "tier": "S"
         },
         {
           "id": "2025:xmszonaprotournoment",
@@ -10083,7 +11222,9 @@ window.HBSTV_DATABASE = {
           "teamId": "kc",
           "team": "KC",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "XMS",
+          "tier": "S"
         },
         {
           "id": "2023:tslblaststrikeleague",
@@ -10092,7 +11233,9 @@ window.HBSTV_DATABASE = {
           "teamId": "gt2023",
           "team": "GT 2023",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "major:194c5f557f9f233ff918",
@@ -10101,7 +11244,9 @@ window.HBSTV_DATABASE = {
           "teamId": "gt2023",
           "team": "GT 2023",
           "major": true,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S+"
         },
         {
           "id": "2022:llpstrikeonesfive",
@@ -10110,7 +11255,9 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LLP",
+          "tier": "1"
         },
         {
           "id": "2022:seltournament",
@@ -10119,7 +11266,9 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "SEL",
+          "tier": "1"
         },
         {
           "id": "2021:clutcherssone",
@@ -10128,7 +11277,9 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "CLUTCHERS",
+          "tier": "1"
         },
         {
           "id": "2021:riseleaderssone",
@@ -10137,7 +11288,9 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "RISE LEADERS",
+          "tier": "1"
         },
         {
           "id": "2021:suvohloftuscups2",
@@ -10146,7 +11299,9 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "SUVOH",
+          "tier": "S"
         },
         {
           "id": "major:007759b02a7d7543b0a1",
@@ -10155,7 +11310,9 @@ window.HBSTV_DATABASE = {
           "teamId": "teaminfinity",
           "team": "Team Infinity",
           "major": true,
-          "source": "major-history"
+          "source": "major-history",
+          "organizer": "SUVOH",
+          "tier": "S+"
         }
       ],
       "mvps": [
@@ -10163,7 +11320,9 @@ window.HBSTV_DATABASE = {
           "id": "2023:tslblaststrikeleague",
           "title": "TSL | BLAST STRIKE LEAGUE",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "evps": [
@@ -10171,50 +11330,66 @@ window.HBSTV_DATABASE = {
           "id": "2025:bcnchallengerschampionship",
           "title": "BCN | CHALLENGERS CHAMPIONSHIP",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnimpactleague",
           "title": "BCN | IMPACT LEAGUE",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnstrikecup",
           "title": "BCN | STRIKE CUP",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:gznewage",
           "title": "GAMEZONE | NEW AGE",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2024:gzalphacup",
           "title": "GZ | ALPHA CUP",
           "year": 2024,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GAMEZONE",
+          "tier": "1"
         },
         {
           "id": "2023:lhaworldcupofclans",
           "title": "LHA | WORLD CUP OF CLANS",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "LHA",
+          "tier": "S+"
         },
         {
           "id": "2023:ranksinvitational",
           "title": "RANK S | INVITATIONAL LEAGUE 2023",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         },
         {
           "id": "major:194c5f557f9f233ff918",
           "title": "WHL | Major",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S+"
         },
         {
           "id": "major:007759b02a7d7543b0a1",
@@ -10222,7 +11397,9 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "source": "major-history",
           "sourceImage": "assets/archive/007759b02a7d7543b0a1.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "SUVOH",
+          "tier": "S+"
         }
       ],
       "rankings": [
@@ -10249,11 +11426,12 @@ window.HBSTV_DATABASE = {
       "historicalTitles": [
         {
           "id": "2021:glbsgameleague",
-          "title": "GLBS | GAME LEAGUE",
+          "title": "GLBS | Game League",
           "year": 2021,
           "organizer": "GLBS",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "1"
         },
         {
           "id": "hof:2021:TSL:suzuka",
@@ -10277,7 +11455,8 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "organizer": "CLUTCHERS",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "1"
         },
         {
           "id": "2021:riseleaderssone",
@@ -10285,7 +11464,8 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "organizer": "RISE LEADERS",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "1"
         },
         {
           "id": "major:007759b02a7d7543b0a1",
@@ -10293,7 +11473,8 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "organizer": "SUVOH",
           "major": true,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S+"
         },
         {
           "id": "2023:tslblaststrikeleague",
@@ -10301,7 +11482,8 @@ window.HBSTV_DATABASE = {
           "year": 2023,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "major:194c5f557f9f233ff918",
@@ -10309,7 +11491,8 @@ window.HBSTV_DATABASE = {
           "year": 2023,
           "organizer": "WHL",
           "major": true,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S+"
         },
         {
           "id": "2025:xmszonaprotournoment",
@@ -10317,7 +11500,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "XMS",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2025:lcsleagues1",
@@ -10325,7 +11509,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "LCS",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2025:xmsmasterleague",
@@ -10333,7 +11518,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "XMS",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         }
       ],
       "topFiveTeams": [
@@ -10378,7 +11564,9 @@ window.HBSTV_DATABASE = {
           "id": "2023:lhaworldcupofclans",
           "title": "LHA | WORLD CUP OF CLANS",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "LHA",
+          "tier": "S+"
         }
       ],
       "rankings": [],
@@ -10411,7 +11599,9 @@ window.HBSTV_DATABASE = {
           "teamId": "primeirocomando",
           "team": "PRIMEIRO COMANDO",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -10421,7 +11611,9 @@ window.HBSTV_DATABASE = {
           "title": "GSE | Pro League Season 1",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "major:ba4b48dba7cb6e5526a7",
@@ -10429,7 +11621,9 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "source": "major-history",
           "sourceImage": "assets/archive/ba4b48dba7cb6e5526a7.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "rankings": [],
@@ -10484,16 +11678,20 @@ window.HBSTV_DATABASE = {
           "teamId": "teaminfinity",
           "team": "Team Infinity",
           "major": true,
-          "source": "major-history"
+          "source": "major-history",
+          "organizer": "SUVOH",
+          "tier": "S+"
         },
         {
           "id": "2020:elitestrike",
-          "title": "? | Elite Strike 2020",
+          "title": "ES | Elite Strike 2020",
           "year": 2020,
           "teamId": "vanx",
           "team": "VANX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "ES",
+          "tier": "1"
         },
         {
           "id": "2020:gseevolutionchampionship",
@@ -10502,16 +11700,20 @@ window.HBSTV_DATABASE = {
           "teamId": "vanx",
           "team": "VANX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2020:gsetuescup",
-          "title": "GSE | TUES CUP 2020",
+          "title": "GSE | TUES 2020",
           "year": 2020,
           "teamId": "vanx",
           "team": "VANX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2020:suvohloftuscup",
@@ -10520,7 +11722,9 @@ window.HBSTV_DATABASE = {
           "teamId": "vanx",
           "team": "VANX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "SUVOH",
+          "tier": "S"
         },
         {
           "id": "2020:tslcbbs40",
@@ -10529,7 +11733,9 @@ window.HBSTV_DATABASE = {
           "teamId": "chaos2020",
           "team": "CHAOS 2020",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -10538,25 +11744,33 @@ window.HBSTV_DATABASE = {
           "id": "2024:bcnchallengers",
           "title": "BCN | CHALLENGERS BRAZIL",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:llpstrikeones4",
           "title": "LLP | STRIKE ONE SEASON 4",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "LLP",
+          "tier": "S"
         },
         {
           "id": "2024:premierpremierleaguea",
           "title": "PREMIER | PREMIER LEAGUE A",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "PREMIER",
+          "tier": "S"
         },
         {
           "id": "2023:tslblaststrikeleague",
           "title": "TSL | BLAST STRIKE LEAGUE",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "rankings": [
@@ -10674,7 +11888,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sdpinterlude",
           "team": "SDP Interlude",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnleague",
@@ -10683,7 +11899,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnstrikecup",
@@ -10692,7 +11910,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnyallacompass",
@@ -10701,7 +11921,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:lcsleagues1",
@@ -10710,7 +11932,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "LCS",
+          "tier": "S"
         },
         {
           "id": "2025:xmsmasterleague",
@@ -10719,7 +11943,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "XMS",
+          "tier": "S"
         },
         {
           "id": "2025:xmszonaprotournoment",
@@ -10728,7 +11954,9 @@ window.HBSTV_DATABASE = {
           "teamId": "kc",
           "team": "KC",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "XMS",
+          "tier": "S"
         },
         {
           "id": "2024:gzproseriesleagues2",
@@ -10737,7 +11965,9 @@ window.HBSTV_DATABASE = {
           "teamId": "controlz",
           "team": "CONTROL Z",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2024:gzproseriesleagues3",
@@ -10746,7 +11976,9 @@ window.HBSTV_DATABASE = {
           "teamId": "vissionary",
           "team": "Vissionary",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2024:gblstarscups2",
@@ -10755,7 +11987,9 @@ window.HBSTV_DATABASE = {
           "teamId": "fenix",
           "team": "FENIX",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GBL",
+          "tier": "1"
         },
         {
           "id": "2024:xmsextrememasters",
@@ -10764,7 +11998,9 @@ window.HBSTV_DATABASE = {
           "teamId": "controlz",
           "team": "CONTROL Z",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS",
+          "tier": "S"
         },
         {
           "id": "major:86ed67893904be137a59",
@@ -10773,7 +12009,9 @@ window.HBSTV_DATABASE = {
           "teamId": "gt2021",
           "team": "GT 2021",
           "major": true,
-          "source": "major-history"
+          "source": "major-history",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "mvps": [
@@ -10781,13 +12019,17 @@ window.HBSTV_DATABASE = {
           "id": "2024:gzproseriesleagues2",
           "title": "GAMEZONE | PRO SERIES LEAGUE SEASON 2",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2024:gblstarscups2",
           "title": "GBL | STARS CUP SEASON 2",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GBL",
+          "tier": "1"
         }
       ],
       "evps": [
@@ -10796,91 +12038,121 @@ window.HBSTV_DATABASE = {
           "title": "BCN | Strike Cup 2026",
           "year": 2026,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnchallengerschampionship",
           "title": "BCN | CHALLENGERS CHAMPIONSHIP",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnemulabilecup",
           "title": "BCN | EMULABILE CUP",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S+"
         },
         {
           "id": "2025:bcnimpactleague",
           "title": "BCN | IMPACT LEAGUE",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnstrikecup20",
           "title": "BCN | STRIKE CUP 2.0",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnyallacompass",
           "title": "BCN | YALLA COMPASS 2025",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:lcsleagues1",
           "title": "LCS | LEAGUE S1",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "LCS",
+          "tier": "S"
         },
         {
           "id": "2025:xmszonaprotournoment",
           "title": "XMS | ZONA PRO TOURNOMENT",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "XMS",
+          "tier": "S"
         },
         {
           "id": "2024:bcnchallengers",
           "title": "BCN | CHALLENGERS BRAZIL",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:gzproseriesleague",
           "title": "GAMEZONE | PRO SERIES LEAGUE",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2024:gzproseriesleagues3",
           "title": "GAMEZONE | PRO SERIES LEAGUE SEASON 3",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2024:llpstrikeones4",
           "title": "LLP | STRIKE ONE SEASON 4",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "LLP",
+          "tier": "S"
         },
         {
           "id": "2024:whlworldrankings2",
           "title": "WHL | WORLD RANKING S2",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "WHL",
+          "tier": "S"
         },
         {
           "id": "2024:xmsxbstvdreammastersstarss2",
           "title": "XMS x BSTV | DREAM MASTERS STARS S2",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS x BSTV",
+          "tier": "S"
         },
         {
           "id": "2023:ranksdreamhack",
           "title": "RANK S | DREAM HACK BRAZIL",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         }
       ],
       "rankings": [
@@ -10935,7 +12207,8 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "organizer": "TSL",
           "major": true,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S+"
         },
         {
           "id": "hof:2023:XMS:leaguecup",
@@ -10951,7 +12224,8 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "organizer": "XMS",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2024:gzproseriesleagues2",
@@ -10959,7 +12233,8 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "organizer": "GAMEZONE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "hof:2024:GBL:starscup",
@@ -10975,7 +12250,8 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "organizer": "GAMEZONE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2025:xmszonaprotournoment",
@@ -10983,7 +12259,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "XMS",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2025:bcnstrikecup",
@@ -10991,7 +12268,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "BCN",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2025:bcnyallacompass",
@@ -10999,7 +12277,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "BCN",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2025:bcnleague",
@@ -11007,7 +12286,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "BCN",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2025:bcnfinals",
@@ -11015,7 +12295,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "BCN",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "hof:2025:BCN:championship",
@@ -11031,7 +12312,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "XMS",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2025:lcsleagues1",
@@ -11039,7 +12321,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "LCS",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2025:lcsleagues2",
@@ -11047,7 +12330,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "LCS",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         }
       ],
       "topFiveTeams": [
@@ -11144,7 +12428,9 @@ window.HBSTV_DATABASE = {
           "teamId": "less",
           "team": "LESS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2026:strikehubmasters",
@@ -11153,7 +12439,9 @@ window.HBSTV_DATABASE = {
           "teamId": "less",
           "team": "LESS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "StrikeHub",
+          "tier": "S"
         },
         {
           "id": "2025:bcnfinals",
@@ -11162,7 +12450,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:whlleagues2",
@@ -11171,7 +12461,9 @@ window.HBSTV_DATABASE = {
           "teamId": "exeteam",
           "team": "EXE Team",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "WHL",
+          "tier": "S"
         },
         {
           "id": "2025:xmszonaprotournoment",
@@ -11180,7 +12472,9 @@ window.HBSTV_DATABASE = {
           "teamId": "kc",
           "team": "KC",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "XMS",
+          "tier": "S"
         },
         {
           "id": "2024:gzproseriesleagues3",
@@ -11189,7 +12483,9 @@ window.HBSTV_DATABASE = {
           "teamId": "vissionary",
           "team": "Vissionary",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2023:ranksworlds",
@@ -11198,7 +12494,9 @@ window.HBSTV_DATABASE = {
           "teamId": "svicious",
           "team": "Svicious",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         }
       ],
       "mvps": [
@@ -11207,7 +12505,9 @@ window.HBSTV_DATABASE = {
           "title": "StrikeHub | Masters 2026",
           "year": 2026,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "StrikeHub",
+          "tier": "S"
         }
       ],
       "evps": [
@@ -11216,43 +12516,57 @@ window.HBSTV_DATABASE = {
           "title": "BCN | Strike Cup 2026",
           "year": 2026,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnfinals",
           "title": "BCN | FINALS 25",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnstrikecup",
           "title": "BCN | STRIKE CUP",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnyallacompass",
           "title": "BCN | YALLA COMPASS 2025",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:xmszonaprotournoment",
           "title": "XMS | ZONA PRO TOURNOMENT",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "XMS",
+          "tier": "S"
         },
         {
           "id": "2024:bsgchallengersprotour",
           "title": "BS:G | CHALLENGERS PRO TOUR",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BSG",
+          "tier": "S"
         },
         {
           "id": "2024:gzproseriesleagues2",
           "title": "GAMEZONE | PRO SERIES LEAGUE SEASON 2",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         }
       ],
       "rankings": [
@@ -11321,7 +12635,9 @@ window.HBSTV_DATABASE = {
           "id": "2023:whlesls2",
           "title": "WHL | ELETRONIC SPORTS LEAGUE SEASON 2",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -11352,7 +12668,9 @@ window.HBSTV_DATABASE = {
           "teamId": "st",
           "team": "SAINTS TEAM",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -11386,7 +12704,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "BZ",
+          "tier": "2"
         },
         {
           "id": "2020:pcpredatorchampionstier2",
@@ -11395,7 +12715,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "PC",
+          "tier": "2"
         }
       ],
       "mvps": [],
@@ -11429,7 +12751,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnstrikecup",
@@ -11438,7 +12762,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnyallacompass",
@@ -11447,7 +12773,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -11504,7 +12832,9 @@ window.HBSTV_DATABASE = {
           "teamId": "i2n",
           "team": "I2N",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnstrikecup20",
@@ -11513,7 +12843,9 @@ window.HBSTV_DATABASE = {
           "teamId": "exeteam",
           "team": "EXE Team",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:whlleagues2",
@@ -11522,7 +12854,9 @@ window.HBSTV_DATABASE = {
           "teamId": "exeteam",
           "team": "EXE Team",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "WHL",
+          "tier": "S"
         },
         {
           "id": "2020:tslsupercopaleaders",
@@ -11531,7 +12865,9 @@ window.HBSTV_DATABASE = {
           "teamId": "v7",
           "team": "V7",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "1"
         }
       ],
       "mvps": [
@@ -11540,7 +12876,9 @@ window.HBSTV_DATABASE = {
           "title": "TSL | SUPERCOPA LEADERS",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "1"
         }
       ],
       "evps": [],
@@ -11595,7 +12933,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sdpinterlude",
           "team": "SDP Interlude",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:bcnchallengers",
@@ -11604,7 +12944,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sdpinterlude",
           "team": "SDP Interlude",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:llpstrikeones4",
@@ -11613,7 +12955,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sdpinterlude",
           "team": "SDP Interlude",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "LLP",
+          "tier": "S"
         },
         {
           "id": "2024:premierpremierleaguea",
@@ -11622,7 +12966,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sdpinterlude",
           "team": "SDP Interlude",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "PREMIER",
+          "tier": "S"
         },
         {
           "id": "2023:gtrsuperleague",
@@ -11631,7 +12977,9 @@ window.HBSTV_DATABASE = {
           "teamId": "fnx",
           "team": "FNX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GTR",
+          "tier": "1"
         },
         {
           "id": "2023:lcbchampionship",
@@ -11640,7 +12988,9 @@ window.HBSTV_DATABASE = {
           "teamId": "fnx",
           "team": "FNX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LCB",
+          "tier": "S"
         },
         {
           "id": "2023:lnelancup",
@@ -11649,7 +12999,9 @@ window.HBSTV_DATABASE = {
           "teamId": "fnx",
           "team": "FNX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LNE",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -11706,7 +13058,9 @@ window.HBSTV_DATABASE = {
           "teamId": "gc2019",
           "team": "GC 2019",
           "major": true,
-          "source": "major-history"
+          "source": "major-history",
+          "organizer": "GSE",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -11763,7 +13117,9 @@ window.HBSTV_DATABASE = {
           "teamId": "vissionary",
           "team": "Vissionary",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BSG",
+          "tier": "S"
         },
         {
           "id": "2024:gzproseriesleagues3",
@@ -11772,7 +13128,9 @@ window.HBSTV_DATABASE = {
           "teamId": "vissionary",
           "team": "Vissionary",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2024:xmsxbstvdreammastersstarss2",
@@ -11781,16 +13139,20 @@ window.HBSTV_DATABASE = {
           "teamId": "vissionary",
           "team": "Vissionary",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS x BSTV",
+          "tier": "S"
         }
       ],
       "mvps": [
         {
           "id": "2021:gsemasters",
-          "title": "GSE | Masters Inverno",
+          "title": "GSE | Masters Inverno 2021",
           "year": 2021,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         }
       ],
       "evps": [
@@ -11799,7 +13161,9 @@ window.HBSTV_DATABASE = {
           "title": "PNL | Peninsula Cup",
           "year": 2021,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "PNL",
+          "tier": "1"
         }
       ],
       "rankings": [
@@ -11849,7 +13213,9 @@ window.HBSTV_DATABASE = {
           "teamId": "controlz",
           "team": "CONTROL Z",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -11874,7 +13240,9 @@ window.HBSTV_DATABASE = {
           "title": "GSE | TOC 3.0",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         }
       ],
       "rankings": [],
@@ -11905,7 +13273,9 @@ window.HBSTV_DATABASE = {
           "teamId": "tecz2019",
           "team": "TECZ 2019",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [
@@ -11914,7 +13284,9 @@ window.HBSTV_DATABASE = {
           "title": "TSL | APS Pro Series",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "evps": [],
@@ -11971,7 +13343,9 @@ window.HBSTV_DATABASE = {
           "teamId": "crazyshadows",
           "team": "CSR 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2018:tslmajorcupdecember",
@@ -11980,7 +13354,9 @@ window.HBSTV_DATABASE = {
           "teamId": "astralis2018",
           "team": "AST 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2018:tslmajorcupoctober",
@@ -11989,7 +13365,9 @@ window.HBSTV_DATABASE = {
           "teamId": "crazyshadows",
           "team": "CSR 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2018:tslmundial",
@@ -11998,7 +13376,9 @@ window.HBSTV_DATABASE = {
           "teamId": "selecaobr2018",
           "team": "SELEÇÃO BR 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -12008,35 +13388,45 @@ window.HBSTV_DATABASE = {
           "title": "GSE | Evolution Championship I",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2018:tslextrememasters",
           "title": "TSL | Brasil extreme Masters 2018",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2018:tslcbbs20",
           "title": "TSL | CBBS 2.0",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         },
         {
           "id": "2018:tslmajorcup",
           "title": "TSL | MAJOR CUP",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2018:tslmajorcupdecember",
           "title": "TSL | MAJOR CUP DECEMBER",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "major:ba4b48dba7cb6e5526a7",
@@ -12044,7 +13434,9 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "source": "major-history",
           "sourceImage": "assets/archive/ba4b48dba7cb6e5526a7.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "TSL",
+          "tier": "S+"
         },
         {
           "id": "major:188f48896736e07cbe4d",
@@ -12052,7 +13444,9 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "source": "major-history",
           "sourceImage": "assets/archive/188f48896736e07cbe4d.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "rankings": [
@@ -12124,7 +13518,9 @@ window.HBSTV_DATABASE = {
           "teamId": "aura",
           "team": "AURA",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:gznewage",
@@ -12133,7 +13529,9 @@ window.HBSTV_DATABASE = {
           "teamId": "aura",
           "team": "AURA",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2023:ranksdreamhack",
@@ -12142,7 +13540,9 @@ window.HBSTV_DATABASE = {
           "teamId": "chaos",
           "team": "Chaos",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         },
         {
           "id": "major:67b535053e8ba3d242da",
@@ -12151,7 +13551,9 @@ window.HBSTV_DATABASE = {
           "teamId": "chaos",
           "team": "Chaos",
           "major": true,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -12160,13 +13562,17 @@ window.HBSTV_DATABASE = {
           "id": "2023:ranksdreamhack",
           "title": "RANK S | DREAM HACK BRAZIL",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         },
         {
           "id": "major:67b535053e8ba3d242da",
           "title": "RANK S | Major",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S+"
         }
       ],
       "rankings": [
@@ -12242,7 +13648,9 @@ window.HBSTV_DATABASE = {
           "teamId": "tecz",
           "team": "TECZ 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         },
         {
           "id": "major:ba4b48dba7cb6e5526a7",
@@ -12251,7 +13659,9 @@ window.HBSTV_DATABASE = {
           "teamId": "razer",
           "team": "RAZER",
           "major": true,
-          "source": "major-history"
+          "source": "major-history",
+          "organizer": "TSL",
+          "tier": "S+"
         },
         {
           "id": "2018:tslproleague",
@@ -12260,7 +13670,9 @@ window.HBSTV_DATABASE = {
           "teamId": "pentaesports2018",
           "team": "PENTA eSports 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -12270,7 +13682,9 @@ window.HBSTV_DATABASE = {
           "title": "TSL | Hardness Pro League",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -12310,7 +13724,9 @@ window.HBSTV_DATABASE = {
           "teamId": "primeirocomando",
           "team": "PRIMEIRO COMANDO",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -12320,7 +13736,9 @@ window.HBSTV_DATABASE = {
           "title": "TSL | NODUS LEAGUE",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -12360,7 +13778,9 @@ window.HBSTV_DATABASE = {
           "teamId": "svicious",
           "team": "Svicious",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -12369,13 +13789,17 @@ window.HBSTV_DATABASE = {
           "id": "2023:tslblaststrikeleague",
           "title": "TSL | BLAST STRIKE LEAGUE",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2023:whlelectronicsportsleague",
           "title": "WHL | ELECTRONIC SPORTS LEAGUE",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         }
       ],
       "rankings": [
@@ -12441,7 +13865,9 @@ window.HBSTV_DATABASE = {
           "teamId": "skl",
           "team": "SKL",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "SEL",
+          "tier": "1"
         }
       ],
       "mvps": [],
@@ -12474,7 +13900,9 @@ window.HBSTV_DATABASE = {
           "teamId": "tecz",
           "team": "TECZ 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -12484,7 +13912,9 @@ window.HBSTV_DATABASE = {
           "title": "TSL | Brasil extreme Masters 2018",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -12516,7 +13946,9 @@ window.HBSTV_DATABASE = {
           "teamId": "controlz",
           "team": "CONTROL Z",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -12541,7 +13973,9 @@ window.HBSTV_DATABASE = {
           "id": "2024:whlworldrankings2",
           "title": "WHL | WORLD RANKING S2",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "WHL",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -12565,7 +13999,9 @@ window.HBSTV_DATABASE = {
           "title": "TSL | WORLD PRO LEAGUE 2020",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -12596,7 +14032,9 @@ window.HBSTV_DATABASE = {
           "teamId": "gt2023",
           "team": "GT 2023",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "major:194c5f557f9f233ff918",
@@ -12605,7 +14043,9 @@ window.HBSTV_DATABASE = {
           "teamId": "gt2023",
           "team": "GT 2023",
           "major": true,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -12638,14 +14078,18 @@ window.HBSTV_DATABASE = {
           "title": "GSE | Pro League Season 1",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2018:tslmajorcupoctober",
           "title": "TSL | MAJOR CUP OCTOBER",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -12677,7 +14121,9 @@ window.HBSTV_DATABASE = {
           "teamId": "primeirocomando",
           "team": "PRIMEIRO COMANDO",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -12708,7 +14154,9 @@ window.HBSTV_DATABASE = {
           "id": "2023:ranksworlds",
           "title": "RANK S | WORLDS 2023",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -12739,7 +14187,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "BR",
+          "tier": "2"
         }
       ],
       "mvps": [],
@@ -12764,7 +14214,9 @@ window.HBSTV_DATABASE = {
           "title": "GSE | TOC 3.0",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         }
       ],
       "rankings": [],
@@ -12788,7 +14240,9 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "source": "major-history",
           "sourceImage": "assets/archive/86ed67893904be137a59.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "rankings": [],
@@ -12820,7 +14274,9 @@ window.HBSTV_DATABASE = {
           "teamId": "bm",
           "team": "BM",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "LHA",
+          "tier": "S+"
         }
       ],
       "mvps": [
@@ -12828,7 +14284,9 @@ window.HBSTV_DATABASE = {
           "id": "2024:xmsxbstvewcproleague",
           "title": "XMS x BSTV | EWC PRO LEAGUE",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS x BSTV",
+          "tier": "S+"
         }
       ],
       "evps": [
@@ -12836,7 +14294,9 @@ window.HBSTV_DATABASE = {
           "id": "2024:xmsextrememasters",
           "title": "XMS | EXTREME MASTERS",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -12861,7 +14321,9 @@ window.HBSTV_DATABASE = {
           "year": 2019,
           "source": "major-history",
           "sourceImage": "assets/archive/7713f3c1b8fa50d7e849.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "GSE",
+          "tier": "S+"
         }
       ],
       "rankings": [],
@@ -12884,12 +14346,61 @@ window.HBSTV_DATABASE = {
           "title": "GSE | TOC 3.0",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         }
       ],
       "rankings": [],
       "awards": [],
       "topFiveTeams": []
+    },
+    {
+      "id": "luc6s",
+      "name": "luc6s",
+      "aliases": [
+        "luc6s"
+      ],
+      "realNames": [
+        "Lucas"
+      ],
+      "teams": [
+        {
+          "id": "iklegends",
+          "name": "IK",
+          "years": [
+            2025
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2025:lcsleagues1",
+          "title": "LCS | LEAGUE S1",
+          "year": 2025,
+          "teamId": "iklegends",
+          "team": "IK",
+          "major": false,
+          "source": "events-2025",
+          "organizer": "LCS",
+          "tier": "S"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": [],
+      "nationality": "BR",
+      "retired": false,
+      "active": true,
+      "topFiveTeams": [
+        {
+          "teamId": "iklegends",
+          "name": "IK",
+          "year": 2025,
+          "rank": 1
+        }
+      ]
     },
     {
       "id": "lucastz",
@@ -12922,7 +14433,9 @@ window.HBSTV_DATABASE = {
           "teamId": "go",
           "team": "GO",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:gseevolutionchampionshipiiminor",
@@ -12931,7 +14444,9 @@ window.HBSTV_DATABASE = {
           "teamId": "go",
           "team": "GO",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         },
         {
           "id": "2019:gsetoc",
@@ -12940,7 +14455,9 @@ window.HBSTV_DATABASE = {
           "teamId": "thunderzgaming",
           "team": "THUNDERZ GAMING",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         }
       ],
       "mvps": [],
@@ -12950,35 +14467,45 @@ window.HBSTV_DATABASE = {
           "title": "GSE | Evolution Championship II",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:gseevolutionchampionshipiiminor",
           "title": "GSE | Evolution Championship II MINOR",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         },
         {
           "id": "2019:gsetoc",
           "title": "GSE | TOC 3.0",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         },
         {
           "id": "2019:gsetuess2",
           "title": "GSE | TUES Season 2",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:tslcbbs30",
           "title": "TSL | CBBS 3.0",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "rankings": [],
@@ -13040,7 +14567,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sdpinterlude",
           "team": "SDP Interlude",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bsgbpl",
@@ -13049,7 +14578,9 @@ window.HBSTV_DATABASE = {
           "teamId": "vissionary",
           "team": "Vissionary",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BSG",
+          "tier": "S"
         },
         {
           "id": "2025:xmsmasterleague",
@@ -13058,7 +14589,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "XMS",
+          "tier": "S"
         },
         {
           "id": "2024:gblstarscups2",
@@ -13067,7 +14600,9 @@ window.HBSTV_DATABASE = {
           "teamId": "fenix",
           "team": "FENIX",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GBL",
+          "tier": "1"
         },
         {
           "id": "2024:premierpremierleaguea",
@@ -13076,7 +14611,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sdpinterlude",
           "team": "SDP Interlude",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "PREMIER",
+          "tier": "S"
         },
         {
           "id": "2024:xmsxbstvdreammastersstars",
@@ -13085,7 +14622,9 @@ window.HBSTV_DATABASE = {
           "teamId": "fenix",
           "team": "FENIX",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS x BSTV",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -13094,37 +14633,49 @@ window.HBSTV_DATABASE = {
           "id": "2025:bcnleague",
           "title": "BCN | LEAGUE 2025",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bsgbpl",
           "title": "BSG | BPL",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BSG",
+          "tier": "S"
         },
         {
           "id": "2025:xmszonaprotournoment",
           "title": "XMS | ZONA PRO TOURNOMENT",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "XMS",
+          "tier": "S"
         },
         {
           "id": "2024:whlworldrankings2",
           "title": "WHL | WORLD RANKING S2",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "WHL",
+          "tier": "S"
         },
         {
           "id": "2024:xmsxbstvdreammastersstars",
           "title": "XMS x BSTV | DREAM MASTERS STARS",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS x BSTV",
+          "tier": "S"
         },
         {
           "id": "2024:xmsxbstvdreammastersstarss2",
           "title": "XMS x BSTV | DREAM MASTERS STARS S2",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS x BSTV",
+          "tier": "S"
         }
       ],
       "rankings": [
@@ -13200,7 +14751,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "BZ",
+          "tier": "2"
         },
         {
           "id": "2020:pcpredatorchampionstier2",
@@ -13209,7 +14762,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "PC",
+          "tier": "2"
         }
       ],
       "mvps": [],
@@ -13242,7 +14797,9 @@ window.HBSTV_DATABASE = {
           "teamId": "ibp",
           "team": "IBP",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "EBS",
+          "tier": "1"
         }
       ],
       "mvps": [],
@@ -13251,7 +14808,9 @@ window.HBSTV_DATABASE = {
           "id": "2024:premierpremierleaguea",
           "title": "PREMIER | PREMIER LEAGUE A",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "PREMIER",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -13283,7 +14842,9 @@ window.HBSTV_DATABASE = {
           "teamId": "primeirocomando",
           "team": "PRIMEIRO COMANDO",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -13358,7 +14919,9 @@ window.HBSTV_DATABASE = {
           "teamId": "less",
           "team": "LESS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2026:strikehubmasters",
@@ -13367,7 +14930,9 @@ window.HBSTV_DATABASE = {
           "teamId": "less",
           "team": "LESS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "StrikeHub",
+          "tier": "S"
         },
         {
           "id": "2025:bcnchampionship20",
@@ -13376,7 +14941,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sx",
           "team": "SX",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnfinals",
@@ -13385,7 +14952,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnleague",
@@ -13394,7 +14963,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnstrikecup",
@@ -13403,7 +14974,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnyallacompass",
@@ -13412,7 +14985,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bsgbpl",
@@ -13421,7 +14996,9 @@ window.HBSTV_DATABASE = {
           "teamId": "vissionary",
           "team": "Vissionary",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BSG",
+          "tier": "S"
         },
         {
           "id": "2025:lcsleagues1",
@@ -13430,7 +15007,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "LCS",
+          "tier": "S"
         },
         {
           "id": "2025:xmsmasterleague",
@@ -13439,7 +15018,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "XMS",
+          "tier": "S"
         },
         {
           "id": "2024:gblstarscups2",
@@ -13448,7 +15029,9 @@ window.HBSTV_DATABASE = {
           "teamId": "fenix",
           "team": "FENIX",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GBL",
+          "tier": "1"
         }
       ],
       "mvps": [],
@@ -13457,31 +15040,41 @@ window.HBSTV_DATABASE = {
           "id": "2025:bcnfinals",
           "title": "BCN | FINALS 25",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnstrikecup",
           "title": "BCN | STRIKE CUP",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnstrikecup20",
           "title": "BCN | STRIKE CUP 2.0",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnyallacompass",
           "title": "BCN | YALLA COMPASS 2025",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:lcsleagues1",
           "title": "LCS | LEAGUE S1",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "LCS",
+          "tier": "S"
         }
       ],
       "rankings": [
@@ -13559,7 +15152,9 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LLP",
+          "tier": "1"
         },
         {
           "id": "2022:seltournament",
@@ -13568,7 +15163,9 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "SEL",
+          "tier": "1"
         },
         {
           "id": "2021:clutcherssone",
@@ -13577,16 +15174,20 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "CLUTCHERS",
+          "tier": "1"
         },
         {
           "id": "2021:mundial",
-          "title": "MUNDIAL 2021",
+          "title": "LHA | MUNDIAL 2021",
           "year": 2021,
           "teamId": "selecaobr2021",
           "team": "SELEÇÃO BR 2021",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LHA",
+          "tier": "S"
         },
         {
           "id": "2021:riseleaderssone",
@@ -13595,7 +15196,9 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "RISE LEADERS",
+          "tier": "1"
         },
         {
           "id": "2021:suvohloftuscups2",
@@ -13604,7 +15207,9 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "SUVOH",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -13614,14 +15219,18 @@ window.HBSTV_DATABASE = {
           "title": "GSE | MAJOR Adrenaline",
           "year": 2020,
           "major": true,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S+"
         },
         {
           "id": "2019:gselocstarsleaguei",
           "title": "GSE | LoC Stars League I",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         }
       ],
       "rankings": [],
@@ -13669,7 +15278,9 @@ window.HBSTV_DATABASE = {
           "id": "2023:whlelectronicsportsleague",
           "title": "WHL | ELECTRONIC SPORTS LEAGUE",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -13701,7 +15312,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sdpinterlude",
           "team": "SDP Interlude",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BCN",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -13734,7 +15347,9 @@ window.HBSTV_DATABASE = {
           "id": "2023:gzgtrleague",
           "title": "GAMEZONE | GTR LEAGUE",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "GAMEZONE",
+          "tier": "1"
         }
       ],
       "evps": [],
@@ -13761,12 +15376,14 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2020:gsemastersinverno",
-          "title": "GSE | Masters Inverno",
+          "title": "GSE | Masters Inverno 2020",
           "year": 2020,
           "teamId": "crz",
           "team": "CRZ",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -13802,7 +15419,9 @@ window.HBSTV_DATABASE = {
           "teamId": "rs4",
           "team": "RS4",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS x BSTV",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -13811,31 +15430,41 @@ window.HBSTV_DATABASE = {
           "id": "2024:bstvinsanitys1",
           "title": "BSTV | INSANITY SEASON 1",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BSTV",
+          "tier": "S+"
         },
         {
           "id": "2024:xmsxbstvewcproleague",
           "title": "XMS x BSTV | EWC PRO LEAGUE",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS x BSTV",
+          "tier": "S+"
         },
         {
           "id": "2023:lhaworldcupofclans",
           "title": "LHA | WORLD CUP OF CLANS",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "LHA",
+          "tier": "S+"
         },
         {
           "id": "major:194c5f557f9f233ff918",
           "title": "WHL | Major",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S+"
         },
         {
           "id": "2023:whlworldrankings1",
           "title": "WHL | WORLD RANKING SEASON 1",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         }
       ],
       "rankings": [
@@ -13873,7 +15502,9 @@ window.HBSTV_DATABASE = {
           "teamId": "controlz",
           "team": "CONTROL Z",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2024:xmsextrememasters",
@@ -13882,7 +15513,9 @@ window.HBSTV_DATABASE = {
           "teamId": "controlz",
           "team": "CONTROL Z",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -13891,7 +15524,9 @@ window.HBSTV_DATABASE = {
           "id": "2024:bsgchallengersprotour",
           "title": "BS:G | CHALLENGERS PRO TOUR",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BSG",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -13959,7 +15594,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sdpinterlude",
           "team": "SDP Interlude",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnchampionship20",
@@ -13968,7 +15605,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sx",
           "team": "SX",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnleague",
@@ -13977,7 +15616,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnyallacompass",
@@ -13986,7 +15627,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:bcnchallengers",
@@ -13995,7 +15638,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sdpinterlude",
           "team": "SDP Interlude",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:llpstrikeones4",
@@ -14004,7 +15649,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sdpinterlude",
           "team": "SDP Interlude",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "LLP",
+          "tier": "S"
         },
         {
           "id": "2024:premierpremierleaguea",
@@ -14013,7 +15660,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sdpinterlude",
           "team": "SDP Interlude",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "PREMIER",
+          "tier": "S"
         },
         {
           "id": "2023:gtrsuperleague",
@@ -14022,7 +15671,9 @@ window.HBSTV_DATABASE = {
           "teamId": "fnx",
           "team": "FNX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GTR",
+          "tier": "1"
         },
         {
           "id": "2023:lcbchampionship",
@@ -14031,7 +15682,9 @@ window.HBSTV_DATABASE = {
           "teamId": "fnx",
           "team": "FNX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LCB",
+          "tier": "S"
         },
         {
           "id": "2023:lnelancup",
@@ -14040,7 +15693,9 @@ window.HBSTV_DATABASE = {
           "teamId": "fnx",
           "team": "FNX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LNE",
+          "tier": "S"
         },
         {
           "id": "2023:tslblaststrikeleague",
@@ -14049,7 +15704,9 @@ window.HBSTV_DATABASE = {
           "teamId": "gt2023",
           "team": "GT 2023",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "major:194c5f557f9f233ff918",
@@ -14058,7 +15715,9 @@ window.HBSTV_DATABASE = {
           "teamId": "gt2023",
           "team": "GT 2023",
           "major": true,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S+"
         }
       ],
       "mvps": [
@@ -14067,7 +15726,9 @@ window.HBSTV_DATABASE = {
           "title": "SEL | Tournoment Season 2",
           "year": 2022,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "SEL",
+          "tier": "1"
         }
       ],
       "evps": [
@@ -14075,55 +15736,73 @@ window.HBSTV_DATABASE = {
           "id": "2025:bcnchampionship20",
           "title": "BCN | CHAMPIONSHIP 2.0",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnleague",
           "title": "BCN | LEAGUE 2025",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:lcsleagues1",
           "title": "LCS | LEAGUE S1",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "LCS",
+          "tier": "S"
         },
         {
           "id": "2025:xmsmasterleague",
           "title": "XMS | MASTER LEAGUE",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "XMS",
+          "tier": "S"
         },
         {
           "id": "2025:xmszonaprotournoment",
           "title": "XMS | ZONA PRO TOURNOMENT",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "XMS",
+          "tier": "S"
         },
         {
           "id": "2024:bcnchallengers",
           "title": "BCN | CHALLENGERS BRAZIL",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:llpstrikeones4",
           "title": "LLP | STRIKE ONE SEASON 4",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "LLP",
+          "tier": "S"
         },
         {
           "id": "major:67b535053e8ba3d242da",
           "title": "RANK S | Major",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S+"
         },
         {
           "id": "2023:tslblaststrikeleague",
           "title": "TSL | BLAST STRIKE LEAGUE",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "rankings": [
@@ -14169,7 +15848,8 @@ window.HBSTV_DATABASE = {
           "year": 2023,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "S"
         },
         {
           "id": "major:194c5f557f9f233ff918",
@@ -14177,7 +15857,8 @@ window.HBSTV_DATABASE = {
           "year": 2023,
           "organizer": "WHL",
           "major": true,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "S+"
         },
         {
           "id": "hof:2024:GS:copadoscampeoes",
@@ -14193,7 +15874,8 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "organizer": "BCN",
           "major": false,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "S"
         },
         {
           "id": "2024:llpstrikeones4",
@@ -14201,7 +15883,8 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "organizer": "LLP",
           "major": false,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "S"
         },
         {
           "id": "2024:premierpremierleaguea",
@@ -14209,7 +15892,8 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "organizer": "PREMIER",
           "major": false,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "S"
         },
         {
           "id": "2025:bcnchallengerschampionship",
@@ -14217,7 +15901,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "BCN",
           "major": false,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "S"
         },
         {
           "id": "hof:2025:LHA:mundial",
@@ -14241,7 +15926,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "BCN",
           "major": false,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "S"
         },
         {
           "id": "2025:bcnleague",
@@ -14249,7 +15935,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "BCN",
           "major": false,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "S"
         },
         {
           "id": "2025:bcnchampionship20",
@@ -14257,7 +15944,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "BCN",
           "major": false,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "S"
         }
       ],
       "topFiveTeams": [
@@ -14312,7 +16000,9 @@ window.HBSTV_DATABASE = {
           "teamId": "controlz",
           "team": "CONTROL Z",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2024:xmsextrememasters",
@@ -14321,7 +16011,9 @@ window.HBSTV_DATABASE = {
           "teamId": "controlz",
           "team": "CONTROL Z",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -14348,21 +16040,27 @@ window.HBSTV_DATABASE = {
           "title": "GSE | TOC 3.0",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         },
         {
           "id": "2018:tslmajorcupoctober",
           "title": "TSL | MAJOR CUP OCTOBER",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2018:tslproleague",
           "title": "TSL | PRO LEAGUE",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "rankings": [
@@ -14407,7 +16105,9 @@ window.HBSTV_DATABASE = {
           "teamId": "primeirocomando",
           "team": "PRIMEIRO COMANDO",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         }
       ],
       "mvps": [
@@ -14416,7 +16116,9 @@ window.HBSTV_DATABASE = {
           "title": "GSE | Pro League Season 1",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         }
       ],
       "evps": [],
@@ -14455,7 +16157,9 @@ window.HBSTV_DATABASE = {
           "teamId": "v7",
           "team": "V7",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "1"
         }
       ],
       "mvps": [],
@@ -14465,7 +16169,9 @@ window.HBSTV_DATABASE = {
           "title": "TSL | SUPERCOPA LEADERS",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "1"
         }
       ],
       "rankings": [],
@@ -14504,7 +16210,9 @@ window.HBSTV_DATABASE = {
           "teamId": "v13",
           "team": "V13",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         },
         {
           "id": "2023:whlworldrankings1",
@@ -14513,7 +16221,9 @@ window.HBSTV_DATABASE = {
           "teamId": "d2w",
           "team": "D2W",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         },
         {
           "id": "2023:whlztournoment",
@@ -14522,7 +16232,9 @@ window.HBSTV_DATABASE = {
           "teamId": "d2w",
           "team": "D2W",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -14531,13 +16243,17 @@ window.HBSTV_DATABASE = {
           "id": "2023:whlelectronicsportsleague",
           "title": "WHL | ELECTRONIC SPORTS LEAGUE",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         },
         {
           "id": "2023:whlworldrankings1",
           "title": "WHL | WORLD RANKING SEASON 1",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -14575,7 +16291,9 @@ window.HBSTV_DATABASE = {
           "teamId": "i2n",
           "team": "I2N",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:gzproseriesleagues2",
@@ -14584,7 +16302,9 @@ window.HBSTV_DATABASE = {
           "teamId": "controlz",
           "team": "CONTROL Z",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2024:xmsextrememasters",
@@ -14593,7 +16313,9 @@ window.HBSTV_DATABASE = {
           "teamId": "controlz",
           "team": "CONTROL Z",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -14629,7 +16351,9 @@ window.HBSTV_DATABASE = {
           "teamId": "d2w",
           "team": "D2W",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         },
         {
           "id": "2023:whlztournoment",
@@ -14638,7 +16362,9 @@ window.HBSTV_DATABASE = {
           "teamId": "d2w",
           "team": "D2W",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -14647,7 +16373,9 @@ window.HBSTV_DATABASE = {
           "id": "2023:whlworldrankings1",
           "title": "WHL | WORLD RANKING SEASON 1",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -14678,7 +16406,9 @@ window.HBSTV_DATABASE = {
           "teamId": "v13",
           "team": "V13",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -14703,7 +16433,9 @@ window.HBSTV_DATABASE = {
           "title": "TSL | MAJOR CUP DECEMBER",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -14771,7 +16503,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnstrikecup",
@@ -14780,7 +16514,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnyallacompass",
@@ -14789,7 +16525,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:bsgchallengersprotour",
@@ -14798,7 +16536,9 @@ window.HBSTV_DATABASE = {
           "teamId": "csl",
           "team": "CSL",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BSG",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -14858,12 +16598,14 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2021:gsemasters",
-          "title": "GSE | Masters Inverno",
+          "title": "GSE | Masters Inverno 2021",
           "year": 2021,
           "teamId": "teaminfinity",
           "team": "Team Infinity",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2020:tslmundial",
@@ -14872,7 +16614,9 @@ window.HBSTV_DATABASE = {
           "teamId": "selecaobr2020",
           "team": "SELEÇÃO BR 2020",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2020:tslworldproleague",
@@ -14881,7 +16625,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sp3t",
           "team": "SP3T",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -14891,14 +16637,18 @@ window.HBSTV_DATABASE = {
           "title": "TSL | Renovated Game League",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2020:tslworldproleague",
           "title": "TSL | WORLD PRO LEAGUE 2020",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "rankings": [
@@ -14925,7 +16675,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2020:mawares",
-          "title": "MAWARE | Season",
+          "title": "MAWARE | Season ONE",
           "year": 2020,
           "team": "PENTA eSports"
         },
@@ -14993,7 +16743,9 @@ window.HBSTV_DATABASE = {
           "teamId": "gc2019",
           "team": "GC 2019",
           "major": true,
-          "source": "major-history"
+          "source": "major-history",
+          "organizer": "GSE",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -15019,9 +16771,46 @@ window.HBSTV_DATABASE = {
           "id": "major:194c5f557f9f233ff918",
           "title": "WHL | Major",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S+"
         }
       ],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
+      "id": "nezuko",
+      "name": "Nezuko",
+      "aliases": [
+        "Nezuko"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "ence",
+          "name": "ENCE",
+          "years": [
+            2022
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2022:suvohrevelationscup",
+          "title": "SUVOH | Revelations Cup",
+          "year": 2022,
+          "teamId": "ence",
+          "team": "ENCE",
+          "major": false,
+          "source": "owner-confirmed",
+          "organizer": "SUVOH",
+          "tier": "2"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
       "rankings": [],
       "awards": [],
       "topFiveTeams": []
@@ -15070,18 +16859,18 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
-          "id": "miracle",
-          "name": "Miracle",
-          "years": [
-            2024
-          ]
-        },
-        {
           "id": "controlz",
           "name": "CONTROL Z",
           "years": [
             2024,
             2023
+          ]
+        },
+        {
+          "id": "miracle",
+          "name": "Miracle",
+          "years": [
+            2024
           ]
         },
         {
@@ -15131,7 +16920,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sdpinterlude",
           "team": "SDP Interlude",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnemulabilecup",
@@ -15140,7 +16931,9 @@ window.HBSTV_DATABASE = {
           "teamId": "d2w",
           "team": "D2W",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S+"
         },
         {
           "id": "2025:bcnimpactleague",
@@ -15149,7 +16942,9 @@ window.HBSTV_DATABASE = {
           "teamId": "i2n",
           "team": "I2N",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:lcsleagues1",
@@ -15158,7 +16953,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "LCS",
+          "tier": "S"
         },
         {
           "id": "2024:bstvinsanitys1",
@@ -15167,16 +16964,9 @@ window.HBSTV_DATABASE = {
           "teamId": "miracle",
           "team": "Miracle",
           "major": false,
-          "source": "events-2024"
-        },
-        {
-          "id": "2024:gzgamingelite",
-          "title": "GAMEZONE | BRASIL GAMING ELITE",
-          "year": 2024,
-          "teamId": "d2w",
-          "team": "D2W",
-          "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BSTV",
+          "tier": "S+"
         },
         {
           "id": "2024:gzproseriesleague",
@@ -15185,7 +16975,9 @@ window.HBSTV_DATABASE = {
           "teamId": "miracle",
           "team": "Miracle",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2024:gzproseriesleagues2",
@@ -15194,7 +16986,9 @@ window.HBSTV_DATABASE = {
           "teamId": "controlz",
           "team": "CONTROL Z",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2024:llpstrikeones4",
@@ -15203,7 +16997,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sdpinterlude",
           "team": "SDP Interlude",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "LLP",
+          "tier": "S"
         },
         {
           "id": "2024:whlworldrankings2",
@@ -15212,7 +17008,9 @@ window.HBSTV_DATABASE = {
           "teamId": "d2w",
           "team": "D2W",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "WHL",
+          "tier": "S"
         },
         {
           "id": "2024:xmsextrememasters",
@@ -15221,16 +17019,20 @@ window.HBSTV_DATABASE = {
           "teamId": "controlz",
           "team": "CONTROL Z",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS",
+          "tier": "S"
         },
         {
           "id": "2023:g3xcups2",
-          "title": "G3X | CUP SEASON 2 2023",
+          "title": "G3X | CUP Season 2 2023",
           "year": 2023,
           "teamId": "controlz",
           "team": "CONTROL Z",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "G3X",
+          "tier": "1"
         },
         {
           "id": "2023:tslblaststrikeleague",
@@ -15239,7 +17041,9 @@ window.HBSTV_DATABASE = {
           "teamId": "gt2023",
           "team": "GT 2023",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "major:194c5f557f9f233ff918",
@@ -15248,7 +17052,9 @@ window.HBSTV_DATABASE = {
           "teamId": "gt2023",
           "team": "GT 2023",
           "major": true,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S+"
         },
         {
           "id": "2021:brbrasileirotier2",
@@ -15257,7 +17063,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "BR",
+          "tier": "2"
         },
         {
           "id": "major:86ed67893904be137a59",
@@ -15266,7 +17074,9 @@ window.HBSTV_DATABASE = {
           "teamId": "gt2021",
           "team": "GT 2021",
           "major": true,
-          "source": "major-history"
+          "source": "major-history",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "mvps": [
@@ -15274,13 +17084,17 @@ window.HBSTV_DATABASE = {
           "id": "2025:bcnimpactleague",
           "title": "BCN | IMPACT LEAGUE",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:bstvinsanitys1",
           "title": "BSTV | INSANITY SEASON 1",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BSTV",
+          "tier": "S+"
         }
       ],
       "evps": [
@@ -15288,67 +17102,90 @@ window.HBSTV_DATABASE = {
           "id": "2024:bcnchallengers",
           "title": "BCN | CHALLENGERS BRAZIL",
           "year": 2024,
-          "source": "events-2024"
-        },
-        {
-          "id": "2024:gzgamingelite",
-          "title": "GAMEZONE | BRASIL GAMING ELITE",
-          "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:gzproseriesleague",
           "title": "GAMEZONE | PRO SERIES LEAGUE",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
+        },
+        {
+          "id": "2024:gzgamingelite",
+          "title": "GZ | Brasil Gaming Elite",
+          "year": 2024,
+          "major": false,
+          "source": "owner-confirmed",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2024:premierpremierleaguea",
           "title": "PREMIER | PREMIER LEAGUE A",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "PREMIER",
+          "tier": "S"
         },
         {
           "id": "2024:whlworldrankings2",
           "title": "WHL | WORLD RANKING S2",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "WHL",
+          "tier": "S"
         },
         {
           "id": "2024:xmsextrememasters",
           "title": "XMS | EXTREME MASTERS",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS",
+          "tier": "S"
         },
         {
           "id": "2023:gzgtrleague",
           "title": "GAMEZONE | GTR LEAGUE",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "GAMEZONE",
+          "tier": "1"
         },
         {
           "id": "2023:ranksdreamhack",
           "title": "RANK S | DREAM HACK BRAZIL",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         },
         {
           "id": "2023:ranksinvitational",
           "title": "RANK S | INVITATIONAL LEAGUE 2023",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         },
         {
           "id": "2023:ranksworlds",
           "title": "RANK S | WORLDS 2023",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         },
         {
           "id": "2023:tslblaststrikeleague",
           "title": "TSL | BLAST STRIKE LEAGUE",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "major:007759b02a7d7543b0a1",
@@ -15356,7 +17193,9 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "source": "major-history",
           "sourceImage": "assets/archive/007759b02a7d7543b0a1.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "SUVOH",
+          "tier": "S+"
         },
         {
           "id": "major:86ed67893904be137a59",
@@ -15364,7 +17203,9 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "source": "major-history",
           "sourceImage": "assets/archive/86ed67893904be137a59.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "rankings": [
@@ -15419,44 +17260,40 @@ window.HBSTV_DATABASE = {
           "source": "hall-of-fame"
         },
         {
-          "id": "2021:lcbmasters",
-          "title": "LCB | Masters",
-          "year": 2021,
-          "organizer": "LCB",
-          "major": false,
-          "source": "hall-of-fame"
-        },
-        {
           "id": "major:86ed67893904be137a59",
           "title": "TSL | MAJOR",
           "year": 2021,
           "organizer": "TSL",
           "major": true,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S+"
         },
         {
           "id": "2021:tslsmack",
-          "title": "TSL | SMACK",
+          "title": "TSL | Smack",
           "year": 2021,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "1"
         },
         {
           "id": "2021:glbsgameleague",
-          "title": "GLBS | GAME LEAGUE",
+          "title": "GLBS | Game League",
           "year": 2021,
           "organizer": "GLBS",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "1"
         },
         {
           "id": "2023:g3xcups2",
-          "title": "G3X | CUP SEASON 2 2023",
+          "title": "G3X | CUP Season 2 2023",
           "year": 2023,
           "organizer": "G3X",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "1"
         },
         {
           "id": "2023:tslblaststrikeleague",
@@ -15464,7 +17301,8 @@ window.HBSTV_DATABASE = {
           "year": 2023,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "major:194c5f557f9f233ff918",
@@ -15472,7 +17310,8 @@ window.HBSTV_DATABASE = {
           "year": 2023,
           "organizer": "WHL",
           "major": true,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S+"
         },
         {
           "id": "2024:bstvinsanitys1",
@@ -15480,7 +17319,8 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "organizer": "BSTV",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S+"
         },
         {
           "id": "2024:whlworldrankings2",
@@ -15488,15 +17328,8 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "organizer": "WHL",
           "major": false,
-          "source": "hall-of-fame"
-        },
-        {
-          "id": "2024:gzgamingelite",
-          "title": "GAMEZONE | BRASIL GAMING ELITE",
-          "year": 2024,
-          "organizer": "GAMEZONE",
-          "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2024:gzproseriesleague",
@@ -15504,7 +17337,8 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "organizer": "GAMEZONE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "hof:2024:NZK:champions",
@@ -15520,7 +17354,8 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "organizer": "XMS",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2024:gzproseriesleagues2",
@@ -15528,7 +17363,8 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "organizer": "GAMEZONE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2025:bcnimpactleague",
@@ -15536,7 +17372,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "BCN",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2025:bcnemulabilecup",
@@ -15544,7 +17381,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "BCN",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S+"
         },
         {
           "id": "2025:lcsleagues1",
@@ -15552,7 +17390,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "LCS",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         }
       ],
       "topFiveTeams": [
@@ -15617,7 +17456,9 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "source": "major-history",
           "sourceImage": "assets/archive/007759b02a7d7543b0a1.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "SUVOH",
+          "tier": "S+"
         }
       ],
       "rankings": [],
@@ -15649,7 +17490,9 @@ window.HBSTV_DATABASE = {
           "teamId": "d2w",
           "team": "D2W",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -15682,7 +17525,9 @@ window.HBSTV_DATABASE = {
           "teamId": "chaos",
           "team": "Chaos",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         },
         {
           "id": "2023:ranksinvitational",
@@ -15691,7 +17536,9 @@ window.HBSTV_DATABASE = {
           "teamId": "chaos",
           "team": "Chaos",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         },
         {
           "id": "2023:whlesls2",
@@ -15700,7 +17547,9 @@ window.HBSTV_DATABASE = {
           "teamId": "chaos",
           "team": "Chaos",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -15741,7 +17590,9 @@ window.HBSTV_DATABASE = {
           "teamId": "s8",
           "team": "S8",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         }
       ],
       "mvps": [
@@ -15750,7 +17601,9 @@ window.HBSTV_DATABASE = {
           "title": "GSE | LoC Stars League I",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         }
       ],
       "evps": [],
@@ -15783,7 +17636,9 @@ window.HBSTV_DATABASE = {
           "teamId": "chaos",
           "team": "Chaos",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         },
         {
           "id": "2023:whlesls2",
@@ -15792,7 +17647,9 @@ window.HBSTV_DATABASE = {
           "teamId": "chaos",
           "team": "Chaos",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -15801,20 +17658,26 @@ window.HBSTV_DATABASE = {
           "id": "2023:ranksinvitational",
           "title": "RANK S | INVITATIONAL LEAGUE 2023",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         },
         {
           "id": "2023:whlesls2",
           "title": "WHL | ELETRONIC SPORTS LEAGUE SEASON 2",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         },
         {
           "id": "2021:suvohloftuscups3",
           "title": "SUVOH | LOFTUS CUP S3",
           "year": 2021,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "SUVOH",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -15853,7 +17716,9 @@ window.HBSTV_DATABASE = {
           "teamId": "fenix",
           "team": "FENIX",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS x BSTV",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -15886,7 +17751,9 @@ window.HBSTV_DATABASE = {
           "title": "TSL | MAJOR CUP DECEMBER",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -15972,7 +17839,9 @@ window.HBSTV_DATABASE = {
           "teamId": "aura",
           "team": "AURA",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:gznewage",
@@ -15981,7 +17850,9 @@ window.HBSTV_DATABASE = {
           "teamId": "aura",
           "team": "AURA",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2023:ranksdreamhack",
@@ -15990,7 +17861,9 @@ window.HBSTV_DATABASE = {
           "teamId": "chaos",
           "team": "Chaos",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         },
         {
           "id": "2023:ranksinvitational",
@@ -15999,7 +17872,9 @@ window.HBSTV_DATABASE = {
           "teamId": "chaos",
           "team": "Chaos",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         },
         {
           "id": "major:67b535053e8ba3d242da",
@@ -16008,7 +17883,9 @@ window.HBSTV_DATABASE = {
           "teamId": "chaos",
           "team": "Chaos",
           "major": true,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S+"
         },
         {
           "id": "2023:whlesls2",
@@ -16017,16 +17894,20 @@ window.HBSTV_DATABASE = {
           "teamId": "chaos",
           "team": "Chaos",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         },
         {
           "id": "2020:elitestrike",
-          "title": "? | Elite Strike 2020",
+          "title": "ES | Elite Strike 2020",
           "year": 2020,
           "teamId": "vanx",
           "team": "VANX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "ES",
+          "tier": "1"
         },
         {
           "id": "2020:gseevolutionchampionship",
@@ -16035,16 +17916,20 @@ window.HBSTV_DATABASE = {
           "teamId": "vanx",
           "team": "VANX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2020:gsetuescup",
-          "title": "GSE | TUES CUP 2020",
+          "title": "GSE | TUES 2020",
           "year": 2020,
           "teamId": "vanx",
           "team": "VANX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2020:suvohloftuscup",
@@ -16053,7 +17938,9 @@ window.HBSTV_DATABASE = {
           "teamId": "vanx",
           "team": "VANX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "SUVOH",
+          "tier": "S"
         },
         {
           "id": "2020:tslcbbs40",
@@ -16062,7 +17949,9 @@ window.HBSTV_DATABASE = {
           "teamId": "chaos2020",
           "team": "CHAOS 2020",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         },
         {
           "id": "2020:tslmundialclubs",
@@ -16071,7 +17960,9 @@ window.HBSTV_DATABASE = {
           "teamId": "st",
           "team": "SAINTS TEAM",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [
@@ -16079,19 +17970,25 @@ window.HBSTV_DATABASE = {
           "id": "2024:gznewage",
           "title": "GAMEZONE | NEW AGE",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "major:67b535053e8ba3d242da",
           "title": "RANK S | Major",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S+"
         },
         {
           "id": "2023:whlesls2",
           "title": "WHL | ELETRONIC SPORTS LEAGUE SEASON 2",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         }
       ],
       "evps": [
@@ -16099,85 +17996,114 @@ window.HBSTV_DATABASE = {
           "id": "2025:bcnchampionship20",
           "title": "BCN | CHAMPIONSHIP 2.0",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnemulabilecup",
           "title": "BCN | EMULABILE CUP",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S+"
         },
         {
           "id": "2025:bcnleague",
           "title": "BCN | LEAGUE 2025",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnstrikecup20",
           "title": "BCN | STRIKE CUP 2.0",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnyallacompass",
           "title": "BCN | YALLA COMPASS 2025",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:xmsmasterleague",
           "title": "XMS | MASTER LEAGUE",
           "year": 2025,
-          "source": "events-2025"
-        },
-        {
-          "id": "2024:gzgamingelite",
-          "title": "GAMEZONE | BRASIL GAMING ELITE",
-          "year": 2024,
-          "source": "events-2024"
+          "source": "events-2025",
+          "organizer": "XMS",
+          "tier": "S"
         },
         {
           "id": "2024:gzproseriesleague",
           "title": "GAMEZONE | PRO SERIES LEAGUE",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2024:gzproseriesleagues2",
           "title": "GAMEZONE | PRO SERIES LEAGUE SEASON 2",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2024:gzproseriesleagues3",
           "title": "GAMEZONE | PRO SERIES LEAGUE SEASON 3",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
+        },
+        {
+          "id": "2024:gzgamingelite",
+          "title": "GZ | Brasil Gaming Elite",
+          "year": 2024,
+          "major": false,
+          "source": "owner-confirmed",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2024:premierpremierleaguea",
           "title": "PREMIER | PREMIER LEAGUE A",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "PREMIER",
+          "tier": "S"
         },
         {
           "id": "2023:ranksdreamhack",
           "title": "RANK S | DREAM HACK BRAZIL",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         },
         {
           "id": "2023:ranksinvitational",
           "title": "RANK S | INVITATIONAL LEAGUE 2023",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         },
         {
           "id": "2023:whlleague",
           "title": "WHL | LEAGUE 2023",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         },
         {
           "id": "major:007759b02a7d7543b0a1",
@@ -16185,7 +18111,9 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "source": "major-history",
           "sourceImage": "assets/archive/007759b02a7d7543b0a1.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "SUVOH",
+          "tier": "S+"
         },
         {
           "id": "major:86ed67893904be137a59",
@@ -16193,28 +18121,36 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "source": "major-history",
           "sourceImage": "assets/archive/86ed67893904be137a59.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "TSL",
+          "tier": "S+"
         },
         {
           "id": "2020:acecup",
           "title": "ACE | Cup Season 1",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "ACE",
+          "tier": "S"
         },
         {
           "id": "major:4ed7f41456f8697e77c6",
           "title": "GSE | MAJOR Adrenaline",
           "year": 2020,
           "major": true,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S+"
         },
         {
           "id": "2020:gsetour",
           "title": "GSE | Tour III",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         }
       ],
       "rankings": [
@@ -16295,15 +18231,17 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S+"
         },
         {
           "id": "2020:gsetuescup",
-          "title": "GSE | TUES CUP 2020",
+          "title": "GSE | TUES 2020",
           "year": 2020,
           "organizer": "GSE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2020:suvohloftuscup",
@@ -16311,15 +18249,17 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "organizer": "SUVOH",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2020:elitestrike",
-          "title": "? | Elite Strike 2020",
+          "title": "ES | Elite Strike 2020",
           "year": 2020,
-          "organizer": "Não informada",
+          "organizer": "ES",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "1"
         },
         {
           "id": "2023:gscproseries",
@@ -16327,7 +18267,8 @@ window.HBSTV_DATABASE = {
           "year": 2023,
           "organizer": "GSC",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2023:gscproleague",
@@ -16335,7 +18276,8 @@ window.HBSTV_DATABASE = {
           "year": 2023,
           "organizer": "GSC",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2023:whlelectronicsportsleague",
@@ -16343,7 +18285,8 @@ window.HBSTV_DATABASE = {
           "year": 2023,
           "organizer": "WHL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2023:ranksinvitational",
@@ -16351,7 +18294,8 @@ window.HBSTV_DATABASE = {
           "year": 2023,
           "organizer": "RANK S",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "hof:2023:GTR:sanitycup",
@@ -16362,12 +18306,13 @@ window.HBSTV_DATABASE = {
           "source": "hall-of-fame"
         },
         {
-          "id": "hof:2023:GTR:libertadores",
-          "title": "GTR  | Libertadores 2023",
+          "id": "2023:esclibertadores",
+          "title": "ESC | Libertadores",
           "year": 2023,
-          "organizer": "GTR",
+          "organizer": "ESC",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "1"
         },
         {
           "id": "2023:ranksdreamhack",
@@ -16375,7 +18320,8 @@ window.HBSTV_DATABASE = {
           "year": 2023,
           "organizer": "RANK S",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "major:67b535053e8ba3d242da",
@@ -16383,7 +18329,8 @@ window.HBSTV_DATABASE = {
           "year": 2023,
           "organizer": "RANK S",
           "major": true,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S+"
         },
         {
           "id": "2024:gznewage",
@@ -16391,7 +18338,8 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "organizer": "GAMEZONE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "hof:2024:GBL:copagbl",
@@ -16407,7 +18355,8 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "organizer": "BCN",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         }
       ],
       "topFiveTeams": [
@@ -16482,7 +18431,9 @@ window.HBSTV_DATABASE = {
           "teamId": "stompatopteam",
           "team": "STOMPA TOP TEAM",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         },
         {
           "id": "2017:tslmajorcup",
@@ -16491,7 +18442,9 @@ window.HBSTV_DATABASE = {
           "teamId": "pir4tas",
           "team": "PIR4TAS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "mvps": [
@@ -16500,14 +18453,18 @@ window.HBSTV_DATABASE = {
           "title": "TSL | CBBS 2.0",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         },
         {
           "id": "2017:tslmajorcup",
           "title": "TSL | MAJOR CUP",
           "year": 2017,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "evps": [
@@ -16516,7 +18473,9 @@ window.HBSTV_DATABASE = {
           "title": "TSL | Brasil extreme Masters 2018",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "rankings": [
@@ -16539,7 +18498,8 @@ window.HBSTV_DATABASE = {
           "year": 2017,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "S+"
         },
         {
           "id": "2018:tslcbbs20",
@@ -16547,7 +18507,8 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "S+"
         }
       ],
       "topFiveTeams": [
@@ -16597,7 +18558,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sp3t",
           "team": "SP3T",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2017:tslmajorcup",
@@ -16606,7 +18569,9 @@ window.HBSTV_DATABASE = {
           "teamId": "pir4tas",
           "team": "PIR4TAS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -16653,7 +18618,9 @@ window.HBSTV_DATABASE = {
           "teamId": "pentaesports2018",
           "team": "PENTA eSports 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -16687,7 +18654,9 @@ window.HBSTV_DATABASE = {
           "teamId": "rs4",
           "team": "RS4",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS x BSTV",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -16720,7 +18689,9 @@ window.HBSTV_DATABASE = {
           "teamId": "ibp",
           "team": "IBP",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "EBS",
+          "tier": "1"
         }
       ],
       "mvps": [],
@@ -16730,7 +18701,9 @@ window.HBSTV_DATABASE = {
           "title": "GSE | LoC Stars League II",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         }
       ],
       "rankings": [],
@@ -16753,7 +18726,9 @@ window.HBSTV_DATABASE = {
           "id": "2024:bcnyallacompass",
           "title": "BCN | YALLA COMPASS 2024",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BCN",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -16809,7 +18784,9 @@ window.HBSTV_DATABASE = {
           "teamId": "tecz",
           "team": "TECZ 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         },
         {
           "id": "2018:tslhardnesleague",
@@ -16818,7 +18795,9 @@ window.HBSTV_DATABASE = {
           "teamId": "razer",
           "team": "RAZER",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2018:tslmajorcup",
@@ -16827,7 +18806,9 @@ window.HBSTV_DATABASE = {
           "teamId": "razer",
           "team": "RAZER",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "major:ba4b48dba7cb6e5526a7",
@@ -16836,7 +18817,9 @@ window.HBSTV_DATABASE = {
           "teamId": "razer",
           "team": "RAZER",
           "major": true,
-          "source": "major-history"
+          "source": "major-history",
+          "organizer": "TSL",
+          "tier": "S+"
         },
         {
           "id": "2018:tslmundial",
@@ -16845,7 +18828,9 @@ window.HBSTV_DATABASE = {
           "teamId": "selecaobr2018",
           "team": "SELEÇÃO BR 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2018:tslproleague",
@@ -16854,7 +18839,9 @@ window.HBSTV_DATABASE = {
           "teamId": "pentaesports2018",
           "team": "PENTA eSports 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -16865,7 +18852,9 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "source": "major-history",
           "sourceImage": "assets/archive/ba4b48dba7cb6e5526a7.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "TSL",
+          "tier": "S+"
         },
         {
           "id": "major:188f48896736e07cbe4d",
@@ -16873,14 +18862,18 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "source": "major-history",
           "sourceImage": "assets/archive/188f48896736e07cbe4d.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "TSL",
+          "tier": "S+"
         },
         {
           "id": "2018:tslproleague",
           "title": "TSL | PRO LEAGUE",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "rankings": [
@@ -16943,7 +18936,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "BR",
+          "tier": "2"
         },
         {
           "id": "2020:tslmundialclubs",
@@ -16952,7 +18947,9 @@ window.HBSTV_DATABASE = {
           "teamId": "st",
           "team": "SAINTS TEAM",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2020:tslworldproleague",
@@ -16961,7 +18958,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sp3t",
           "team": "SP3T",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -16971,14 +18970,18 @@ window.HBSTV_DATABASE = {
           "title": "TSL | WORLD PRO LEAGUE 2020",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2019:gselocstarsleaguei",
           "title": "GSE | LoC Stars League I",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         }
       ],
       "rankings": [],
@@ -17040,7 +19043,9 @@ window.HBSTV_DATABASE = {
           "teamId": "vissionary",
           "team": "Vissionary",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BSG",
+          "tier": "S"
         },
         {
           "id": "2025:xmsmasterleague",
@@ -17049,7 +19054,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "XMS",
+          "tier": "S"
         },
         {
           "id": "2024:gblstarscups2",
@@ -17058,7 +19065,9 @@ window.HBSTV_DATABASE = {
           "teamId": "fenix",
           "team": "FENIX",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GBL",
+          "tier": "1"
         },
         {
           "id": "2024:xmsxbstvdreammastersstars",
@@ -17067,7 +19076,9 @@ window.HBSTV_DATABASE = {
           "teamId": "fenix",
           "team": "FENIX",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS x BSTV",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -17076,25 +19087,33 @@ window.HBSTV_DATABASE = {
           "id": "2024:gblstarscups2",
           "title": "GBL | STARS CUP SEASON 2",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GBL",
+          "tier": "1"
         },
         {
           "id": "2024:whlworldrankings2",
           "title": "WHL | WORLD RANKING S2",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "WHL",
+          "tier": "S"
         },
         {
           "id": "2024:xmsxbstvdreammastersstars",
           "title": "XMS x BSTV | DREAM MASTERS STARS",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS x BSTV",
+          "tier": "S"
         },
         {
           "id": "2024:xmsxbstvdreammastersstarss2",
           "title": "XMS x BSTV | DREAM MASTERS STARS S2",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS x BSTV",
+          "tier": "S"
         }
       ],
       "rankings": [
@@ -17143,7 +19162,9 @@ window.HBSTV_DATABASE = {
           "title": "GSE | MAJOR Adrenaline",
           "year": 2020,
           "major": true,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S+"
         }
       ],
       "rankings": [],
@@ -17176,7 +19197,9 @@ window.HBSTV_DATABASE = {
           "teamId": "aura",
           "team": "AURA",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:gznewage",
@@ -17185,7 +19208,9 @@ window.HBSTV_DATABASE = {
           "teamId": "aura",
           "team": "AURA",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -17194,7 +19219,9 @@ window.HBSTV_DATABASE = {
           "id": "2024:gzproseriesleague",
           "title": "GAMEZONE | PRO SERIES LEAGUE",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -17269,7 +19296,9 @@ window.HBSTV_DATABASE = {
           "teamId": "i2n",
           "team": "I2N",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:gzproseriesleagues2",
@@ -17278,7 +19307,9 @@ window.HBSTV_DATABASE = {
           "teamId": "controlz",
           "team": "CONTROL Z",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -17311,7 +19342,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "BZ",
+          "tier": "2"
         },
         {
           "id": "2020:pcpredatorchampionstier2",
@@ -17320,7 +19353,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "PC",
+          "tier": "2"
         }
       ],
       "mvps": [],
@@ -17361,7 +19396,9 @@ window.HBSTV_DATABASE = {
           "teamId": "primeirocomando",
           "team": "PRIMEIRO COMANDO",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -17371,7 +19408,9 @@ window.HBSTV_DATABASE = {
           "title": "TSL | NODUS LEAGUE",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "major:ba4b48dba7cb6e5526a7",
@@ -17379,7 +19418,9 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "source": "major-history",
           "sourceImage": "assets/archive/ba4b48dba7cb6e5526a7.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "rankings": [],
@@ -17417,7 +19458,9 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "source": "major-history",
           "sourceImage": "assets/archive/86ed67893904be137a59.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "rankings": [],
@@ -17449,7 +19492,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnstrikecup",
@@ -17458,7 +19503,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnyallacompass",
@@ -17467,7 +19514,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -17508,7 +19557,9 @@ window.HBSTV_DATABASE = {
           "teamId": "thunderzgaming",
           "team": "THUNDERZ GAMING",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         }
       ],
       "mvps": [],
@@ -17518,7 +19569,9 @@ window.HBSTV_DATABASE = {
           "title": "GSE | TOBS Season 3",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         }
       ],
       "rankings": [],
@@ -17557,7 +19610,9 @@ window.HBSTV_DATABASE = {
           "teamId": "exeteam",
           "team": "EXE Team",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:whlleagues2",
@@ -17566,7 +19621,9 @@ window.HBSTV_DATABASE = {
           "teamId": "exeteam",
           "team": "EXE Team",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "WHL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -17613,7 +19670,9 @@ window.HBSTV_DATABASE = {
           "teamId": "fnx",
           "team": "FNX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GTR",
+          "tier": "1"
         },
         {
           "id": "2023:lcbchampionship",
@@ -17622,7 +19681,9 @@ window.HBSTV_DATABASE = {
           "teamId": "fnx",
           "team": "FNX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LCB",
+          "tier": "S"
         },
         {
           "id": "2023:lnelancup",
@@ -17631,7 +19692,9 @@ window.HBSTV_DATABASE = {
           "teamId": "fnx",
           "team": "FNX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LNE",
+          "tier": "S"
         },
         {
           "id": "2022:esleslcuptier2",
@@ -17640,7 +19703,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "ESL",
+          "tier": "2"
         },
         {
           "id": "2022:lcleaguecups2tier2",
@@ -17649,7 +19714,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LC",
+          "tier": "2"
         },
         {
           "id": "2022:lhatorneiolatino",
@@ -17658,7 +19725,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LHA",
+          "tier": "1"
         }
       ],
       "mvps": [],
@@ -17692,7 +19761,9 @@ window.HBSTV_DATABASE = {
           "teamId": "d2w",
           "team": "D2W",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -17742,7 +19813,9 @@ window.HBSTV_DATABASE = {
           "teamId": "bm",
           "team": "BM",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "LHA",
+          "tier": "S+"
         },
         {
           "id": "2023:whlleague",
@@ -17751,7 +19824,9 @@ window.HBSTV_DATABASE = {
           "teamId": "v13",
           "team": "V13",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         },
         {
           "id": "2023:whlworldrankings1",
@@ -17760,7 +19835,9 @@ window.HBSTV_DATABASE = {
           "teamId": "d2w",
           "team": "D2W",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         },
         {
           "id": "2023:whlztournoment",
@@ -17769,7 +19846,9 @@ window.HBSTV_DATABASE = {
           "teamId": "d2w",
           "team": "D2W",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         }
       ],
       "mvps": [
@@ -17777,25 +19856,33 @@ window.HBSTV_DATABASE = {
           "id": "2024:xmsextrememasters",
           "title": "XMS | EXTREME MASTERS",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS",
+          "tier": "S"
         },
         {
           "id": "2023:lhaworldcupofclans",
           "title": "LHA | WORLD CUP OF CLANS",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "LHA",
+          "tier": "S+"
         },
         {
           "id": "2023:whlleague",
           "title": "WHL | LEAGUE 2023",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         },
         {
           "id": "major:194c5f557f9f233ff918",
           "title": "WHL | Major",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S+"
         }
       ],
       "evps": [
@@ -17803,13 +19890,17 @@ window.HBSTV_DATABASE = {
           "id": "2024:bstvinsanitys1",
           "title": "BSTV | INSANITY SEASON 1",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BSTV",
+          "tier": "S+"
         },
         {
           "id": "2023:whlworldrankings1",
           "title": "WHL | WORLD RANKING SEASON 1",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         }
       ],
       "rankings": [
@@ -17839,7 +19930,9 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "source": "major-history",
           "sourceImage": "assets/archive/007759b02a7d7543b0a1.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "SUVOH",
+          "tier": "S+"
         }
       ],
       "rankings": [],
@@ -17862,7 +19955,9 @@ window.HBSTV_DATABASE = {
           "id": "2024:whlworldrankings2",
           "title": "WHL | WORLD RANKING S2",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "WHL",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -17907,7 +20002,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sdpinterlude",
           "team": "SDP Interlude",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:bcnchallengers",
@@ -17916,7 +20013,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sdpinterlude",
           "team": "SDP Interlude",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:gblstarscups2",
@@ -17925,7 +20024,9 @@ window.HBSTV_DATABASE = {
           "teamId": "fenix",
           "team": "FENIX",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GBL",
+          "tier": "1"
         },
         {
           "id": "2024:premierpremierleaguea",
@@ -17934,7 +20035,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sdpinterlude",
           "team": "SDP Interlude",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "PREMIER",
+          "tier": "S"
         },
         {
           "id": "2024:xmsxbstvdreammastersstars",
@@ -17943,7 +20046,9 @@ window.HBSTV_DATABASE = {
           "teamId": "fenix",
           "team": "FENIX",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS x BSTV",
+          "tier": "S"
         }
       ],
       "mvps": [
@@ -17951,7 +20056,9 @@ window.HBSTV_DATABASE = {
           "id": "2024:llpstrikeones4",
           "title": "LLP | STRIKE ONE SEASON 4",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "LLP",
+          "tier": "S"
         }
       ],
       "evps": [
@@ -17959,19 +20066,25 @@ window.HBSTV_DATABASE = {
           "id": "2025:bcnchallengerschampionship",
           "title": "BCN | CHALLENGERS CHAMPIONSHIP",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:bcnchallengers",
           "title": "BCN | CHALLENGERS BRAZIL",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:premierpremierleaguea",
           "title": "PREMIER | PREMIER LEAGUE A",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "PREMIER",
+          "tier": "S"
         }
       ],
       "rankings": [
@@ -18027,7 +20140,9 @@ window.HBSTV_DATABASE = {
           "teamId": "rs4",
           "team": "RS4",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS x BSTV",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -18040,11 +20155,32 @@ window.HBSTV_DATABASE = {
       "id": "rbz",
       "name": "Rbz",
       "aliases": [
+        "rbz",
         "Rbz"
       ],
       "realNames": [],
-      "teams": [],
-      "titles": [],
+      "teams": [
+        {
+          "id": "ence",
+          "name": "ENCE",
+          "years": [
+            2022
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2022:suvohrevelationscup",
+          "title": "SUVOH | Revelations Cup",
+          "year": 2022,
+          "teamId": "ence",
+          "team": "ENCE",
+          "major": false,
+          "source": "owner-confirmed",
+          "organizer": "SUVOH",
+          "tier": "2"
+        }
+      ],
       "mvps": [],
       "evps": [
         {
@@ -18052,7 +20188,9 @@ window.HBSTV_DATABASE = {
           "title": "TSL | SUPERCOPA LEADERS",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "1"
         }
       ],
       "rankings": [],
@@ -18079,12 +20217,14 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2023:bscbsccups2tier2",
-          "title": "BSC | BSC CUP Season 2 - Tier 2",
+          "title": "BSC | Brazil Storm Cup",
           "year": 2023,
           "teamId": "g3x",
           "team": "G3X",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "BSC",
+          "tier": "2"
         }
       ],
       "mvps": [],
@@ -18192,7 +20332,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sdpinterlude",
           "team": "SDP Interlude",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:gzalphacup",
@@ -18201,7 +20343,9 @@ window.HBSTV_DATABASE = {
           "teamId": "00",
           "team": "00",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GAMEZONE",
+          "tier": "1"
         },
         {
           "id": "2023:tslblaststrikeleague",
@@ -18210,7 +20354,9 @@ window.HBSTV_DATABASE = {
           "teamId": "gt2023",
           "team": "GT 2023",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "major:194c5f557f9f233ff918",
@@ -18219,7 +20365,9 @@ window.HBSTV_DATABASE = {
           "teamId": "gt2023",
           "team": "GT 2023",
           "major": true,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S+"
         },
         {
           "id": "2022:llpstrikeonesfive",
@@ -18228,7 +20376,9 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LLP",
+          "tier": "1"
         },
         {
           "id": "2022:seltournament",
@@ -18237,7 +20387,9 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "SEL",
+          "tier": "1"
         },
         {
           "id": "2021:clutcherssone",
@@ -18246,16 +20398,20 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "CLUTCHERS",
+          "tier": "1"
         },
         {
           "id": "2021:mundial",
-          "title": "MUNDIAL 2021",
+          "title": "LHA | MUNDIAL 2021",
           "year": 2021,
           "teamId": "selecaobr2021",
           "team": "SELEÇÃO BR 2021",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LHA",
+          "tier": "S"
         },
         {
           "id": "2021:riseleaderssone",
@@ -18264,7 +20420,9 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "RISE LEADERS",
+          "tier": "1"
         },
         {
           "id": "2021:suvohloftuscups2",
@@ -18273,7 +20431,9 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "SUVOH",
+          "tier": "S"
         },
         {
           "id": "major:007759b02a7d7543b0a1",
@@ -18282,7 +20442,9 @@ window.HBSTV_DATABASE = {
           "teamId": "teaminfinity",
           "team": "Team Infinity",
           "major": true,
-          "source": "major-history"
+          "source": "major-history",
+          "organizer": "SUVOH",
+          "tier": "S+"
         },
         {
           "id": "2020:gseproleague",
@@ -18291,7 +20453,9 @@ window.HBSTV_DATABASE = {
           "teamId": "pentaesports",
           "team": "PENTA eSports",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2020:gsetour",
@@ -18300,7 +20464,9 @@ window.HBSTV_DATABASE = {
           "teamId": "pentaesports",
           "team": "PENTA eSports",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2020:tslmundial",
@@ -18309,7 +20475,9 @@ window.HBSTV_DATABASE = {
           "teamId": "selecaobr2020",
           "team": "SELEÇÃO BR 2020",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "major:7713f3c1b8fa50d7e849",
@@ -18318,7 +20486,9 @@ window.HBSTV_DATABASE = {
           "teamId": "gc2019",
           "team": "GC 2019",
           "major": true,
-          "source": "major-history"
+          "source": "major-history",
+          "organizer": "GSE",
+          "tier": "S+"
         },
         {
           "id": "2019:gsehpls3",
@@ -18327,7 +20497,9 @@ window.HBSTV_DATABASE = {
           "teamId": "tsy2019",
           "team": "TSY",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:gseproleague",
@@ -18336,7 +20508,9 @@ window.HBSTV_DATABASE = {
           "teamId": "tsy2019",
           "team": "TSY",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:gsetourii",
@@ -18345,7 +20519,9 @@ window.HBSTV_DATABASE = {
           "teamId": "tsy2019",
           "team": "TSY",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:gsetuessone",
@@ -18354,7 +20530,9 @@ window.HBSTV_DATABASE = {
           "teamId": "tsy2019",
           "team": "TSY",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:tslforcefield",
@@ -18363,7 +20541,9 @@ window.HBSTV_DATABASE = {
           "teamId": "tecz2019",
           "team": "TECZ 2019",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [
@@ -18372,56 +20552,72 @@ window.HBSTV_DATABASE = {
           "title": "LLP | STRIKE ONE SEASON 3",
           "year": 2022,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LLP",
+          "tier": "1"
         },
         {
           "id": "2022:seltournament",
           "title": "SEL | TOURNAMENT",
           "year": 2022,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "SEL",
+          "tier": "1"
         },
         {
           "id": "2021:clutcherssone",
           "title": "CLUTCHERS | SEASON ONE",
           "year": 2021,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "CLUTCHERS",
+          "tier": "1"
         },
         {
           "id": "major:7713f3c1b8fa50d7e849",
           "title": "GSE | Brasil Extreme Masters MAJOR",
           "year": 2019,
           "major": true,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S+"
         },
         {
           "id": "2019:gsehpls3",
           "title": "GSE | Hardness Pro League Season 3",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:gsetourii",
           "title": "GSE | Tour II 2019",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:gsetuessone",
           "title": "GSE | TUES Season 1",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:tslforcefield",
           "title": "TSL | Force Field League",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "evps": [
@@ -18430,50 +20626,66 @@ window.HBSTV_DATABASE = {
           "title": "BCN | Strike Cup 2026",
           "year": 2026,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnchallengerschampionship",
           "title": "BCN | CHALLENGERS CHAMPIONSHIP",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:gzalphacup",
           "title": "GZ | ALPHA CUP",
           "year": 2024,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GAMEZONE",
+          "tier": "1"
         },
         {
           "id": "2023:gzgtrleague",
           "title": "GAMEZONE | GTR LEAGUE",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "GAMEZONE",
+          "tier": "1"
         },
         {
           "id": "2023:ranksdreamhack",
           "title": "RANK S | DREAM HACK BRAZIL",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         },
         {
           "id": "2023:ranksinvitational",
           "title": "RANK S | INVITATIONAL LEAGUE 2023",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         },
         {
           "id": "2023:tslblaststrikeleague",
           "title": "TSL | BLAST STRIKE LEAGUE",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "major:194c5f557f9f233ff918",
           "title": "WHL | Major",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S+"
         },
         {
           "id": "major:007759b02a7d7543b0a1",
@@ -18481,70 +20693,90 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "source": "major-history",
           "sourceImage": "assets/archive/007759b02a7d7543b0a1.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "SUVOH",
+          "tier": "S+"
         },
         {
           "id": "2020:acecup",
           "title": "ACE | Cup Season 1",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "ACE",
+          "tier": "S"
         },
         {
           "id": "2020:elgbschampionship",
           "title": "ELG | BS Championship",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "ELG",
+          "tier": "S"
         },
         {
           "id": "2020:gseproleague",
           "title": "GSE | Pro League Season 3",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2020:gsetour",
           "title": "GSE | Tour III",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2020:lcbproleague",
           "title": "LCB | Pro League",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LCB",
+          "tier": "S"
         },
         {
           "id": "2020:tslrenovatedgameleague",
           "title": "TSL | Renovated Game League",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2019:gseevolutionchampionshipi",
           "title": "GSE | Evolution Championship I",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:gseevolutionchampionshipii",
           "title": "GSE | Evolution Championship II",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:tslcbbs30",
           "title": "TSL | CBBS 3.0",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "rankings": [
@@ -18610,7 +20842,8 @@ window.HBSTV_DATABASE = {
           "year": 2019,
           "organizer": "GSE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "major:7713f3c1b8fa50d7e849",
@@ -18618,7 +20851,8 @@ window.HBSTV_DATABASE = {
           "year": 2019,
           "organizer": "GSE",
           "major": true,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S+"
         },
         {
           "id": "2019:gsetourii",
@@ -18626,7 +20860,8 @@ window.HBSTV_DATABASE = {
           "year": 2019,
           "organizer": "GSE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "hof:2019:GSE:proleague",
@@ -18642,7 +20877,8 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2020:tslrenovatedgameleague",
@@ -18650,15 +20886,17 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2020:mawares",
-          "title": "MAWARE | Season",
+          "title": "MAWARE | Season ONE",
           "year": 2020,
           "organizer": "MAWARE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "hof:2020:GSE:proleague",
@@ -18674,7 +20912,8 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "organizer": "ACE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2020:lcbproleague",
@@ -18682,7 +20921,8 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "organizer": "LCB",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2020:gsetour",
@@ -18690,7 +20930,8 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "organizer": "GSE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2020:tslmjonircup",
@@ -18698,7 +20939,8 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2021:clutcherssone",
@@ -18706,7 +20948,8 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "organizer": "CLUTCHERS",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "1"
         },
         {
           "id": "2021:riseleaderssone",
@@ -18714,7 +20957,8 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "organizer": "RISE LEADERS",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "1"
         },
         {
           "id": "major:007759b02a7d7543b0a1",
@@ -18722,7 +20966,8 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "organizer": "SUVOH",
           "major": true,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S+"
         },
         {
           "id": "2023:tslblaststrikeleague",
@@ -18730,7 +20975,8 @@ window.HBSTV_DATABASE = {
           "year": 2023,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "major:194c5f557f9f233ff918",
@@ -18738,7 +20984,8 @@ window.HBSTV_DATABASE = {
           "year": 2023,
           "organizer": "WHL",
           "major": true,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S+"
         },
         {
           "id": "2024:gzalphacup",
@@ -18746,7 +20993,8 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "organizer": "GAMEZONE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "1"
         },
         {
           "id": "2025:bcnchallengerschampionship",
@@ -18754,7 +21002,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "BCN",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         }
       ],
       "topFiveTeams": [
@@ -18867,7 +21116,9 @@ window.HBSTV_DATABASE = {
           "teamId": "gt2023",
           "team": "GT 2023",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "major:194c5f557f9f233ff918",
@@ -18876,7 +21127,9 @@ window.HBSTV_DATABASE = {
           "teamId": "gt2023",
           "team": "GT 2023",
           "major": true,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S+"
         },
         {
           "id": "2022:llpstrikeonesfive",
@@ -18885,7 +21138,9 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LLP",
+          "tier": "1"
         },
         {
           "id": "2022:seltournament",
@@ -18894,7 +21149,9 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "SEL",
+          "tier": "1"
         },
         {
           "id": "2021:clutcherssone",
@@ -18903,16 +21160,20 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "CLUTCHERS",
+          "tier": "1"
         },
         {
           "id": "2021:mundial",
-          "title": "MUNDIAL 2021",
+          "title": "LHA | MUNDIAL 2021",
           "year": 2021,
           "teamId": "selecaobr2021",
           "team": "SELEÇÃO BR 2021",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LHA",
+          "tier": "S"
         },
         {
           "id": "2021:riseleaderssone",
@@ -18921,7 +21182,9 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "RISE LEADERS",
+          "tier": "1"
         },
         {
           "id": "2021:suvohloftuscups2",
@@ -18930,7 +21193,9 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "SUVOH",
+          "tier": "S"
         },
         {
           "id": "2020:ebss1",
@@ -18939,7 +21204,9 @@ window.HBSTV_DATABASE = {
           "teamId": "ibp",
           "team": "IBP",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "EBS",
+          "tier": "1"
         }
       ],
       "mvps": [],
@@ -18948,7 +21215,9 @@ window.HBSTV_DATABASE = {
           "id": "2023:whlztournoment",
           "title": "WHL | Z TOURNOMENT",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         }
       ],
       "rankings": [
@@ -19060,7 +21329,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "ESL",
+          "tier": "2"
         },
         {
           "id": "2022:lcleaguecups2tier2",
@@ -19069,7 +21340,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LC",
+          "tier": "2"
         },
         {
           "id": "2022:lhatorneiolatino",
@@ -19078,7 +21351,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LHA",
+          "tier": "1"
         },
         {
           "id": "2021:brbrasileirotier2",
@@ -19087,7 +21362,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "BR",
+          "tier": "2"
         },
         {
           "id": "2021:cpchampionspremiertier2",
@@ -19096,16 +21373,20 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "CP",
+          "tier": "2"
         },
         {
           "id": "2021:mundial",
-          "title": "MUNDIAL 2021",
+          "title": "LHA | MUNDIAL 2021",
           "year": 2021,
           "teamId": "selecaobr2021",
           "team": "SELEÇÃO BR 2021",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LHA",
+          "tier": "S"
         },
         {
           "id": "major:007759b02a7d7543b0a1",
@@ -19114,7 +21395,9 @@ window.HBSTV_DATABASE = {
           "teamId": "teaminfinity",
           "team": "Team Infinity",
           "major": true,
-          "source": "major-history"
+          "source": "major-history",
+          "organizer": "SUVOH",
+          "tier": "S+"
         },
         {
           "id": "2020:gsetour",
@@ -19123,7 +21406,9 @@ window.HBSTV_DATABASE = {
           "teamId": "pentaesports",
           "team": "PENTA eSports",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2020:tslmundial",
@@ -19132,7 +21417,9 @@ window.HBSTV_DATABASE = {
           "teamId": "selecaobr2020",
           "team": "SELEÇÃO BR 2020",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2019:gsehpls3",
@@ -19141,7 +21428,9 @@ window.HBSTV_DATABASE = {
           "teamId": "tsy2019",
           "team": "TSY",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:gselocstarsleaguei",
@@ -19150,7 +21439,9 @@ window.HBSTV_DATABASE = {
           "teamId": "s8",
           "team": "S8",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         }
       ],
       "mvps": [
@@ -19159,86 +21450,110 @@ window.HBSTV_DATABASE = {
           "title": "PNL | Peninsula Cup",
           "year": 2021,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "PNL",
+          "tier": "1"
         },
         {
           "id": "2020:gsetour",
           "title": "GSE | Tour III",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         }
       ],
       "evps": [
         {
           "id": "2021:gsemasters",
-          "title": "GSE | Masters Inverno",
+          "title": "GSE | Masters Inverno 2021",
           "year": 2021,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "major:4ed7f41456f8697e77c6",
           "title": "GSE | MAJOR Adrenaline",
           "year": 2020,
           "major": true,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S+"
         },
         {
           "id": "2020:gsemastersinverno",
-          "title": "GSE | Masters Inverno",
+          "title": "GSE | Masters Inverno 2020",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2020:gseproleague",
           "title": "GSE | Pro League Season 3",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2020:tslrenovatedgameleague",
           "title": "TSL | Renovated Game League",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2019:gseevolutionchampionshipii",
           "title": "GSE | Evolution Championship II",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:gsehpls3",
           "title": "GSE | Hardness Pro League Season 3",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:gseproleague",
           "title": "GSE | Pro League Season 2",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:gsetoc",
           "title": "GSE | TOC 3.0",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         },
         {
           "id": "2019:gsetourii",
           "title": "GSE | Tour II 2019",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         }
       ],
       "rankings": [
@@ -19275,7 +21590,8 @@ window.HBSTV_DATABASE = {
           "year": 2019,
           "organizer": "GSE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "hof:2019:GSE:hplseason3",
@@ -19299,7 +21615,8 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "organizer": "ACE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2020:lcbproleague",
@@ -19307,7 +21624,8 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "organizer": "LCB",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2020:gsetour",
@@ -19315,7 +21633,8 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "organizer": "GSE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2020:tslmjonircup",
@@ -19323,15 +21642,17 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2021:gsemasters",
-          "title": "GSE | Masters Inverno",
+          "title": "GSE | Masters Inverno 2021",
           "year": 2021,
           "organizer": "GSE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2021:pnlpeninsulacup",
@@ -19339,7 +21660,8 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "organizer": "PNL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "1"
         },
         {
           "id": "2021:lcbproleague",
@@ -19347,15 +21669,17 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "organizer": "LCB",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
-          "id": "hof:2021:LCB:masters20",
-          "title": "LCB | MASTERS 2.0 2021",
+          "id": "2021:lcbmasterss2",
+          "title": "LCB | Masters Season 2",
           "year": 2021,
           "organizer": "LCB",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "major:007759b02a7d7543b0a1",
@@ -19363,7 +21687,8 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "organizer": "SUVOH",
           "major": true,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S+"
         },
         {
           "id": "hof:2023:LCB:summerchampioship",
@@ -19419,7 +21744,9 @@ window.HBSTV_DATABASE = {
           "teamId": "fenix",
           "team": "FENIX",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GBL",
+          "tier": "1"
         }
       ],
       "mvps": [],
@@ -19483,7 +21810,9 @@ window.HBSTV_DATABASE = {
           "teamId": "go",
           "team": "GO",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2018:tslextrememasters",
@@ -19492,7 +21821,9 @@ window.HBSTV_DATABASE = {
           "teamId": "crazyshadows",
           "team": "CSR 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2018:tslmajorcupoctober",
@@ -19501,7 +21832,9 @@ window.HBSTV_DATABASE = {
           "teamId": "crazyshadows",
           "team": "CSR 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2017:tslmajorcup",
@@ -19510,7 +21843,9 @@ window.HBSTV_DATABASE = {
           "teamId": "pir4tas",
           "team": "PIR4TAS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -19520,14 +21855,18 @@ window.HBSTV_DATABASE = {
           "title": "TSL | Brasil extreme Masters 2018",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2018:tslhardnesleague",
           "title": "TSL | Hardness Pro League",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "rankings": [
@@ -19590,7 +21929,9 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "source": "major-history",
           "sourceImage": "assets/archive/86ed67893904be137a59.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "rankings": [],
@@ -19629,7 +21970,9 @@ window.HBSTV_DATABASE = {
           "teamId": "ibp",
           "team": "IBP",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "EBS",
+          "tier": "1"
         },
         {
           "id": "2020:tslmundialclubs",
@@ -19638,7 +21981,9 @@ window.HBSTV_DATABASE = {
           "teamId": "st",
           "team": "SAINTS TEAM",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -19694,16 +22039,20 @@ window.HBSTV_DATABASE = {
           "teamId": "i2n",
           "team": "I2N",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2023:g3xcups2",
-          "title": "G3X | CUP SEASON 2 2023",
+          "title": "G3X | CUP Season 2 2023",
           "year": 2023,
           "teamId": "controlz",
           "team": "CONTROL Z",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "G3X",
+          "tier": "1"
         },
         {
           "id": "2021:brbrasileirotier2",
@@ -19712,7 +22061,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "BR",
+          "tier": "2"
         }
       ],
       "mvps": [],
@@ -19744,7 +22095,9 @@ window.HBSTV_DATABASE = {
           "title": "SEL | Tournoment Season 2",
           "year": 2022,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "SEL",
+          "tier": "1"
         }
       ],
       "rankings": [],
@@ -19800,7 +22153,9 @@ window.HBSTV_DATABASE = {
           "teamId": "less",
           "team": "LESS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2026:strikehubmasters",
@@ -19809,7 +22164,9 @@ window.HBSTV_DATABASE = {
           "teamId": "less",
           "team": "LESS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "StrikeHub",
+          "tier": "S"
         },
         {
           "id": "2025:whlleagues2",
@@ -19818,7 +22175,9 @@ window.HBSTV_DATABASE = {
           "teamId": "exeteam",
           "team": "EXE Team",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "WHL",
+          "tier": "S"
         },
         {
           "id": "2023:ranksworlds",
@@ -19827,7 +22186,9 @@ window.HBSTV_DATABASE = {
           "teamId": "svicious",
           "team": "Svicious",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         }
       ],
       "mvps": [
@@ -19835,7 +22196,9 @@ window.HBSTV_DATABASE = {
           "id": "2023:ranksworlds",
           "title": "RANK S | WORLDS 2023",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         }
       ],
       "evps": [
@@ -19843,19 +22206,25 @@ window.HBSTV_DATABASE = {
           "id": "2023:gzgtrleague",
           "title": "GAMEZONE | GTR LEAGUE",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "GAMEZONE",
+          "tier": "1"
         },
         {
           "id": "major:67b535053e8ba3d242da",
           "title": "RANK S | Major",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S+"
         },
         {
           "id": "2023:tslblaststrikeleague",
           "title": "TSL | BLAST STRIKE LEAGUE",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "rankings": [
@@ -19949,7 +22318,9 @@ window.HBSTV_DATABASE = {
           "teamId": "gc2019",
           "team": "GC 2019",
           "major": true,
-          "source": "major-history"
+          "source": "major-history",
+          "organizer": "GSE",
+          "tier": "S+"
         },
         {
           "id": "2019:gsehpls3",
@@ -19958,7 +22329,9 @@ window.HBSTV_DATABASE = {
           "teamId": "tsy2019",
           "team": "TSY",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2017:tslmajorcup",
@@ -19967,7 +22340,9 @@ window.HBSTV_DATABASE = {
           "teamId": "pir4tas",
           "team": "PIR4TAS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "mvps": [
@@ -19976,7 +22351,9 @@ window.HBSTV_DATABASE = {
           "title": "GSE | Evolution Championship I",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         }
       ],
       "evps": [
@@ -19985,7 +22362,9 @@ window.HBSTV_DATABASE = {
           "title": "TSL | CBBS 3.0",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "rankings": [
@@ -20059,7 +22438,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "BZ",
+          "tier": "2"
         },
         {
           "id": "2020:pcpredatorchampionstier2",
@@ -20068,7 +22449,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "PC",
+          "tier": "2"
         }
       ],
       "mvps": [],
@@ -20101,7 +22484,9 @@ window.HBSTV_DATABASE = {
           "teamId": "rs4",
           "team": "RS4",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS x BSTV",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -20125,7 +22510,9 @@ window.HBSTV_DATABASE = {
           "id": "2024:xmsxbstvewcproleague",
           "title": "XMS x BSTV | EWC PRO LEAGUE",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS x BSTV",
+          "tier": "S+"
         }
       ],
       "rankings": [],
@@ -20156,7 +22543,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "XMS",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -20208,7 +22597,9 @@ window.HBSTV_DATABASE = {
           "teamId": "aura",
           "team": "AURA",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:gznewage",
@@ -20217,7 +22608,9 @@ window.HBSTV_DATABASE = {
           "teamId": "aura",
           "team": "AURA",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2023:ranksdreamhack",
@@ -20226,7 +22619,9 @@ window.HBSTV_DATABASE = {
           "teamId": "chaos",
           "team": "Chaos",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         },
         {
           "id": "2023:ranksinvitational",
@@ -20235,7 +22630,9 @@ window.HBSTV_DATABASE = {
           "teamId": "chaos",
           "team": "Chaos",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         },
         {
           "id": "major:67b535053e8ba3d242da",
@@ -20244,7 +22641,9 @@ window.HBSTV_DATABASE = {
           "teamId": "chaos",
           "team": "Chaos",
           "major": true,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S+"
         },
         {
           "id": "2023:whlesls2",
@@ -20253,7 +22652,9 @@ window.HBSTV_DATABASE = {
           "teamId": "chaos",
           "team": "Chaos",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -20262,43 +22663,57 @@ window.HBSTV_DATABASE = {
           "id": "2024:gznewage",
           "title": "GAMEZONE | NEW AGE",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2024:gzproseriesleagues3",
           "title": "GAMEZONE | PRO SERIES LEAGUE SEASON 3",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2024:gblstarscups2",
           "title": "GBL | STARS CUP SEASON 2",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GBL",
+          "tier": "1"
         },
         {
           "id": "2024:premierpremierleaguea",
           "title": "PREMIER | PREMIER LEAGUE A",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "PREMIER",
+          "tier": "S"
         },
         {
           "id": "2023:ranksinvitational",
           "title": "RANK S | INVITATIONAL LEAGUE 2023",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         },
         {
           "id": "major:67b535053e8ba3d242da",
           "title": "RANK S | Major",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S+"
         },
         {
           "id": "2023:whlesls2",
           "title": "WHL | ELETRONIC SPORTS LEAGUE SEASON 2",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         }
       ],
       "rankings": [
@@ -20441,16 +22856,20 @@ window.HBSTV_DATABASE = {
           "teamId": "pure",
           "team": "PURE",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GTR",
+          "tier": "1"
         },
         {
           "id": "2021:mundial",
-          "title": "MUNDIAL 2021",
+          "title": "LHA | MUNDIAL 2021",
           "year": 2021,
           "teamId": "selecaobr2021",
           "team": "SELEÇÃO BR 2021",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LHA",
+          "tier": "S"
         },
         {
           "id": "major:007759b02a7d7543b0a1",
@@ -20459,7 +22878,9 @@ window.HBSTV_DATABASE = {
           "teamId": "teaminfinity",
           "team": "Team Infinity",
           "major": true,
-          "source": "major-history"
+          "source": "major-history",
+          "organizer": "SUVOH",
+          "tier": "S+"
         },
         {
           "id": "2020:gseproleague",
@@ -20468,7 +22889,9 @@ window.HBSTV_DATABASE = {
           "teamId": "pentaesports",
           "team": "PENTA eSports",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2020:tslmundial",
@@ -20477,7 +22900,9 @@ window.HBSTV_DATABASE = {
           "teamId": "selecaobr2020",
           "team": "SELEÇÃO BR 2020",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2019:gsetobss3",
@@ -20486,7 +22911,9 @@ window.HBSTV_DATABASE = {
           "teamId": "thunderzgaming",
           "team": "THUNDERZ GAMING",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         },
         {
           "id": "2019:gsetoc",
@@ -20495,7 +22922,9 @@ window.HBSTV_DATABASE = {
           "teamId": "thunderzgaming",
           "team": "THUNDERZ GAMING",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         },
         {
           "id": "2019:gsetuess2",
@@ -20504,7 +22933,9 @@ window.HBSTV_DATABASE = {
           "teamId": "thunderzgaming",
           "team": "THUNDERZ GAMING",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         }
       ],
       "mvps": [
@@ -20513,7 +22944,9 @@ window.HBSTV_DATABASE = {
           "title": "LCB | Pro League",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LCB",
+          "tier": "S"
         }
       ],
       "evps": [
@@ -20521,21 +22954,27 @@ window.HBSTV_DATABASE = {
           "id": "2024:gzproseriesleague",
           "title": "GAMEZONE | PRO SERIES LEAGUE",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2024:gzalphacup",
           "title": "GZ | ALPHA CUP",
           "year": 2024,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GAMEZONE",
+          "tier": "1"
         },
         {
           "id": "2021:gsemasters",
-          "title": "GSE | Masters Inverno",
+          "title": "GSE | Masters Inverno 2021",
           "year": 2021,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "major:007759b02a7d7543b0a1",
@@ -20543,56 +22982,72 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "source": "major-history",
           "sourceImage": "assets/archive/007759b02a7d7543b0a1.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "SUVOH",
+          "tier": "S+"
         },
         {
           "id": "2020:acecup",
           "title": "ACE | Cup Season 1",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "ACE",
+          "tier": "S"
         },
         {
           "id": "2020:elgbschampionship",
           "title": "ELG | BS Championship",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "ELG",
+          "tier": "S"
         },
         {
           "id": "major:4ed7f41456f8697e77c6",
           "title": "GSE | MAJOR Adrenaline",
           "year": 2020,
           "major": true,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S+"
         },
         {
           "id": "2020:gseproleague",
           "title": "GSE | Pro League Season 3",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:gsetobss3",
           "title": "GSE | TOBS Season 3",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         },
         {
           "id": "2019:gsetoc",
           "title": "GSE | TOC 3.0",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         },
         {
           "id": "2019:gsetuess2",
           "title": "GSE | TUES Season 2",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         }
       ],
       "rankings": [
@@ -20628,7 +23083,8 @@ window.HBSTV_DATABASE = {
           "year": 2019,
           "organizer": "GSE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "1"
         },
         {
           "id": "2019:gsetuess2",
@@ -20636,7 +23092,8 @@ window.HBSTV_DATABASE = {
           "year": 2019,
           "organizer": "GSE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "hof:2019:GSE:tobsiii",
@@ -20652,7 +23109,8 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2020:tslrenovatedgameleague",
@@ -20660,15 +23118,17 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2020:mawares",
-          "title": "MAWARE | Season",
+          "title": "MAWARE | Season ONE",
           "year": 2020,
           "organizer": "MAWARE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "hof:2020:GSE:proleague",
@@ -20684,7 +23144,8 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "organizer": "ACE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2020:lcbproleague",
@@ -20692,7 +23153,8 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "organizer": "LCB",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2020:gsetour",
@@ -20700,7 +23162,8 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "organizer": "GSE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2020:tslmjonircup",
@@ -20708,15 +23171,17 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2021:gsemasters",
-          "title": "GSE | Masters Inverno",
+          "title": "GSE | Masters Inverno 2021",
           "year": 2021,
           "organizer": "GSE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2021:pnlpeninsulacup",
@@ -20724,7 +23189,8 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "organizer": "PNL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "1"
         },
         {
           "id": "2021:lcbproleague",
@@ -20732,15 +23198,17 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "organizer": "LCB",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
-          "id": "hof:2021:LCB:masters20",
-          "title": "LCB | MASTERS 2.0 2021",
+          "id": "2021:lcbmasterss2",
+          "title": "LCB | Masters Season 2",
           "year": 2021,
           "organizer": "LCB",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "major:007759b02a7d7543b0a1",
@@ -20748,7 +23216,8 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "organizer": "SUVOH",
           "major": true,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S+"
         },
         {
           "id": "hof:2023:XMS:league",
@@ -20764,7 +23233,8 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "organizer": "GAMEZONE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "1"
         }
       ],
       "topFiveTeams": [
@@ -20862,16 +23332,20 @@ window.HBSTV_DATABASE = {
           "teamId": "pure",
           "team": "PURE",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GTR",
+          "tier": "1"
         },
         {
           "id": "2020:elitestrike",
-          "title": "? | Elite Strike 2020",
+          "title": "ES | Elite Strike 2020",
           "year": 2020,
           "teamId": "vanx",
           "team": "VANX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "ES",
+          "tier": "1"
         },
         {
           "id": "2020:gseevolutionchampionship",
@@ -20880,7 +23354,9 @@ window.HBSTV_DATABASE = {
           "teamId": "vanx",
           "team": "VANX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "major:4ed7f41456f8697e77c6",
@@ -20889,25 +23365,31 @@ window.HBSTV_DATABASE = {
           "teamId": "astralis",
           "team": "AST 2020",
           "major": true,
-          "source": "major-history"
+          "source": "major-history",
+          "organizer": "GSE",
+          "tier": "S+"
         },
         {
           "id": "2020:gsemastersinverno",
-          "title": "GSE | Masters Inverno",
+          "title": "GSE | Masters Inverno 2020",
           "year": 2020,
           "teamId": "crz",
           "team": "CRZ",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2020:gsetuescup",
-          "title": "GSE | TUES CUP 2020",
+          "title": "GSE | TUES 2020",
           "year": 2020,
           "teamId": "vanx",
           "team": "VANX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2020:suvohloftuscup",
@@ -20916,7 +23398,9 @@ window.HBSTV_DATABASE = {
           "teamId": "vanx",
           "team": "VANX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "SUVOH",
+          "tier": "S"
         },
         {
           "id": "2020:tslcbbs40",
@@ -20925,7 +23409,9 @@ window.HBSTV_DATABASE = {
           "teamId": "chaos2020",
           "team": "CHAOS 2020",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -20935,28 +23421,36 @@ window.HBSTV_DATABASE = {
           "title": "ACE | Cup Season 1",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "ACE",
+          "tier": "S"
         },
         {
           "id": "major:4ed7f41456f8697e77c6",
           "title": "GSE | MAJOR Adrenaline",
           "year": 2020,
           "major": true,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S+"
         },
         {
           "id": "2020:gsemastersinverno",
-          "title": "GSE | Masters Inverno",
+          "title": "GSE | Masters Inverno 2020",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2020:gseproleague",
           "title": "GSE | Pro League Season 3",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         }
       ],
       "rankings": [
@@ -21038,7 +23532,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sdpinterlude",
           "team": "SDP Interlude",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:llpstrikeones4",
@@ -21047,7 +23543,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sdpinterlude",
           "team": "SDP Interlude",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "LLP",
+          "tier": "S"
         },
         {
           "id": "2023:gtrsuperleague",
@@ -21056,7 +23554,9 @@ window.HBSTV_DATABASE = {
           "teamId": "fnx",
           "team": "FNX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GTR",
+          "tier": "1"
         },
         {
           "id": "2023:lcbchampionship",
@@ -21065,7 +23565,9 @@ window.HBSTV_DATABASE = {
           "teamId": "fnx",
           "team": "FNX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LCB",
+          "tier": "S"
         },
         {
           "id": "2023:lnelancup",
@@ -21074,7 +23576,9 @@ window.HBSTV_DATABASE = {
           "teamId": "fnx",
           "team": "FNX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LNE",
+          "tier": "S"
         },
         {
           "id": "2023:tslblaststrikeleague",
@@ -21083,7 +23587,9 @@ window.HBSTV_DATABASE = {
           "teamId": "gt2023",
           "team": "GT 2023",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "major:194c5f557f9f233ff918",
@@ -21092,7 +23598,9 @@ window.HBSTV_DATABASE = {
           "teamId": "gt2023",
           "team": "GT 2023",
           "major": true,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S+"
         },
         {
           "id": "2022:esleslcuptier2",
@@ -21101,7 +23609,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "ESL",
+          "tier": "2"
         },
         {
           "id": "2022:lcleaguecups2tier2",
@@ -21110,7 +23620,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LC",
+          "tier": "2"
         },
         {
           "id": "2022:lhatorneiolatino",
@@ -21119,7 +23631,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LHA",
+          "tier": "1"
         },
         {
           "id": "2021:cpchampionspremiertier2",
@@ -21128,7 +23642,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "CP",
+          "tier": "2"
         },
         {
           "id": "2020:bzblackzonetier2",
@@ -21137,16 +23653,20 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "BZ",
+          "tier": "2"
         },
         {
           "id": "2020:gsemastersinverno",
-          "title": "GSE | Masters Inverno",
+          "title": "GSE | Masters Inverno 2020",
           "year": 2020,
           "teamId": "crz",
           "team": "CRZ",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2020:pcpredatorchampionstier2",
@@ -21155,7 +23675,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "PC",
+          "tier": "2"
         }
       ],
       "mvps": [],
@@ -21164,14 +23686,18 @@ window.HBSTV_DATABASE = {
           "id": "2024:llpstrikeones4",
           "title": "LLP | STRIKE ONE SEASON 4",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "LLP",
+          "tier": "S"
         },
         {
           "id": "2020:gsemastersinverno",
-          "title": "GSE | Masters Inverno",
+          "title": "GSE | Masters Inverno 2020",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -21249,7 +23775,9 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LLP",
+          "tier": "1"
         },
         {
           "id": "2022:seltournament",
@@ -21258,7 +23786,9 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "SEL",
+          "tier": "1"
         },
         {
           "id": "2021:clutcherssone",
@@ -21267,7 +23797,9 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "CLUTCHERS",
+          "tier": "1"
         },
         {
           "id": "2021:riseleaderssone",
@@ -21276,7 +23808,9 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "RISE LEADERS",
+          "tier": "1"
         },
         {
           "id": "2021:suvohloftuscups2",
@@ -21285,7 +23819,9 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "SUVOH",
+          "tier": "S"
         },
         {
           "id": "2020:gseproleague",
@@ -21294,7 +23830,9 @@ window.HBSTV_DATABASE = {
           "teamId": "pentaesports",
           "team": "PENTA eSports",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2020:tslmundial",
@@ -21303,7 +23841,9 @@ window.HBSTV_DATABASE = {
           "teamId": "selecaobr2020",
           "team": "SELEÇÃO BR 2020",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2020:tslmundialclubs",
@@ -21312,44 +23852,56 @@ window.HBSTV_DATABASE = {
           "teamId": "st",
           "team": "SAINTS TEAM",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [
         {
           "id": "2021:mundial",
-          "title": "MUNDIAL 2021",
+          "title": "LHA | MUNDIAL 2021",
           "year": 2021,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LHA",
+          "tier": "S"
         },
         {
           "id": "2020:gseproleague",
           "title": "GSE | Pro League Season 3",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2020:tslmundial",
           "title": "TSL | MUNDIAL 2020",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2020:tslmundialclubs",
           "title": "TSL | MUNDIAL CLUBS 2020",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2020:tslnodus",
           "title": "TSL | Nodus",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "evps": [
@@ -21358,28 +23910,36 @@ window.HBSTV_DATABASE = {
           "title": "ACE | Cup Season 1",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "ACE",
+          "tier": "S"
         },
         {
           "id": "2020:gsetour",
           "title": "GSE | Tour III",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2020:mawares",
-          "title": "MAWARE | Season",
+          "title": "MAWARE | Season ONE",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "MAWARE",
+          "tier": "S"
         },
         {
           "id": "2020:tslrenovatedgameleague",
           "title": "TSL | Renovated Game League",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "major:7713f3c1b8fa50d7e849",
@@ -21387,14 +23947,18 @@ window.HBSTV_DATABASE = {
           "year": 2019,
           "source": "major-history",
           "sourceImage": "assets/archive/7713f3c1b8fa50d7e849.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "GSE",
+          "tier": "S+"
         },
         {
           "id": "2019:gseevolutionchampionshipiiminor",
           "title": "GSE | Evolution Championship II MINOR",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         }
       ],
       "rankings": [
@@ -21437,7 +24001,8 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2020:tslnodus",
@@ -21445,7 +24010,8 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2020:tslrenovatedgameleague",
@@ -21453,7 +24019,8 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "hof:2020:GSE:proleague",
@@ -21485,7 +24052,8 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "organizer": "CLUTCHERS",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "1"
         },
         {
           "id": "2021:riseleaderssone",
@@ -21493,7 +24061,8 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "organizer": "RISE LEADERS",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "1"
         }
       ],
       "topFiveTeams": [
@@ -21631,12 +24200,14 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2024:gzgamingelite",
-          "title": "GAMEZONE | BRASIL GAMING ELITE",
+          "title": "GZ | Brasil Gaming Elite",
           "year": 2024,
           "teamId": "d2w",
           "team": "D2W",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2024:llpstrikeones4",
@@ -21645,7 +24216,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sdpinterlude",
           "team": "SDP Interlude",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "LLP",
+          "tier": "S"
         },
         {
           "id": "2024:premierpremierleaguea",
@@ -21654,7 +24227,9 @@ window.HBSTV_DATABASE = {
           "teamId": "sdpinterlude",
           "team": "SDP Interlude",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "PREMIER",
+          "tier": "S"
         },
         {
           "id": "2023:gtrnationalleague",
@@ -21663,7 +24238,9 @@ window.HBSTV_DATABASE = {
           "teamId": "pure",
           "team": "PURE",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GTR",
+          "tier": "1"
         },
         {
           "id": "major:007759b02a7d7543b0a1",
@@ -21672,7 +24249,9 @@ window.HBSTV_DATABASE = {
           "teamId": "teaminfinity",
           "team": "Team Infinity",
           "major": true,
-          "source": "major-history"
+          "source": "major-history",
+          "organizer": "SUVOH",
+          "tier": "S+"
         },
         {
           "id": "major:ba4b48dba7cb6e5526a7",
@@ -21681,7 +24260,9 @@ window.HBSTV_DATABASE = {
           "teamId": "razer",
           "team": "RAZER",
           "major": true,
-          "source": "major-history"
+          "source": "major-history",
+          "organizer": "TSL",
+          "tier": "S+"
         },
         {
           "id": "2018:tslmundial",
@@ -21690,7 +24271,9 @@ window.HBSTV_DATABASE = {
           "teamId": "selecaobr2018",
           "team": "SELEÇÃO BR 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2018:tslproleague",
@@ -21699,7 +24282,9 @@ window.HBSTV_DATABASE = {
           "teamId": "pentaesports2018",
           "team": "PENTA eSports 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2017:tslmajorcup",
@@ -21708,7 +24293,9 @@ window.HBSTV_DATABASE = {
           "teamId": "pir4tas",
           "team": "PIR4TAS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "mvps": [
@@ -21717,58 +24304,74 @@ window.HBSTV_DATABASE = {
           "title": "TSL | PRO LEAGUE",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "evps": [
         {
           "id": "2021:gsemasters",
-          "title": "GSE | Masters Inverno",
+          "title": "GSE | Masters Inverno 2021",
           "year": 2021,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2021:pnlpeninsulacup",
           "title": "PNL | Peninsula Cup",
           "year": 2021,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "PNL",
+          "tier": "1"
         },
         {
           "id": "2020:acecup",
           "title": "ACE | Cup Season 1",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "ACE",
+          "tier": "S"
         },
         {
           "id": "2020:elgbschampionship",
           "title": "ELG | BS Championship",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "ELG",
+          "tier": "S"
         },
         {
           "id": "2020:lcbproleague",
           "title": "LCB | Pro League",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LCB",
+          "tier": "S"
         },
         {
           "id": "2018:tslhardnesleague",
           "title": "TSL | Hardness Pro League",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2018:tslmajorcup",
           "title": "TSL | MAJOR CUP",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "major:ba4b48dba7cb6e5526a7",
@@ -21776,7 +24379,9 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "source": "major-history",
           "sourceImage": "assets/archive/ba4b48dba7cb6e5526a7.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "TSL",
+          "tier": "S+"
         },
         {
           "id": "major:188f48896736e07cbe4d",
@@ -21784,7 +24389,9 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "source": "major-history",
           "sourceImage": "assets/archive/188f48896736e07cbe4d.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "rankings": [
@@ -21830,7 +24437,8 @@ window.HBSTV_DATABASE = {
           "year": 2017,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S+"
         },
         {
           "id": "2018:tslhardnesleague",
@@ -21838,7 +24446,8 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2018:tslmajorcup",
@@ -21846,7 +24455,8 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "major:ba4b48dba7cb6e5526a7",
@@ -21854,7 +24464,8 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "organizer": "TSL",
           "major": true,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S+"
         },
         {
           "id": "2018:tslmundial",
@@ -21862,7 +24473,8 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2020:tslnodus",
@@ -21870,7 +24482,8 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2020:tslrenovatedgameleague",
@@ -21878,15 +24491,17 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2020:mawares",
-          "title": "MAWARE | Season",
+          "title": "MAWARE | Season ONE",
           "year": 2020,
           "organizer": "MAWARE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "hof:2020:GSE:proleague",
@@ -21902,7 +24517,8 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "organizer": "ACE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2020:lcbproleague",
@@ -21910,7 +24526,8 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "organizer": "LCB",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2020:gsetour",
@@ -21918,7 +24535,8 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "organizer": "GSE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2020:tslmjonircup",
@@ -21926,15 +24544,17 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2021:gsemasters",
-          "title": "GSE | Masters Inverno",
+          "title": "GSE | Masters Inverno 2021",
           "year": 2021,
           "organizer": "GSE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2021:pnlpeninsulacup",
@@ -21942,7 +24562,8 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "organizer": "PNL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "1"
         },
         {
           "id": "2021:lcbproleague",
@@ -21950,15 +24571,17 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "organizer": "LCB",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
-          "id": "hof:2021:LCB:masters20",
-          "title": "LCB | MASTERS 2.0 2021",
+          "id": "2021:lcbmasterss2",
+          "title": "LCB | Masters Season 2",
           "year": 2021,
           "organizer": "LCB",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "major:007759b02a7d7543b0a1",
@@ -21966,7 +24589,8 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "organizer": "SUVOH",
           "major": true,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S+"
         },
         {
           "id": "hof:2023:XMS:leaguecup",
@@ -21982,7 +24606,8 @@ window.HBSTV_DATABASE = {
           "year": 2023,
           "organizer": "GTR",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "1"
         },
         {
           "id": "2024:gzalphacup",
@@ -21990,15 +24615,17 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "organizer": "GAMEZONE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "1"
         },
         {
           "id": "2024:gzgamingelite",
-          "title": "GAMEZONE | BRASIL GAMING ELITE",
+          "title": "GZ | Brasil Gaming Elite",
           "year": 2024,
           "organizer": "GAMEZONE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2024:llpstrikeones4",
@@ -22006,7 +24633,8 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "organizer": "LLP",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         }
       ],
       "topFiveTeams": [
@@ -22078,7 +24706,9 @@ window.HBSTV_DATABASE = {
           "teamId": "astralis2018",
           "team": "AST 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -22119,7 +24749,9 @@ window.HBSTV_DATABASE = {
           "teamId": "csl",
           "team": "CSL",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BSG",
+          "tier": "S"
         },
         {
           "id": "2024:xmsxbstvdreammastersstarss2",
@@ -22128,7 +24760,9 @@ window.HBSTV_DATABASE = {
           "teamId": "vissionary",
           "team": "Vissionary",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS x BSTV",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -22179,7 +24813,9 @@ window.HBSTV_DATABASE = {
           "year": 2019,
           "source": "major-history",
           "sourceImage": "assets/archive/7713f3c1b8fa50d7e849.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "GSE",
+          "tier": "S+"
         }
       ],
       "rankings": [
@@ -22250,7 +24886,9 @@ window.HBSTV_DATABASE = {
           "teamId": "stompatopteam",
           "team": "STOMPA TOP TEAM",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         },
         {
           "id": "major:188f48896736e07cbe4d",
@@ -22259,7 +24897,9 @@ window.HBSTV_DATABASE = {
           "teamId": "gc2018",
           "team": "GC 2018",
           "major": true,
-          "source": "major-history"
+          "source": "major-history",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "mvps": [
@@ -22269,7 +24909,9 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "source": "major-history",
           "sourceImage": "assets/archive/188f48896736e07cbe4d.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "evps": [
@@ -22278,7 +24920,9 @@ window.HBSTV_DATABASE = {
           "title": "TSL | CBBS 2.0",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "rankings": [
@@ -22335,7 +24979,9 @@ window.HBSTV_DATABASE = {
           "teamId": "primeirocomando",
           "team": "PRIMEIRO COMANDO",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [
@@ -22344,7 +24990,9 @@ window.HBSTV_DATABASE = {
           "title": "TSL | NODUS LEAGUE",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "evps": [],
@@ -22385,7 +25033,9 @@ window.HBSTV_DATABASE = {
           "teamId": "bm",
           "team": "BM",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "LHA",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -22394,7 +25044,9 @@ window.HBSTV_DATABASE = {
           "id": "2023:lhaworldcupofclans",
           "title": "LHA | WORLD CUP OF CLANS",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "LHA",
+          "tier": "S+"
         }
       ],
       "rankings": [],
@@ -22426,7 +25078,9 @@ window.HBSTV_DATABASE = {
           "teamId": "dvl",
           "team": "DVL",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "ELG",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -22451,7 +25105,9 @@ window.HBSTV_DATABASE = {
           "title": "SEL | Tournoment Season 2",
           "year": 2022,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "SEL",
+          "tier": "1"
         }
       ],
       "rankings": [],
@@ -22482,7 +25138,9 @@ window.HBSTV_DATABASE = {
           "teamId": "v13",
           "team": "V13",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -22516,7 +25174,9 @@ window.HBSTV_DATABASE = {
           "teamId": "pentaesports2018",
           "team": "PENTA eSports 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -22550,7 +25210,9 @@ window.HBSTV_DATABASE = {
           "teamId": "c9",
           "team": "C9",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -22560,7 +25222,9 @@ window.HBSTV_DATABASE = {
           "title": "TSL | Hardness Pro League Season 2",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -22592,7 +25256,9 @@ window.HBSTV_DATABASE = {
           "teamId": "dvl",
           "team": "DVL",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "ELG",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -22629,12 +25295,14 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2020:elitestrike",
-          "title": "? | Elite Strike 2020",
+          "title": "ES | Elite Strike 2020",
           "year": 2020,
           "teamId": "vanx",
           "team": "VANX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "ES",
+          "tier": "1"
         },
         {
           "id": "2020:gseevolutionchampionship",
@@ -22643,16 +25311,20 @@ window.HBSTV_DATABASE = {
           "teamId": "vanx",
           "team": "VANX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2020:gsetuescup",
-          "title": "GSE | TUES CUP 2020",
+          "title": "GSE | TUES 2020",
           "year": 2020,
           "teamId": "vanx",
           "team": "VANX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2020:suvohloftuscup",
@@ -22661,7 +25333,9 @@ window.HBSTV_DATABASE = {
           "teamId": "vanx",
           "team": "VANX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "SUVOH",
+          "tier": "S"
         },
         {
           "id": "2020:tslcbbs40",
@@ -22670,7 +25344,9 @@ window.HBSTV_DATABASE = {
           "teamId": "chaos2020",
           "team": "CHAOS 2020",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -22762,7 +25438,9 @@ window.HBSTV_DATABASE = {
           "teamId": "tecz",
           "team": "TECZ 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         },
         {
           "id": "major:ba4b48dba7cb6e5526a7",
@@ -22771,7 +25449,9 @@ window.HBSTV_DATABASE = {
           "teamId": "razer",
           "team": "RAZER",
           "major": true,
-          "source": "major-history"
+          "source": "major-history",
+          "organizer": "TSL",
+          "tier": "S+"
         },
         {
           "id": "2018:tslmundial",
@@ -22780,7 +25460,9 @@ window.HBSTV_DATABASE = {
           "teamId": "selecaobr2018",
           "team": "SELEÇÃO BR 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2018:tslproleague",
@@ -22789,7 +25471,9 @@ window.HBSTV_DATABASE = {
           "teamId": "pentaesports2018",
           "team": "PENTA eSports 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [
@@ -22799,7 +25483,9 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "source": "major-history",
           "sourceImage": "assets/archive/ba4b48dba7cb6e5526a7.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "evps": [
@@ -22808,21 +25494,27 @@ window.HBSTV_DATABASE = {
           "title": "TSL | CBBS 2.0",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         },
         {
           "id": "2018:tslhardnesleague",
           "title": "TSL | Hardness Pro League",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2018:tslmajorcup",
           "title": "TSL | MAJOR CUP",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "major:188f48896736e07cbe4d",
@@ -22830,14 +25522,18 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "source": "major-history",
           "sourceImage": "assets/archive/188f48896736e07cbe4d.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "TSL",
+          "tier": "S+"
         },
         {
           "id": "2018:tslproleague",
           "title": "TSL | PRO LEAGUE",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "rankings": [
@@ -22865,7 +25561,8 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2018:tslhardnesleague",
@@ -22873,7 +25570,8 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "major:ba4b48dba7cb6e5526a7",
@@ -22881,7 +25579,8 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "organizer": "TSL",
           "major": true,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S+"
         },
         {
           "id": "2018:tslmundial",
@@ -22889,7 +25588,8 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         }
       ],
       "topFiveTeams": [
@@ -22918,7 +25618,9 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "source": "major-history",
           "sourceImage": "assets/archive/86ed67893904be137a59.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "rankings": [],
@@ -22949,7 +25651,9 @@ window.HBSTV_DATABASE = {
           "teamId": "ibp",
           "team": "IBP",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "EBS",
+          "tier": "1"
         }
       ],
       "mvps": [
@@ -22958,7 +25662,9 @@ window.HBSTV_DATABASE = {
           "title": "EBS | SEASON 1 2020",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "EBS",
+          "tier": "1"
         }
       ],
       "evps": [],
@@ -22983,7 +25689,9 @@ window.HBSTV_DATABASE = {
           "title": "GSE | TUES Season 2",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -23016,7 +25724,9 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LLP",
+          "tier": "1"
         },
         {
           "id": "2022:seltournament",
@@ -23025,7 +25735,9 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "SEL",
+          "tier": "1"
         },
         {
           "id": "2021:clutcherssone",
@@ -23034,7 +25746,9 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "CLUTCHERS",
+          "tier": "1"
         },
         {
           "id": "2021:riseleaderssone",
@@ -23043,7 +25757,9 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "RISE LEADERS",
+          "tier": "1"
         },
         {
           "id": "2021:suvohloftuscups2",
@@ -23052,7 +25768,9 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "SUVOH",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -23062,7 +25780,9 @@ window.HBSTV_DATABASE = {
           "title": "GSE | LoC Stars League I",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         }
       ],
       "rankings": [],
@@ -23216,7 +25936,9 @@ window.HBSTV_DATABASE = {
           "teamId": "i2n",
           "team": "I2N",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnstrikecup20",
@@ -23225,7 +25947,9 @@ window.HBSTV_DATABASE = {
           "teamId": "exeteam",
           "team": "EXE Team",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:whlleagues2",
@@ -23234,7 +25958,9 @@ window.HBSTV_DATABASE = {
           "teamId": "exeteam",
           "team": "EXE Team",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "WHL",
+          "tier": "S"
         },
         {
           "id": "2024:bstvinsanitys1",
@@ -23243,16 +25969,9 @@ window.HBSTV_DATABASE = {
           "teamId": "miracle",
           "team": "Miracle",
           "major": false,
-          "source": "events-2024"
-        },
-        {
-          "id": "2024:gzgamingelite",
-          "title": "GAMEZONE | BRASIL GAMING ELITE",
-          "year": 2024,
-          "teamId": "d2w",
-          "team": "D2W",
-          "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BSTV",
+          "tier": "S+"
         },
         {
           "id": "2024:gzproseriesleague",
@@ -23261,7 +25980,20 @@ window.HBSTV_DATABASE = {
           "teamId": "miracle",
           "team": "Miracle",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
+        },
+        {
+          "id": "2024:gzgamingelite",
+          "title": "GZ | Brasil Gaming Elite",
+          "year": 2024,
+          "teamId": "d2w",
+          "team": "D2W",
+          "major": false,
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2024:whlworldrankings2",
@@ -23270,16 +26002,20 @@ window.HBSTV_DATABASE = {
           "teamId": "d2w",
           "team": "D2W",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "WHL",
+          "tier": "S"
         },
         {
           "id": "2023:g3xcups2",
-          "title": "G3X | CUP SEASON 2 2023",
+          "title": "G3X | CUP Season 2 2023",
           "year": 2023,
           "teamId": "controlz",
           "team": "CONTROL Z",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "G3X",
+          "tier": "1"
         },
         {
           "id": "2023:tslblaststrikeleague",
@@ -23288,7 +26024,9 @@ window.HBSTV_DATABASE = {
           "teamId": "gt2023",
           "team": "GT 2023",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "major:194c5f557f9f233ff918",
@@ -23297,7 +26035,9 @@ window.HBSTV_DATABASE = {
           "teamId": "gt2023",
           "team": "GT 2023",
           "major": true,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S+"
         }
       ],
       "mvps": [
@@ -23305,7 +26045,9 @@ window.HBSTV_DATABASE = {
           "id": "2025:bcnfinals",
           "title": "BCN | FINALS 25",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         }
       ],
       "evps": [
@@ -23314,32 +26056,42 @@ window.HBSTV_DATABASE = {
           "title": "StrikeHub | Masters 2026",
           "year": 2026,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "StrikeHub",
+          "tier": "S"
         },
         {
           "id": "2025:bcnstrikecup20",
           "title": "BCN | STRIKE CUP 2.0",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2023:ranksdreamhack",
           "title": "RANK S | DREAM HACK BRAZIL",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         },
         {
           "id": "2023:ranksworlds",
           "title": "RANK S | WORLDS 2023",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         },
         {
           "id": "2022:seltournoments2",
           "title": "SEL | Tournoment Season 2",
           "year": 2022,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "SEL",
+          "tier": "1"
         }
       ],
       "rankings": [
@@ -23480,7 +26232,9 @@ window.HBSTV_DATABASE = {
           "teamId": "less",
           "team": "LESS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2026:strikehubmasters",
@@ -23489,7 +26243,9 @@ window.HBSTV_DATABASE = {
           "teamId": "less",
           "team": "LESS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "StrikeHub",
+          "tier": "S"
         },
         {
           "id": "2025:bcnfinals",
@@ -23498,7 +26254,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnleague",
@@ -23507,7 +26265,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnstrikecup",
@@ -23516,7 +26276,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnyallacompass",
@@ -23525,7 +26287,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:lcsleagues1",
@@ -23534,7 +26298,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "LCS",
+          "tier": "S"
         },
         {
           "id": "2025:xmsmasterleague",
@@ -23543,7 +26309,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "XMS",
+          "tier": "S"
         },
         {
           "id": "2025:xmszonaprotournoment",
@@ -23552,16 +26320,9 @@ window.HBSTV_DATABASE = {
           "teamId": "kc",
           "team": "KC",
           "major": false,
-          "source": "events-2025"
-        },
-        {
-          "id": "2024:gzgamingelite",
-          "title": "GAMEZONE | BRASIL GAMING ELITE",
-          "year": 2024,
-          "teamId": "d2w",
-          "team": "D2W",
-          "major": false,
-          "source": "events-2024"
+          "source": "events-2025",
+          "organizer": "XMS",
+          "tier": "S"
         },
         {
           "id": "2024:gzproseriesleagues3",
@@ -23570,7 +26331,20 @@ window.HBSTV_DATABASE = {
           "teamId": "vissionary",
           "team": "Vissionary",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
+        },
+        {
+          "id": "2024:gzgamingelite",
+          "title": "GZ | Brasil Gaming Elite",
+          "year": 2024,
+          "teamId": "d2w",
+          "team": "D2W",
+          "major": false,
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2024:xmsxbstvdreammastersstarss2",
@@ -23579,16 +26353,20 @@ window.HBSTV_DATABASE = {
           "teamId": "vissionary",
           "team": "Vissionary",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS x BSTV",
+          "tier": "S"
         },
         {
           "id": "2023:bscbsccups2tier2",
-          "title": "BSC | BSC CUP Season 2 - Tier 2",
+          "title": "BSC | Brazil Storm Cup",
           "year": 2023,
           "teamId": "g3x",
           "team": "G3X",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "BSC",
+          "tier": "2"
         },
         {
           "id": "2023:gtrnationalleague",
@@ -23597,16 +26375,20 @@ window.HBSTV_DATABASE = {
           "teamId": "pure",
           "team": "PURE",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GTR",
+          "tier": "1"
         },
         {
           "id": "2020:gsemastersinverno",
-          "title": "GSE | Masters Inverno",
+          "title": "GSE | Masters Inverno 2020",
           "year": 2020,
           "teamId": "crz",
           "team": "CRZ",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         }
       ],
       "mvps": [
@@ -23615,64 +26397,85 @@ window.HBSTV_DATABASE = {
           "title": "BCN | Strike Cup 2026",
           "year": 2026,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnleague",
           "title": "BCN | LEAGUE 2025",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnyallacompass",
           "title": "BCN | YALLA COMPASS 2025",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:lcsleagues1",
           "title": "LCS | LEAGUE S1",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "LCS",
+          "tier": "S"
         },
         {
           "id": "2025:xmszonaprotournoment",
           "title": "XMS | ZONA PRO TOURNOMENT",
           "year": 2025,
-          "source": "events-2025"
-        },
-        {
-          "id": "2024:gzgamingelite",
-          "title": "GAMEZONE | BRASIL GAMING ELITE",
-          "year": 2024,
-          "source": "events-2024"
+          "source": "events-2025",
+          "organizer": "XMS",
+          "tier": "S"
         },
         {
           "id": "2024:gzproseriesleagues3",
           "title": "GAMEZONE | PRO SERIES LEAGUE SEASON 3",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2024:gzalphacup",
           "title": "GZ | ALPHA CUP",
           "year": 2024,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GAMEZONE",
+          "tier": "1"
+        },
+        {
+          "id": "2024:gzgamingelite",
+          "title": "GZ | Brasil Gaming Elite",
+          "year": 2024,
+          "major": false,
+          "source": "owner-confirmed",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2023:bscbsccups2tier2",
-          "title": "BSC | BSC CUP Season 2 - Tier 2",
+          "title": "BSC | Brazil Storm Cup",
           "year": 2023,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "BSC",
+          "tier": "2"
         },
         {
           "id": "2020:gsemastersinverno",
-          "title": "GSE | Masters Inverno",
+          "title": "GSE | Masters Inverno 2020",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         }
       ],
       "evps": [
@@ -23681,73 +26484,97 @@ window.HBSTV_DATABASE = {
           "title": "StrikeHub | Masters 2026",
           "year": 2026,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "StrikeHub",
+          "tier": "S"
         },
         {
           "id": "2025:bcnchallengerschampionship",
           "title": "BCN | CHALLENGERS CHAMPIONSHIP",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnemulabilecup",
           "title": "BCN | EMULABILE CUP",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S+"
         },
         {
           "id": "2025:bcnfinals",
           "title": "BCN | FINALS 25",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnstrikecup",
           "title": "BCN | STRIKE CUP",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnstrikecup20",
           "title": "BCN | STRIKE CUP 2.0",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bsgbpl",
           "title": "BSG | BPL",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BSG",
+          "tier": "S"
         },
         {
           "id": "2024:gblstarscups2",
           "title": "GBL | STARS CUP SEASON 2",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GBL",
+          "tier": "1"
         },
         {
           "id": "2024:xmsxbstvdreammastersstarss2",
           "title": "XMS x BSTV | DREAM MASTERS STARS S2",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS x BSTV",
+          "tier": "S"
         },
         {
           "id": "2023:lhaworldcupofclans",
           "title": "LHA | WORLD CUP OF CLANS",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "LHA",
+          "tier": "S+"
         },
         {
           "id": "2023:ranksdreamhack",
           "title": "RANK S | DREAM HACK BRAZIL",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         },
         {
           "id": "major:67b535053e8ba3d242da",
           "title": "RANK S | Major",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S+"
         },
         {
           "id": "major:007759b02a7d7543b0a1",
@@ -23755,7 +26582,9 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "source": "major-history",
           "sourceImage": "assets/archive/007759b02a7d7543b0a1.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "SUVOH",
+          "tier": "S+"
         }
       ],
       "rankings": [
@@ -23832,11 +26661,12 @@ window.HBSTV_DATABASE = {
       "historicalTitles": [
         {
           "id": "2020:gsemastersinverno",
-          "title": "GSE | Masters Inverno",
+          "title": "GSE | Masters Inverno 2020",
           "year": 2020,
           "organizer": "GSE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "hof:2023:XMS:leaguecup",
@@ -23852,7 +26682,8 @@ window.HBSTV_DATABASE = {
           "year": 2023,
           "organizer": "GTR",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "1"
         },
         {
           "id": "2024:gzalphacup",
@@ -23860,15 +26691,17 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "organizer": "GAMEZONE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "1"
         },
         {
           "id": "2024:gzgamingelite",
-          "title": "GAMEZONE | BRASIL GAMING ELITE",
+          "title": "GZ | Brasil Gaming Elite",
           "year": 2024,
           "organizer": "GAMEZONE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "hof:2024:XMS:dreammastersstar",
@@ -23884,7 +26717,8 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "organizer": "GAMEZONE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2025:xmszonaprotournoment",
@@ -23892,7 +26726,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "XMS",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2025:bcnstrikecup",
@@ -23900,7 +26735,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "BCN",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2025:bcnyallacompass",
@@ -23908,7 +26744,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "BCN",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2025:bcnleague",
@@ -23916,7 +26753,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "BCN",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "hof:2025:WATCHING:league20",
@@ -23932,7 +26770,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "XMS",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2025:lcsleagues1",
@@ -23940,7 +26779,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "LCS",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2025:lcsleagues2",
@@ -23948,7 +26788,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "LCS",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "hof:2025:RED:league",
@@ -24054,18 +26895,18 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
-          "id": "miracle",
-          "name": "Miracle",
-          "years": [
-            2024
-          ]
-        },
-        {
           "id": "controlz",
           "name": "CONTROL Z",
           "years": [
             2024,
             2023
+          ]
+        },
+        {
+          "id": "miracle",
+          "name": "Miracle",
+          "years": [
+            2024
           ]
         }
       ],
@@ -24077,7 +26918,9 @@ window.HBSTV_DATABASE = {
           "teamId": "d2w",
           "team": "D2W",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S+"
         },
         {
           "id": "2025:bcnfinals",
@@ -24086,7 +26929,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnimpactleague",
@@ -24095,7 +26940,9 @@ window.HBSTV_DATABASE = {
           "teamId": "i2n",
           "team": "I2N",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnstrikecup20",
@@ -24104,7 +26951,9 @@ window.HBSTV_DATABASE = {
           "teamId": "exeteam",
           "team": "EXE Team",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:bstvinsanitys1",
@@ -24113,7 +26962,9 @@ window.HBSTV_DATABASE = {
           "teamId": "miracle",
           "team": "Miracle",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BSTV",
+          "tier": "S+"
         },
         {
           "id": "2024:gzproseriesleague",
@@ -24122,7 +26973,9 @@ window.HBSTV_DATABASE = {
           "teamId": "miracle",
           "team": "Miracle",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2024:gzproseriesleagues2",
@@ -24131,7 +26984,20 @@ window.HBSTV_DATABASE = {
           "teamId": "controlz",
           "team": "CONTROL Z",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
+        },
+        {
+          "id": "2024:gzgamingelite",
+          "title": "GZ | Brasil Gaming Elite",
+          "year": 2024,
+          "teamId": "d2w",
+          "team": "D2W",
+          "major": false,
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2024:whlworldrankings2",
@@ -24140,7 +27006,9 @@ window.HBSTV_DATABASE = {
           "teamId": "d2w",
           "team": "D2W",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "WHL",
+          "tier": "S"
         },
         {
           "id": "2024:xmsextrememasters",
@@ -24149,16 +27017,20 @@ window.HBSTV_DATABASE = {
           "teamId": "controlz",
           "team": "CONTROL Z",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS",
+          "tier": "S"
         },
         {
           "id": "2023:g3xcups2",
-          "title": "G3X | CUP SEASON 2 2023",
+          "title": "G3X | CUP Season 2 2023",
           "year": 2023,
           "teamId": "controlz",
           "team": "CONTROL Z",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "G3X",
+          "tier": "1"
         },
         {
           "id": "2023:whlworldrankings1",
@@ -24167,7 +27039,9 @@ window.HBSTV_DATABASE = {
           "teamId": "d2w",
           "team": "D2W",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         },
         {
           "id": "2023:whlztournoment",
@@ -24176,7 +27050,9 @@ window.HBSTV_DATABASE = {
           "teamId": "d2w",
           "team": "D2W",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         }
       ],
       "mvps": [
@@ -24184,49 +27060,65 @@ window.HBSTV_DATABASE = {
           "id": "2025:bcnemulabilecup",
           "title": "BCN | EMULABILE CUP",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S+"
         },
         {
           "id": "2024:bcnchallengers",
           "title": "BCN | CHALLENGERS BRAZIL",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:gzproseriesleague",
           "title": "GAMEZONE | PRO SERIES LEAGUE",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2024:premierpremierleaguea",
           "title": "PREMIER | PREMIER LEAGUE A",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "PREMIER",
+          "tier": "S"
         },
         {
           "id": "2024:whlworldrankings2",
           "title": "WHL | WORLD RANKING S2",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "WHL",
+          "tier": "S"
         },
         {
           "id": "2023:ranksdreamhack",
           "title": "RANK S | DREAM HACK BRAZIL",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         },
         {
           "id": "2023:whlelectronicsportsleague",
           "title": "WHL | ELECTRONIC SPORTS LEAGUE",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         },
         {
           "id": "2023:whlworldrankings1",
           "title": "WHL | WORLD RANKING SEASON 1",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         }
       ],
       "evps": [
@@ -24234,73 +27126,97 @@ window.HBSTV_DATABASE = {
           "id": "2025:bcnimpactleague",
           "title": "BCN | IMPACT LEAGUE",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:bcnyallacompass",
           "title": "BCN | YALLA COMPASS 2024",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:bstvinsanitys1",
           "title": "BSTV | INSANITY SEASON 1",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BSTV",
+          "tier": "S+"
         },
         {
           "id": "2024:gznewage",
           "title": "GAMEZONE | NEW AGE",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2024:gzproseriesleagues2",
           "title": "GAMEZONE | PRO SERIES LEAGUE SEASON 2",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2024:xmsextrememasters",
           "title": "XMS | EXTREME MASTERS",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS",
+          "tier": "S"
         },
         {
           "id": "2023:gzgtrleague",
           "title": "GAMEZONE | GTR LEAGUE",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "GAMEZONE",
+          "tier": "1"
         },
         {
           "id": "major:67b535053e8ba3d242da",
           "title": "RANK S | Major",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S+"
         },
         {
           "id": "2023:ranksworlds",
           "title": "RANK S | WORLDS 2023",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         },
         {
           "id": "2023:whlesls2",
           "title": "WHL | ELETRONIC SPORTS LEAGUE SEASON 2",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         },
         {
           "id": "major:194c5f557f9f233ff918",
           "title": "WHL | Major",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S+"
         },
         {
           "id": "2023:whlztournoment",
           "title": "WHL | Z TOURNOMENT",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         }
       ],
       "rankings": [
@@ -24371,7 +27287,8 @@ window.HBSTV_DATABASE = {
           "year": 2023,
           "organizer": "WHL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2023:whlworldrankings1",
@@ -24379,7 +27296,8 @@ window.HBSTV_DATABASE = {
           "year": 2023,
           "organizer": "WHL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2024:bstvinsanitys1",
@@ -24387,7 +27305,8 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "organizer": "BSTV",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S+"
         },
         {
           "id": "2024:whlworldrankings2",
@@ -24395,15 +27314,17 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "organizer": "WHL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2024:gzgamingelite",
-          "title": "GAMEZONE | BRASIL GAMING ELITE",
+          "title": "GZ | Brasil Gaming Elite",
           "year": 2024,
           "organizer": "GAMEZONE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2024:gzproseriesleague",
@@ -24411,7 +27332,8 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "organizer": "GAMEZONE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "hof:2024:NZK:champions",
@@ -24427,7 +27349,8 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "organizer": "XMS",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2024:gzproseriesleagues2",
@@ -24435,7 +27358,8 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "organizer": "GAMEZONE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2025:bcnimpactleague",
@@ -24443,7 +27367,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "BCN",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2025:bcnemulabilecup",
@@ -24451,7 +27376,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "BCN",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S+"
         },
         {
           "id": "2025:bcnstrikecup20",
@@ -24459,7 +27385,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "BCN",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2025:bcnfinals",
@@ -24467,7 +27394,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "BCN",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         }
       ],
       "topFiveTeams": [
@@ -24521,7 +27449,9 @@ window.HBSTV_DATABASE = {
           "teamId": "bm",
           "team": "BM",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "LHA",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -24546,7 +27476,9 @@ window.HBSTV_DATABASE = {
           "title": "TSL | NODUS LEAGUE",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -24586,7 +27518,9 @@ window.HBSTV_DATABASE = {
           "teamId": "go",
           "team": "GO",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         },
         {
           "id": "2019:gsetobss3",
@@ -24595,7 +27529,9 @@ window.HBSTV_DATABASE = {
           "teamId": "thunderzgaming",
           "team": "THUNDERZ GAMING",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         },
         {
           "id": "2019:gsetoc",
@@ -24604,7 +27540,9 @@ window.HBSTV_DATABASE = {
           "teamId": "thunderzgaming",
           "team": "THUNDERZ GAMING",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         },
         {
           "id": "2019:gsetuess2",
@@ -24613,7 +27551,9 @@ window.HBSTV_DATABASE = {
           "teamId": "thunderzgaming",
           "team": "THUNDERZ GAMING",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -24623,28 +27563,36 @@ window.HBSTV_DATABASE = {
           "title": "GSE | Evolution Championship II MINOR",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         },
         {
           "id": "2019:gseproleague",
           "title": "GSE | Pro League Season 2",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:gsetobss3",
           "title": "GSE | TOBS Season 3",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         },
         {
           "id": "2018:tslhardnessproleagues2",
           "title": "TSL | Hardness Pro League Season 2",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -24696,7 +27644,9 @@ window.HBSTV_DATABASE = {
           "teamId": "svicious",
           "team": "Svicious",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         },
         {
           "id": "2022:seltournoments2",
@@ -24705,7 +27655,9 @@ window.HBSTV_DATABASE = {
           "teamId": "skl",
           "team": "SKL",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "SEL",
+          "tier": "1"
         }
       ],
       "mvps": [],
@@ -24714,38 +27666,50 @@ window.HBSTV_DATABASE = {
           "id": "2023:gzgtrleague",
           "title": "GAMEZONE | GTR LEAGUE",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "GAMEZONE",
+          "tier": "1"
         },
         {
           "id": "major:67b535053e8ba3d242da",
           "title": "RANK S | Major",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S+"
         },
         {
           "id": "2023:ranksworlds",
           "title": "RANK S | WORLDS 2023",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         },
         {
           "id": "2023:whlelectronicsportsleague",
           "title": "WHL | ELECTRONIC SPORTS LEAGUE",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         },
         {
           "id": "2023:whlleague",
           "title": "WHL | LEAGUE 2023",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         },
         {
           "id": "2020:gselocstarsleagueii",
           "title": "GSE | LoC Stars League II",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         }
       ],
       "rankings": [
@@ -24810,7 +27774,9 @@ window.HBSTV_DATABASE = {
           "teamId": "tecz",
           "team": "TECZ 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         },
         {
           "id": "2018:tslcbbs20",
@@ -24819,7 +27785,9 @@ window.HBSTV_DATABASE = {
           "teamId": "stompatopteam",
           "team": "STOMPA TOP TEAM",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         },
         {
           "id": "2018:tslmajorcupdecember",
@@ -24828,7 +27796,9 @@ window.HBSTV_DATABASE = {
           "teamId": "astralis2018",
           "team": "AST 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [
@@ -24837,7 +27807,9 @@ window.HBSTV_DATABASE = {
           "title": "TSL | MAJOR CUP DECEMBER",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "evps": [
@@ -24846,7 +27818,9 @@ window.HBSTV_DATABASE = {
           "title": "TSL | CBBS 2.0",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "rankings": [
@@ -24914,7 +27888,9 @@ window.HBSTV_DATABASE = {
           "teamId": "razer",
           "team": "RAZER",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2018:tslmajorcup",
@@ -24923,7 +27899,9 @@ window.HBSTV_DATABASE = {
           "teamId": "razer",
           "team": "RAZER",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "major:ba4b48dba7cb6e5526a7",
@@ -24932,7 +27910,9 @@ window.HBSTV_DATABASE = {
           "teamId": "razer",
           "team": "RAZER",
           "major": true,
-          "source": "major-history"
+          "source": "major-history",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -24942,7 +27922,9 @@ window.HBSTV_DATABASE = {
           "title": "TSL | MAJOR CUP",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -24987,7 +27969,9 @@ window.HBSTV_DATABASE = {
           "teamId": "c9",
           "team": "C9",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -24997,7 +27981,9 @@ window.HBSTV_DATABASE = {
           "title": "TSL | Hardness Pro League Season 2",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -25029,7 +28015,9 @@ window.HBSTV_DATABASE = {
           "teamId": "less",
           "team": "LESS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "BCN",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -25053,7 +28041,9 @@ window.HBSTV_DATABASE = {
           "id": "2024:xmsextrememasters",
           "title": "XMS | EXTREME MASTERS",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -25075,7 +28065,9 @@ window.HBSTV_DATABASE = {
           "id": "2023:lhaworldcupofclans",
           "title": "LHA | WORLD CUP OF CLANS",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "LHA",
+          "tier": "S+"
         }
       ],
       "rankings": [],
@@ -25097,7 +28089,9 @@ window.HBSTV_DATABASE = {
           "id": "2024:whlworldrankings2",
           "title": "WHL | WORLD RANKING S2",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "WHL",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -25128,7 +28122,9 @@ window.HBSTV_DATABASE = {
           "teamId": "skl",
           "team": "SKL",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "SEL",
+          "tier": "1"
         }
       ],
       "mvps": [],
@@ -25153,7 +28149,9 @@ window.HBSTV_DATABASE = {
           "title": "LCB | Pro League",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LCB",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -25184,7 +28182,9 @@ window.HBSTV_DATABASE = {
           "teamId": "astralis2018",
           "team": "AST 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -25217,7 +28217,9 @@ window.HBSTV_DATABASE = {
           "teamId": "chaos",
           "team": "Chaos",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -25249,7 +28251,9 @@ window.HBSTV_DATABASE = {
           "title": "GSE | TOC 3.0",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         }
       ],
       "rankings": [],
@@ -25288,7 +28292,9 @@ window.HBSTV_DATABASE = {
           "teamId": "aura",
           "team": "AURA",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:gznewage",
@@ -25297,7 +28303,9 @@ window.HBSTV_DATABASE = {
           "teamId": "aura",
           "team": "AURA",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2023:ranksdreamhack",
@@ -25306,7 +28314,9 @@ window.HBSTV_DATABASE = {
           "teamId": "chaos",
           "team": "Chaos",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -25372,7 +28382,9 @@ window.HBSTV_DATABASE = {
           "teamId": "aura",
           "team": "AURA",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:gznewage",
@@ -25381,7 +28393,9 @@ window.HBSTV_DATABASE = {
           "teamId": "aura",
           "team": "AURA",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2023:ranksdreamhack",
@@ -25390,7 +28404,9 @@ window.HBSTV_DATABASE = {
           "teamId": "chaos",
           "team": "Chaos",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         },
         {
           "id": "2023:ranksinvitational",
@@ -25399,7 +28415,9 @@ window.HBSTV_DATABASE = {
           "teamId": "chaos",
           "team": "Chaos",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         },
         {
           "id": "major:67b535053e8ba3d242da",
@@ -25408,7 +28426,9 @@ window.HBSTV_DATABASE = {
           "teamId": "chaos",
           "team": "Chaos",
           "major": true,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S+"
         },
         {
           "id": "2023:whlesls2",
@@ -25417,7 +28437,9 @@ window.HBSTV_DATABASE = {
           "teamId": "chaos",
           "team": "Chaos",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         },
         {
           "id": "major:86ed67893904be137a59",
@@ -25426,7 +28448,9 @@ window.HBSTV_DATABASE = {
           "teamId": "gt2021",
           "team": "GT 2021",
           "major": true,
-          "source": "major-history"
+          "source": "major-history",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "mvps": [
@@ -25434,14 +28458,18 @@ window.HBSTV_DATABASE = {
           "id": "2023:ranksinvitational",
           "title": "RANK S | INVITATIONAL LEAGUE 2023",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         },
         {
           "id": "2021:suvohloftuscups3",
           "title": "SUVOH | LOFTUS CUP S3",
           "year": 2021,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "SUVOH",
+          "tier": "S"
         }
       ],
       "evps": [
@@ -25449,37 +28477,49 @@ window.HBSTV_DATABASE = {
           "id": "2024:bcnyallacompass",
           "title": "BCN | YALLA COMPASS 2024",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:llpstrikeones4",
           "title": "LLP | STRIKE ONE SEASON 4",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "LLP",
+          "tier": "S"
         },
         {
           "id": "2024:premierpremierleaguea",
           "title": "PREMIER | PREMIER LEAGUE A",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "PREMIER",
+          "tier": "S"
         },
         {
           "id": "2023:ranksdreamhack",
           "title": "RANK S | DREAM HACK BRAZIL",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         },
         {
           "id": "major:67b535053e8ba3d242da",
           "title": "RANK S | Major",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S+"
         },
         {
           "id": "2023:whlesls2",
           "title": "WHL | ELETRONIC SPORTS LEAGUE SEASON 2",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         }
       ],
       "rankings": [
@@ -25502,7 +28542,8 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "organizer": "TSL",
           "major": true,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "S+"
         },
         {
           "id": "hof:2023:GTR:sanitycup",
@@ -25534,7 +28575,8 @@ window.HBSTV_DATABASE = {
           "year": 2023,
           "organizer": "RANK S",
           "major": false,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "S"
         },
         {
           "id": "2023:ranksdreamhack",
@@ -25542,7 +28584,8 @@ window.HBSTV_DATABASE = {
           "year": 2023,
           "organizer": "RANK S",
           "major": false,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "S"
         },
         {
           "id": "major:67b535053e8ba3d242da",
@@ -25550,7 +28593,8 @@ window.HBSTV_DATABASE = {
           "year": 2023,
           "organizer": "RANK S",
           "major": true,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "S+"
         },
         {
           "id": "2024:gznewage",
@@ -25558,7 +28602,8 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "organizer": "GAMEZONE",
           "major": false,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "S"
         },
         {
           "id": "2024:bcnyallacompass",
@@ -25566,7 +28611,8 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "organizer": "BCN",
           "major": false,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "S"
         }
       ],
       "topFiveTeams": [
@@ -25637,7 +28683,9 @@ window.HBSTV_DATABASE = {
           "teamId": "crazyshadows",
           "team": "CSR 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "major:188f48896736e07cbe4d",
@@ -25646,7 +28694,9 @@ window.HBSTV_DATABASE = {
           "teamId": "gc2018",
           "team": "GC 2018",
           "major": true,
-          "source": "major-history"
+          "source": "major-history",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "mvps": [
@@ -25655,7 +28705,9 @@ window.HBSTV_DATABASE = {
           "title": "TSL | MAJOR CUP OCTOBER",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "evps": [
@@ -25664,7 +28716,9 @@ window.HBSTV_DATABASE = {
           "title": "GSE | Evolution Championship I",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "major:188f48896736e07cbe4d",
@@ -25672,7 +28726,9 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "source": "major-history",
           "sourceImage": "assets/archive/188f48896736e07cbe4d.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "rankings": [],
@@ -25735,7 +28791,9 @@ window.HBSTV_DATABASE = {
           "teamId": "less",
           "team": "LESS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2026:strikehubmasters",
@@ -25744,7 +28802,9 @@ window.HBSTV_DATABASE = {
           "teamId": "less",
           "team": "LESS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "StrikeHub",
+          "tier": "S"
         },
         {
           "id": "2025:bcnstrikecup20",
@@ -25753,7 +28813,9 @@ window.HBSTV_DATABASE = {
           "teamId": "exeteam",
           "team": "EXE Team",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:whlleagues2",
@@ -25762,7 +28824,9 @@ window.HBSTV_DATABASE = {
           "teamId": "exeteam",
           "team": "EXE Team",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "WHL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -25772,13 +28836,17 @@ window.HBSTV_DATABASE = {
           "title": "BCN | Strike Cup 2026",
           "year": 2026,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnstrikecup20",
           "title": "BCN | STRIKE CUP 2.0",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         }
       ],
       "rankings": [
@@ -25839,7 +28907,9 @@ window.HBSTV_DATABASE = {
           "teamId": "miracle",
           "team": "Miracle",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BSTV",
+          "tier": "S+"
         },
         {
           "id": "2024:gzproseriesleague",
@@ -25848,7 +28918,9 @@ window.HBSTV_DATABASE = {
           "teamId": "miracle",
           "team": "Miracle",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2024:whlworldrankings2",
@@ -25857,16 +28929,20 @@ window.HBSTV_DATABASE = {
           "teamId": "d2w",
           "team": "D2W",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "WHL",
+          "tier": "S"
         },
         {
           "id": "2023:g3xcups2",
-          "title": "G3X | CUP SEASON 2 2023",
+          "title": "G3X | CUP Season 2 2023",
           "year": 2023,
           "teamId": "controlz",
           "team": "CONTROL Z",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "G3X",
+          "tier": "1"
         }
       ],
       "mvps": [],
@@ -25875,13 +28951,17 @@ window.HBSTV_DATABASE = {
           "id": "2024:gznewage",
           "title": "GAMEZONE | NEW AGE",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "2024:whlworldrankings2",
           "title": "WHL | WORLD RANKING S2",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "WHL",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -25916,7 +28996,9 @@ window.HBSTV_DATABASE = {
           "id": "2023:whlesls2",
           "title": "WHL | ELETRONIC SPORTS LEAGUE SEASON 2",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "WHL",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -25947,7 +29029,9 @@ window.HBSTV_DATABASE = {
           "teamId": "c9",
           "team": "C9",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -25973,7 +29057,9 @@ window.HBSTV_DATABASE = {
           "year": 2019,
           "source": "major-history",
           "sourceImage": "assets/archive/7713f3c1b8fa50d7e849.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "GSE",
+          "tier": "S+"
         }
       ],
       "rankings": [],
@@ -26004,7 +29090,9 @@ window.HBSTV_DATABASE = {
           "teamId": "tecz",
           "team": "TECZ 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -26038,7 +29126,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LC",
+          "tier": "2"
         },
         {
           "id": "2022:lhatorneiolatino",
@@ -26047,7 +29137,9 @@ window.HBSTV_DATABASE = {
           "teamId": "trs",
           "team": "TRS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LHA",
+          "tier": "1"
         }
       ],
       "mvps": [],
@@ -26080,7 +29172,9 @@ window.HBSTV_DATABASE = {
           "teamId": "astralis2018",
           "team": "AST 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -26120,7 +29214,9 @@ window.HBSTV_DATABASE = {
           "teamId": "crazyshadows",
           "team": "CSR 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -26130,35 +29226,45 @@ window.HBSTV_DATABASE = {
           "title": "GSE | Evolution Championship I",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:gsehpls3",
           "title": "GSE | Hardness Pro League Season 3",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:gsetourii",
           "title": "GSE | Tour II 2019",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:tslcbbs30",
           "title": "TSL | CBBS 3.0",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         },
         {
           "id": "2019:tslforcefield",
           "title": "TSL | Force Field League",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "rankings": [
@@ -26239,7 +29345,9 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LLP",
+          "tier": "1"
         },
         {
           "id": "2022:seltournament",
@@ -26248,7 +29356,9 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "SEL",
+          "tier": "1"
         },
         {
           "id": "2021:clutcherssone",
@@ -26257,7 +29367,9 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "CLUTCHERS",
+          "tier": "1"
         },
         {
           "id": "2021:riseleaderssone",
@@ -26266,7 +29378,9 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "RISE LEADERS",
+          "tier": "1"
         },
         {
           "id": "2021:suvohloftuscups2",
@@ -26275,7 +29389,9 @@ window.HBSTV_DATABASE = {
           "teamId": "luvv",
           "team": "LUVV",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "SUVOH",
+          "tier": "S"
         },
         {
           "id": "major:7713f3c1b8fa50d7e849",
@@ -26284,7 +29400,9 @@ window.HBSTV_DATABASE = {
           "teamId": "gc2019",
           "team": "GC 2019",
           "major": true,
-          "source": "major-history"
+          "source": "major-history",
+          "organizer": "GSE",
+          "tier": "S+"
         },
         {
           "id": "2019:gsehpls3",
@@ -26293,7 +29411,9 @@ window.HBSTV_DATABASE = {
           "teamId": "tsy2019",
           "team": "TSY",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:tslapsleague",
@@ -26302,7 +29422,9 @@ window.HBSTV_DATABASE = {
           "teamId": "tecz2019",
           "team": "TECZ 2019",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2019:tslforcefield",
@@ -26311,7 +29433,9 @@ window.HBSTV_DATABASE = {
           "teamId": "tecz2019",
           "team": "TECZ 2019",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -26321,35 +29445,45 @@ window.HBSTV_DATABASE = {
           "title": "GSE | Hardness Pro League Season 3",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:gseproleagues1",
           "title": "GSE | Pro League Season 1",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:gsetourii",
           "title": "GSE | Tour II 2019",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:tslapsleague",
           "title": "TSL | APS Pro Series",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2019:tslforcefield",
           "title": "TSL | Force Field League",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "rankings": [
@@ -26386,7 +29520,8 @@ window.HBSTV_DATABASE = {
           "year": 2019,
           "organizer": "GSE",
           "major": false,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "S"
         },
         {
           "id": "hof:2019:GSE:hplseason3",
@@ -26410,7 +29545,8 @@ window.HBSTV_DATABASE = {
           "year": 2019,
           "organizer": "GSE",
           "major": true,
-          "source": "hall-of-fame-3"
+          "source": "hall-of-fame-3",
+          "tier": "S+"
         },
         {
           "id": "hof:2021:GSE:mastersinvernoinvitational",
@@ -26451,7 +29587,9 @@ window.HBSTV_DATABASE = {
           "id": "2023:lhaworldcupofclans",
           "title": "LHA | WORLD CUP OF CLANS",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "LHA",
+          "tier": "S+"
         }
       ],
       "rankings": [],
@@ -26482,7 +29620,9 @@ window.HBSTV_DATABASE = {
           "teamId": "bm",
           "team": "BM",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "LHA",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -26515,7 +29655,9 @@ window.HBSTV_DATABASE = {
           "teamId": "rs4",
           "team": "RS4",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "XMS x BSTV",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -26541,7 +29683,9 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "source": "major-history",
           "sourceImage": "assets/archive/86ed67893904be137a59.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "rankings": [],
@@ -26580,7 +29724,9 @@ window.HBSTV_DATABASE = {
           "teamId": "gc2019",
           "team": "GC 2019",
           "major": true,
-          "source": "major-history"
+          "source": "major-history",
+          "organizer": "GSE",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -26621,21 +29767,27 @@ window.HBSTV_DATABASE = {
           "year": 2019,
           "source": "major-history",
           "sourceImage": "assets/archive/7713f3c1b8fa50d7e849.jpeg",
-          "major": true
+          "major": true,
+          "organizer": "GSE",
+          "tier": "S+"
         },
         {
           "id": "2019:gseproleague",
           "title": "GSE | Pro League Season 2",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:gsetoc",
           "title": "GSE | TOC 3.0",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         }
       ],
       "rankings": [
@@ -26672,7 +29824,9 @@ window.HBSTV_DATABASE = {
           "teamId": "svicious",
           "team": "Svicious",
           "major": false,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -26712,7 +29866,9 @@ window.HBSTV_DATABASE = {
           "teamId": "go",
           "team": "GO",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         }
       ],
       "mvps": [],
@@ -26754,7 +29910,9 @@ window.HBSTV_DATABASE = {
           "teamId": "st",
           "team": "SAINTS TEAM",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2019:gseevolutionchampionshipii",
@@ -26763,7 +29921,9 @@ window.HBSTV_DATABASE = {
           "teamId": "go",
           "team": "GO",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:gseevolutionchampionshipiiminor",
@@ -26772,7 +29932,9 @@ window.HBSTV_DATABASE = {
           "teamId": "go",
           "team": "GO",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         },
         {
           "id": "2019:tslcbbs30",
@@ -26781,7 +29943,9 @@ window.HBSTV_DATABASE = {
           "teamId": "st",
           "team": "SAINTS TEAM",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -26791,14 +29955,18 @@ window.HBSTV_DATABASE = {
           "title": "GSE | Evolution Championship II",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2019:tslcbbs30",
           "title": "TSL | CBBS 3.0",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "rankings": [],
@@ -26846,7 +30014,9 @@ window.HBSTV_DATABASE = {
           "teamId": "razer",
           "team": "RAZER",
           "major": true,
-          "source": "major-history"
+          "source": "major-history",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -26856,14 +30026,18 @@ window.HBSTV_DATABASE = {
           "title": "TSL | Hardness Pro League",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         },
         {
           "id": "2018:tslmajorcup",
           "title": "TSL | MAJOR CUP",
           "year": 2018,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -26897,12 +30071,14 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2023:bscbsccups2tier2",
-          "title": "BSC | BSC CUP Season 2 - Tier 2",
+          "title": "BSC | Brazil Storm Cup",
           "year": 2023,
           "teamId": "g3x",
           "team": "G3X",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "BSC",
+          "tier": "2"
         }
       ],
       "mvps": [],
@@ -26927,7 +30103,9 @@ window.HBSTV_DATABASE = {
           "title": "GSE | LoC Stars League II",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         }
       ],
       "rankings": [],
@@ -27000,7 +30178,9 @@ window.HBSTV_DATABASE = {
           "teamId": "less",
           "team": "LESS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2026:strikehubmasters",
@@ -27009,7 +30189,9 @@ window.HBSTV_DATABASE = {
           "teamId": "less",
           "team": "LESS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "StrikeHub",
+          "tier": "S"
         },
         {
           "id": "2025:bcnemulabilecup",
@@ -27018,7 +30200,9 @@ window.HBSTV_DATABASE = {
           "teamId": "d2w",
           "team": "D2W",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S+"
         },
         {
           "id": "2025:bcnfinals",
@@ -27027,7 +30211,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnleague",
@@ -27036,7 +30222,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnstrikecup",
@@ -27045,7 +30233,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnyallacompass",
@@ -27054,7 +30244,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bsgbpl",
@@ -27063,7 +30255,9 @@ window.HBSTV_DATABASE = {
           "teamId": "vissionary",
           "team": "Vissionary",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BSG",
+          "tier": "S"
         },
         {
           "id": "2025:lcsleagues1",
@@ -27072,7 +30266,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "LCS",
+          "tier": "S"
         },
         {
           "id": "2025:xmsmasterleague",
@@ -27081,7 +30277,9 @@ window.HBSTV_DATABASE = {
           "teamId": "iklegends",
           "team": "IK",
           "major": false,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "XMS",
+          "tier": "S"
         },
         {
           "id": "2024:bcnyallacompass",
@@ -27090,7 +30288,9 @@ window.HBSTV_DATABASE = {
           "teamId": "aura",
           "team": "AURA",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:gznewage",
@@ -27099,7 +30299,9 @@ window.HBSTV_DATABASE = {
           "teamId": "aura",
           "team": "AURA",
           "major": false,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         },
         {
           "id": "major:67b535053e8ba3d242da",
@@ -27108,7 +30310,9 @@ window.HBSTV_DATABASE = {
           "teamId": "chaos",
           "team": "Chaos",
           "major": true,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "RANK S",
+          "tier": "S+"
         }
       ],
       "mvps": [
@@ -27116,25 +30320,33 @@ window.HBSTV_DATABASE = {
           "id": "2025:bcnstrikecup",
           "title": "BCN | STRIKE CUP",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnstrikecup20",
           "title": "BCN | STRIKE CUP 2.0",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:xmsmasterleague",
           "title": "XMS | MASTER LEAGUE",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "XMS",
+          "tier": "S"
         },
         {
           "id": "2024:bcnyallacompass",
           "title": "BCN | YALLA COMPASS 2024",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BCN",
+          "tier": "S"
         }
       ],
       "evps": [
@@ -27143,49 +30355,66 @@ window.HBSTV_DATABASE = {
           "title": "StrikeHub | Masters 2026",
           "year": 2026,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "StrikeHub",
+          "tier": "S"
         },
         {
           "id": "2025:bcnemulabilecup",
           "title": "BCN | EMULABILE CUP",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S+"
         },
         {
           "id": "2025:bcnleague",
           "title": "BCN | LEAGUE 2025",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bcnyallacompass",
           "title": "BCN | YALLA COMPASS 2025",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2025:bsgbpl",
           "title": "BSG | BPL",
           "year": 2025,
-          "source": "events-2025"
+          "source": "events-2025",
+          "organizer": "BSG",
+          "tier": "S"
         },
         {
           "id": "2024:bcnchallengers",
           "title": "BCN | CHALLENGERS BRAZIL",
           "year": 2024,
-          "source": "events-2024"
-        },
-        {
-          "id": "2024:gzgamingelite",
-          "title": "GAMEZONE | BRASIL GAMING ELITE",
-          "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "BCN",
+          "tier": "S"
         },
         {
           "id": "2024:gznewage",
           "title": "GAMEZONE | NEW AGE",
           "year": 2024,
-          "source": "events-2024"
+          "source": "events-2024",
+          "organizer": "GAMEZONE",
+          "tier": "S"
+        },
+        {
+          "id": "2024:gzgamingelite",
+          "title": "GZ | Brasil Gaming Elite",
+          "year": 2024,
+          "major": false,
+          "source": "owner-confirmed",
+          "organizer": "GAMEZONE",
+          "tier": "S"
         }
       ],
       "rankings": [
@@ -27210,7 +30439,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "BCN",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2025:bcnleague",
@@ -27218,7 +30448,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "BCN",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2025:bcnstrikecup",
@@ -27226,7 +30457,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "BCN",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2025:bcnyallacompass",
@@ -27234,7 +30466,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "BCN",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2025:lcsleagues1",
@@ -27242,7 +30475,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "LCS",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2025:xmsmasterleague",
@@ -27250,7 +30484,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "XMS",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2025:bcnemulabilecup",
@@ -27258,7 +30493,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "BCN",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S+"
         },
         {
           "id": "2025:bsgbpl",
@@ -27266,7 +30502,8 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "organizer": "BSG",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2024:bcnyallacompass",
@@ -27274,7 +30511,8 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "organizer": "BCN",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2024:gznewage",
@@ -27282,7 +30520,8 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "organizer": "GAMEZONE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "major:67b535053e8ba3d242da",
@@ -27290,7 +30529,8 @@ window.HBSTV_DATABASE = {
           "year": 2023,
           "organizer": "RANK S",
           "major": true,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S+"
         }
       ],
       "topFiveTeams": [
@@ -27344,7 +30584,9 @@ window.HBSTV_DATABASE = {
           "teamId": "astralis",
           "team": "AST 2020",
           "major": true,
-          "source": "major-history"
+          "source": "major-history",
+          "organizer": "GSE",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -27423,12 +30665,14 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2021:gsemasters",
-          "title": "GSE | Masters Inverno",
+          "title": "GSE | Masters Inverno 2021",
           "year": 2021,
           "teamId": "teaminfinity",
           "team": "Team Infinity",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "major:86ed67893904be137a59",
@@ -27437,7 +30681,9 @@ window.HBSTV_DATABASE = {
           "teamId": "gt2021",
           "team": "GT 2021",
           "major": true,
-          "source": "major-history"
+          "source": "major-history",
+          "organizer": "TSL",
+          "tier": "S+"
         },
         {
           "id": "2020:gsetour",
@@ -27446,7 +30692,9 @@ window.HBSTV_DATABASE = {
           "teamId": "pentaesports",
           "team": "PENTA eSports",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2017:tslmajorcup",
@@ -27455,7 +30703,9 @@ window.HBSTV_DATABASE = {
           "teamId": "pir4tas",
           "team": "PIR4TAS",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "mvps": [
@@ -27464,7 +30714,9 @@ window.HBSTV_DATABASE = {
           "title": "ACE | Cup Season 1",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "ACE",
+          "tier": "S"
         }
       ],
       "evps": [
@@ -27473,35 +30725,45 @@ window.HBSTV_DATABASE = {
           "title": "PNL | Peninsula Cup",
           "year": 2021,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "PNL",
+          "tier": "1"
         },
         {
           "id": "major:4ed7f41456f8697e77c6",
           "title": "GSE | MAJOR Adrenaline",
           "year": 2020,
           "major": true,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S+"
         },
         {
           "id": "2020:gsetour",
           "title": "GSE | Tour III",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2020:lcbproleague",
           "title": "LCB | Pro League",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "LCB",
+          "tier": "S"
         },
         {
           "id": "2020:tslrenovatedgameleague",
           "title": "TSL | Renovated Game League",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "rankings": [
@@ -27531,7 +30793,8 @@ window.HBSTV_DATABASE = {
           "year": 2017,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S+"
         },
         {
           "id": "2020:tslnodus",
@@ -27539,7 +30802,8 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2020:tslrenovatedgameleague",
@@ -27547,15 +30811,17 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2020:mawares",
-          "title": "MAWARE | Season",
+          "title": "MAWARE | Season ONE",
           "year": 2020,
           "organizer": "MAWARE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "hof:2020:GSE:proleague",
@@ -27571,7 +30837,8 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "organizer": "ACE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2020:lcbproleague",
@@ -27579,7 +30846,8 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "organizer": "LCB",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2020:gsetour",
@@ -27587,7 +30855,8 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "organizer": "GSE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2020:tslmjonircup",
@@ -27595,15 +30864,17 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "organizer": "TSL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "2021:gsemasters",
-          "title": "GSE | Masters Inverno",
+          "title": "GSE | Masters Inverno 2021",
           "year": 2021,
           "organizer": "GSE",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
           "id": "major:86ed67893904be137a59",
@@ -27611,7 +30882,8 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "organizer": "TSL",
           "major": true,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S+"
         },
         {
           "id": "2021:pnlpeninsulacup",
@@ -27619,7 +30891,8 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "organizer": "PNL",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "1"
         },
         {
           "id": "2021:lcbproleague",
@@ -27627,15 +30900,17 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "organizer": "LCB",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         },
         {
-          "id": "hof:2021:LCB:masters20",
-          "title": "LCB | MASTERS 2.0 2021",
+          "id": "2021:lcbmasterss2",
+          "title": "LCB | Masters Season 2",
           "year": 2021,
           "organizer": "LCB",
           "major": false,
-          "source": "hall-of-fame"
+          "source": "hall-of-fame",
+          "tier": "S"
         }
       ],
       "topFiveTeams": [
@@ -27689,7 +30964,9 @@ window.HBSTV_DATABASE = {
           "teamId": "astralis2018",
           "team": "AST 2018",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S"
         }
       ],
       "mvps": [],
@@ -27727,12 +31004,14 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2020:elitestrike",
-          "title": "? | Elite Strike 2020",
+          "title": "ES | Elite Strike 2020",
           "year": 2020,
           "teamId": "vanx",
           "team": "VANX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "ES",
+          "tier": "1"
         },
         {
           "id": "2020:gseevolutionchampionship",
@@ -27741,16 +31020,20 @@ window.HBSTV_DATABASE = {
           "teamId": "vanx",
           "team": "VANX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2020:gsetuescup",
-          "title": "GSE | TUES CUP 2020",
+          "title": "GSE | TUES 2020",
           "year": 2020,
           "teamId": "vanx",
           "team": "VANX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         },
         {
           "id": "2020:suvohloftuscup",
@@ -27759,7 +31042,9 @@ window.HBSTV_DATABASE = {
           "teamId": "vanx",
           "team": "VANX",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "SUVOH",
+          "tier": "S"
         },
         {
           "id": "2020:tslcbbs40",
@@ -27768,7 +31053,9 @@ window.HBSTV_DATABASE = {
           "teamId": "chaos2020",
           "team": "CHAOS 2020",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -27777,14 +31064,18 @@ window.HBSTV_DATABASE = {
           "id": "2023:lhaworldcupofclans",
           "title": "LHA | WORLD CUP OF CLANS",
           "year": 2023,
-          "source": "events-2023"
+          "source": "events-2023",
+          "organizer": "LHA",
+          "tier": "S+"
         },
         {
           "id": "2020:gseproleague",
           "title": "GSE | Pro League Season 3",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "S"
         }
       ],
       "rankings": [],
@@ -27830,7 +31121,9 @@ window.HBSTV_DATABASE = {
           "teamId": "gc2018",
           "team": "GC 2018",
           "major": true,
-          "source": "major-history"
+          "source": "major-history",
+          "organizer": "TSL",
+          "tier": "S+"
         }
       ],
       "mvps": [],
@@ -27864,7 +31157,9 @@ window.HBSTV_DATABASE = {
           "title": "GSE | TOC 3.0",
           "year": 2019,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "GSE",
+          "tier": "1"
         }
       ],
       "rankings": [],
@@ -27873,12 +31168,20 @@ window.HBSTV_DATABASE = {
     },
     {
       "id": "zunhn",
-      "name": "Zunhn",
+      "name": "zunhn",
       "aliases": [
+        "zunhn",
         "Zunhn"
       ],
       "realNames": [],
       "teams": [
+        {
+          "id": "ence",
+          "name": "ENCE",
+          "years": [
+            2022
+          ]
+        },
         {
           "id": "v7",
           "name": "V7",
@@ -27889,13 +31192,26 @@ window.HBSTV_DATABASE = {
       ],
       "titles": [
         {
+          "id": "2022:suvohrevelationscup",
+          "title": "SUVOH | Revelations Cup",
+          "year": 2022,
+          "teamId": "ence",
+          "team": "ENCE",
+          "major": false,
+          "source": "owner-confirmed",
+          "organizer": "SUVOH",
+          "tier": "2"
+        },
+        {
           "id": "2020:tslsupercopaleaders",
           "title": "TSL | SUPERCOPA LEADERS",
           "year": 2020,
           "teamId": "v7",
           "team": "V7",
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "1"
         }
       ],
       "mvps": [],
@@ -27905,7 +31221,9 @@ window.HBSTV_DATABASE = {
           "title": "TSL | SUPERCOPA LEADERS",
           "year": 2020,
           "major": false,
-          "source": "owner-confirmed"
+          "source": "owner-confirmed",
+          "organizer": "TSL",
+          "tier": "1"
         }
       ],
       "rankings": [
@@ -27949,7 +31267,6 @@ window.HBSTV_DATABASE = {
     "sink": "SinK",
     "sick": "Sick",
     "jhoww": "Jhow",
-    "luc6s": "CheapRain",
     "lucas": "CheapRain",
     "muiaakotuk": "MUIA KOTUK",
     "muiakotuk": "MUIA KOTUK",
@@ -28062,7 +31379,8 @@ window.HBSTV_DATABASE = {
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": []
+      "mvs": [],
+      "tier": "S"
     },
     {
       "id": "2026:strikehubmasters",
@@ -28100,7 +31418,8 @@ window.HBSTV_DATABASE = {
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": []
+      "mvs": [],
+      "tier": "S"
     },
     {
       "id": "2025:bcnchallengerschampionship",
@@ -28142,7 +31461,8 @@ window.HBSTV_DATABASE = {
       "notes": [],
       "images": [
         "assets/archive/140360d71af2ad14ce2e.png"
-      ]
+      ],
+      "tier": "S"
     },
     {
       "id": "2025:bcnchampionship20",
@@ -28179,7 +31499,8 @@ window.HBSTV_DATABASE = {
       "notes": [],
       "images": [
         "assets/archive/611bc8a2309f233d112e.png"
-      ]
+      ],
+      "tier": "S"
     },
     {
       "id": "2025:bcnemulabilecup",
@@ -28218,7 +31539,8 @@ window.HBSTV_DATABASE = {
       "notes": [],
       "images": [
         "assets/archive/611bc8a2309f233d112e.png"
-      ]
+      ],
+      "tier": "S+"
     },
     {
       "id": "2025:bcnfinals",
@@ -28254,7 +31576,8 @@ window.HBSTV_DATABASE = {
       "notes": [],
       "images": [
         "assets/archive/611bc8a2309f233d112e.png"
-      ]
+      ],
+      "tier": "S"
     },
     {
       "id": "2025:bcnimpactleague",
@@ -28291,7 +31614,8 @@ window.HBSTV_DATABASE = {
       "notes": [],
       "images": [
         "assets/archive/0e0baed2d76081a87c6e.png"
-      ]
+      ],
+      "tier": "S"
     },
     {
       "id": "2025:bcnleague",
@@ -28330,7 +31654,8 @@ window.HBSTV_DATABASE = {
       "notes": [],
       "images": [
         "assets/archive/611bc8a2309f233d112e.png"
-      ]
+      ],
+      "tier": "S"
     },
     {
       "id": "2025:bcnstrikecup",
@@ -28369,7 +31694,8 @@ window.HBSTV_DATABASE = {
       "notes": [],
       "images": [
         "assets/archive/71fa5c0622f4f6df12e8.png"
-      ]
+      ],
+      "tier": "S"
     },
     {
       "id": "2025:bcnstrikecup20",
@@ -28409,7 +31735,8 @@ window.HBSTV_DATABASE = {
       "notes": [],
       "images": [
         "assets/archive/611bc8a2309f233d112e.png"
-      ]
+      ],
+      "tier": "S"
     },
     {
       "id": "2025:bcnyallacompass",
@@ -28450,7 +31777,8 @@ window.HBSTV_DATABASE = {
       "notes": [],
       "images": [
         "assets/archive/cd366608e14caad66a1b.png"
-      ]
+      ],
+      "tier": "S"
     },
     {
       "id": "2025:bsgbpl",
@@ -28486,7 +31814,8 @@ window.HBSTV_DATABASE = {
       "notes": [],
       "images": [
         "assets/archive/6fa3824d9e0f73eea228.png"
-      ]
+      ],
+      "tier": "S"
     },
     {
       "id": "2025:lcsleagues2",
@@ -28523,7 +31852,8 @@ window.HBSTV_DATABASE = {
         "year": 2025,
         "source": "Elenco anual da equipe em 2025",
         "kind": "annual-team"
-      }
+      },
+      "tier": "S"
     },
     {
       "id": "2025:lcsleagues1",
@@ -28542,7 +31872,7 @@ window.HBSTV_DATABASE = {
         "zdr",
         "tabsenn",
         "brizado",
-        "cheaprain",
+        "luc6s",
         "marvywn"
       ],
       "mvps": [
@@ -28561,7 +31891,8 @@ window.HBSTV_DATABASE = {
       "notes": [],
       "images": [
         "assets/archive/68b402968c1a8a585d6d.png"
-      ]
+      ],
+      "tier": "S"
     },
     {
       "id": "2025:whlleagues2",
@@ -28593,7 +31924,8 @@ window.HBSTV_DATABASE = {
       "notes": [],
       "images": [
         "assets/archive/b1411aa33308396fe799.png"
-      ]
+      ],
+      "tier": "S"
     },
     {
       "id": "2025:xmsmasterleague",
@@ -28630,7 +31962,8 @@ window.HBSTV_DATABASE = {
       "notes": [],
       "images": [
         "assets/archive/09bd3ad4f7c686fd48aa.png"
-      ]
+      ],
+      "tier": "S"
     },
     {
       "id": "2025:xmszonaprotournoment",
@@ -28666,7 +31999,8 @@ window.HBSTV_DATABASE = {
       "notes": [],
       "images": [
         "assets/archive/aa03f4b470e82840711b.png"
-      ]
+      ],
+      "tier": "S"
     },
     {
       "id": "2024:bcnchallengers",
@@ -28705,7 +32039,8 @@ window.HBSTV_DATABASE = {
       "notes": [],
       "images": [
         "assets/archive/45a94791190f76f2512b.jpg"
-      ]
+      ],
+      "tier": "S"
     },
     {
       "id": "2024:bcnyallacompass",
@@ -28745,7 +32080,8 @@ window.HBSTV_DATABASE = {
       "notes": [],
       "images": [
         "assets/archive/e479b4ffe4e255c4c66a.jpg"
-      ]
+      ],
+      "tier": "S"
     },
     {
       "id": "2024:bsgchallengersprotour",
@@ -28779,7 +32115,8 @@ window.HBSTV_DATABASE = {
       "notes": [],
       "images": [
         "assets/archive/a460df15824f347cf65c.jpeg"
-      ]
+      ],
+      "tier": "S"
     },
     {
       "id": "2024:bstvinsanitys1",
@@ -28814,42 +32151,8 @@ window.HBSTV_DATABASE = {
       "notes": [],
       "images": [
         "assets/archive/51489bf430474923c909.png"
-      ]
-    },
-    {
-      "id": "2024:gzgamingelite",
-      "title": "GAMEZONE | BRASIL GAMING ELITE",
-      "year": 2024,
-      "organizer": "GAMEZONE",
-      "major": false,
-      "winners": [
-        "d2w"
       ],
-      "roster": [
-        "4i2o",
-        "tabsenn",
-        "hardzera",
-        "niko",
-        "shelzz",
-        "t1o",
-        "dollyn"
-      ],
-      "mvps": [
-        "tabsenn"
-      ],
-      "evps": [
-        "hardzera",
-        "niko",
-        "oskar",
-        "zdr"
-      ],
-      "sources": [
-        "events-2024"
-      ],
-      "notes": [],
-      "images": [
-        "assets/archive/6246c25a2b09cdbe1b99.png"
-      ]
+      "tier": "S+"
     },
     {
       "id": "2024:gznewage",
@@ -28893,7 +32196,8 @@ window.HBSTV_DATABASE = {
       ],
       "images": [
         "assets/archive/db37c192f108a6659dbc.jpeg"
-      ]
+      ],
+      "tier": "S"
     },
     {
       "id": "2024:gzproseriesleague",
@@ -28930,7 +32234,8 @@ window.HBSTV_DATABASE = {
       "notes": [],
       "images": [
         "assets/archive/c41e93cfb1bf8a8eaf69.jpeg"
-      ]
+      ],
+      "tier": "S"
     },
     {
       "id": "2024:gzproseriesleagues2",
@@ -28967,7 +32272,8 @@ window.HBSTV_DATABASE = {
       "notes": [],
       "images": [
         "assets/archive/70a5490ae8d7368d8117.png"
-      ]
+      ],
+      "tier": "S"
     },
     {
       "id": "2024:gzproseriesleagues3",
@@ -29003,7 +32309,8 @@ window.HBSTV_DATABASE = {
       "notes": [],
       "images": [
         "assets/archive/e4cc05d38f859b5f06c0.png"
-      ]
+      ],
+      "tier": "S"
     },
     {
       "id": "2024:gblstarscups2",
@@ -29041,7 +32348,8 @@ window.HBSTV_DATABASE = {
       "notes": [],
       "images": [
         "assets/archive/52988c7c13e88e438538.jpeg"
-      ]
+      ],
+      "tier": "1"
     },
     {
       "id": "2024:gzalphacup",
@@ -29086,40 +32394,49 @@ window.HBSTV_DATABASE = {
         "year": 2024,
         "source": "Elenco anual da equipe em 2024",
         "kind": "annual-team"
-      }
+      },
+      "tier": "1"
     },
     {
-      "id": "2024:gzbge",
-      "title": "GZ | BGE",
+      "id": "2024:gzgamingelite",
+      "title": "GZ | Brasil Gaming Elite",
       "year": 2024,
       "organizer": "GAMEZONE",
       "major": false,
       "winners": [
-        "miracle"
+        "d2w"
       ],
-      "roster": [],
-      "mvps": [],
-      "evps": [],
+      "roster": [
+        "4i2o",
+        "tamashi",
+        "tabsenn",
+        "hardzera",
+        "shelzz",
+        "t1o",
+        "dollyn"
+      ],
+      "mvps": [
+        "tabsenn"
+      ],
+      "evps": [
+        "hardzera",
+        "oskar",
+        "niko",
+        "zdr"
+      ],
       "sources": [
-        "top-1-teams-of-years"
+        "events-2024",
+        "owner-confirmed"
       ],
-      "notes": [],
-      "images": [],
-      "rosterReference": {
-        "players": [
-          "4i2o",
-          "niko",
-          "t1o",
-          "dollyn",
-          "vncx",
-          "tamashi",
-          "altair",
-          "bonjour"
-        ],
-        "year": 2024,
-        "source": "Elenco anual da equipe em 2024",
-        "kind": "annual-team"
-      }
+      "notes": [
+        "Campeã e elenco corrigidos pelo responsável pelo site.",
+        "Premiações individuais confirmadas pelo responsável pelo site."
+      ],
+      "images": [
+        "assets/archive/6246c25a2b09cdbe1b99.png"
+      ],
+      "mvs": [],
+      "tier": "S"
     },
     {
       "id": "2024:llpstrikeones4",
@@ -29160,7 +32477,8 @@ window.HBSTV_DATABASE = {
       "notes": [],
       "images": [
         "assets/archive/10b7e0a76f3fad0998ca.jpg"
-      ]
+      ],
+      "tier": "S"
     },
     {
       "id": "2024:premierpremierleaguea",
@@ -29202,7 +32520,8 @@ window.HBSTV_DATABASE = {
       "notes": [],
       "images": [
         "assets/archive/57dfbe098da4ca49fadb.jpeg"
-      ]
+      ],
+      "tier": "S"
     },
     {
       "id": "2024:whlworldranking",
@@ -29235,7 +32554,8 @@ window.HBSTV_DATABASE = {
         "year": 2024,
         "source": "Elenco anual da equipe em 2024",
         "kind": "annual-team"
-      }
+      },
+      "tier": "S"
     },
     {
       "id": "2024:whlworldrankings2",
@@ -29275,7 +32595,8 @@ window.HBSTV_DATABASE = {
       "notes": [],
       "images": [
         "assets/archive/d74fe98159c135f5ab33.jpeg"
-      ]
+      ],
+      "tier": "S"
     },
     {
       "id": "2024:xmsextrememasters",
@@ -29312,7 +32633,8 @@ window.HBSTV_DATABASE = {
       "notes": [],
       "images": [
         "assets/archive/16c2f2d359b69839e7ef.jpg"
-      ]
+      ],
+      "tier": "S"
     },
     {
       "id": "2024:xmsxbstvdreammastersstars",
@@ -29349,7 +32671,8 @@ window.HBSTV_DATABASE = {
       "notes": [],
       "images": [
         "assets/archive/43854c2bdbb4bac31841.jpeg"
-      ]
+      ],
+      "tier": "S"
     },
     {
       "id": "2024:xmsxbstvdreammastersstarss2",
@@ -29385,7 +32708,8 @@ window.HBSTV_DATABASE = {
       "notes": [],
       "images": [
         "assets/archive/33c306eea22e736e1a68.jpeg"
-      ]
+      ],
+      "tier": "S"
     },
     {
       "id": "2024:xmsxbstvewcproleague",
@@ -29421,11 +32745,12 @@ window.HBSTV_DATABASE = {
       "notes": [],
       "images": [
         "assets/archive/b283d79e5560b038128a.jpeg"
-      ]
+      ],
+      "tier": "S+"
     },
     {
       "id": "2023:bscbsccups2tier2",
-      "title": "BSC | BSC CUP Season 2 - Tier 2",
+      "title": "BSC | Brazil Storm Cup",
       "year": 2023,
       "organizer": "BSC",
       "major": false,
@@ -29453,7 +32778,8 @@ window.HBSTV_DATABASE = {
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": []
+      "mvs": [],
+      "tier": "2"
     },
     {
       "id": "2023:esclibertadores",
@@ -29491,11 +32817,12 @@ window.HBSTV_DATABASE = {
         "year": 2023,
         "source": "Elenco anual da equipe em 2023",
         "kind": "annual-team"
-      }
+      },
+      "tier": "1"
     },
     {
       "id": "2023:g3xcups2",
-      "title": "G3X | CUP SEASON 2 2023",
+      "title": "G3X | CUP Season 2 2023",
       "year": 2023,
       "organizer": "G3X",
       "major": false,
@@ -29506,22 +32833,26 @@ window.HBSTV_DATABASE = {
         "tamashi",
         "salem",
         "niko",
-        "4i2o",
         "t1o",
         "bonjour",
         "vncx",
         "exotic",
         "altair"
       ],
-      "mvps": [],
+      "mvps": [
+        "4i2o"
+      ],
       "evps": [],
       "sources": [
         "owner-confirmed"
       ],
       "notes": [
-        "Título e jogadores confirmados pelo proprietário do site."
+        "Título e jogadores confirmados pelo proprietário do site.",
+        "Premiações individuais confirmadas pelo responsável pelo site."
       ],
-      "images": []
+      "images": [],
+      "mvs": [],
+      "tier": "1"
     },
     {
       "id": "2023:gzgtrleague",
@@ -29563,7 +32894,8 @@ window.HBSTV_DATABASE = {
         "year": 2023,
         "source": "Elenco anual da equipe em 2023",
         "kind": "annual-team"
-      }
+      },
+      "tier": "1"
     },
     {
       "id": "2023:gscproleague",
@@ -29601,7 +32933,8 @@ window.HBSTV_DATABASE = {
         "year": 2023,
         "source": "Elenco anual da equipe em 2023",
         "kind": "annual-team"
-      }
+      },
+      "tier": "S"
     },
     {
       "id": "2023:gscproseries",
@@ -29639,7 +32972,8 @@ window.HBSTV_DATABASE = {
         "year": 2023,
         "source": "Elenco anual da equipe em 2023",
         "kind": "annual-team"
-      }
+      },
+      "tier": "S"
     },
     {
       "id": "2023:gtrnationalleague",
@@ -29666,7 +33000,8 @@ window.HBSTV_DATABASE = {
       "notes": [
         "Campeã e escalação confirmadas pelo responsável pelo site."
       ],
-      "images": []
+      "images": [],
+      "tier": "1"
     },
     {
       "id": "2023:gtrsuperleague",
@@ -29695,7 +33030,8 @@ window.HBSTV_DATABASE = {
       "notes": [
         "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site."
       ],
-      "images": []
+      "images": [],
+      "tier": "1"
     },
     {
       "id": "2023:gzsanitycup",
@@ -29733,7 +33069,8 @@ window.HBSTV_DATABASE = {
         "year": 2023,
         "source": "Elenco anual da equipe em 2023",
         "kind": "annual-team"
-      }
+      },
+      "tier": "1"
     },
     {
       "id": "2023:lcbchampionship",
@@ -29762,7 +33099,8 @@ window.HBSTV_DATABASE = {
       "notes": [
         "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site."
       ],
-      "images": []
+      "images": [],
+      "tier": "S"
     },
     {
       "id": "2023:lhaworldcupofclans",
@@ -29802,7 +33140,8 @@ window.HBSTV_DATABASE = {
       "notes": [],
       "images": [
         "assets/archive/b7d8bc3f77abf604358a.jpeg"
-      ]
+      ],
+      "tier": "S+"
     },
     {
       "id": "2023:lnelancup",
@@ -29831,7 +33170,8 @@ window.HBSTV_DATABASE = {
       "notes": [
         "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site."
       ],
-      "images": []
+      "images": [],
+      "tier": "S"
     },
     {
       "id": "2023:ranksdreamhack",
@@ -29872,7 +33212,8 @@ window.HBSTV_DATABASE = {
       "notes": [],
       "images": [
         "assets/archive/ff729e68d2fc924cd736.png"
-      ]
+      ],
+      "tier": "S"
     },
     {
       "id": "2023:ranksinvitational",
@@ -29913,7 +33254,8 @@ window.HBSTV_DATABASE = {
       "notes": [],
       "images": [
         "assets/archive/a313da453b4194abd528.jpeg"
-      ]
+      ],
+      "tier": "S"
     },
     {
       "id": "major:67b535053e8ba3d242da",
@@ -29954,7 +33296,8 @@ window.HBSTV_DATABASE = {
       "images": [
         "assets/archive/0b9354ec81d126366ad7.jpeg",
         "assets/archive/67b535053e8ba3d242da.jpeg"
-      ]
+      ],
+      "tier": "S+"
     },
     {
       "id": "2023:ranksworlds",
@@ -29993,7 +33336,8 @@ window.HBSTV_DATABASE = {
       "notes": [],
       "images": [
         "assets/archive/9ec5c170975e2b57a712.jpeg"
-      ]
+      ],
+      "tier": "S"
     },
     {
       "id": "2023:tslblaststrikeleague",
@@ -30035,7 +33379,8 @@ window.HBSTV_DATABASE = {
       "notes": [],
       "images": [
         "assets/archive/ed802db3fd400b229f6d.jpeg"
-      ]
+      ],
+      "tier": "S"
     },
     {
       "id": "2023:whlelectronicsportsleague",
@@ -30059,7 +33404,8 @@ window.HBSTV_DATABASE = {
         "events-2023"
       ],
       "notes": [],
-      "images": []
+      "images": [],
+      "tier": "S"
     },
     {
       "id": "2023:whlesls2",
@@ -30097,7 +33443,8 @@ window.HBSTV_DATABASE = {
       "notes": [],
       "images": [
         "assets/archive/de0c8a147813418538d4.jpeg"
-      ]
+      ],
+      "tier": "S"
     },
     {
       "id": "2023:whlleague",
@@ -30133,7 +33480,8 @@ window.HBSTV_DATABASE = {
       "notes": [],
       "images": [
         "assets/archive/abe829012c01af099eec.jpeg"
-      ]
+      ],
+      "tier": "S"
     },
     {
       "id": "major:194c5f557f9f233ff918",
@@ -30175,7 +33523,8 @@ window.HBSTV_DATABASE = {
       "images": [
         "assets/archive/a1ea0edabe51ea9b7af7.jpeg",
         "assets/archive/194c5f557f9f233ff918.jpeg"
-      ]
+      ],
+      "tier": "S+"
     },
     {
       "id": "2023:whlworldrankings1",
@@ -30210,7 +33559,8 @@ window.HBSTV_DATABASE = {
       "notes": [],
       "images": [
         "assets/archive/e4e6f321036733af21c8.jpeg"
-      ]
+      ],
+      "tier": "S"
     },
     {
       "id": "2023:whlztournoment",
@@ -30246,7 +33596,8 @@ window.HBSTV_DATABASE = {
       "notes": [],
       "images": [
         "assets/archive/97f11ff325671883f9d3.jpeg"
-      ]
+      ],
+      "tier": "S"
     },
     {
       "id": "2022:esleslcuptier2",
@@ -30279,7 +33630,8 @@ window.HBSTV_DATABASE = {
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": []
+      "mvs": [],
+      "tier": "2"
     },
     {
       "id": "2022:lcleaguecups2tier2",
@@ -30308,7 +33660,8 @@ window.HBSTV_DATABASE = {
       "notes": [
         "Campeã e elenco informados pelo responsável pelo site."
       ],
-      "images": []
+      "images": [],
+      "tier": "2"
     },
     {
       "id": "2022:lhatorneiolatino",
@@ -30341,7 +33694,8 @@ window.HBSTV_DATABASE = {
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": []
+      "mvs": [],
+      "tier": "1"
     },
     {
       "id": "2022:llpstrikeonesfive",
@@ -30375,7 +33729,8 @@ window.HBSTV_DATABASE = {
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": []
+      "mvs": [],
+      "tier": "1"
     },
     {
       "id": "2022:seltournament",
@@ -30409,7 +33764,8 @@ window.HBSTV_DATABASE = {
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": []
+      "mvs": [],
+      "tier": "1"
     },
     {
       "id": "2022:seltournoments2",
@@ -30445,7 +33801,39 @@ window.HBSTV_DATABASE = {
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": []
+      "mvs": [],
+      "tier": "1"
+    },
+    {
+      "id": "2022:suvohrevelationscup",
+      "title": "SUVOH | Revelations Cup",
+      "year": 2022,
+      "organizer": "SUVOH",
+      "major": false,
+      "winners": [
+        "ence"
+      ],
+      "roster": [
+        "gah",
+        "bordon",
+        "rbz",
+        "nezuko",
+        "zunhn"
+      ],
+      "mvps": [
+        "gah"
+      ],
+      "evps": [],
+      "sources": [
+        "owner-confirmed"
+      ],
+      "notes": [
+        "Campeã e elenco confirmados pelo responsável pelo site.",
+        "Premiações individuais confirmadas pelo responsável pelo site."
+      ],
+      "images": [],
+      "mvs": [],
+      "tier": "2"
     },
     {
       "id": "2021:brbrasileirotier2",
@@ -30474,7 +33862,8 @@ window.HBSTV_DATABASE = {
       "notes": [
         "Campeã e elenco informados pelo responsável pelo site."
       ],
-      "images": []
+      "images": [],
+      "tier": "2"
     },
     {
       "id": "2021:clutcherssone",
@@ -30508,7 +33897,8 @@ window.HBSTV_DATABASE = {
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": []
+      "mvs": [],
+      "tier": "1"
     },
     {
       "id": "2021:cpchampionspremiertier2",
@@ -30535,11 +33925,12 @@ window.HBSTV_DATABASE = {
       "notes": [
         "Campeã e elenco informados pelo responsável pelo site."
       ],
-      "images": []
+      "images": [],
+      "tier": "2"
     },
     {
       "id": "2021:glbsgameleague",
-      "title": "GLBS | GAME LEAGUE",
+      "title": "GLBS | Game League",
       "year": 2021,
       "organizer": "GLBS",
       "major": false,
@@ -30547,18 +33938,21 @@ window.HBSTV_DATABASE = {
         "gt2021"
       ],
       "roster": [],
-      "mvps": [],
+      "mvps": [
+        "4i2o"
+      ],
       "evps": [],
       "sources": [
         "owner-confirmed"
       ],
       "notes": [
-        "Títulos da GT em 2021 confirmados pelo responsável pelo site."
+        "Títulos da GT em 2021 confirmados pelo responsável pelo site.",
+        "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
+      "mvs": [],
       "rosterReference": {
         "players": [
-          "4i2o",
           "4kkp",
           "alfa",
           "ezeq",
@@ -30570,11 +33964,12 @@ window.HBSTV_DATABASE = {
         "year": 2021,
         "source": "Elenco anual da equipe em 2021",
         "kind": "annual-team"
-      }
+      },
+      "tier": "1"
     },
     {
       "id": "2021:gsemasters",
-      "title": "GSE | Masters Inverno",
+      "title": "GSE | Masters Inverno 2021",
       "year": 2021,
       "organizer": "GSE",
       "major": false,
@@ -30616,11 +34011,12 @@ window.HBSTV_DATABASE = {
         "year": 2021,
         "source": "Elenco anual da equipe em 2021",
         "kind": "annual-team"
-      }
+      },
+      "tier": "S"
     },
     {
       "id": "2021:lcbmasters",
-      "title": "LCB | Masters",
+      "title": "LCB | Masters Season 1",
       "year": 2021,
       "organizer": "LCB",
       "major": false,
@@ -30631,10 +34027,12 @@ window.HBSTV_DATABASE = {
       "mvps": [],
       "evps": [],
       "sources": [
-        "top-1-teams-of-years"
+        "top-1-teams-of-years",
+        "owner-confirmed"
       ],
       "notes": [],
       "images": [],
+      "mvs": [],
       "rosterReference": {
         "players": [
           "shelzz",
@@ -30648,7 +34046,48 @@ window.HBSTV_DATABASE = {
         "year": 2021,
         "source": "Elenco anual da equipe em 2021",
         "kind": "annual-team"
-      }
+      },
+      "tier": "S"
+    },
+    {
+      "id": "2021:lcbmasterss2",
+      "title": "LCB | Masters Season 2",
+      "year": 2021,
+      "organizer": "LCB",
+      "major": false,
+      "winners": [
+        "gt2021"
+      ],
+      "roster": [],
+      "mvps": [
+        "4i2o"
+      ],
+      "evps": [],
+      "sources": [
+        "owner-confirmed"
+      ],
+      "notes": [
+        "Campeã e MVP confirmados pelo responsável. Elenco campeão a confirmar.",
+        "Premiações individuais confirmadas pelo responsável pelo site."
+      ],
+      "images": [],
+      "mvs": [],
+      "rosterReference": {
+        "players": [
+          "4i2o",
+          "4kkp",
+          "alfa",
+          "ezeq",
+          "insani",
+          "niko",
+          "valknut",
+          "zenn"
+        ],
+        "year": 2021,
+        "source": "Elenco anual da equipe em 2021",
+        "kind": "annual-team"
+      },
+      "tier": "S"
     },
     {
       "id": "2021:lcbproleague",
@@ -30680,13 +34119,14 @@ window.HBSTV_DATABASE = {
         "year": 2021,
         "source": "Elenco anual da equipe em 2021",
         "kind": "annual-team"
-      }
+      },
+      "tier": "S"
     },
     {
       "id": "2021:mundial",
-      "title": "MUNDIAL 2021",
+      "title": "LHA | MUNDIAL 2021",
       "year": 2021,
-      "organizer": "Não informada",
+      "organizer": "LHA",
       "major": false,
       "winners": [
         "selecaobr2021"
@@ -30710,7 +34150,8 @@ window.HBSTV_DATABASE = {
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": []
+      "mvs": [],
+      "tier": "S"
     },
     {
       "id": "2021:pnlpeninsulacup",
@@ -30756,7 +34197,8 @@ window.HBSTV_DATABASE = {
         "year": 2021,
         "source": "Elenco anual da equipe em 2021",
         "kind": "annual-team"
-      }
+      },
+      "tier": "1"
     },
     {
       "id": "2021:riseleaderssone",
@@ -30786,7 +34228,8 @@ window.HBSTV_DATABASE = {
       "notes": [
         "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site."
       ],
-      "images": []
+      "images": [],
+      "tier": "1"
     },
     {
       "id": "2021:suvohloftuscups2",
@@ -30816,7 +34259,8 @@ window.HBSTV_DATABASE = {
       "notes": [
         "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site."
       ],
-      "images": []
+      "images": [],
+      "tier": "S"
     },
     {
       "id": "2021:suvohloftuscups3",
@@ -30846,7 +34290,8 @@ window.HBSTV_DATABASE = {
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": []
+      "mvs": [],
+      "tier": "S"
     },
     {
       "id": "major:007759b02a7d7543b0a1",
@@ -30888,7 +34333,8 @@ window.HBSTV_DATABASE = {
       "notes": [],
       "images": [
         "assets/archive/007759b02a7d7543b0a1.jpeg"
-      ]
+      ],
+      "tier": "S+"
     },
     {
       "id": "major:86ed67893904be137a59",
@@ -30929,11 +34375,12 @@ window.HBSTV_DATABASE = {
       "notes": [],
       "images": [
         "assets/archive/86ed67893904be137a59.jpeg"
-      ]
+      ],
+      "tier": "S+"
     },
     {
       "id": "2021:tslsone",
-      "title": "TSL | SEASON ONE",
+      "title": "TSL | Season One",
       "year": 2021,
       "organizer": "TSL",
       "major": false,
@@ -30941,18 +34388,21 @@ window.HBSTV_DATABASE = {
         "gt2021"
       ],
       "roster": [],
-      "mvps": [],
+      "mvps": [
+        "4i2o"
+      ],
       "evps": [],
       "sources": [
         "owner-confirmed"
       ],
       "notes": [
-        "Títulos da GT em 2021 confirmados pelo responsável pelo site."
+        "Títulos da GT em 2021 confirmados pelo responsável pelo site.",
+        "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
+      "mvs": [],
       "rosterReference": {
         "players": [
-          "4i2o",
           "4kkp",
           "alfa",
           "ezeq",
@@ -30964,11 +34414,12 @@ window.HBSTV_DATABASE = {
         "year": 2021,
         "source": "Elenco anual da equipe em 2021",
         "kind": "annual-team"
-      }
+      },
+      "tier": "1"
     },
     {
       "id": "2021:tslsmack",
-      "title": "TSL | SMACK",
+      "title": "TSL | Smack",
       "year": 2021,
       "organizer": "TSL",
       "major": false,
@@ -30976,18 +34427,21 @@ window.HBSTV_DATABASE = {
         "gt2021"
       ],
       "roster": [],
-      "mvps": [],
+      "mvps": [
+        "4i2o"
+      ],
       "evps": [],
       "sources": [
         "owner-confirmed"
       ],
       "notes": [
-        "Títulos da GT em 2021 confirmados pelo responsável pelo site."
+        "Títulos da GT em 2021 confirmados pelo responsável pelo site.",
+        "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
+      "mvs": [],
       "rosterReference": {
         "players": [
-          "4i2o",
           "4kkp",
           "alfa",
           "ezeq",
@@ -30999,35 +34453,8 @@ window.HBSTV_DATABASE = {
         "year": 2021,
         "source": "Elenco anual da equipe em 2021",
         "kind": "annual-team"
-      }
-    },
-    {
-      "id": "2020:elitestrike",
-      "title": "? | Elite Strike 2020",
-      "year": 2020,
-      "organizer": "Não informada",
-      "major": false,
-      "winners": [
-        "vanx"
-      ],
-      "roster": [
-        "oskar",
-        "scuba",
-        "force",
-        "bale",
-        "spinard",
-        "zmat",
-        "inovate"
-      ],
-      "mvps": [],
-      "evps": [],
-      "sources": [
-        "owner-confirmed"
-      ],
-      "notes": [
-        "Títulos e elenco de 2020 informados pelo responsável pelo site."
-      ],
-      "images": []
+      },
+      "tier": "1"
     },
     {
       "id": "2020:acecup",
@@ -31076,7 +34503,8 @@ window.HBSTV_DATABASE = {
         "year": 2020,
         "source": "Elenco anual da equipe em 2020",
         "kind": "annual-team"
-      }
+      },
+      "tier": "S"
     },
     {
       "id": "2020:bzblackzonetier2",
@@ -31105,7 +34533,8 @@ window.HBSTV_DATABASE = {
       "notes": [
         "Campeã e elenco informados pelo responsável pelo site."
       ],
-      "images": []
+      "images": [],
+      "tier": "2"
     },
     {
       "id": "2020:ebss1",
@@ -31135,7 +34564,8 @@ window.HBSTV_DATABASE = {
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": []
+      "mvs": [],
+      "tier": "1"
     },
     {
       "id": "2020:elgbschampionship",
@@ -31171,7 +34601,37 @@ window.HBSTV_DATABASE = {
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": []
+      "mvs": [],
+      "tier": "S"
+    },
+    {
+      "id": "2020:elitestrike",
+      "title": "ES | Elite Strike 2020",
+      "year": 2020,
+      "organizer": "ES",
+      "major": false,
+      "winners": [
+        "vanx"
+      ],
+      "roster": [
+        "oskar",
+        "scuba",
+        "force",
+        "bale",
+        "spinard",
+        "zmat",
+        "inovate"
+      ],
+      "mvps": [],
+      "evps": [],
+      "sources": [
+        "owner-confirmed"
+      ],
+      "notes": [
+        "Títulos e elenco de 2020 informados pelo responsável pelo site."
+      ],
+      "images": [],
+      "tier": "1"
     },
     {
       "id": "2020:gseevolutionchampionship",
@@ -31200,7 +34660,8 @@ window.HBSTV_DATABASE = {
         "Edição, campeão e elenco corrigidos pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": []
+      "mvs": [],
+      "tier": "S"
     },
     {
       "id": "2020:gselocstarsleagueii",
@@ -31225,7 +34686,8 @@ window.HBSTV_DATABASE = {
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": []
+      "mvs": [],
+      "tier": "1"
     },
     {
       "id": "major:4ed7f41456f8697e77c6",
@@ -31269,11 +34731,12 @@ window.HBSTV_DATABASE = {
       "images": [
         "assets/archive/4ed7f41456f8697e77c6.jpg"
       ],
-      "mvs": []
+      "mvs": [],
+      "tier": "S+"
     },
     {
       "id": "2020:gsemastersinverno",
-      "title": "GSE | Masters Inverno",
+      "title": "GSE | Masters Inverno 2020",
       "year": 2020,
       "organizer": "GSE",
       "major": false,
@@ -31305,7 +34768,8 @@ window.HBSTV_DATABASE = {
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": []
+      "mvs": [],
+      "tier": "S"
     },
     {
       "id": "2020:gseproleague",
@@ -31355,7 +34819,8 @@ window.HBSTV_DATABASE = {
         "year": 2020,
         "source": "Elenco anual da equipe em 2020",
         "kind": "annual-team"
-      }
+      },
+      "tier": "S"
     },
     {
       "id": "2020:gsetour",
@@ -31400,11 +34865,12 @@ window.HBSTV_DATABASE = {
         "year": 2020,
         "source": "Elenco anual da equipe em 2020",
         "kind": "annual-team"
-      }
+      },
+      "tier": "S"
     },
     {
       "id": "2020:gsetuescup",
-      "title": "GSE | TUES CUP 2020",
+      "title": "GSE | TUES 2020",
       "year": 2020,
       "organizer": "GSE",
       "major": false,
@@ -31428,7 +34894,8 @@ window.HBSTV_DATABASE = {
       "notes": [
         "Títulos e elenco de 2020 informados pelo responsável pelo site."
       ],
-      "images": []
+      "images": [],
+      "tier": "S"
     },
     {
       "id": "2020:lcbproleague",
@@ -31474,11 +34941,12 @@ window.HBSTV_DATABASE = {
         "year": 2020,
         "source": "Elenco anual da equipe em 2020",
         "kind": "annual-team"
-      }
+      },
+      "tier": "S"
     },
     {
       "id": "2020:mawares",
-      "title": "MAWARE | Season",
+      "title": "MAWARE | Season ONE",
       "year": 2020,
       "organizer": "MAWARE",
       "major": false,
@@ -31514,7 +34982,8 @@ window.HBSTV_DATABASE = {
         "year": 2020,
         "source": "Elenco anual da equipe em 2020",
         "kind": "annual-team"
-      }
+      },
+      "tier": "S"
     },
     {
       "id": "2020:pcpredatorchampionstier2",
@@ -31543,7 +35012,8 @@ window.HBSTV_DATABASE = {
       "notes": [
         "Campeã e elenco informados pelo responsável pelo site."
       ],
-      "images": []
+      "images": [],
+      "tier": "2"
     },
     {
       "id": "2020:suvohloftuscup",
@@ -31571,7 +35041,8 @@ window.HBSTV_DATABASE = {
       "notes": [
         "Títulos e elenco de 2020 informados pelo responsável pelo site."
       ],
-      "images": []
+      "images": [],
+      "tier": "S"
     },
     {
       "id": "2020:tslcbbs40",
@@ -31599,7 +35070,8 @@ window.HBSTV_DATABASE = {
       "notes": [
         "Título da TSL CBBS 4.0 e elenco da CHAOS 2020 confirmados pelo responsável pelo site."
       ],
-      "images": []
+      "images": [],
+      "tier": "S+"
     },
     {
       "id": "2020:tslmjonircup",
@@ -31633,7 +35105,8 @@ window.HBSTV_DATABASE = {
         "year": 2020,
         "source": "Elenco anual da equipe em 2020",
         "kind": "annual-team"
-      }
+      },
+      "tier": "S"
     },
     {
       "id": "2020:tslmundial",
@@ -31665,7 +35138,8 @@ window.HBSTV_DATABASE = {
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": []
+      "mvs": [],
+      "tier": "S"
     },
     {
       "id": "2020:tslmundialclubs",
@@ -31696,7 +35170,8 @@ window.HBSTV_DATABASE = {
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": []
+      "mvs": [],
+      "tier": "S"
     },
     {
       "id": "2020:tslnodus",
@@ -31736,7 +35211,8 @@ window.HBSTV_DATABASE = {
         "year": 2020,
         "source": "Elenco anual da equipe em 2020",
         "kind": "annual-team"
-      }
+      },
+      "tier": "S"
     },
     {
       "id": "2020:tslrenovatedgameleague",
@@ -31782,7 +35258,8 @@ window.HBSTV_DATABASE = {
         "year": 2020,
         "source": "Elenco anual da equipe em 2020",
         "kind": "annual-team"
-      }
+      },
+      "tier": "S"
     },
     {
       "id": "2020:tslsupercopaleaders",
@@ -31818,7 +35295,8 @@ window.HBSTV_DATABASE = {
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": []
+      "mvs": [],
+      "tier": "1"
     },
     {
       "id": "2020:tslworldproleague",
@@ -31855,7 +35333,8 @@ window.HBSTV_DATABASE = {
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": []
+      "mvs": [],
+      "tier": "S"
     },
     {
       "id": "major:7713f3c1b8fa50d7e849",
@@ -31899,7 +35378,8 @@ window.HBSTV_DATABASE = {
       "images": [
         "assets/archive/7713f3c1b8fa50d7e849.jpeg"
       ],
-      "mvs": []
+      "mvs": [],
+      "tier": "S+"
     },
     {
       "id": "2019:gseevolutionchampionshipi",
@@ -31947,7 +35427,8 @@ window.HBSTV_DATABASE = {
         "year": 2019,
         "source": "Elenco anual da equipe em 2019",
         "kind": "annual-team"
-      }
+      },
+      "tier": "S"
     },
     {
       "id": "2019:gseevolutionchampionshipii",
@@ -31985,7 +35466,8 @@ window.HBSTV_DATABASE = {
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": []
+      "mvs": [],
+      "tier": "S"
     },
     {
       "id": "2019:gseevolutionchampionshipiiminor",
@@ -32022,7 +35504,8 @@ window.HBSTV_DATABASE = {
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": []
+      "mvs": [],
+      "tier": "1"
     },
     {
       "id": "2019:gsehpls3",
@@ -32061,7 +35544,8 @@ window.HBSTV_DATABASE = {
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": []
+      "mvs": [],
+      "tier": "S"
     },
     {
       "id": "2019:gselocstarsleaguei",
@@ -32097,7 +35581,8 @@ window.HBSTV_DATABASE = {
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": []
+      "mvs": [],
+      "tier": "1"
     },
     {
       "id": "2019:gseproleagues1",
@@ -32133,7 +35618,8 @@ window.HBSTV_DATABASE = {
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": []
+      "mvs": [],
+      "tier": "S"
     },
     {
       "id": "2019:gseproleague",
@@ -32184,7 +35670,8 @@ window.HBSTV_DATABASE = {
         "year": 2019,
         "source": "Elenco anual da equipe em 2019",
         "kind": "annual-team"
-      }
+      },
+      "tier": "S"
     },
     {
       "id": "2019:gsetobss3",
@@ -32220,7 +35707,8 @@ window.HBSTV_DATABASE = {
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": []
+      "mvs": [],
+      "tier": "1"
     },
     {
       "id": "2019:gsetoc",
@@ -32265,7 +35753,8 @@ window.HBSTV_DATABASE = {
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": []
+      "mvs": [],
+      "tier": "1"
     },
     {
       "id": "2019:gsetourii",
@@ -32314,7 +35803,8 @@ window.HBSTV_DATABASE = {
         "year": 2019,
         "source": "Elenco anual da equipe em 2019",
         "kind": "annual-team"
-      }
+      },
+      "tier": "S"
     },
     {
       "id": "2019:gsetuessone",
@@ -32357,7 +35847,8 @@ window.HBSTV_DATABASE = {
         "year": 2019,
         "source": "Elenco anual da equipe em 2019",
         "kind": "annual-team"
-      }
+      },
+      "tier": "S"
     },
     {
       "id": "2019:gsetuess2",
@@ -32393,7 +35884,8 @@ window.HBSTV_DATABASE = {
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": []
+      "mvs": [],
+      "tier": "S"
     },
     {
       "id": "2019:tslapsleague",
@@ -32429,7 +35921,8 @@ window.HBSTV_DATABASE = {
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": []
+      "mvs": [],
+      "tier": "S"
     },
     {
       "id": "2019:tslcbbs30",
@@ -32468,7 +35961,8 @@ window.HBSTV_DATABASE = {
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": []
+      "mvs": [],
+      "tier": "S+"
     },
     {
       "id": "2019:tslforcefield",
@@ -32504,7 +35998,8 @@ window.HBSTV_DATABASE = {
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": []
+      "mvs": [],
+      "tier": "S"
     },
     {
       "id": "2019:tslnodusleague",
@@ -32540,7 +36035,8 @@ window.HBSTV_DATABASE = {
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": []
+      "mvs": [],
+      "tier": "S"
     },
     {
       "id": "2018:tslextrememasters",
@@ -32579,7 +36075,8 @@ window.HBSTV_DATABASE = {
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": []
+      "mvs": [],
+      "tier": "S"
     },
     {
       "id": "2018:tslcbbs10",
@@ -32610,7 +36107,8 @@ window.HBSTV_DATABASE = {
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": []
+      "mvs": [],
+      "tier": "S+"
     },
     {
       "id": "2018:tslcbbs20",
@@ -32651,7 +36149,8 @@ window.HBSTV_DATABASE = {
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": []
+      "mvs": [],
+      "tier": "S+"
     },
     {
       "id": "2018:tslhardnesleague",
@@ -32700,7 +36199,8 @@ window.HBSTV_DATABASE = {
         "year": 2018,
         "source": "Elenco anual da equipe em 2018",
         "kind": "annual-team"
-      }
+      },
+      "tier": "S"
     },
     {
       "id": "2018:tslhardnessproleagues2",
@@ -32736,7 +36236,8 @@ window.HBSTV_DATABASE = {
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": []
+      "mvs": [],
+      "tier": "S"
     },
     {
       "id": "2018:tslmajorcup",
@@ -32786,7 +36287,8 @@ window.HBSTV_DATABASE = {
         "year": 2018,
         "source": "Elenco anual da equipe em 2018",
         "kind": "annual-team"
-      }
+      },
+      "tier": "S"
     },
     {
       "id": "2018:tslmajorcupdecember",
@@ -32825,7 +36327,8 @@ window.HBSTV_DATABASE = {
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": []
+      "mvs": [],
+      "tier": "S"
     },
     {
       "id": "2018:tslmajorcupoctober",
@@ -32865,7 +36368,8 @@ window.HBSTV_DATABASE = {
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": []
+      "mvs": [],
+      "tier": "S"
     },
     {
       "id": "major:ba4b48dba7cb6e5526a7",
@@ -32909,7 +36413,8 @@ window.HBSTV_DATABASE = {
       "images": [
         "assets/archive/ba4b48dba7cb6e5526a7.jpeg"
       ],
-      "mvs": []
+      "mvs": [],
+      "tier": "S+"
     },
     {
       "id": "major:188f48896736e07cbe4d",
@@ -32947,7 +36452,8 @@ window.HBSTV_DATABASE = {
       "notes": [],
       "images": [
         "assets/archive/188f48896736e07cbe4d.jpeg"
-      ]
+      ],
+      "tier": "S+"
     },
     {
       "id": "2018:tslmundial",
@@ -32976,7 +36482,8 @@ window.HBSTV_DATABASE = {
       "notes": [
         "Campeã e elenco da TSL Mundial 2018 confirmados pelo responsável pelo site."
       ],
-      "images": []
+      "images": [],
+      "tier": "S"
     },
     {
       "id": "2018:tslproleague",
@@ -33014,7 +36521,8 @@ window.HBSTV_DATABASE = {
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": []
+      "mvs": [],
+      "tier": "S"
     },
     {
       "id": "2017:tslmajorcup",
@@ -33047,7 +36555,8 @@ window.HBSTV_DATABASE = {
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
-      "mvs": []
+      "mvs": [],
+      "tier": "S+"
     }
   ],
   "teams": [
@@ -33064,43 +36573,47 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2023:esclibertadores",
-          "title": "ESC Libertadores",
+          "title": "ESC | Libertadores",
           "year": 2023,
           "source": "top-1-teams-of-years",
           "major": false,
           "roster": [],
-          "summary": true
+          "summary": true,
+          "tier": "1"
         },
         {
           "id": "2023:gscproleague",
-          "title": "GSC Pro League",
+          "title": "GSC | Pro League",
           "year": 2023,
           "source": "top-1-teams-of-years",
           "major": false,
           "roster": [],
-          "summary": true
+          "summary": true,
+          "tier": "S"
         },
         {
           "id": "2023:gscproseries",
-          "title": "GSC Pro Series",
+          "title": "GSC | Pro Series",
           "year": 2023,
           "source": "top-1-teams-of-years",
           "major": false,
           "roster": [],
-          "summary": true
+          "summary": true,
+          "tier": "S"
         },
         {
           "id": "2023:gzsanitycup",
-          "title": "GZ Sanity Cup",
+          "title": "GZ | Sanity Cup",
           "year": 2023,
           "source": "top-1-teams-of-years",
           "major": false,
           "roster": [],
-          "summary": true
+          "summary": true,
+          "tier": "1"
         },
         {
           "id": "2023:ranksdreamhack",
-          "title": "RANK S | DREAM HACK BRAZIL [TIER S]",
+          "title": "RANK S | DREAM HACK BRAZIL",
           "year": 2023,
           "source": "events-2023",
           "major": false,
@@ -33215,11 +36728,12 @@ window.HBSTV_DATABASE = {
               "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/Captura%20de%20tela%202023-11-22%20175527.png/:/cr=t:0%25,l:0.33%25,w:99.33%25,h:100%25/rs=w:400,h:400,cg:true",
               "alt": ""
             }
-          ]
+          ],
+          "tier": "S"
         },
         {
           "id": "2023:ranksinvitational",
-          "title": "RANK S | INVITATIONAL LEAGUE 2023 [TIER S]",
+          "title": "RANK S | INVITATIONAL LEAGUE 2023",
           "year": 2023,
           "source": "events-2023",
           "major": false,
@@ -33334,11 +36848,12 @@ window.HBSTV_DATABASE = {
               "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202023-11-05%20at%2021.55.54.jpeg/:/rs=w:400,h:400,cg:true,m/cr=w:400,h:400",
               "alt": ""
             }
-          ]
+          ],
+          "tier": "S"
         },
         {
           "id": "major:67b535053e8ba3d242da",
-          "title": "RANK S | MajoR LEAGUE 2023 [TIER S+]",
+          "title": "RANK S | Major",
           "year": 2023,
           "source": "events-2023",
           "major": true,
@@ -33454,11 +36969,12 @@ window.HBSTV_DATABASE = {
             }
           ],
           "legacyEventId": "2023:ranksmajor",
-          "rosterSourceImage": "assets/archive/67b535053e8ba3d242da.jpeg"
+          "rosterSourceImage": "assets/archive/67b535053e8ba3d242da.jpeg",
+          "tier": "S+"
         },
         {
           "id": "2023:whlesls2",
-          "title": "WHL | ELETRONIC SPORTS LEAGUE SEASON 2 [TIER S]",
+          "title": "WHL | ELETRONIC SPORTS LEAGUE SEASON 2",
           "year": 2023,
           "source": "events-2023",
           "major": false,
@@ -33560,7 +37076,8 @@ window.HBSTV_DATABASE = {
               "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202023-11-07%20at%2021.40.29%20(1).jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
               "alt": ""
             }
-          ]
+          ],
+          "tier": "S"
         }
       ],
       "members": [
@@ -33762,7 +37279,8 @@ window.HBSTV_DATABASE = {
           "source": "top-1-teams-of-years",
           "major": false,
           "roster": [],
-          "summary": true
+          "summary": true,
+          "tier": "S"
         },
         {
           "id": "2020:gseproleague",
@@ -33772,7 +37290,8 @@ window.HBSTV_DATABASE = {
           "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
           "manual": true,
           "major": false,
-          "roster": []
+          "roster": [],
+          "tier": "S"
         },
         {
           "id": "2020:gsetour",
@@ -33782,7 +37301,8 @@ window.HBSTV_DATABASE = {
           "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
           "manual": true,
           "major": false,
-          "roster": []
+          "roster": [],
+          "tier": "S"
         },
         {
           "id": "2020:lcbproleague",
@@ -33791,25 +37311,28 @@ window.HBSTV_DATABASE = {
           "source": "top-1-teams-of-years",
           "major": false,
           "roster": [],
-          "summary": true
+          "summary": true,
+          "tier": "S"
         },
         {
           "id": "2020:mawares",
-          "title": "MAWARE | Season",
+          "title": "MAWARE | Season ONE",
           "year": 2020,
           "source": "top-1-teams-of-years",
           "major": false,
           "roster": [],
-          "summary": true
+          "summary": true,
+          "tier": "S"
         },
         {
           "id": "2020:tslmjonircup",
-          "title": "TSL Mjonir Cup",
+          "title": "TSL | Mjonir Cup",
           "year": 2020,
           "source": "top-1-teams-of-years",
           "major": false,
           "roster": [],
-          "summary": true
+          "summary": true,
+          "tier": "S"
         },
         {
           "id": "2020:tslnodus",
@@ -33818,7 +37341,8 @@ window.HBSTV_DATABASE = {
           "source": "top-1-teams-of-years",
           "major": false,
           "roster": [],
-          "summary": true
+          "summary": true,
+          "tier": "S"
         },
         {
           "id": "2020:tslrenovatedgameleague",
@@ -33827,7 +37351,8 @@ window.HBSTV_DATABASE = {
           "source": "top-1-teams-of-years",
           "major": false,
           "roster": [],
-          "summary": true
+          "summary": true,
+          "tier": "S"
         }
       ],
       "members": [
@@ -34065,7 +37590,8 @@ window.HBSTV_DATABASE = {
               "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/Captura_de_tela_2025-04-13_221135-removebg-pre.png/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,cg:true",
               "alt": ""
             }
-          ]
+          ],
+          "tier": "S"
         },
         {
           "id": "2025:bcnleague",
@@ -34179,7 +37705,8 @@ window.HBSTV_DATABASE = {
               "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/Captura_de_tela_2025-04-13_221135-removebg-pre.png/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,cg:true",
               "alt": ""
             }
-          ]
+          ],
+          "tier": "S"
         },
         {
           "id": "2025:bcnstrikecup",
@@ -34293,7 +37820,8 @@ window.HBSTV_DATABASE = {
               "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp_Image_2025-06-14_at_14.00.08-removebg.png/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,cg:true",
               "alt": ""
             }
-          ]
+          ],
+          "tier": "S"
         },
         {
           "id": "2025:bcnyallacompass",
@@ -34415,7 +37943,8 @@ window.HBSTV_DATABASE = {
               "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp_Image_2025-07-09_at_22.12.20-removebg.png/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,cg:true",
               "alt": ""
             }
-          ]
+          ],
+          "tier": "S"
         },
         {
           "id": "2025:lcsleagues2",
@@ -34424,7 +37953,8 @@ window.HBSTV_DATABASE = {
           "source": "top-1-teams-of-years",
           "major": false,
           "roster": [],
-          "summary": true
+          "summary": true,
+          "tier": "S"
         },
         {
           "id": "2025:lcsleagues1",
@@ -34533,7 +38063,8 @@ window.HBSTV_DATABASE = {
               "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/Captura_de_tela_2025-11-20_161631-removebg-pre.png/:/cr=t:0%25,l:12.48%25,w:75.05%25,h:75.05%25/rs=w:400,cg:true,m",
               "alt": ""
             }
-          ]
+          ],
+          "tier": "S"
         },
         {
           "id": "2025:xmsmasterleague",
@@ -34637,7 +38168,8 @@ window.HBSTV_DATABASE = {
               "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/Imagem_do_WhatsApp_de_2025-11-20_%C3%A0_s__13.27.09.png/:/rs=w:400,cg:true,m",
               "alt": ""
             }
-          ]
+          ],
+          "tier": "S"
         }
       ],
       "members": [
@@ -34679,8 +38211,7 @@ window.HBSTV_DATABASE = {
             2025
           ],
           "sources": [
-            "top-1-teams-of-years",
-            "events-2025"
+            "top-1-teams-of-years"
           ]
         },
         {
@@ -34744,6 +38275,16 @@ window.HBSTV_DATABASE = {
           ],
           "sources": [
             "top-1-teams-of-years",
+            "events-2025"
+          ]
+        },
+        {
+          "id": "luc6s",
+          "name": "luc6s",
+          "years": [
+            2025
+          ],
+          "sources": [
             "events-2025"
           ]
         },
@@ -34918,7 +38459,8 @@ window.HBSTV_DATABASE = {
             "Doria",
             "Raku",
             "Alfa"
-          ]
+          ],
+          "tier": "2"
         },
         {
           "id": "2022:lcleaguecups2tier2",
@@ -34937,7 +38479,8 @@ window.HBSTV_DATABASE = {
             "Raku",
             "Alfa",
             "Wasted"
-          ]
+          ],
+          "tier": "2"
         },
         {
           "id": "2022:lhatorneiolatino",
@@ -34956,7 +38499,8 @@ window.HBSTV_DATABASE = {
             "Doria",
             "Raku",
             "Wasted"
-          ]
+          ],
+          "tier": "1"
         },
         {
           "id": "2021:brbrasileirotier2",
@@ -34975,7 +38519,8 @@ window.HBSTV_DATABASE = {
             "Niko",
             "Pássaro",
             "Doge"
-          ]
+          ],
+          "tier": "2"
         },
         {
           "id": "2021:cpchampionspremiertier2",
@@ -34992,7 +38537,8 @@ window.HBSTV_DATABASE = {
             "ry0ta",
             "Seven",
             "Doria"
-          ]
+          ],
+          "tier": "2"
         },
         {
           "id": "2020:bzblackzonetier2",
@@ -35011,7 +38557,8 @@ window.HBSTV_DATABASE = {
             "Fly",
             "Savio",
             "Polk"
-          ]
+          ],
+          "tier": "2"
         },
         {
           "id": "2020:pcpredatorchampionstier2",
@@ -35030,7 +38577,8 @@ window.HBSTV_DATABASE = {
             "Fly",
             "Savio",
             "Polk"
-          ]
+          ],
+          "tier": "2"
         }
       ],
       "members": [
@@ -35370,19 +38918,20 @@ window.HBSTV_DATABASE = {
               "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/Captura_de_tela_2025-04-13_221135-removebg-pre.png/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,cg:true",
               "alt": ""
             }
-          ]
+          ],
+          "tier": "S+"
         },
         {
           "id": "2024:gzgamingelite",
-          "title": "GAMEZONE | BRASIL GAMING ELITE [TIER S]",
+          "title": "GZ | Brasil Gaming Elite",
           "year": 2024,
           "source": "events-2024",
           "major": false,
           "roster": [
             "4i20",
+            "Tamashi",
             "Tabsenn",
             "Hardzera",
-            "NIKO",
             "ShelzZ",
             "T10",
             "Dollyn"
@@ -35464,11 +39013,13 @@ window.HBSTV_DATABASE = {
               "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/Captura%20de%20tela%202024-01-29%20185603.png/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
               "alt": ""
             }
-          ]
+          ],
+          "sourceNote": "Campeã e elenco corrigidos pelo responsável pelo site.",
+          "tier": "S"
         },
         {
           "id": "2024:whlworldrankings2",
-          "title": "WHL | WORLD RANKING S2 [TIER S]",
+          "title": "WHL | WORLD RANKING S2",
           "year": 2024,
           "source": "events-2024",
           "major": false,
@@ -35575,11 +39126,12 @@ window.HBSTV_DATABASE = {
               "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-01-29%20at%2016.53.25.jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
               "alt": ""
             }
-          ]
+          ],
+          "tier": "S"
         },
         {
           "id": "2023:whlworldrankings1",
-          "title": "WHL | WORLD RANKING SEASON 1 [TIER S]",
+          "title": "WHL | WORLD RANKING SEASON 1",
           "year": 2023,
           "source": "events-2023",
           "major": false,
@@ -35668,11 +39220,12 @@ window.HBSTV_DATABASE = {
               "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202023-11-07%20at%2021.45.42%20(1).jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
               "alt": ""
             }
-          ]
+          ],
+          "tier": "S"
         },
         {
           "id": "2023:whlztournoment",
-          "title": "WHL | Z TOURNOMENT [ TIER S]",
+          "title": "WHL | Z TOURNOMENT",
           "year": 2023,
           "source": "events-2023",
           "major": false,
@@ -35765,7 +39318,8 @@ window.HBSTV_DATABASE = {
               "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202023-11-08%20at%2021.59.18.jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
               "alt": ""
             }
-          ]
+          ],
+          "tier": "S"
         }
       ],
       "members": [
@@ -35778,7 +39332,8 @@ window.HBSTV_DATABASE = {
           ],
           "sources": [
             "events-2025",
-            "events-2024"
+            "events-2024",
+            "Campeã e elenco corrigidos pelo responsável pelo site."
           ]
         },
         {
@@ -35836,7 +39391,8 @@ window.HBSTV_DATABASE = {
           "sources": [
             "events-2025",
             "events-2024",
-            "events-2023"
+            "events-2023",
+            "Campeã e elenco corrigidos pelo responsável pelo site."
           ]
         },
         {
@@ -35866,7 +39422,8 @@ window.HBSTV_DATABASE = {
             2024
           ],
           "sources": [
-            "events-2024"
+            "events-2024",
+            "Campeã e elenco corrigidos pelo responsável pelo site."
           ]
         },
         {
@@ -35886,7 +39443,8 @@ window.HBSTV_DATABASE = {
             2024
           ],
           "sources": [
-            "events-2024"
+            "events-2024",
+            "Campeã e elenco corrigidos pelo responsável pelo site."
           ]
         },
         {
@@ -35896,7 +39454,8 @@ window.HBSTV_DATABASE = {
             2024
           ],
           "sources": [
-            "events-2024"
+            "events-2024",
+            "Campeã e elenco corrigidos pelo responsável pelo site."
           ]
         },
         {
@@ -35906,7 +39465,8 @@ window.HBSTV_DATABASE = {
             2024
           ],
           "sources": [
-            "events-2024"
+            "events-2024",
+            "Campeã e elenco corrigidos pelo responsável pelo site."
           ]
         },
         {
@@ -35916,7 +39476,8 @@ window.HBSTV_DATABASE = {
             2024
           ],
           "sources": [
-            "events-2024"
+            "events-2024",
+            "Campeã e elenco corrigidos pelo responsável pelo site."
           ]
         },
         {
@@ -35994,6 +39555,214 @@ window.HBSTV_DATABASE = {
       "captainId": "tamashi"
     },
     {
+      "id": "gt2021",
+      "name": "GT 2021",
+      "aliases": [
+        "GT 2021",
+        "Legendary TeaM",
+        "gt",
+        "legendaryteam",
+        "gt2021",
+        "legendaryteam2021"
+      ],
+      "titles": [
+        {
+          "id": "2021:glbsgameleague",
+          "title": "GLBS | Game League",
+          "year": 2021,
+          "source": "owner-confirmed",
+          "sourceNote": "Títulos da GT em 2021 confirmados pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": [],
+          "tier": "1"
+        },
+        {
+          "id": "2021:lcbmasterss2",
+          "title": "LCB | Masters Season 2",
+          "year": 2021,
+          "source": "owner-confirmed",
+          "sourceNote": "Campeã e MVP confirmados pelo responsável. Elenco campeão a confirmar.",
+          "manual": true,
+          "major": false,
+          "roster": [],
+          "tier": "S"
+        },
+        {
+          "id": "major:86ed67893904be137a59",
+          "title": "TSL | MAJOR",
+          "year": 2021,
+          "source": "major-history",
+          "major": true,
+          "roster": [
+            "4i20",
+            "NIKO",
+            "Ezeq",
+            "Insani",
+            "Valknut",
+            "Alfa",
+            "Zenn"
+          ],
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "TSL | MAJOR [2021]",
+              "level": 4
+            },
+            {
+              "type": "heading",
+              "text": "SUVOH | MAJOR [2021]",
+              "level": 4
+            },
+            {
+              "type": "image",
+              "src": "assets/archive/86ed67893904be137a59.jpeg",
+              "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-02-23%20at%2019.18.43.jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:388,cg:true",
+              "alt": ""
+            },
+            {
+              "type": "text",
+              "text": "CAMPEÃO [Legendary TeaM]"
+            },
+            {
+              "type": "text",
+              "text": "FINAL [GT Vs QNTS]"
+            }
+          ],
+          "legacyEventId": "2021:tslmajor",
+          "rosterSourceImage": "assets/archive/86ed67893904be137a59.jpeg",
+          "tier": "S+"
+        },
+        {
+          "id": "2021:tslsone",
+          "title": "TSL | Season One",
+          "year": 2021,
+          "source": "owner-confirmed",
+          "sourceNote": "Títulos da GT em 2021 confirmados pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": [],
+          "tier": "1"
+        },
+        {
+          "id": "2021:tslsmack",
+          "title": "TSL | Smack",
+          "year": 2021,
+          "source": "owner-confirmed",
+          "sourceNote": "Títulos da GT em 2021 confirmados pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": [],
+          "tier": "1"
+        }
+      ],
+      "members": [
+        {
+          "id": "4i2o",
+          "name": "4i20",
+          "years": [
+            2021
+          ],
+          "sources": [
+            "major-history",
+            "Campeã e MVP confirmados pelo responsável. Elenco campeão a confirmar."
+          ]
+        },
+        {
+          "id": "4kkp",
+          "name": "4kkp",
+          "years": [
+            2021
+          ],
+          "sources": [
+            "Passagem pela GT 2021 confirmada pelo proprietário do site."
+          ]
+        },
+        {
+          "id": "alfa",
+          "name": "Alfa",
+          "years": [
+            2021
+          ],
+          "sources": [
+            "major-history"
+          ]
+        },
+        {
+          "id": "ezeq",
+          "name": "Ezeq",
+          "years": [
+            2021
+          ],
+          "sources": [
+            "major-history"
+          ]
+        },
+        {
+          "id": "insani",
+          "name": "Insani",
+          "years": [
+            2021
+          ],
+          "sources": [
+            "major-history"
+          ]
+        },
+        {
+          "id": "niko",
+          "name": "NIKO",
+          "years": [
+            2021
+          ],
+          "sources": [
+            "major-history"
+          ]
+        },
+        {
+          "id": "valknut",
+          "name": "Valknut",
+          "years": [
+            2021
+          ],
+          "sources": [
+            "major-history"
+          ]
+        },
+        {
+          "id": "zenn",
+          "name": "Zenn",
+          "years": [
+            2021
+          ],
+          "sources": [
+            "major-history"
+          ]
+        }
+      ],
+      "rankings": [
+        {
+          "year": 2021,
+          "rank": 2
+        }
+      ],
+      "logo": {
+        "src": "assets/archive/fe536df0c4f9d35c5061.jpg",
+        "crop": {
+          "x": 0.17274167987321712,
+          "y": 0.2315202231520223,
+          "w": 0.1774960380348653,
+          "h": 0.15620641562064155
+        }
+      },
+      "searchAliases": [
+        "gt",
+        "legendaryteam",
+        "gt2021",
+        "legendaryteam2021"
+      ],
+      "captainId": "4kkp"
+    },
+    {
       "id": "luvv",
       "name": "LUVV",
       "aliases": [
@@ -36018,7 +39787,8 @@ window.HBSTV_DATABASE = {
             "Helix",
             "Surf",
             "Ezeq"
-          ]
+          ],
+          "tier": "1"
         },
         {
           "id": "2022:seltournament",
@@ -36038,7 +39808,8 @@ window.HBSTV_DATABASE = {
             "Helix",
             "Surf",
             "Ezeq"
-          ]
+          ],
+          "tier": "1"
         },
         {
           "id": "2021:clutcherssone",
@@ -36058,7 +39829,8 @@ window.HBSTV_DATABASE = {
             "Helix",
             "Surf",
             "Ezeq"
-          ]
+          ],
+          "tier": "1"
         },
         {
           "id": "2021:riseleaderssone",
@@ -36078,7 +39850,8 @@ window.HBSTV_DATABASE = {
             "Helix",
             "Surf",
             "Ezeq"
-          ]
+          ],
+          "tier": "1"
         },
         {
           "id": "2021:suvohloftuscups2",
@@ -36098,7 +39871,8 @@ window.HBSTV_DATABASE = {
             "Helix",
             "Surf",
             "Ezeq"
-          ]
+          ],
+          "tier": "S"
         }
       ],
       "members": [
@@ -36251,30 +40025,33 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2021:gsemasters",
-          "title": "GSE | Masters Inverno",
+          "title": "GSE | Masters Inverno 2021",
           "year": 2021,
           "source": "top-1-teams-of-years",
           "major": false,
           "roster": [],
-          "summary": true
+          "summary": true,
+          "tier": "S"
         },
         {
           "id": "2021:lcbmasters",
-          "title": "LCB Masters",
+          "title": "LCB | Masters Season 1",
           "year": 2021,
           "source": "top-1-teams-of-years",
           "major": false,
           "roster": [],
-          "summary": true
+          "summary": true,
+          "tier": "S"
         },
         {
           "id": "2021:lcbproleague",
-          "title": "LCB Pro League",
+          "title": "LCB | Pro League",
           "year": 2021,
           "source": "top-1-teams-of-years",
           "major": false,
           "roster": [],
-          "summary": true
+          "summary": true,
+          "tier": "S"
         },
         {
           "id": "2021:pnlpeninsulacup",
@@ -36283,7 +40060,8 @@ window.HBSTV_DATABASE = {
           "source": "top-1-teams-of-years",
           "major": false,
           "roster": [],
-          "summary": true
+          "summary": true,
+          "tier": "1"
         },
         {
           "id": "major:007759b02a7d7543b0a1",
@@ -36334,7 +40112,8 @@ window.HBSTV_DATABASE = {
             }
           ],
           "legacyEventId": "2021:suvohmajor",
-          "rosterSourceImage": "assets/archive/007759b02a7d7543b0a1.jpeg"
+          "rosterSourceImage": "assets/archive/007759b02a7d7543b0a1.jpeg",
+          "tier": "S+"
         }
       ],
       "members": [
@@ -36470,558 +40249,6 @@ window.HBSTV_DATABASE = {
       "captainId": "shelzz"
     },
     {
-      "id": "gt2021",
-      "name": "GT 2021",
-      "aliases": [
-        "GT 2021",
-        "Legendary TeaM",
-        "gt",
-        "legendaryteam",
-        "gt2021",
-        "legendaryteam2021"
-      ],
-      "titles": [
-        {
-          "id": "2021:glbsgameleague",
-          "title": "GLBS | GAME LEAGUE",
-          "year": 2021,
-          "source": "owner-confirmed",
-          "sourceNote": "Títulos da GT em 2021 confirmados pelo responsável pelo site.",
-          "manual": true,
-          "major": false,
-          "roster": []
-        },
-        {
-          "id": "major:86ed67893904be137a59",
-          "title": "TSL | MAJOR",
-          "year": 2021,
-          "source": "major-history",
-          "major": true,
-          "roster": [
-            "4i20",
-            "NIKO",
-            "Ezeq",
-            "Insani",
-            "Valknut",
-            "Alfa",
-            "Zenn"
-          ],
-          "blocks": [
-            {
-              "type": "heading",
-              "text": "TSL | MAJOR [2021]",
-              "level": 4
-            },
-            {
-              "type": "heading",
-              "text": "SUVOH | MAJOR [2021]",
-              "level": 4
-            },
-            {
-              "type": "image",
-              "src": "assets/archive/86ed67893904be137a59.jpeg",
-              "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-02-23%20at%2019.18.43.jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:388,cg:true",
-              "alt": ""
-            },
-            {
-              "type": "text",
-              "text": "CAMPEÃO [Legendary TeaM]"
-            },
-            {
-              "type": "text",
-              "text": "FINAL [GT Vs QNTS]"
-            }
-          ],
-          "legacyEventId": "2021:tslmajor",
-          "rosterSourceImage": "assets/archive/86ed67893904be137a59.jpeg"
-        },
-        {
-          "id": "2021:tslsone",
-          "title": "TSL | SEASON ONE",
-          "year": 2021,
-          "source": "owner-confirmed",
-          "sourceNote": "Títulos da GT em 2021 confirmados pelo responsável pelo site.",
-          "manual": true,
-          "major": false,
-          "roster": []
-        },
-        {
-          "id": "2021:tslsmack",
-          "title": "TSL | SMACK",
-          "year": 2021,
-          "source": "owner-confirmed",
-          "sourceNote": "Títulos da GT em 2021 confirmados pelo responsável pelo site.",
-          "manual": true,
-          "major": false,
-          "roster": []
-        }
-      ],
-      "members": [
-        {
-          "id": "4i2o",
-          "name": "4i20",
-          "years": [
-            2021
-          ],
-          "sources": [
-            "major-history"
-          ]
-        },
-        {
-          "id": "4kkp",
-          "name": "4kkp",
-          "years": [
-            2021
-          ],
-          "sources": [
-            "Passagem pela GT 2021 confirmada pelo proprietário do site."
-          ]
-        },
-        {
-          "id": "alfa",
-          "name": "Alfa",
-          "years": [
-            2021
-          ],
-          "sources": [
-            "major-history"
-          ]
-        },
-        {
-          "id": "ezeq",
-          "name": "Ezeq",
-          "years": [
-            2021
-          ],
-          "sources": [
-            "major-history"
-          ]
-        },
-        {
-          "id": "insani",
-          "name": "Insani",
-          "years": [
-            2021
-          ],
-          "sources": [
-            "major-history"
-          ]
-        },
-        {
-          "id": "niko",
-          "name": "NIKO",
-          "years": [
-            2021
-          ],
-          "sources": [
-            "major-history"
-          ]
-        },
-        {
-          "id": "valknut",
-          "name": "Valknut",
-          "years": [
-            2021
-          ],
-          "sources": [
-            "major-history"
-          ]
-        },
-        {
-          "id": "zenn",
-          "name": "Zenn",
-          "years": [
-            2021
-          ],
-          "sources": [
-            "major-history"
-          ]
-        }
-      ],
-      "rankings": [
-        {
-          "year": 2021,
-          "rank": 2
-        }
-      ],
-      "logo": {
-        "src": "assets/archive/fe536df0c4f9d35c5061.jpg",
-        "crop": {
-          "x": 0.17274167987321712,
-          "y": 0.2315202231520223,
-          "w": 0.1774960380348653,
-          "h": 0.15620641562064155
-        }
-      },
-      "searchAliases": [
-        "gt",
-        "legendaryteam",
-        "gt2021",
-        "legendaryteam2021"
-      ],
-      "captainId": "4kkp"
-    },
-    {
-      "id": "miracle",
-      "name": "Miracle",
-      "aliases": [
-        "MIRACLE",
-        "miracle",
-        "mi"
-      ],
-      "titles": [
-        {
-          "id": "2024:bstvinsanitys1",
-          "title": "BSTV | INSANITY SEASON 1 [TIER S+]",
-          "year": 2024,
-          "source": "events-2024",
-          "major": false,
-          "roster": [
-            "Tamashi",
-            "4I20",
-            "Bonjour",
-            "NIKO",
-            "T10",
-            "Vncx"
-          ],
-          "summary": true,
-          "blocks": [
-            {
-              "type": "heading",
-              "text": "INSANITY",
-              "level": 2
-            },
-            {
-              "type": "heading",
-              "text": "BSTV | INSANITY SEASON 1 [TIER S+]",
-              "level": 4
-            },
-            {
-              "type": "text",
-              "text": "🏅MVP |  Ryan ´´NIKO´´"
-            },
-            {
-              "type": "text",
-              "text": "🎖️EVP´S"
-            },
-            {
-              "type": "text",
-              "text": "´´Ralzee´´"
-            },
-            {
-              "type": "text",
-              "text": "´´MirezZ´´"
-            },
-            {
-              "type": "text",
-              "text": "´´4i20´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Tamashi´´"
-            },
-            {
-              "type": "text",
-              "text": "´´bonjour´´"
-            },
-            {
-              "type": "text",
-              "text": "CAMPEÃO [MIRACLE]"
-            },
-            {
-              "type": "text",
-              "text": "PLAYERS"
-            },
-            {
-              "type": "text",
-              "text": "´´Tamashi´´"
-            },
-            {
-              "type": "text",
-              "text": "´´4I20´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Bonjour´´"
-            },
-            {
-              "type": "text",
-              "text": "´´NIKO´´"
-            },
-            {
-              "type": "text",
-              "text": "´´T10´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Vncx´´"
-            },
-            {
-              "type": "image",
-              "src": "assets/archive/51489bf430474923c909.png",
-              "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/insanity-logo.png/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
-              "alt": ""
-            }
-          ]
-        },
-        {
-          "id": "2024:gzproseriesleague",
-          "title": "GAMEZONE | PRO SERIES LEAGUE [TIER S]",
-          "year": 2024,
-          "source": "events-2024",
-          "major": false,
-          "roster": [
-            "Tamashi",
-            "4i20",
-            "NIKO",
-            "T10",
-            "VNCX",
-            "Altair",
-            "Wentyl",
-            "FlameZ"
-          ],
-          "summary": true,
-          "blocks": [
-            {
-              "type": "heading",
-              "text": "PSL",
-              "level": 2
-            },
-            {
-              "type": "heading",
-              "text": "GAMEZONE | PRO SERIES LEAGUE [TIER S]",
-              "level": 4
-            },
-            {
-              "type": "text",
-              "text": "🏅MVP |  Ysn´´Tamashi´´"
-            },
-            {
-              "type": "text",
-              "text": "🎖️EVP´S"
-            },
-            {
-              "type": "text",
-              "text": "´´ScreaM´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Oskar´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Hazz´´"
-            },
-            {
-              "type": "text",
-              "text": "´´4i20´´"
-            },
-            {
-              "type": "text",
-              "text": "´´NIKO´´"
-            },
-            {
-              "type": "text",
-              "text": "´´PERFECTT´´"
-            },
-            {
-              "type": "text",
-              "text": "🏆CAMPEÃO [MIRACLE]"
-            },
-            {
-              "type": "text",
-              "text": "PLAYERS"
-            },
-            {
-              "type": "text",
-              "text": "´´Tamashi´´"
-            },
-            {
-              "type": "text",
-              "text": "´´4i20´´"
-            },
-            {
-              "type": "text",
-              "text": "´´NIKO´´"
-            },
-            {
-              "type": "text",
-              "text": "´´T10´´"
-            },
-            {
-              "type": "text",
-              "text": "´´VNCX´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Altair´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Wentyl´´"
-            },
-            {
-              "type": "text",
-              "text": "´´FlameZ´´"
-            },
-            {
-              "type": "image",
-              "src": "assets/archive/c41e93cfb1bf8a8eaf69.jpeg",
-              "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-03-06%20at%2009.33.37.jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
-              "alt": ""
-            }
-          ]
-        },
-        {
-          "id": "2024:gzbge",
-          "title": "GZ BGE",
-          "year": 2024,
-          "source": "top-1-teams-of-years",
-          "major": false,
-          "roster": [],
-          "summary": true
-        },
-        {
-          "id": "2024:whlworldranking",
-          "title": "WHL World Ranking",
-          "year": 2024,
-          "source": "top-1-teams-of-years",
-          "major": false,
-          "roster": [],
-          "summary": true
-        }
-      ],
-      "members": [
-        {
-          "id": "4i2o",
-          "name": "4i20",
-          "years": [
-            2024
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "events-2024"
-          ]
-        },
-        {
-          "id": "altair",
-          "name": "Altair",
-          "years": [
-            2024
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "events-2024"
-          ]
-        },
-        {
-          "id": "bonjour",
-          "name": "Bonjour",
-          "years": [
-            2024
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "events-2024"
-          ]
-        },
-        {
-          "id": "dollyn",
-          "name": "Dollyn",
-          "years": [
-            2024
-          ],
-          "sources": [
-            "top-1-teams-of-years"
-          ]
-        },
-        {
-          "id": "flamez",
-          "name": "FlameZ",
-          "years": [
-            2024
-          ],
-          "sources": [
-            "events-2024"
-          ]
-        },
-        {
-          "id": "niko",
-          "name": "NiKo",
-          "years": [
-            2024
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "events-2024"
-          ]
-        },
-        {
-          "id": "shelzz",
-          "name": "ShelzZ",
-          "years": [
-            2024
-          ],
-          "sources": [
-            "Passagem pela Miracle em 2024 confirmada pelo proprietário do site."
-          ]
-        },
-        {
-          "id": "t1o",
-          "name": "T10",
-          "years": [
-            2024
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "events-2024"
-          ]
-        },
-        {
-          "id": "tamashi",
-          "name": "Tamashi",
-          "years": [
-            2024
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "events-2024"
-          ]
-        },
-        {
-          "id": "vncx",
-          "name": "Vncx",
-          "years": [
-            2024
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "events-2024"
-          ]
-        }
-      ],
-      "rankings": [
-        {
-          "year": 2024,
-          "rank": 1
-        }
-      ],
-      "logo": {
-        "src": "assets/archive/5a9d7d25ca18d5bcdb7a.jpg",
-        "crop": {
-          "x": 0.06601941747572816,
-          "y": 0.05887445887445888,
-          "w": 0.14563106796116504,
-          "h": 0.12987012987012986
-        }
-      },
-      "searchAliases": [
-        "miracle",
-        "mi"
-      ],
-      "captainId": "tamashi"
-    },
-    {
       "id": "sdpinterlude",
       "name": "SDP Interlude",
       "aliases": [
@@ -37155,11 +40382,12 @@ window.HBSTV_DATABASE = {
               "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp_Image_2025-01-06_at_09.39.22-removebg.png/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,cg:true",
               "alt": ""
             }
-          ]
+          ],
+          "tier": "S"
         },
         {
           "id": "2024:bcnchallengers",
-          "title": "BCN | CHALLENGERS BRAZIL [TIER S]",
+          "title": "BCN | CHALLENGERS BRAZIL",
           "year": 2024,
           "source": "events-2024",
           "major": false,
@@ -37269,11 +40497,12 @@ window.HBSTV_DATABASE = {
               "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/Imagem%20do%20WhatsApp%20de%202024-06-07%20%C3%A0(s)%2023.01.55.jpg/:/cr=t:0%25,l:1.9%25,w:96.2%25,h:100%25/rs=w:400,h:400,cg:true",
               "alt": ""
             }
-          ]
+          ],
+          "tier": "S"
         },
         {
           "id": "2024:llpstrikeones4",
-          "title": "LLP | STRIKE ONE SEASON 4 [TIER S]",
+          "title": "LLP | STRIKE ONE SEASON 4",
           "year": 2024,
           "source": "events-2024",
           "major": false,
@@ -37373,11 +40602,12 @@ window.HBSTV_DATABASE = {
               "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/Imagem%20do%20WhatsApp%20de%202024-06-10%20%C3%A0(s)%2017.50.01.jpg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
               "alt": ""
             }
-          ]
+          ],
+          "tier": "S"
         },
         {
           "id": "2024:premierpremierleaguea",
-          "title": "PREMIER | PREMIER LEAGUE A [TIER S]",
+          "title": "PREMIER | PREMIER LEAGUE A",
           "year": 2024,
           "source": "events-2024",
           "major": false,
@@ -37501,7 +40731,8 @@ window.HBSTV_DATABASE = {
               "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-07-23%20at%2020.28.59.jpeg/:/cr=t:0.4%25,l:0%25,w:100%25,h:99.2%25/rs=w:400,h:400,cg:true",
               "alt": ""
             }
-          ]
+          ],
+          "tier": "S"
         }
       ],
       "members": [
@@ -37750,7 +40981,8 @@ window.HBSTV_DATABASE = {
             "ry0ta",
             "AdreN",
             "FeeH"
-          ]
+          ],
+          "tier": "S"
         },
         {
           "id": "2019:gseproleague",
@@ -37760,7 +40992,8 @@ window.HBSTV_DATABASE = {
           "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
           "manual": true,
           "major": false,
-          "roster": []
+          "roster": [],
+          "tier": "S"
         },
         {
           "id": "2019:gsetourii",
@@ -37769,7 +41002,8 @@ window.HBSTV_DATABASE = {
           "source": "top-1-teams-of-years",
           "major": false,
           "roster": [],
-          "summary": true
+          "summary": true,
+          "tier": "S"
         },
         {
           "id": "2019:gsetuessone",
@@ -37779,7 +41013,8 @@ window.HBSTV_DATABASE = {
           "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
           "manual": true,
           "major": false,
-          "roster": []
+          "roster": [],
+          "tier": "S"
         }
       ],
       "members": [
@@ -37958,7 +41193,7 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2020:elitestrike",
-          "title": "? | Elite Strike 2020",
+          "title": "ES | Elite Strike 2020",
           "year": 2020,
           "source": "owner-confirmed",
           "sourceNote": "Títulos e elenco de 2020 informados pelo responsável pelo site.",
@@ -37972,7 +41207,8 @@ window.HBSTV_DATABASE = {
             "SpinarD",
             "zMAT",
             "iNovate"
-          ]
+          ],
+          "tier": "1"
         },
         {
           "id": "2020:gseevolutionchampionship",
@@ -37990,11 +41226,12 @@ window.HBSTV_DATABASE = {
             "SpinarD",
             "zMAT",
             "iNovate"
-          ]
+          ],
+          "tier": "S"
         },
         {
           "id": "2020:gsetuescup",
-          "title": "GSE | TUES CUP 2020",
+          "title": "GSE | TUES 2020",
           "year": 2020,
           "source": "owner-confirmed",
           "sourceNote": "Títulos e elenco de 2020 informados pelo responsável pelo site.",
@@ -38008,7 +41245,8 @@ window.HBSTV_DATABASE = {
             "SpinarD",
             "zMAT",
             "iNovate"
-          ]
+          ],
+          "tier": "S"
         },
         {
           "id": "2020:suvohloftuscup",
@@ -38026,7 +41264,8 @@ window.HBSTV_DATABASE = {
             "SpinarD",
             "zMAT",
             "iNovate"
-          ]
+          ],
+          "tier": "S"
         }
       ],
       "members": [
@@ -38138,7 +41377,7 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2024:gzproseriesleagues2",
-          "title": "GAMEZONE | PRO SERIES LEAGUE SEASON 2 [TIER S]",
+          "title": "GAMEZONE | PRO SERIES LEAGUE SEASON 2",
           "year": 2024,
           "source": "events-2024",
           "major": false,
@@ -38237,11 +41476,12 @@ window.HBSTV_DATABASE = {
               "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/20240807_174042.png/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
               "alt": ""
             }
-          ]
+          ],
+          "tier": "S"
         },
         {
           "id": "2024:xmsextrememasters",
-          "title": "XMS | EXTREME MASTERS [TIER S]",
+          "title": "XMS | EXTREME MASTERS",
           "year": 2024,
           "source": "events-2024",
           "major": false,
@@ -38339,11 +41579,12 @@ window.HBSTV_DATABASE = {
               "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/Imagem%20do%20WhatsApp%20de%202024-06-29%20%C3%A0(s)%2002.08.57.jpg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
               "alt": ""
             }
-          ]
+          ],
+          "tier": "S"
         },
         {
           "id": "2023:g3xcups2",
-          "title": "G3X | CUP SEASON 2 2023",
+          "title": "G3X | CUP Season 2 2023",
           "year": 2023,
           "source": "owner-confirmed",
           "sourceNote": "Título e jogadores confirmados pelo proprietário do site.",
@@ -38359,7 +41600,8 @@ window.HBSTV_DATABASE = {
             "VNCX",
             "Ex0tic",
             "Altair"
-          ]
+          ],
+          "tier": "1"
         }
       ],
       "members": [
@@ -38573,7 +41815,8 @@ window.HBSTV_DATABASE = {
             "Ghost",
             "Doria",
             "Raku"
-          ]
+          ],
+          "tier": "1"
         },
         {
           "id": "2023:lcbchampionship",
@@ -38592,7 +41835,8 @@ window.HBSTV_DATABASE = {
             "Ghost",
             "Doria",
             "Raku"
-          ]
+          ],
+          "tier": "S"
         },
         {
           "id": "2023:lnelancup",
@@ -38611,7 +41855,8 @@ window.HBSTV_DATABASE = {
             "Ghost",
             "Doria",
             "Raku"
-          ]
+          ],
+          "tier": "S"
         }
       ],
       "members": [
@@ -38775,6 +42020,360 @@ window.HBSTV_DATABASE = {
       "captainId": "jhou"
     },
     {
+      "id": "miracle",
+      "name": "Miracle",
+      "aliases": [
+        "MIRACLE",
+        "miracle",
+        "mi"
+      ],
+      "titles": [
+        {
+          "id": "2024:bstvinsanitys1",
+          "title": "BSTV | INSANITY SEASON 1",
+          "year": 2024,
+          "source": "events-2024",
+          "major": false,
+          "roster": [
+            "Tamashi",
+            "4I20",
+            "Bonjour",
+            "NIKO",
+            "T10",
+            "Vncx"
+          ],
+          "summary": true,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "INSANITY",
+              "level": 2
+            },
+            {
+              "type": "heading",
+              "text": "BSTV | INSANITY SEASON 1 [TIER S+]",
+              "level": 4
+            },
+            {
+              "type": "text",
+              "text": "🏅MVP |  Ryan ´´NIKO´´"
+            },
+            {
+              "type": "text",
+              "text": "🎖️EVP´S"
+            },
+            {
+              "type": "text",
+              "text": "´´Ralzee´´"
+            },
+            {
+              "type": "text",
+              "text": "´´MirezZ´´"
+            },
+            {
+              "type": "text",
+              "text": "´´4i20´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Tamashi´´"
+            },
+            {
+              "type": "text",
+              "text": "´´bonjour´´"
+            },
+            {
+              "type": "text",
+              "text": "CAMPEÃO [MIRACLE]"
+            },
+            {
+              "type": "text",
+              "text": "PLAYERS"
+            },
+            {
+              "type": "text",
+              "text": "´´Tamashi´´"
+            },
+            {
+              "type": "text",
+              "text": "´´4I20´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Bonjour´´"
+            },
+            {
+              "type": "text",
+              "text": "´´NIKO´´"
+            },
+            {
+              "type": "text",
+              "text": "´´T10´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Vncx´´"
+            },
+            {
+              "type": "image",
+              "src": "assets/archive/51489bf430474923c909.png",
+              "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/insanity-logo.png/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
+              "alt": ""
+            }
+          ],
+          "tier": "S+"
+        },
+        {
+          "id": "2024:gzproseriesleague",
+          "title": "GAMEZONE | PRO SERIES LEAGUE",
+          "year": 2024,
+          "source": "events-2024",
+          "major": false,
+          "roster": [
+            "Tamashi",
+            "4i20",
+            "NIKO",
+            "T10",
+            "VNCX",
+            "Altair",
+            "Wentyl",
+            "FlameZ"
+          ],
+          "summary": true,
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "PSL",
+              "level": 2
+            },
+            {
+              "type": "heading",
+              "text": "GAMEZONE | PRO SERIES LEAGUE [TIER S]",
+              "level": 4
+            },
+            {
+              "type": "text",
+              "text": "🏅MVP |  Ysn´´Tamashi´´"
+            },
+            {
+              "type": "text",
+              "text": "🎖️EVP´S"
+            },
+            {
+              "type": "text",
+              "text": "´´ScreaM´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Oskar´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Hazz´´"
+            },
+            {
+              "type": "text",
+              "text": "´´4i20´´"
+            },
+            {
+              "type": "text",
+              "text": "´´NIKO´´"
+            },
+            {
+              "type": "text",
+              "text": "´´PERFECTT´´"
+            },
+            {
+              "type": "text",
+              "text": "🏆CAMPEÃO [MIRACLE]"
+            },
+            {
+              "type": "text",
+              "text": "PLAYERS"
+            },
+            {
+              "type": "text",
+              "text": "´´Tamashi´´"
+            },
+            {
+              "type": "text",
+              "text": "´´4i20´´"
+            },
+            {
+              "type": "text",
+              "text": "´´NIKO´´"
+            },
+            {
+              "type": "text",
+              "text": "´´T10´´"
+            },
+            {
+              "type": "text",
+              "text": "´´VNCX´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Altair´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Wentyl´´"
+            },
+            {
+              "type": "text",
+              "text": "´´FlameZ´´"
+            },
+            {
+              "type": "image",
+              "src": "assets/archive/c41e93cfb1bf8a8eaf69.jpeg",
+              "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-03-06%20at%2009.33.37.jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
+              "alt": ""
+            }
+          ],
+          "tier": "S"
+        },
+        {
+          "id": "2024:whlworldranking",
+          "title": "WHL | World Ranking",
+          "year": 2024,
+          "source": "top-1-teams-of-years",
+          "major": false,
+          "roster": [],
+          "summary": true,
+          "tier": "S"
+        }
+      ],
+      "members": [
+        {
+          "id": "4i2o",
+          "name": "4i20",
+          "years": [
+            2024
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "events-2024"
+          ]
+        },
+        {
+          "id": "altair",
+          "name": "Altair",
+          "years": [
+            2024
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "events-2024"
+          ]
+        },
+        {
+          "id": "bonjour",
+          "name": "Bonjour",
+          "years": [
+            2024
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "events-2024"
+          ]
+        },
+        {
+          "id": "dollyn",
+          "name": "Dollyn",
+          "years": [
+            2024
+          ],
+          "sources": [
+            "top-1-teams-of-years"
+          ]
+        },
+        {
+          "id": "flamez",
+          "name": "FlameZ",
+          "years": [
+            2024
+          ],
+          "sources": [
+            "events-2024"
+          ]
+        },
+        {
+          "id": "niko",
+          "name": "NiKo",
+          "years": [
+            2024
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "events-2024"
+          ]
+        },
+        {
+          "id": "shelzz",
+          "name": "ShelzZ",
+          "years": [
+            2024
+          ],
+          "sources": [
+            "Passagem pela Miracle em 2024 confirmada pelo proprietário do site."
+          ]
+        },
+        {
+          "id": "t1o",
+          "name": "T10",
+          "years": [
+            2024
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "events-2024"
+          ]
+        },
+        {
+          "id": "tamashi",
+          "name": "Tamashi",
+          "years": [
+            2024
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "events-2024"
+          ]
+        },
+        {
+          "id": "vncx",
+          "name": "Vncx",
+          "years": [
+            2024
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "events-2024"
+          ]
+        }
+      ],
+      "rankings": [
+        {
+          "year": 2024,
+          "rank": 1
+        }
+      ],
+      "logo": {
+        "src": "assets/archive/5a9d7d25ca18d5bcdb7a.jpg",
+        "crop": {
+          "x": 0.06601941747572816,
+          "y": 0.05887445887445888,
+          "w": 0.14563106796116504,
+          "h": 0.12987012987012986
+        }
+      },
+      "searchAliases": [
+        "miracle",
+        "mi"
+      ],
+      "captainId": "tamashi"
+    },
+    {
       "id": "razer",
       "name": "RAZER",
       "aliases": [
@@ -38825,7 +42424,8 @@ window.HBSTV_DATABASE = {
             }
           ],
           "legacyEventId": "2018:tslmajorpremiere",
-          "rosterSourceImage": "assets/archive/ba4b48dba7cb6e5526a7.jpeg"
+          "rosterSourceImage": "assets/archive/ba4b48dba7cb6e5526a7.jpeg",
+          "tier": "S+"
         },
         {
           "id": "2018:tslhardnesleague",
@@ -38834,7 +42434,8 @@ window.HBSTV_DATABASE = {
           "source": "top-1-teams-of-years",
           "major": false,
           "roster": [],
-          "summary": true
+          "summary": true,
+          "tier": "S"
         },
         {
           "id": "2018:tslmajorcup",
@@ -38843,7 +42444,8 @@ window.HBSTV_DATABASE = {
           "source": "top-1-teams-of-years",
           "major": false,
           "roster": [],
-          "summary": true
+          "summary": true,
+          "tier": "S"
         }
       ],
       "members": [
@@ -39016,7 +42618,8 @@ window.HBSTV_DATABASE = {
             "Rachunali",
             "Teco",
             "FugLY"
-          ]
+          ],
+          "tier": "1"
         },
         {
           "id": "2019:gsetoc",
@@ -39032,7 +42635,8 @@ window.HBSTV_DATABASE = {
             "Teco",
             "LucasTZ",
             "Dolly"
-          ]
+          ],
+          "tier": "1"
         },
         {
           "id": "2019:gsetuess2",
@@ -39048,7 +42652,8 @@ window.HBSTV_DATABASE = {
             "gowther",
             "Kioshima",
             "Dolly"
-          ]
+          ],
+          "tier": "S"
         }
       ],
       "members": [
@@ -39271,11 +42876,12 @@ window.HBSTV_DATABASE = {
               "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/95411c0e-8d89-44dd-8d76-18377c0f8d87-removebg-.png/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,cg:true",
               "alt": ""
             }
-          ]
+          ],
+          "tier": "S"
         },
         {
           "id": "2024:gzproseriesleagues3",
-          "title": "GAMEZONE | PRO SERIES LEAGUE SEASON 3 [TIER S+]",
+          "title": "GAMEZONE | PRO SERIES LEAGUE SEASON 3",
           "year": 2024,
           "source": "events-2024",
           "major": false,
@@ -39369,11 +42975,12 @@ window.HBSTV_DATABASE = {
               "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/20241115_164722.png/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
               "alt": ""
             }
-          ]
+          ],
+          "tier": "S"
         },
         {
           "id": "2024:xmsxbstvdreammastersstarss2",
-          "title": "XMS x BSTV | DREAM MASTERS STARS S2 [TIER S]",
+          "title": "XMS x BSTV | DREAM MASTERS STARS S2",
           "year": 2024,
           "source": "events-2024",
           "major": false,
@@ -39467,7 +43074,8 @@ window.HBSTV_DATABASE = {
               "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-10-21%20at%2011.39.08.jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
               "alt": ""
             }
-          ]
+          ],
+          "tier": "S"
         }
       ],
       "members": [
@@ -39662,7 +43270,7 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2024:bcnyallacompass",
-          "title": "BCN | YALLA COMPASS 2024 [TIER S]",
+          "title": "BCN | YALLA COMPASS 2024",
           "year": 2024,
           "source": "events-2024",
           "major": false,
@@ -39777,11 +43385,12 @@ window.HBSTV_DATABASE = {
               "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/Imagem%20do%20WhatsApp%20de%202024-05-05%20%C3%A0(s)%2002.30.36.jpg/:/cr=t:0%25,l:0.23%25,w:99.54%25,h:100%25/rs=w:400,h:400,cg:true",
               "alt": ""
             }
-          ]
+          ],
+          "tier": "S"
         },
         {
           "id": "2024:gznewage",
-          "title": "GAMEZONE | NEW AGE [TIER S]",
+          "title": "GAMEZONE | NEW AGE",
           "year": 2024,
           "source": "events-2024",
           "major": false,
@@ -39894,7 +43503,8 @@ window.HBSTV_DATABASE = {
               "alt": ""
             }
           ],
-          "sourceNote": "Perfect e KMX incluídos na escalação campeã por confirmação do responsável pelo site."
+          "sourceNote": "Perfect e KMX incluídos na escalação campeã por confirmação do responsável pelo site.",
+          "tier": "S"
         }
       ],
       "members": [
@@ -40028,7 +43638,7 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2024:bsgchallengersprotour",
-          "title": "BS:G | CHALLENGERS PRO TOUR [TIER S]",
+          "title": "BS:G | CHALLENGERS PRO TOUR",
           "year": 2024,
           "source": "events-2024",
           "major": false,
@@ -40113,7 +43723,8 @@ window.HBSTV_DATABASE = {
               "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-10-14%20at%2011.17.48.jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
               "alt": ""
             }
-          ]
+          ],
+          "tier": "S"
         },
         {
           "id": "2021:suvohloftuscups3",
@@ -40123,7 +43734,8 @@ window.HBSTV_DATABASE = {
           "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
           "manual": true,
           "major": false,
-          "roster": []
+          "roster": [],
+          "tier": "S"
         }
       ],
       "members": [
@@ -40230,7 +43842,8 @@ window.HBSTV_DATABASE = {
             "FooXy",
             "s1mple",
             "ColdzeraGOD"
-          ]
+          ],
+          "tier": "S"
         },
         {
           "id": "2018:tslmajorcupoctober",
@@ -40250,7 +43863,8 @@ window.HBSTV_DATABASE = {
             "s1mple",
             "Hardzera",
             "Whartog"
-          ]
+          ],
+          "tier": "S"
         }
       ],
       "members": [
@@ -40548,7 +44162,8 @@ window.HBSTV_DATABASE = {
               "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/Captura_de_tela_2025-04-13_221135-removebg-pre.png/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,cg:true",
               "alt": ""
             }
-          ]
+          ],
+          "tier": "S"
         },
         {
           "id": "2025:whlleagues2",
@@ -40636,7 +44251,8 @@ window.HBSTV_DATABASE = {
               "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/Captura_de_tela_2025-11-20_162006-removebg-pre.png/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,cg:true",
               "alt": ""
             }
-          ]
+          ],
+          "tier": "S"
         }
       ],
       "members": [
@@ -40770,7 +44386,7 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2024:gblstarscups2",
-          "title": "GBL | STARS CUP SEASON 2 [TIER S]",
+          "title": "GBL | STARS CUP SEASON 2",
           "year": 2024,
           "source": "events-2024",
           "major": false,
@@ -40874,11 +44490,12 @@ window.HBSTV_DATABASE = {
               "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-11-01%20at%2015.51.13.jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
               "alt": ""
             }
-          ]
+          ],
+          "tier": "1"
         },
         {
           "id": "2024:xmsxbstvdreammastersstars",
-          "title": "XMS x BSTV | DREAM MASTERS STARS [TIER S]",
+          "title": "XMS x BSTV | DREAM MASTERS STARS",
           "year": 2024,
           "source": "events-2024",
           "major": false,
@@ -40977,7 +44594,8 @@ window.HBSTV_DATABASE = {
               "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-10-17%20at%2010.48.16.jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
               "alt": ""
             }
-          ]
+          ],
+          "tier": "S"
         }
       ],
       "members": [
@@ -41139,7 +44757,8 @@ window.HBSTV_DATABASE = {
             "s1mple",
             "Aerial",
             "Yoda"
-          ]
+          ],
+          "tier": "S"
         },
         {
           "id": "2019:gseevolutionchampionshipiiminor",
@@ -41156,7 +44775,8 @@ window.HBSTV_DATABASE = {
             "LucasTZ",
             "Teco",
             "YaGaM"
-          ]
+          ],
+          "tier": "1"
         }
       ],
       "members": [
@@ -41254,7 +44874,7 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2023:tslblaststrikeleague",
-          "title": "TSL | BLAST STRIKE LEAGUE [TIER S]",
+          "title": "TSL | BLAST STRIKE LEAGUE",
           "year": 2023,
           "source": "events-2023",
           "major": false,
@@ -41375,11 +44995,12 @@ window.HBSTV_DATABASE = {
               "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202023-11-08%20at%2008.44.15.jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
               "alt": ""
             }
-          ]
+          ],
+          "tier": "S"
         },
         {
           "id": "major:194c5f557f9f233ff918",
-          "title": "WHL | MAJOR 2023 [TIER S+]",
+          "title": "WHL | Major",
           "year": 2023,
           "source": "events-2023",
           "major": true,
@@ -41498,7 +45119,8 @@ window.HBSTV_DATABASE = {
             }
           ],
           "legacyEventId": "2023:whlmajor",
-          "rosterSourceImage": "assets/archive/194c5f557f9f233ff918.jpeg"
+          "rosterSourceImage": "assets/archive/194c5f557f9f233ff918.jpeg",
+          "tier": "S+"
         }
       ],
       "members": [
@@ -41660,7 +45282,8 @@ window.HBSTV_DATABASE = {
             "timeless",
             "VAT",
             "hawkeye"
-          ]
+          ],
+          "tier": "S"
         },
         {
           "id": "2026:strikehubmasters",
@@ -41679,7 +45302,8 @@ window.HBSTV_DATABASE = {
             "VAT",
             "Marvywn",
             "Hawkeye"
-          ]
+          ],
+          "tier": "S"
         }
       ],
       "members": [
@@ -41808,7 +45432,8 @@ window.HBSTV_DATABASE = {
             "Flusha",
             "Laranjo",
             "Carp3dieM"
-          ]
+          ],
+          "tier": "S"
         },
         {
           "id": "2019:tslnodusleague",
@@ -41824,7 +45449,8 @@ window.HBSTV_DATABASE = {
             "Carp3dieM",
             "Knustjex",
             "Mambo"
-          ]
+          ],
+          "tier": "S"
         }
       ],
       "members": [
@@ -41964,7 +45590,8 @@ window.HBSTV_DATABASE = {
             "Passarin",
             "Badzera",
             "Sadzera"
-          ]
+          ],
+          "tier": "S"
         },
         {
           "id": "2019:tslcbbs30",
@@ -41980,7 +45607,8 @@ window.HBSTV_DATABASE = {
             "ErroN",
             "Aerial",
             "Jackz"
-          ]
+          ],
+          "tier": "S+"
         }
       ],
       "members": [
@@ -42122,7 +45750,7 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2023:gzgtrleague",
-          "title": "GAMEZONE | GTR LEAGUE [TIER S]",
+          "title": "GAMEZONE | GTR LEAGUE",
           "year": 2023,
           "source": "events-2023",
           "major": false,
@@ -42204,11 +45832,12 @@ window.HBSTV_DATABASE = {
               "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/Captura%20de%20tela%202023-12-10%20153950.png/:/cr=t:1.48%25,l:0%25,w:100%25,h:97.03%25/rs=w:400,h:400,cg:true",
               "alt": ""
             }
-          ]
+          ],
+          "tier": "1"
         },
         {
           "id": "2023:ranksworlds",
-          "title": "RANK S | WORLDS 2023 [TIER S]",
+          "title": "RANK S | WORLDS 2023",
           "year": 2023,
           "source": "events-2023",
           "major": false,
@@ -42319,7 +45948,8 @@ window.HBSTV_DATABASE = {
               "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202023-11-05%20at%2021.55.03.jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
               "alt": ""
             }
-          ]
+          ],
+          "tier": "S"
         }
       ],
       "members": [
@@ -42439,7 +46069,8 @@ window.HBSTV_DATABASE = {
             "chef",
             "Doctor",
             "WhezZ"
-          ]
+          ],
+          "tier": "S"
         },
         {
           "id": "2019:tslforcefield",
@@ -42455,7 +46086,8 @@ window.HBSTV_DATABASE = {
             "Draken",
             "Briza",
             "Fabri"
-          ]
+          ],
+          "tier": "S"
         }
       ],
       "members": [
@@ -42578,7 +46210,8 @@ window.HBSTV_DATABASE = {
           "sourceNote": "Título da GZ Alpha Cup 2024 confirmado pelo responsável pelo site.",
           "manual": true,
           "major": false,
-          "roster": []
+          "roster": [],
+          "tier": "1"
         }
       ],
       "members": [
@@ -42701,7 +46334,8 @@ window.HBSTV_DATABASE = {
             "Kmblack",
             "WenzZ",
             "ATK"
-          ]
+          ],
+          "tier": "S"
         }
       ],
       "members": [
@@ -42847,7 +46481,8 @@ window.HBSTV_DATABASE = {
             }
           ],
           "legacyEventId": "2020:gsemajor",
-          "rosterSourceImage": "assets/archive/4ed7f41456f8697e77c6.jpg"
+          "rosterSourceImage": "assets/archive/4ed7f41456f8697e77c6.jpg",
+          "tier": "S+"
         }
       ],
       "members": [
@@ -42946,7 +46581,7 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2023:lhaworldcupofclans",
-          "title": "LHA | WORLD CUP OF CLANS [TIER S+]",
+          "title": "LHA | WORLD CUP OF CLANS",
           "year": 2023,
           "source": "events-2023",
           "major": false,
@@ -43056,7 +46691,8 @@ window.HBSTV_DATABASE = {
               "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-01-27%20at%2018.42.47.jpeg/:/rs=w:400,h:400,cg:true,m/cr=w:400,h:400",
               "alt": ""
             }
-          ]
+          ],
+          "tier": "S+"
         }
       ],
       "members": [
@@ -43155,7 +46791,8 @@ window.HBSTV_DATABASE = {
             "B1eL",
             "W1nzZ",
             "Elige"
-          ]
+          ],
+          "tier": "S"
         }
       ],
       "members": [
@@ -43241,7 +46878,8 @@ window.HBSTV_DATABASE = {
             "Scuba",
             "SpinarD",
             "zMAT"
-          ]
+          ],
+          "tier": "S+"
         }
       ],
       "members": [
@@ -43338,7 +46976,7 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2020:gsemastersinverno",
-          "title": "GSE | Masters Inverno",
+          "title": "GSE | Masters Inverno 2020",
           "year": 2020,
           "source": "owner-confirmed",
           "sourceNote": "Campeã e elenco da Masters Inverno 2020 confirmados pelo responsável pelo site.",
@@ -43350,7 +46988,8 @@ window.HBSTV_DATABASE = {
             "Scuba",
             "Seven",
             "Tabsenn"
-          ]
+          ],
+          "tier": "S"
         }
       ],
       "members": [
@@ -43429,7 +47068,8 @@ window.HBSTV_DATABASE = {
           "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
           "manual": true,
           "major": false,
-          "roster": []
+          "roster": [],
+          "tier": "S"
         }
       ],
       "members": [
@@ -43603,7 +47243,8 @@ window.HBSTV_DATABASE = {
             "Elige",
             "Spider",
             "estrelinha"
-          ]
+          ],
+          "tier": "S"
         }
       ],
       "members": [
@@ -43671,6 +47312,105 @@ window.HBSTV_DATABASE = {
       }
     },
     {
+      "id": "ence",
+      "name": "ENCE",
+      "aliases": [
+        "ENCE"
+      ],
+      "titles": [
+        {
+          "id": "2022:suvohrevelationscup",
+          "title": "SUVOH | Revelations Cup",
+          "year": 2022,
+          "source": "owner-confirmed",
+          "sourceNote": "Campeã e elenco confirmados pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": [
+            "Gah",
+            "Bordon",
+            "rbz",
+            "Nezuko",
+            "zunhn"
+          ],
+          "tier": "2"
+        }
+      ],
+      "members": [
+        {
+          "id": "bordon",
+          "name": "Bordon",
+          "years": [
+            2022
+          ],
+          "sources": [
+            "Campeã e elenco confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "gah",
+          "name": "Gah",
+          "years": [
+            2022
+          ],
+          "sources": [
+            "Campeã e elenco confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "nezuko",
+          "name": "Nezuko",
+          "years": [
+            2022
+          ],
+          "sources": [
+            "Campeã e elenco confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "rbz",
+          "name": "rbz",
+          "years": [
+            2022
+          ],
+          "sources": [
+            "Campeã e elenco confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "zunhn",
+          "name": "zunhn",
+          "years": [
+            2022
+          ],
+          "sources": [
+            "Campeã e elenco confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "4kkp",
+          "name": "4KKp",
+          "years": [
+            2018
+          ],
+          "sources": [
+            "Passagem e temporada confirmadas pelo responsável pelo site."
+          ]
+        }
+      ],
+      "rankings": [],
+      "searchAliases": [],
+      "logo": {
+        "src": "assets/ence-logo.png",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        }
+      }
+    },
+    {
       "id": "g3x",
       "name": "G3X",
       "aliases": [
@@ -43679,7 +47419,7 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2023:bscbsccups2tier2",
-          "title": "BSC | BSC CUP Season 2 - Tier 2",
+          "title": "BSC | Brazil Storm Cup",
           "year": 2023,
           "source": "owner-confirmed",
           "sourceNote": "Campeã e elenco informados pelo responsável pelo site.",
@@ -43693,7 +47433,8 @@ window.HBSTV_DATABASE = {
             "Brizado",
             "FooXy",
             "Rez"
-          ]
+          ],
+          "tier": "2"
         }
       ],
       "members": [
@@ -43819,7 +47560,8 @@ window.HBSTV_DATABASE = {
             }
           ],
           "legacyEventId": "2018:tslmajorpremiere",
-          "rosterSourceImage": "assets/archive/188f48896736e07cbe4d.jpeg"
+          "rosterSourceImage": "assets/archive/188f48896736e07cbe4d.jpeg",
+          "tier": "S+"
         }
       ],
       "members": [
@@ -43958,7 +47700,8 @@ window.HBSTV_DATABASE = {
             }
           ],
           "legacyEventId": "2019:gsebrasilextrememasters",
-          "rosterSourceImage": "assets/archive/7713f3c1b8fa50d7e849.jpeg"
+          "rosterSourceImage": "assets/archive/7713f3c1b8fa50d7e849.jpeg",
+          "tier": "S+"
         }
       ],
       "members": [
@@ -44243,7 +47986,8 @@ window.HBSTV_DATABASE = {
               "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp_Image_2025-02-19_at_16.06.20-removebg.png/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,cg:true",
               "alt": ""
             }
-          ]
+          ],
+          "tier": "S"
         }
       ],
       "members": [
@@ -44353,7 +48097,8 @@ window.HBSTV_DATABASE = {
             "Madara",
             "Pão",
             "sadzera"
-          ]
+          ],
+          "tier": "1"
         }
       ],
       "members": [
@@ -44523,7 +48268,8 @@ window.HBSTV_DATABASE = {
               "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/37855238-45ce-4a64-b441-305b89947423-removebg-.png/:/cr=t:0%25,l:0.6%25,w:98.81%25,h:98.81%25/rs=w:400,cg:true,m",
               "alt": ""
             }
-          ]
+          ],
+          "tier": "S"
         }
       ],
       "members": [
@@ -44633,7 +48379,8 @@ window.HBSTV_DATABASE = {
             "KNS",
             "SoniC",
             "PaiN"
-          ]
+          ],
+          "tier": "S"
         }
       ],
       "members": [
@@ -44754,7 +48501,8 @@ window.HBSTV_DATABASE = {
             "Page",
             "SanSey",
             "zenn"
-          ]
+          ],
+          "tier": "S+"
         }
       ],
       "members": [
@@ -44881,7 +48629,8 @@ window.HBSTV_DATABASE = {
             "Scuba",
             "c0njure",
             "ScreaM"
-          ]
+          ],
+          "tier": "1"
         }
       ],
       "members": [
@@ -44995,7 +48744,7 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2024:xmsxbstvewcproleague",
-          "title": "XMS x BSTV | EWC PRO LEAGUE [TIER S]",
+          "title": "XMS x BSTV | EWC PRO LEAGUE",
           "year": 2024,
           "source": "events-2024",
           "major": false,
@@ -45089,7 +48838,8 @@ window.HBSTV_DATABASE = {
               "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-09-16%20at%2006.27.32.jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
               "alt": ""
             }
-          ]
+          ],
+          "tier": "S+"
         }
       ],
       "members": [
@@ -45188,7 +48938,8 @@ window.HBSTV_DATABASE = {
             "Noty",
             "fear",
             "ry0ta"
-          ]
+          ],
+          "tier": "1"
         }
       ],
       "members": [
@@ -45275,7 +49026,8 @@ window.HBSTV_DATABASE = {
             "Hardzera",
             "Kmblack",
             "Andr3"
-          ]
+          ],
+          "tier": "S"
         }
       ],
       "members": [
@@ -45395,7 +49147,8 @@ window.HBSTV_DATABASE = {
             "Nescau",
             "ry0ta",
             "c0njure"
-          ]
+          ],
+          "tier": "S"
         }
       ],
       "members": [
@@ -45491,7 +49244,7 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2021:mundial",
-          "title": "MUNDIAL 2021",
+          "title": "LHA | MUNDIAL 2021",
           "year": 2021,
           "source": "owner-confirmed",
           "sourceNote": "Campeã e elenco do Mundial 2021 confirmados pelo responsável pelo site; torneio sem vínculo com a TSL.",
@@ -45503,7 +49256,8 @@ window.HBSTV_DATABASE = {
             "Roggers",
             "ScreaM",
             "ry0ta"
-          ]
+          ],
+          "tier": "S"
         }
       ],
       "members": [
@@ -45591,7 +49345,8 @@ window.HBSTV_DATABASE = {
             "tenz",
             "exotic",
             "kunta"
-          ]
+          ],
+          "tier": "1"
         }
       ],
       "members": [
@@ -45680,7 +49435,8 @@ window.HBSTV_DATABASE = {
             "Passarin",
             "Nescau",
             "PaGe"
-          ]
+          ],
+          "tier": "S"
         }
       ],
       "members": [
@@ -45794,7 +49550,8 @@ window.HBSTV_DATABASE = {
             "Galaxy",
             "Astr0",
             "SinK"
-          ]
+          ],
+          "tier": "S+"
         }
       ],
       "members": [
@@ -45997,7 +49754,8 @@ window.HBSTV_DATABASE = {
               "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/Captura_de_tela_2025-04-13_221135-removebg-pre.png/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,cg:true",
               "alt": ""
             }
-          ]
+          ],
+          "tier": "S"
         }
       ],
       "members": [
@@ -46158,7 +49916,8 @@ window.HBSTV_DATABASE = {
             "TerroR",
             "Brizado",
             "Wash6K"
-          ]
+          ],
+          "tier": "S+"
         }
       ],
       "members": [
@@ -46267,7 +50026,7 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2023:whlleague",
-          "title": "WHL | LEAGUE 2023 [TIER S]",
+          "title": "WHL | LEAGUE 2023",
           "year": 2023,
           "source": "events-2023",
           "major": false,
@@ -46362,7 +50121,8 @@ window.HBSTV_DATABASE = {
               "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202023-11-07%20at%2021.42.52.jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
               "alt": ""
             }
-          ]
+          ],
+          "tier": "S"
         }
       ],
       "members": [
@@ -46471,7 +50231,8 @@ window.HBSTV_DATABASE = {
             "Mouss",
             "Carp3dieM",
             "ArroW"
-          ]
+          ],
+          "tier": "1"
         }
       ],
       "members": [
@@ -46584,37 +50345,6 @@ window.HBSTV_DATABASE = {
       ],
       "rankings": [],
       "searchAliases": []
-    },
-    {
-      "id": "ence",
-      "name": "ENCE",
-      "aliases": [
-        "ENCE"
-      ],
-      "titles": [],
-      "members": [
-        {
-          "id": "4kkp",
-          "name": "4KKp",
-          "years": [
-            2018
-          ],
-          "sources": [
-            "Passagem e temporada confirmadas pelo responsável pelo site."
-          ]
-        }
-      ],
-      "rankings": [],
-      "searchAliases": [],
-      "logo": {
-        "src": "assets/ence-logo.png",
-        "crop": {
-          "x": 0,
-          "y": 0,
-          "w": 1,
-          "h": 1
-        }
-      }
     },
     {
       "id": "estadoislamico",

@@ -1,5 +1,6 @@
 {
-  "emize": {"name": "Emize", "registered": true, "active": true, "retired": false, "nationality": "BR"},
+  "luc6s": {"name":"luc6s","realName":"Lucas","nationality":"BR","active":true,"retired":false},
+  "emize": {"name": "Emize", "realName": "Gabriel", "registered": true, "active": true, "retired": false, "nationality": "BR"},
   "gah": {"name": "Gah", "realName": "Gabriel", "active": true, "retired": false, "nationality": "BR"},
   "nescau": {
     "name": "Nescau",
@@ -30,8 +31,8 @@
   "brizado": {
     "name": "Brizado",
     "realName": "Juan",
-    "active": true,
-    "retired": false
+    "active": false,
+    "retired": true
   },
   "raulbigode": {
     "name": "Raul Bigode",
