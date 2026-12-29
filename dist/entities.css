@@ -26,6 +26,15 @@
 
 
 .club-lineup-player[data-entity-player="h1o"] .club-lineup-photo img{transform:scale(1.5);transform-origin:50% 100%}
+.club-lineup-player[data-entity-player="ezeq"] .club-lineup-photo img{transform:scale(1.45);transform-origin:50% 100%}
+.tournament-tier{display:inline-flex;align-items:center;justify-content:center;gap:3px;width:max-content;max-width:100%;padding:2px 4px;border:1px solid currentColor;border-radius:4px;background:#19242c;color:var(--tier-color);font-size:9px;font-weight:700;line-height:1;white-space:nowrap}
+.tournament-tier svg{width:10px;height:10px;flex:none}
+.tier-s-plus{--tier-color:#f0cf79}
+.tier-s{--tier-color:#d2adff}
+.tier-one{--tier-color:#8ccdff}
+.tier-two{--tier-color:#c6cdd4}
+.player-achievement:has(.tournament-tier){flex-basis:56px}
+.hub-event-card .tournament-tier,.championship-heading .tournament-tier{margin-top:5px}
 
 /* Annual number-one teams receive the Hall of Fame palette. */
 #team-profile-screen.is-top-team{--club-gold:#e3c889;--club-gold-muted:#c5b58d;--club-gold-border:#6d5c3b;color:#eee8d9}

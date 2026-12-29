@@ -17,11 +17,8 @@ window.renderTeamEmblem=(team,size='')=>logo(team,size);
 const screen=document.createElement('section');screen.id='team-profile-screen';screen.hidden=true;document.querySelector('.content').append(screen);
 let clubYear='',memberQuery='',directoryQuery='';
 const niceTitle=s=>s.replace(/\s*\[TIER[^\]]*\]/gi,'').replace(/\s*\|\s*/g,' | ').replace(/^(GSC|GSE|LCB|PNL|WHL|ESC|TSL|SUVOH|ACE|MAWARE|RANK S|GZ)\s+(?!\|)(.+)$/i,'$1 | $2');
-function tierLabel(record) {
-  const tier = window.HBSTV.event(record.id)?.tier ?? record.tier;
-  return ['S+','S','1','2'].includes(tier) ? ` <small class="club-tier">Tier ${tier}</small>` : '';
-}
-function tournament(r){return `<button class="club-title ${r.major?'club-major':''}" data-club-tournament="${esc(r.id)}">${window.renderEventEmblem?.(window.HBSTV.event(r.id)||r)||'<span aria-hidden="true">♜</span>'}<strong>${esc(niceTitle(window.HBSTV.event(r.id)?.title || r.title))}${tierLabel(r)}</strong><span>${r.year}</span>${r.major?'<b>MAJOR</b>':'<i>↗</i>'}</button>`;}
+const tierLabel = record => window.renderTournamentTier(record);
+function tournament(r){return `<button class="club-title ${r.major?'club-major':''}" data-club-tournament="${esc(r.id)}">${window.renderEventEmblem?.(window.HBSTV.event(r.id)||r)||'<span aria-hidden="true">♜</span>'}<strong>${esc(niceTitle(window.HBSTV.event(r.id)?.title || r.title))}</strong><span>${r.year}</span>${tierLabel(r)}${r.major?'<b>MAJOR</b>':'<i>↗</i>'}</button>`;}
 function memberCard(m){const p=hof(m.name);return `<button class="club-member" data-entity-player="${esc(m.id)}">${window.renderPlayerAvatar(m.name,'club-member-initial')}<strong>${esc(window.HBSTV.name(m.name))}</strong><small>${m.years.join(' · ')}</small><span class="club-member-label">${p?'Hall of Fame ↗':'Ver histórico ↗'}</span></button>`;}
 function clubLineup(t,years){
  const rosterYears=t.titles.filter(r=>r.roster.length).map(r=>r.year).sort((a,b)=>b-a);
