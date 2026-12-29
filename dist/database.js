@@ -1,5 +1,6 @@
 (()=>{const db=window.HBSTV_DATABASE;if(!db)return;const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');const key=s=>norm(db.aliases[norm(s)]||s).replace(/0/g,'o');
 const people=new Map(db.players.map(p=>[p.id,p])),events=new Map(db.events.map(e=>[e.id,e]));
+events.set('hof:2024:XMS:dreammastersstar', events.get('2024:xmsxbstvdreammastersstars'));
 const tierStyles = {'S+':'s-plus', S:'s', 1:'one', 2:'two'};
 window.renderTournamentTier = record => {
   const tier = window.HBSTV.event(record.id)?.tier ?? record.tier;

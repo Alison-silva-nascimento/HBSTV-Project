@@ -114,6 +114,7 @@ for(const row of JSON.parse(fs.readFileSync('research/csr-seasons.json','utf8'))
 }
 for(const [teamId,playerId] of Object.entries(JSON.parse(fs.readFileSync('research/team-captains.json','utf8')))){const t=teams.get(teamId);if(!t||!t.members.some(m=>m.id===playerId))throw Error('Unknown captain membership: '+teamId+' / '+playerId);t.captainId=playerId;}
 const ik = teams.get('iklegends');
+teams.get('luvv').iglId = 'mary';
 ik.members = ik.members.filter(member => {
   if (member.id !== 'cheaprain') return true;
   member.years = member.years.filter(year => year !== 2025);

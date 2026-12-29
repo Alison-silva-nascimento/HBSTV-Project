@@ -8,7 +8,7 @@ O elenco campeão completo de XMS Masters 2023 e de LCB Masters Season 2 2021 ai
 | --- | ---: |
 | S+ | 15 |
 | S | 96 |
-| 1 | 19 |
+| 1 | 20 |
 | 2 | 8 |
 
 ## 2017
@@ -152,6 +152,7 @@ O elenco campeão completo de XMS Masters 2023 e de LCB Masters Season 2 2021 ai
 
 | Campeonato | Campeã | Tier | ID |
 | --- | --- | --- | --- |
+| GS \| Copa dos Campeões | SDP Interlude | Tier 1 | `2024:gscopadoscampeoes` |
 | BCN \| CHALLENGERS BRAZIL | SDP Interlude | Tier S | `2024:bcnchallengers` |
 | BCN \| YALLA COMPASS 2024 | AURA | Tier S | `2024:bcnyallacompass` |
 | BS:G \| CHALLENGERS PRO TOUR | CSL | Tier S | `2024:bsgchallengersprotour` |

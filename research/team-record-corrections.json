@@ -1,5 +1,13 @@
 [
   {
+    "team": "SDP Interlude",
+    "year": 2024,
+    "titles": ["GS | Copa dos Campeões"],
+    "players": [],
+    "rosterConfirmed": false,
+    "source": "Campeã confirmada pelo responsável pelo site. Elenco da edição a confirmar."
+  },
+  {
     "team": "IK Legends",
     "year": 2025,
     "titles": [],
@@ -130,7 +138,6 @@
     "players": [
       "ShelzZ",
       "Tabsenn",
-      "4i20",
       "Scuba",
       "c0njure",
       "ScreaM"

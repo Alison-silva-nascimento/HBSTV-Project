@@ -3380,224 +3380,8 @@ window.HBSTV_TEAMS = [
         "h": 0.15620641562064155
       }
     },
-    "searchAliases": []
-  },
-  {
-    "id": "teaminfinity",
-    "name": "Team Infinity",
-    "aliases": [
-      "INFINITY",
-      "Team Infinity"
-    ],
-    "titles": [
-      {
-        "id": "2021:gsemasters",
-        "title": "GSE | Masters Inverno",
-        "year": 2021,
-        "source": "top-1-teams-of-years",
-        "major": false,
-        "roster": [],
-        "summary": true
-      },
-      {
-        "id": "2021:lcbmasters",
-        "title": "LCB Masters",
-        "year": 2021,
-        "source": "top-1-teams-of-years",
-        "major": false,
-        "roster": [],
-        "summary": true
-      },
-      {
-        "id": "2021:lcbproleague",
-        "title": "LCB Pro League",
-        "year": 2021,
-        "source": "top-1-teams-of-years",
-        "major": false,
-        "roster": [],
-        "summary": true
-      },
-      {
-        "id": "2021:pnlpeninsulacup",
-        "title": "PNL Peninsula Cup",
-        "year": 2021,
-        "source": "top-1-teams-of-years",
-        "major": false,
-        "roster": [],
-        "summary": true
-      },
-      {
-        "id": "major:007759b02a7d7543b0a1",
-        "title": "SUVOH | MAJOR",
-        "year": 2021,
-        "source": "major-history",
-        "major": true,
-        "roster": [
-          "ShelzZ",
-          "RyOta",
-          "rN",
-          "ScreaM",
-          "Conjure",
-          "Fugly",
-          "Helix",
-          "inovate"
-        ],
-        "summary": true,
-        "blocks": [
-          {
-            "type": "heading",
-            "text": "SUVOH | MAJOR [2021]",
-            "level": 4
-          },
-          {
-            "type": "heading",
-            "text": "RANK S | MAJOR [2023]",
-            "level": 4
-          },
-          {
-            "type": "heading",
-            "text": "SUVOH | MAJOR [2021]",
-            "level": 4
-          },
-          {
-            "type": "image",
-            "src": "assets/archive/007759b02a7d7543b0a1.jpeg",
-            "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-02-27%20at%2017.07.44.jpeg/:/cr=t:1.97%25,l:7.26%25,w:84.75%25,h:84.75%25/rs=w:388,cg:true,m",
-            "alt": ""
-          },
-          {
-            "type": "text",
-            "text": "CAMPEÃO [TeaM Infinity]"
-          },
-          {
-            "type": "text",
-            "text": "FINAL [FY Vs GT]"
-          }
-        ],
-        "legacyEventId": "2021:suvohmajor",
-        "rosterSourceImage": "assets/archive/007759b02a7d7543b0a1.jpeg"
-      }
-    ],
-    "members": [
-      {
-        "id": "conjure",
-        "name": "c0njure",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "major-history"
-        ]
-      },
-      {
-        "id": "fugly",
-        "name": "FugLY",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "major-history"
-        ]
-      },
-      {
-        "id": "helix",
-        "name": "Helix",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "major-history"
-        ]
-      },
-      {
-        "id": "inovate",
-        "name": "iNovate",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "major-history"
-        ]
-      },
-      {
-        "id": "rn",
-        "name": "RN",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "major-history"
-        ]
-      },
-      {
-        "id": "ryota",
-        "name": "ry0ta",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "major-history"
-        ]
-      },
-      {
-        "id": "scream",
-        "name": "ScreaM",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "major-history"
-        ]
-      },
-      {
-        "id": "shelzz",
-        "name": "ShelzZ",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "major-history"
-        ]
-      },
-      {
-        "id": "zenn",
-        "name": "zenn",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "top-1-teams-of-years"
-        ]
-      }
-    ],
-    "rankings": [
-      {
-        "year": 2021,
-        "rank": 1
-      }
-    ],
-    "logo": {
-      "src": "assets/archive/fe536df0c4f9d35c5061.jpg",
-      "crop": {
-        "x": 0.05071315372424723,
-        "y": 0.03486750348675035,
-        "w": 0.15847860538827258,
-        "h": 0.1394700139470014
-      }
-    },
-    "searchAliases": [
-      "infinity",
-      "teaminfinity",
-      "fy"
-    ],
-    "captainId": "shelzz"
+    "searchAliases": [],
+    "iglId": "mary"
   },
   {
     "id": "sdpinterlude",
@@ -3846,6 +3630,16 @@ window.HBSTV_TEAMS = [
             "alt": ""
           }
         ]
+      },
+      {
+        "id": "2024:gscopadoscampeoes",
+        "title": "GS | Copa dos Campeões",
+        "year": 2024,
+        "source": "owner-confirmed",
+        "sourceNote": "Campeã confirmada pelo responsável pelo site. Elenco da edição a confirmar.",
+        "manual": true,
+        "major": false,
+        "roster": []
       },
       {
         "id": "2024:llpstrikeones4",
@@ -4290,6 +4084,223 @@ window.HBSTV_TEAMS = [
       "sdpinterlude"
     ],
     "captainId": "jhou"
+  },
+  {
+    "id": "teaminfinity",
+    "name": "Team Infinity",
+    "aliases": [
+      "INFINITY",
+      "Team Infinity"
+    ],
+    "titles": [
+      {
+        "id": "2021:gsemasters",
+        "title": "GSE | Masters Inverno",
+        "year": 2021,
+        "source": "top-1-teams-of-years",
+        "major": false,
+        "roster": [],
+        "summary": true
+      },
+      {
+        "id": "2021:lcbmasters",
+        "title": "LCB Masters",
+        "year": 2021,
+        "source": "top-1-teams-of-years",
+        "major": false,
+        "roster": [],
+        "summary": true
+      },
+      {
+        "id": "2021:lcbproleague",
+        "title": "LCB Pro League",
+        "year": 2021,
+        "source": "top-1-teams-of-years",
+        "major": false,
+        "roster": [],
+        "summary": true
+      },
+      {
+        "id": "2021:pnlpeninsulacup",
+        "title": "PNL Peninsula Cup",
+        "year": 2021,
+        "source": "top-1-teams-of-years",
+        "major": false,
+        "roster": [],
+        "summary": true
+      },
+      {
+        "id": "major:007759b02a7d7543b0a1",
+        "title": "SUVOH | MAJOR",
+        "year": 2021,
+        "source": "major-history",
+        "major": true,
+        "roster": [
+          "ShelzZ",
+          "RyOta",
+          "rN",
+          "ScreaM",
+          "Conjure",
+          "Fugly",
+          "Helix",
+          "inovate"
+        ],
+        "summary": true,
+        "blocks": [
+          {
+            "type": "heading",
+            "text": "SUVOH | MAJOR [2021]",
+            "level": 4
+          },
+          {
+            "type": "heading",
+            "text": "RANK S | MAJOR [2023]",
+            "level": 4
+          },
+          {
+            "type": "heading",
+            "text": "SUVOH | MAJOR [2021]",
+            "level": 4
+          },
+          {
+            "type": "image",
+            "src": "assets/archive/007759b02a7d7543b0a1.jpeg",
+            "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-02-27%20at%2017.07.44.jpeg/:/cr=t:1.97%25,l:7.26%25,w:84.75%25,h:84.75%25/rs=w:388,cg:true,m",
+            "alt": ""
+          },
+          {
+            "type": "text",
+            "text": "CAMPEÃO [TeaM Infinity]"
+          },
+          {
+            "type": "text",
+            "text": "FINAL [FY Vs GT]"
+          }
+        ],
+        "legacyEventId": "2021:suvohmajor",
+        "rosterSourceImage": "assets/archive/007759b02a7d7543b0a1.jpeg"
+      }
+    ],
+    "members": [
+      {
+        "id": "conjure",
+        "name": "c0njure",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "major-history"
+        ]
+      },
+      {
+        "id": "fugly",
+        "name": "FugLY",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "major-history"
+        ]
+      },
+      {
+        "id": "helix",
+        "name": "Helix",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "major-history"
+        ]
+      },
+      {
+        "id": "inovate",
+        "name": "iNovate",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "major-history"
+        ]
+      },
+      {
+        "id": "rn",
+        "name": "RN",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "major-history"
+        ]
+      },
+      {
+        "id": "ryota",
+        "name": "ry0ta",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "major-history"
+        ]
+      },
+      {
+        "id": "scream",
+        "name": "ScreaM",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "major-history"
+        ]
+      },
+      {
+        "id": "shelzz",
+        "name": "ShelzZ",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "major-history"
+        ]
+      },
+      {
+        "id": "zenn",
+        "name": "zenn",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "top-1-teams-of-years"
+        ]
+      }
+    ],
+    "rankings": [
+      {
+        "year": 2021,
+        "rank": 1
+      }
+    ],
+    "logo": {
+      "src": "assets/archive/fe536df0c4f9d35c5061.jpg",
+      "crop": {
+        "x": 0.05071315372424723,
+        "y": 0.03486750348675035,
+        "w": 0.15847860538827258,
+        "h": 0.1394700139470014
+      }
+    },
+    "searchAliases": [
+      "infinity",
+      "teaminfinity",
+      "fy"
+    ],
+    "captainId": "shelzz"
   },
   {
     "id": "tsy2019",
@@ -8836,7 +8847,6 @@ window.HBSTV_TEAMS = [
         "roster": [
           "ShelzZ",
           "Tabsenn",
-          "4i20",
           "Scuba",
           "c0njure",
           "ScreaM"
@@ -8919,16 +8929,6 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "Passagem registrada no Hall of Fame. Temporada de 2024 corrigida pelo responsável pelo site.",
-          "Campeã e escalação confirmadas pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "4i2o",
-        "name": "4i20",
-        "years": [
-          2023
-        ],
-        "sources": [
           "Campeã e escalação confirmadas pelo responsável pelo site."
         ]
       },

@@ -1,5 +1,21 @@
 [
   {
+    "id": "2021:lcbmasters",
+    "year": 2021,
+    "confirmedRoster": ["c0njure"]
+  },
+  {
+    "id": "2023:xmsmasters",
+    "year": 2023,
+    "mvp": ["Tabsenn"],
+    "excludedRoster": ["4i20"]
+  },
+  {
+    "id": "2021:gsemasters",
+    "year": 2021,
+    "confirmedRoster": ["4i20"]
+  },
+  {
     "id": "2020:acecup",
     "title": "ACE | Cup Season 1",
     "year": 2020,
@@ -438,9 +454,16 @@
   {
     "id": "2020:mawares",
     "year": 2020,
-    "mvp": [],
+    "mvp": ["Ry0ta"],
     "evps": [
-      "SharP"
+      "SharP",
+      "RN",
+      "Force",
+      "Oskar",
+      "ScreaM",
+      "Arthur14o",
+      "Nescau",
+      "zenn"
     ]
   },
   {
@@ -528,6 +551,7 @@
     "id": "2019:tslnodusleague",
     "title": "TSL | NODUS LEAGUE",
     "year": 2019,
+    "confirmedRoster": ["RN"],
     "mvp": [
       "Sk4rpier"
     ],

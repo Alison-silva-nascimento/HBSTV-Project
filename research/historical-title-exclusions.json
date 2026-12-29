@@ -1,5 +1,15 @@
 [
   {
+    "playerId": "conjure",
+    "titleId": "hof:2021:LCB:masters20",
+    "reason": "A edição confirmada foi a primeira LCB Masters, vencida pela Team Infinity."
+  },
+  {
+    "playerId": "4i2o",
+    "titleId": "2021:lcbmasters",
+    "reason": "O título confirmado foi a Masters Season 2 pela GT 2021."
+  },
+  {
     "playerId": "rn",
     "titleId": "hof:2021:LLP:strikeoneseasonfive",
     "reason": "O responsável pelo site confirmou que esta edição não existiu em 2021; preservar apenas LLP Strike One Season Five 2022."

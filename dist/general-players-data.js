@@ -179,13 +179,6 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
-          "id": "pure",
-          "name": "PURE",
-          "years": [
-            2023
-          ]
-        },
-        {
           "id": "gt2021",
           "name": "GT 2021",
           "years": [
@@ -334,15 +327,6 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2023,
           "teamId": "controlz",
           "team": "CONTROL Z",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2023:gtrnationalleague",
-          "title": "GTR | NATIONAL LEAGUE",
-          "year": 2023,
-          "teamId": "pure",
-          "team": "PURE",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -14028,7 +14012,8 @@ window.HBSTV_PLAYER_INDEX = {
         "RyOta",
         "Ryota",
         "RYOTA",
-        "ryota"
+        "ryota",
+        "Ry0ta"
       ],
       "realNames": [],
       "teams": [
