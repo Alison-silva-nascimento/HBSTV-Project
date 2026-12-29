@@ -385,6 +385,13 @@ window.HBSTV_DATABASE = {
       ],
       "evps": [
         {
+          "id": "2026:strikehubmasters",
+          "title": "StrikeHub | Masters 2026",
+          "year": 2026,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2025:bcnemulabilecup",
           "title": "BCN | EMULABILE CUP",
           "year": 2025,
@@ -1127,6 +1134,48 @@ window.HBSTV_DATABASE = {
       ]
     },
     {
+      "id": "aboven",
+      "name": "Aboven",
+      "aliases": [
+        "Aboven"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "trs",
+          "name": "TRS",
+          "years": [
+            2020
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2020:bzblackzonetier2",
+          "title": "BZ | Black Zone - Tier 2",
+          "year": 2020,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:pcpredatorchampionstier2",
+          "title": "PC | Predator Champions - Tier 2",
+          "year": 2020,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
       "id": "adren",
       "name": "AdreN",
       "aliases": [
@@ -1532,6 +1581,13 @@ window.HBSTV_DATABASE = {
       "mvps": [],
       "evps": [
         {
+          "id": "2026:bcnstrikecup",
+          "title": "BCN | Strike Cup 2026",
+          "year": 2026,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2024:xmsextrememasters",
           "title": "XMS | EXTREME MASTERS",
           "year": 2024,
@@ -1558,6 +1614,20 @@ window.HBSTV_DATABASE = {
       "realNames": [],
       "teams": [
         {
+          "id": "g3x",
+          "name": "G3X",
+          "years": [
+            2023
+          ]
+        },
+        {
+          "id": "trs",
+          "name": "TRS",
+          "years": [
+            2022
+          ]
+        },
+        {
           "id": "gt2021",
           "name": "GT 2021",
           "years": [
@@ -1566,6 +1636,33 @@ window.HBSTV_DATABASE = {
         }
       ],
       "titles": [
+        {
+          "id": "2023:bscbsccups2tier2",
+          "title": "BSC | BSC CUP Season 2 - Tier 2",
+          "year": 2023,
+          "teamId": "g3x",
+          "team": "G3X",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2022:esleslcuptier2",
+          "title": "ESL | ESL CUP - Tier 2",
+          "year": 2022,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2022:lcleaguecups2tier2",
+          "title": "LC | League Cup Season 2 - Tier 2",
+          "year": 2022,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "major:86ed67893904be137a59",
           "title": "TSL | MAJOR",
@@ -1648,6 +1745,15 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
+          "id": "trs",
+          "name": "TRS",
+          "years": [
+            2022,
+            2021,
+            2020
+          ]
+        },
+        {
           "id": "fenix",
           "name": "FENIX",
           "years": []
@@ -1719,6 +1825,69 @@ window.HBSTV_DATABASE = {
           "year": 2023,
           "teamId": "fnx",
           "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2022:esleslcuptier2",
+          "title": "ESL | ESL CUP - Tier 2",
+          "year": 2022,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2022:lcleaguecups2tier2",
+          "title": "LC | League Cup Season 2 - Tier 2",
+          "year": 2022,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2022:lhatorneiolatino",
+          "title": "LHA | Torneio Latino",
+          "year": 2022,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2021:brbrasileirotier2",
+          "title": "BR | Brasileiro - Tier 2",
+          "year": 2021,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2021:cpchampionspremiertier2",
+          "title": "CP | Champions PREMIER - Tier 2",
+          "year": 2021,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:bzblackzonetier2",
+          "title": "BZ | Black Zone - Tier 2",
+          "year": 2020,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:pcpredatorchampionstier2",
+          "title": "PC | Predator Champions - Tier 2",
+          "year": 2020,
+          "teamId": "trs",
+          "team": "TRS",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -1818,6 +1987,13 @@ window.HBSTV_DATABASE = {
       ],
       "mvps": [],
       "evps": [
+        {
+          "id": "2026:bcnstrikecup",
+          "title": "BCN | Strike Cup 2026",
+          "year": 2026,
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2024:gzproseriesleagues2",
           "title": "GAMEZONE | PRO SERIES LEAGUE SEASON 2",
@@ -3411,13 +3587,21 @@ window.HBSTV_DATABASE = {
       "id": "bleedingeye",
       "name": "BLEEDING EYE",
       "aliases": [
-        "BLEEDING EYE"
+        "BLEEDING EYE",
+        "bleeding eye"
       ],
       "realNames": [],
       "teams": [],
       "titles": [],
       "mvps": [],
       "evps": [
+        {
+          "id": "2026:bcnstrikecup",
+          "title": "BCN | Strike Cup 2026",
+          "year": 2026,
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2024:xmsxbstvewcproleague",
           "title": "XMS x BSTV | EWC PRO LEAGUE",
@@ -3709,6 +3893,13 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
+          "id": "g3x",
+          "name": "G3X",
+          "years": [
+            2023
+          ]
+        },
+        {
           "id": "tecz2019",
           "name": "TECZ 2019",
           "years": [
@@ -3762,6 +3953,15 @@ window.HBSTV_DATABASE = {
           "team": "IK",
           "major": false,
           "source": "events-2025"
+        },
+        {
+          "id": "2023:bscbsccups2tier2",
+          "title": "BSC | BSC CUP Season 2 - Tier 2",
+          "year": 2023,
+          "teamId": "g3x",
+          "team": "G3X",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2019:tslforcefield",
@@ -4069,6 +4269,13 @@ window.HBSTV_DATABASE = {
       ],
       "teams": [
         {
+          "id": "less",
+          "name": "LESS",
+          "years": [
+            2026
+          ]
+        },
+        {
           "id": "iklegends",
           "name": "IK",
           "years": [
@@ -4107,6 +4314,14 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
+          "id": "trs",
+          "name": "TRS",
+          "years": [
+            2022,
+            2021
+          ]
+        },
+        {
           "id": "teaminfinity",
           "name": "Team Infinity",
           "years": [
@@ -4136,6 +4351,24 @@ window.HBSTV_DATABASE = {
         }
       ],
       "titles": [
+        {
+          "id": "2026:bcnstrikecup",
+          "title": "BCN | Strike Cup 2026",
+          "year": 2026,
+          "teamId": "less",
+          "team": "LESS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2026:strikehubmasters",
+          "title": "StrikeHub | Masters 2026",
+          "year": 2026,
+          "teamId": "less",
+          "team": "LESS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2025:bcnchallengerschampionship",
           "title": "BCN | CHALLENGERS CHAMPIONSHIP",
@@ -4214,6 +4447,51 @@ window.HBSTV_DATABASE = {
           "year": 2023,
           "teamId": "pure",
           "team": "PURE",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2022:esleslcuptier2",
+          "title": "ESL | ESL CUP - Tier 2",
+          "year": 2022,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2022:lcleaguecups2tier2",
+          "title": "LC | League Cup Season 2 - Tier 2",
+          "year": 2022,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2022:lhatorneiolatino",
+          "title": "LHA | Torneio Latino",
+          "year": 2022,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2021:brbrasileirotier2",
+          "title": "BR | Brasileiro - Tier 2",
+          "year": 2021,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2021:cpchampionspremiertier2",
+          "title": "CP | Champions PREMIER - Tier 2",
+          "year": 2021,
+          "teamId": "trs",
+          "team": "TRS",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -4996,6 +5274,29 @@ window.HBSTV_DATABASE = {
       "topFiveTeams": []
     },
     {
+      "id": "choppa",
+      "name": "Choppa",
+      "aliases": [
+        "Choppa"
+      ],
+      "realNames": [],
+      "teams": [],
+      "titles": [],
+      "mvps": [],
+      "evps": [
+        {
+          "id": "2026:bcnstrikecup",
+          "title": "BCN | Strike Cup 2026",
+          "year": 2026,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
       "id": "coldzeragod",
       "name": "ColdzeraGOD",
       "aliases": [
@@ -5478,8 +5779,26 @@ window.HBSTV_DATABASE = {
         "Doge"
       ],
       "realNames": [],
-      "teams": [],
-      "titles": [],
+      "teams": [
+        {
+          "id": "trs",
+          "name": "TRS",
+          "years": [
+            2021
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2021:brbrasileirotier2",
+          "title": "BR | Brasileiro - Tier 2",
+          "year": 2021,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "mvps": [],
       "evps": [
         {
@@ -5767,6 +6086,14 @@ window.HBSTV_DATABASE = {
           "years": [
             2023
           ]
+        },
+        {
+          "id": "trs",
+          "name": "TRS",
+          "years": [
+            2022,
+            2021
+          ]
         }
       ],
       "titles": [
@@ -5823,6 +6150,33 @@ window.HBSTV_DATABASE = {
           "team": "GT 2023",
           "major": true,
           "source": "events-2023"
+        },
+        {
+          "id": "2022:esleslcuptier2",
+          "title": "ESL | ESL CUP - Tier 2",
+          "year": 2022,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2022:lhatorneiolatino",
+          "title": "LHA | Torneio Latino",
+          "year": 2022,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2021:cpchampionspremiertier2",
+          "title": "CP | Champions PREMIER - Tier 2",
+          "year": 2021,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -6038,6 +6392,42 @@ window.HBSTV_DATABASE = {
       "nationality": "BR",
       "retired": true,
       "active": false,
+      "topFiveTeams": []
+    },
+    {
+      "id": "emize",
+      "name": "Emize",
+      "aliases": [
+        "Emize"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "g3x",
+          "name": "G3X",
+          "years": [
+            2023
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2023:bscbsccups2tier2",
+          "title": "BSC | BSC CUP Season 2 - Tier 2",
+          "year": 2023,
+          "teamId": "g3x",
+          "team": "G3X",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": [],
+      "nationality": "BR",
+      "retired": false,
+      "active": true,
       "topFiveTeams": []
     },
     {
@@ -7189,6 +7579,48 @@ window.HBSTV_DATABASE = {
       ]
     },
     {
+      "id": "fly",
+      "name": "Fly",
+      "aliases": [
+        "Fly"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "trs",
+          "name": "TRS",
+          "years": [
+            2020
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2020:bzblackzonetier2",
+          "title": "BZ | Black Zone - Tier 2",
+          "year": 2020,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:pcpredatorchampionstier2",
+          "title": "PC | Predator Champions - Tier 2",
+          "year": 2020,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
       "id": "fnx",
       "name": "FNX",
       "aliases": [
@@ -7545,6 +7977,13 @@ window.HBSTV_DATABASE = {
       "realNames": [],
       "teams": [
         {
+          "id": "g3x",
+          "name": "G3X",
+          "years": [
+            2023
+          ]
+        },
+        {
           "id": "crazyshadows2019",
           "name": "CSR 2019",
           "years": [
@@ -7560,6 +7999,15 @@ window.HBSTV_DATABASE = {
         }
       ],
       "titles": [
+        {
+          "id": "2023:bscbsccups2tier2",
+          "title": "BSC | BSC CUP Season 2 - Tier 2",
+          "year": 2023,
+          "teamId": "g3x",
+          "team": "G3X",
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2018:tslextrememasters",
           "title": "TSL | Brasil extreme Masters 2018",
@@ -8263,6 +8711,14 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
+          "id": "trs",
+          "name": "TRS",
+          "years": [
+            2022,
+            2021
+          ]
+        },
+        {
           "id": "ntc",
           "name": "NTC",
           "years": [
@@ -8360,6 +8816,42 @@ window.HBSTV_DATABASE = {
           "team": "FNX",
           "major": false,
           "source": "owner-confirmed"
+        },
+        {
+          "id": "2022:esleslcuptier2",
+          "title": "ESL | ESL CUP - Tier 2",
+          "year": 2022,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2022:lcleaguecups2tier2",
+          "title": "LC | League Cup Season 2 - Tier 2",
+          "year": 2022,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2022:lhatorneiolatino",
+          "title": "LHA | Torneio Latino",
+          "year": 2022,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2021:cpchampionspremiertier2",
+          "title": "CP | Champions PREMIER - Tier 2",
+          "year": 2021,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [
@@ -8368,6 +8860,20 @@ window.HBSTV_DATABASE = {
           "title": "WHL | Z TOURNOMENT",
           "year": 2023,
           "source": "events-2023"
+        },
+        {
+          "id": "2022:esleslcuptier2",
+          "title": "ESL | ESL CUP - Tier 2",
+          "year": 2022,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2022:lhatorneiolatino",
+          "title": "LHA | Torneio Latino",
+          "year": 2022,
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "evps": [
@@ -8399,6 +8905,9 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "nationality": "BR",
+      "retired": false,
+      "active": true,
       "historicalTitles": [
         {
           "id": "hof:2021:SUVOH:loftuscup20",
@@ -9430,6 +9939,49 @@ window.HBSTV_DATABASE = {
       ]
     },
     {
+      "id": "hawkeye",
+      "name": "hawkeye",
+      "aliases": [
+        "hawkeye",
+        "Hawkeye"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "less",
+          "name": "LESS",
+          "years": [
+            2026
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2026:bcnstrikecup",
+          "title": "BCN | Strike Cup 2026",
+          "year": 2026,
+          "teamId": "less",
+          "team": "LESS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2026:strikehubmasters",
+          "title": "StrikeHub | Masters 2026",
+          "year": 2026,
+          "teamId": "less",
+          "team": "LESS",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
       "id": "helix",
       "name": "Helix",
       "aliases": [
@@ -10219,6 +10771,13 @@ window.HBSTV_DATABASE = {
       ],
       "evps": [
         {
+          "id": "2026:bcnstrikecup",
+          "title": "BCN | Strike Cup 2026",
+          "year": 2026,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2025:bcnchallengerschampionship",
           "title": "BCN | CHALLENGERS CHAMPIONSHIP",
           "year": 2025,
@@ -10514,6 +11073,13 @@ window.HBSTV_DATABASE = {
       "realNames": [],
       "teams": [
         {
+          "id": "less",
+          "name": "LESS",
+          "years": [
+            2026
+          ]
+        },
+        {
           "id": "iklegends",
           "name": "IK",
           "years": [
@@ -10550,6 +11116,24 @@ window.HBSTV_DATABASE = {
         }
       ],
       "titles": [
+        {
+          "id": "2026:bcnstrikecup",
+          "title": "BCN | Strike Cup 2026",
+          "year": 2026,
+          "teamId": "less",
+          "team": "LESS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2026:strikehubmasters",
+          "title": "StrikeHub | Masters 2026",
+          "year": 2026,
+          "teamId": "less",
+          "team": "LESS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2025:bcnfinals",
           "title": "BCN | FINALS 25",
@@ -10596,8 +11180,23 @@ window.HBSTV_DATABASE = {
           "source": "events-2023"
         }
       ],
-      "mvps": [],
+      "mvps": [
+        {
+          "id": "2026:strikehubmasters",
+          "title": "StrikeHub | Masters 2026",
+          "year": 2026,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "evps": [
+        {
+          "id": "2026:bcnstrikecup",
+          "title": "BCN | Strike Cup 2026",
+          "year": 2026,
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2025:bcnfinals",
           "title": "BCN | FINALS 25",
@@ -10740,6 +11339,48 @@ window.HBSTV_DATABASE = {
       "rankings": [],
       "awards": [],
       "nationality": "BR",
+      "topFiveTeams": []
+    },
+    {
+      "id": "jairo",
+      "name": "Jairo",
+      "aliases": [
+        "Jairo"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "trs",
+          "name": "TRS",
+          "years": [
+            2020
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2020:bzblackzonetier2",
+          "title": "BZ | Black Zone - Tier 2",
+          "year": 2020,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:pcpredatorchampionstier2",
+          "title": "PC | Predator Champions - Tier 2",
+          "year": 2020,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": [],
       "topFiveTeams": []
     },
     {
@@ -12054,6 +12695,39 @@ window.HBSTV_DATABASE = {
       "topFiveTeams": []
     },
     {
+      "id": "lethal",
+      "name": "Lethal",
+      "aliases": [
+        "Lethal"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "trs",
+          "name": "TRS",
+          "years": [
+            2021
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2021:brbrasileirotier2",
+          "title": "BR | Brasileiro - Tier 2",
+          "year": 2021,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
       "id": "licky",
       "name": "Licky",
       "aliases": [
@@ -12482,6 +13156,48 @@ window.HBSTV_DATABASE = {
       ]
     },
     {
+      "id": "luigi",
+      "name": "Luigi",
+      "aliases": [
+        "Luigi"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "trs",
+          "name": "TRS",
+          "years": [
+            2020
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2020:bzblackzonetier2",
+          "title": "BZ | Black Zone - Tier 2",
+          "year": 2020,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:pcpredatorchampionstier2",
+          "title": "PC | Predator Champions - Tier 2",
+          "year": 2020,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
       "id": "madara",
       "name": "Madara",
       "aliases": [
@@ -12578,6 +13294,13 @@ window.HBSTV_DATABASE = {
       "realNames": [],
       "teams": [
         {
+          "id": "less",
+          "name": "LESS",
+          "years": [
+            2026
+          ]
+        },
+        {
           "id": "iklegends",
           "name": "IK",
           "years": [
@@ -12607,6 +13330,24 @@ window.HBSTV_DATABASE = {
         }
       ],
       "titles": [
+        {
+          "id": "2026:bcnstrikecup",
+          "title": "BCN | Strike Cup 2026",
+          "year": 2026,
+          "teamId": "less",
+          "team": "LESS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2026:strikehubmasters",
+          "title": "StrikeHub | Masters 2026",
+          "year": 2026,
+          "teamId": "less",
+          "team": "LESS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2025:bcnchampionship20",
           "title": "BCN | CHAMPIONSHIP 2.0",
@@ -14330,6 +15071,13 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
+          "id": "trs",
+          "name": "TRS",
+          "years": [
+            2021
+          ]
+        },
+        {
           "id": "gt2021",
           "name": "GT 2021",
           "years": [
@@ -14473,6 +15221,15 @@ window.HBSTV_DATABASE = {
           "team": "GT 2023",
           "major": true,
           "source": "events-2023"
+        },
+        {
+          "id": "2021:brbrasileirotier2",
+          "title": "BR | Brasileiro - Tier 2",
+          "year": 2021,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "major:86ed67893904be137a59",
@@ -16122,11 +16879,19 @@ window.HBSTV_DATABASE = {
       "id": "passarin",
       "name": "Passarin",
       "aliases": [
+        "Pássaro",
         "Passarin",
         "Passaro"
       ],
       "realNames": [],
       "teams": [
+        {
+          "id": "trs",
+          "name": "TRS",
+          "years": [
+            2021
+          ]
+        },
         {
           "id": "st",
           "name": "SAINTS TEAM",
@@ -16143,6 +16908,15 @@ window.HBSTV_DATABASE = {
         }
       ],
       "titles": [
+        {
+          "id": "2021:brbrasileirotier2",
+          "title": "BR | Brasileiro - Tier 2",
+          "year": 2021,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2020:tslmundialclubs",
           "title": "TSL | MUNDIAL CLUBS 2020",
@@ -16486,6 +17260,48 @@ window.HBSTV_DATABASE = {
       "topFiveTeams": []
     },
     {
+      "id": "polk",
+      "name": "Polk",
+      "aliases": [
+        "Polk"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "trs",
+          "name": "TRS",
+          "years": [
+            2020
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2020:bzblackzonetier2",
+          "title": "BZ | Black Zone - Tier 2",
+          "year": 2020,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:pcpredatorchampionstier2",
+          "title": "PC | Predator Champions - Tier 2",
+          "year": 2020,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
       "id": "power",
       "name": "PoweR",
       "aliases": [
@@ -16752,6 +17568,13 @@ window.HBSTV_DATABASE = {
           "years": [
             2023
           ]
+        },
+        {
+          "id": "trs",
+          "name": "TRS",
+          "years": [
+            2022
+          ]
         }
       ],
       "titles": [
@@ -16779,6 +17602,33 @@ window.HBSTV_DATABASE = {
           "year": 2023,
           "teamId": "fnx",
           "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2022:esleslcuptier2",
+          "title": "ESL | ESL CUP - Tier 2",
+          "year": 2022,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2022:lcleaguecups2tier2",
+          "title": "LC | League Cup Season 2 - Tier 2",
+          "year": 2022,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2022:lhatorneiolatino",
+          "title": "LHA | Torneio Latino",
+          "year": 2022,
+          "teamId": "trs",
+          "team": "TRS",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -17183,6 +18033,39 @@ window.HBSTV_DATABASE = {
       "topFiveTeams": []
     },
     {
+      "id": "rez",
+      "name": "Rez",
+      "aliases": [
+        "Rez"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "g3x",
+          "name": "G3X",
+          "years": [
+            2023
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2023:bscbsccups2tier2",
+          "title": "BSC | BSC CUP Season 2 - Tier 2",
+          "year": 2023,
+          "teamId": "g3x",
+          "team": "G3X",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
       "id": "rn",
       "name": "RN",
       "aliases": [
@@ -17514,6 +18397,13 @@ window.HBSTV_DATABASE = {
         }
       ],
       "evps": [
+        {
+          "id": "2026:bcnstrikecup",
+          "title": "BCN | Strike Cup 2026",
+          "year": 2026,
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2025:bcnchallengerschampionship",
           "title": "BCN | CHALLENGERS CHAMPIONSHIP",
@@ -18061,14 +18951,22 @@ window.HBSTV_DATABASE = {
       "id": "ryota",
       "name": "ry0ta",
       "aliases": [
-        "RyOta",
         "ry0ta",
+        "RyOta",
         "Ryota",
         "RYOTA",
         "ryota"
       ],
       "realNames": [],
       "teams": [
+        {
+          "id": "trs",
+          "name": "TRS",
+          "years": [
+            2022,
+            2021
+          ]
+        },
         {
           "id": "teaminfinity",
           "name": "Team Infinity",
@@ -18120,6 +19018,51 @@ window.HBSTV_DATABASE = {
         }
       ],
       "titles": [
+        {
+          "id": "2022:esleslcuptier2",
+          "title": "ESL | ESL CUP - Tier 2",
+          "year": 2022,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2022:lcleaguecups2tier2",
+          "title": "LC | League Cup Season 2 - Tier 2",
+          "year": 2022,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2022:lhatorneiolatino",
+          "title": "LHA | Torneio Latino",
+          "year": 2022,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2021:brbrasileirotier2",
+          "title": "BR | Brasileiro - Tier 2",
+          "year": 2021,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2021:cpchampionspremiertier2",
+          "title": "CP | Champions PREMIER - Tier 2",
+          "year": 2021,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2021:mundial",
           "title": "MUNDIAL 2021",
@@ -18679,10 +19622,10 @@ window.HBSTV_DATABASE = {
     },
     {
       "id": "salem",
-      "name": "SALEM",
+      "name": "Salem",
       "aliases": [
-        "SALEM",
-        "Salem"
+        "Salem",
+        "SALEM"
       ],
       "realNames": [],
       "teams": [
@@ -18698,6 +19641,13 @@ window.HBSTV_DATABASE = {
           "name": "CONTROL Z",
           "years": [
             2023
+          ]
+        },
+        {
+          "id": "trs",
+          "name": "TRS",
+          "years": [
+            2021
           ]
         }
       ],
@@ -18717,6 +19667,15 @@ window.HBSTV_DATABASE = {
           "year": 2023,
           "teamId": "controlz",
           "team": "CONTROL Z",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2021:brbrasileirotier2",
+          "title": "BR | Brasileiro - Tier 2",
+          "year": 2021,
+          "teamId": "trs",
+          "team": "TRS",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -18770,6 +19729,13 @@ window.HBSTV_DATABASE = {
       ],
       "teams": [
         {
+          "id": "less",
+          "name": "LESS",
+          "years": [
+            2026
+          ]
+        },
+        {
           "id": "exeteam",
           "name": "EXE Team",
           "years": [
@@ -18792,6 +19758,24 @@ window.HBSTV_DATABASE = {
         }
       ],
       "titles": [
+        {
+          "id": "2026:bcnstrikecup",
+          "title": "BCN | Strike Cup 2026",
+          "year": 2026,
+          "teamId": "less",
+          "team": "LESS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2026:strikehubmasters",
+          "title": "StrikeHub | Masters 2026",
+          "year": 2026,
+          "teamId": "less",
+          "team": "LESS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2025:whlleagues2",
           "title": "WHL | LEAGUE S2",
@@ -19015,6 +19999,48 @@ window.HBSTV_DATABASE = {
           "rank": 3
         }
       ]
+    },
+    {
+      "id": "savio",
+      "name": "Savio",
+      "aliases": [
+        "Savio"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "trs",
+          "name": "TRS",
+          "years": [
+            2020
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2020:bzblackzonetier2",
+          "title": "BZ | Black Zone - Tier 2",
+          "year": 2020,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:pcpredatorchampionstier2",
+          "title": "PC | Predator Champions - Tier 2",
+          "year": 2020,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
     },
     {
       "id": "sawpai",
@@ -19926,8 +20952,8 @@ window.HBSTV_DATABASE = {
       "id": "seven",
       "name": "seven",
       "aliases": [
-        "seven",
-        "Seven"
+        "Seven",
+        "seven"
       ],
       "realNames": [],
       "teams": [
@@ -19950,6 +20976,15 @@ window.HBSTV_DATABASE = {
           "name": "GT 2023",
           "years": [
             2023
+          ]
+        },
+        {
+          "id": "trs",
+          "name": "TRS",
+          "years": [
+            2022,
+            2021,
+            2020
           ]
         },
         {
@@ -20025,11 +21060,65 @@ window.HBSTV_DATABASE = {
           "source": "events-2023"
         },
         {
+          "id": "2022:esleslcuptier2",
+          "title": "ESL | ESL CUP - Tier 2",
+          "year": 2022,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2022:lcleaguecups2tier2",
+          "title": "LC | League Cup Season 2 - Tier 2",
+          "year": 2022,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2022:lhatorneiolatino",
+          "title": "LHA | Torneio Latino",
+          "year": 2022,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2021:cpchampionspremiertier2",
+          "title": "CP | Champions PREMIER - Tier 2",
+          "year": 2021,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:bzblackzonetier2",
+          "title": "BZ | Black Zone - Tier 2",
+          "year": 2020,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2020:gsemastersinverno",
           "title": "GSE | Masters Inverno",
           "year": 2020,
           "teamId": "crz",
           "team": "CRZ",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:pcpredatorchampionstier2",
+          "title": "PC | Predator Champions - Tier 2",
+          "year": 2020,
+          "teamId": "trs",
+          "team": "TRS",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -22186,6 +23275,13 @@ window.HBSTV_DATABASE = {
       ],
       "evps": [
         {
+          "id": "2026:strikehubmasters",
+          "title": "StrikeHub | Masters 2026",
+          "year": 2026,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2025:bcnstrikecup20",
           "title": "BCN | STRIKE CUP 2.0",
           "year": 2025,
@@ -22270,6 +23366,13 @@ window.HBSTV_DATABASE = {
       ],
       "teams": [
         {
+          "id": "less",
+          "name": "LESS",
+          "years": [
+            2026
+          ]
+        },
+        {
           "id": "iklegends",
           "name": "IK",
           "years": [
@@ -22313,6 +23416,13 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
+          "id": "g3x",
+          "name": "G3X",
+          "years": [
+            2023
+          ]
+        },
+        {
           "id": "crz",
           "name": "CRZ",
           "years": [
@@ -22328,6 +23438,24 @@ window.HBSTV_DATABASE = {
         }
       ],
       "titles": [
+        {
+          "id": "2026:bcnstrikecup",
+          "title": "BCN | Strike Cup 2026",
+          "year": 2026,
+          "teamId": "less",
+          "team": "LESS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2026:strikehubmasters",
+          "title": "StrikeHub | Masters 2026",
+          "year": 2026,
+          "teamId": "less",
+          "team": "LESS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2025:bcnfinals",
           "title": "BCN | FINALS 25",
@@ -22419,6 +23547,15 @@ window.HBSTV_DATABASE = {
           "source": "events-2024"
         },
         {
+          "id": "2023:bscbsccups2tier2",
+          "title": "BSC | BSC CUP Season 2 - Tier 2",
+          "year": 2023,
+          "teamId": "g3x",
+          "team": "G3X",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2023:gtrnationalleague",
           "title": "GTR | NATIONAL LEAGUE",
           "year": 2023,
@@ -22438,6 +23575,13 @@ window.HBSTV_DATABASE = {
         }
       ],
       "mvps": [
+        {
+          "id": "2026:bcnstrikecup",
+          "title": "BCN | Strike Cup 2026",
+          "year": 2026,
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2025:bcnleague",
           "title": "BCN | LEAGUE 2025",
@@ -22482,6 +23626,13 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         },
         {
+          "id": "2023:bscbsccups2tier2",
+          "title": "BSC | BSC CUP Season 2 - Tier 2",
+          "year": 2023,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2020:gsemastersinverno",
           "title": "GSE | Masters Inverno",
           "year": 2020,
@@ -22490,6 +23641,13 @@ window.HBSTV_DATABASE = {
         }
       ],
       "evps": [
+        {
+          "id": "2026:strikehubmasters",
+          "title": "StrikeHub | Masters 2026",
+          "year": 2026,
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2025:bcnchallengerschampionship",
           "title": "BCN | CHALLENGERS CHAMPIONSHIP",
@@ -23813,6 +24971,39 @@ window.HBSTV_DATABASE = {
       "topFiveTeams": []
     },
     {
+      "id": "timeless",
+      "name": "timeless",
+      "aliases": [
+        "timeless"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "less",
+          "name": "LESS",
+          "years": [
+            2026
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2026:bcnstrikecup",
+          "title": "BCN | Strike Cup 2026",
+          "year": 2026,
+          "teamId": "less",
+          "team": "LESS",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
       "id": "trapazoid",
       "name": "Trapazoid",
       "aliases": [
@@ -24481,10 +25672,18 @@ window.HBSTV_DATABASE = {
       "name": "Vat",
       "aliases": [
         "Vat",
+        "VAT",
         "vat"
       ],
       "realNames": [],
       "teams": [
+        {
+          "id": "less",
+          "name": "LESS",
+          "years": [
+            2026
+          ]
+        },
         {
           "id": "exeteam",
           "name": "EXE Team",
@@ -24494,6 +25693,24 @@ window.HBSTV_DATABASE = {
         }
       ],
       "titles": [
+        {
+          "id": "2026:bcnstrikecup",
+          "title": "BCN | Strike Cup 2026",
+          "year": 2026,
+          "teamId": "less",
+          "team": "LESS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2026:strikehubmasters",
+          "title": "StrikeHub | Masters 2026",
+          "year": 2026,
+          "teamId": "less",
+          "team": "LESS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2025:bcnstrikecup20",
           "title": "BCN | STRIKE CUP 2.0",
@@ -24515,6 +25732,13 @@ window.HBSTV_DATABASE = {
       ],
       "mvps": [],
       "evps": [
+        {
+          "id": "2026:bcnstrikecup",
+          "title": "BCN | Strike Cup 2026",
+          "year": 2026,
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2025:bcnstrikecup20",
           "title": "BCN | STRIKE CUP 2.0",
@@ -24753,6 +25977,48 @@ window.HBSTV_DATABASE = {
       "rankings": [],
       "awards": [],
       "nationality": "BR",
+      "topFiveTeams": []
+    },
+    {
+      "id": "wasted",
+      "name": "Wasted",
+      "aliases": [
+        "Wasted"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "trs",
+          "name": "TRS",
+          "years": [
+            2022
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2022:lcleaguecups2tier2",
+          "title": "LC | League Cup Season 2 - Tier 2",
+          "year": 2022,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2022:lhatorneiolatino",
+          "title": "LHA | Torneio Latino",
+          "year": 2022,
+          "teamId": "trs",
+          "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": [],
       "topFiveTeams": []
     },
     {
@@ -25578,6 +26844,39 @@ window.HBSTV_DATABASE = {
       ]
     },
     {
+      "id": "yunna",
+      "name": "Yunna",
+      "aliases": [
+        "Yunna"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "g3x",
+          "name": "G3X",
+          "years": [
+            2023
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2023:bscbsccups2tier2",
+          "title": "BSC | BSC CUP Season 2 - Tier 2",
+          "year": 2023,
+          "teamId": "g3x",
+          "team": "G3X",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
       "id": "zangado",
       "name": "Zangado",
       "aliases": [
@@ -25616,6 +26915,13 @@ window.HBSTV_DATABASE = {
       ],
       "teams": [
         {
+          "id": "less",
+          "name": "LESS",
+          "years": [
+            2026
+          ]
+        },
+        {
           "id": "iklegends",
           "name": "IK",
           "years": [
@@ -25652,6 +26958,24 @@ window.HBSTV_DATABASE = {
         }
       ],
       "titles": [
+        {
+          "id": "2026:bcnstrikecup",
+          "title": "BCN | Strike Cup 2026",
+          "year": 2026,
+          "teamId": "less",
+          "team": "LESS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2026:strikehubmasters",
+          "title": "StrikeHub | Masters 2026",
+          "year": 2026,
+          "teamId": "less",
+          "team": "LESS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2025:bcnemulabilecup",
           "title": "BCN | EMULABILE CUP",
@@ -25779,6 +27103,13 @@ window.HBSTV_DATABASE = {
         }
       ],
       "evps": [
+        {
+          "id": "2026:strikehubmasters",
+          "title": "StrikeHub | Masters 2026",
+          "year": 2026,
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2025:bcnemulabilecup",
           "title": "BCN | EMULABILE CUP",
@@ -26655,6 +27986,87 @@ window.HBSTV_DATABASE = {
     "arthurr14o": "Arthur14o"
   },
   "events": [
+    {
+      "id": "2026:bcnstrikecup",
+      "title": "BCN | Strike Cup 2026",
+      "year": 2026,
+      "organizer": "BCN",
+      "major": false,
+      "winners": [
+        "less"
+      ],
+      "roster": [
+        "invoke",
+        "tabsenn",
+        "zdr",
+        "conjure",
+        "salty",
+        "marvywn",
+        "timeless",
+        "vat",
+        "hawkeye"
+      ],
+      "mvps": [
+        "tabsenn"
+      ],
+      "evps": [
+        "choppa",
+        "invoke",
+        "akashi",
+        "vat",
+        "altair",
+        "insani",
+        "rn",
+        "bleedingeye"
+      ],
+      "sources": [
+        "owner-confirmed"
+      ],
+      "notes": [
+        "Campeã e elenco da BCN Strike Cup 2026 informados pelo responsável pelo site.",
+        "Premiações individuais confirmadas pelo responsável pelo site."
+      ],
+      "images": [],
+      "mvs": []
+    },
+    {
+      "id": "2026:strikehubmasters",
+      "title": "StrikeHub | Masters 2026",
+      "year": 2026,
+      "organizer": "StrikeHub",
+      "major": false,
+      "winners": [
+        "less"
+      ],
+      "roster": [
+        "tabsenn",
+        "conjure",
+        "salty",
+        "invoke",
+        "zdr",
+        "vat",
+        "marvywn",
+        "hawkeye"
+      ],
+      "mvps": [
+        "invoke"
+      ],
+      "evps": [
+        "tabsenn",
+        "zdr",
+        "t1o",
+        "4i2o"
+      ],
+      "sources": [
+        "owner-confirmed"
+      ],
+      "notes": [
+        "Campeã e elenco da StrikeHub Masters 2026 informados pelo responsável pelo site.",
+        "Premiações individuais confirmadas pelo responsável pelo site."
+      ],
+      "images": [],
+      "mvs": []
+    },
     {
       "id": "2025:bcnchallengerschampionship",
       "title": "BCN | CHALLENGERS CHAMPIONSHIP",
@@ -27977,6 +29389,38 @@ window.HBSTV_DATABASE = {
       ]
     },
     {
+      "id": "2023:bscbsccups2tier2",
+      "title": "BSC | BSC CUP Season 2 - Tier 2",
+      "year": 2023,
+      "organizer": "BSC",
+      "major": false,
+      "winners": [
+        "g3x"
+      ],
+      "roster": [
+        "emize",
+        "tabsenn",
+        "alfa",
+        "yunna",
+        "brizado",
+        "fooxy",
+        "rez"
+      ],
+      "mvps": [
+        "tabsenn"
+      ],
+      "evps": [],
+      "sources": [
+        "owner-confirmed"
+      ],
+      "notes": [
+        "Campeã e elenco informados pelo responsável pelo site.",
+        "Premiações individuais confirmadas pelo responsável pelo site."
+      ],
+      "images": [],
+      "mvs": []
+    },
+    {
       "id": "2023:esclibertadores",
       "title": "ESC | Libertadores",
       "year": 2023,
@@ -28770,6 +30214,101 @@ window.HBSTV_DATABASE = {
       ]
     },
     {
+      "id": "2022:esleslcuptier2",
+      "title": "ESL | ESL CUP - Tier 2",
+      "year": 2022,
+      "organizer": "ESL",
+      "major": false,
+      "winners": [
+        "trs"
+      ],
+      "roster": [
+        "almeida",
+        "gah",
+        "conjure",
+        "ryota",
+        "seven",
+        "doria",
+        "raku",
+        "alfa"
+      ],
+      "mvps": [
+        "gah"
+      ],
+      "evps": [],
+      "sources": [
+        "owner-confirmed"
+      ],
+      "notes": [
+        "Campeã e elenco informados pelo responsável pelo site.",
+        "Premiações individuais confirmadas pelo responsável pelo site."
+      ],
+      "images": [],
+      "mvs": []
+    },
+    {
+      "id": "2022:lcleaguecups2tier2",
+      "title": "LC | League Cup Season 2 - Tier 2",
+      "year": 2022,
+      "organizer": "LC",
+      "major": false,
+      "winners": [
+        "trs"
+      ],
+      "roster": [
+        "almeida",
+        "conjure",
+        "ryota",
+        "seven",
+        "gah",
+        "raku",
+        "alfa",
+        "wasted"
+      ],
+      "mvps": [],
+      "evps": [],
+      "sources": [
+        "owner-confirmed"
+      ],
+      "notes": [
+        "Campeã e elenco informados pelo responsável pelo site."
+      ],
+      "images": []
+    },
+    {
+      "id": "2022:lhatorneiolatino",
+      "title": "LHA | Torneio Latino",
+      "year": 2022,
+      "organizer": "LHA",
+      "major": false,
+      "winners": [
+        "trs"
+      ],
+      "roster": [
+        "almeida",
+        "gah",
+        "conjure",
+        "ryota",
+        "seven",
+        "doria",
+        "raku",
+        "wasted"
+      ],
+      "mvps": [
+        "gah"
+      ],
+      "evps": [],
+      "sources": [
+        "owner-confirmed"
+      ],
+      "notes": [
+        "Campeã e elenco informados pelo responsável pelo site.",
+        "Premiações individuais confirmadas pelo responsável pelo site."
+      ],
+      "images": [],
+      "mvs": []
+    },
+    {
       "id": "2022:llpstrikeonesfive",
       "title": "LLP | STRIKE ONE SEASON 3",
       "year": 2022,
@@ -28874,6 +30413,35 @@ window.HBSTV_DATABASE = {
       "mvs": []
     },
     {
+      "id": "2021:brbrasileirotier2",
+      "title": "BR | Brasileiro - Tier 2",
+      "year": 2021,
+      "organizer": "BR",
+      "major": false,
+      "winners": [
+        "trs"
+      ],
+      "roster": [
+        "almeida",
+        "conjure",
+        "ryota",
+        "lethal",
+        "salem",
+        "niko",
+        "passarin",
+        "doge"
+      ],
+      "mvps": [],
+      "evps": [],
+      "sources": [
+        "owner-confirmed"
+      ],
+      "notes": [
+        "Campeã e elenco informados pelo responsável pelo site."
+      ],
+      "images": []
+    },
+    {
       "id": "2021:clutcherssone",
       "title": "CLUTCHERS | SEASON ONE",
       "year": 2021,
@@ -28906,6 +30474,33 @@ window.HBSTV_DATABASE = {
       ],
       "images": [],
       "mvs": []
+    },
+    {
+      "id": "2021:cpchampionspremiertier2",
+      "title": "CP | Champions PREMIER - Tier 2",
+      "year": 2021,
+      "organizer": "CP",
+      "major": false,
+      "winners": [
+        "trs"
+      ],
+      "roster": [
+        "almeida",
+        "gah",
+        "conjure",
+        "ryota",
+        "seven",
+        "doria"
+      ],
+      "mvps": [],
+      "evps": [],
+      "sources": [
+        "owner-confirmed"
+      ],
+      "notes": [
+        "Campeã e elenco informados pelo responsável pelo site."
+      ],
+      "images": []
     },
     {
       "id": "2021:glbsgameleague",
@@ -29449,6 +31044,35 @@ window.HBSTV_DATABASE = {
       }
     },
     {
+      "id": "2020:bzblackzonetier2",
+      "title": "BZ | Black Zone - Tier 2",
+      "year": 2020,
+      "organizer": "BZ",
+      "major": false,
+      "winners": [
+        "trs"
+      ],
+      "roster": [
+        "almeida",
+        "seven",
+        "aboven",
+        "jairo",
+        "luigi",
+        "fly",
+        "savio",
+        "polk"
+      ],
+      "mvps": [],
+      "evps": [],
+      "sources": [
+        "owner-confirmed"
+      ],
+      "notes": [
+        "Campeã e elenco informados pelo responsável pelo site."
+      ],
+      "images": []
+    },
+    {
       "id": "2020:ebss1",
       "title": "EBS | SEASON 1 2020",
       "year": 2020,
@@ -29856,6 +31480,35 @@ window.HBSTV_DATABASE = {
         "source": "Elenco anual da equipe em 2020",
         "kind": "annual-team"
       }
+    },
+    {
+      "id": "2020:pcpredatorchampionstier2",
+      "title": "PC | Predator Champions - Tier 2",
+      "year": 2020,
+      "organizer": "PC",
+      "major": false,
+      "winners": [
+        "trs"
+      ],
+      "roster": [
+        "almeida",
+        "seven",
+        "aboven",
+        "jairo",
+        "luigi",
+        "fly",
+        "savio",
+        "polk"
+      ],
+      "mvps": [],
+      "evps": [],
+      "sources": [
+        "owner-confirmed"
+      ],
+      "notes": [
+        "Campeã e elenco informados pelo responsável pelo site."
+      ],
+      "images": []
     },
     {
       "id": "2020:suvohloftuscup",
@@ -33205,6 +34858,358 @@ window.HBSTV_DATABASE = {
         "iklegends"
       ],
       "captainId": "insani"
+    },
+    {
+      "id": "trs",
+      "name": "TRS",
+      "aliases": [
+        "TRS"
+      ],
+      "titles": [
+        {
+          "id": "2022:esleslcuptier2",
+          "title": "ESL | ESL CUP - Tier 2",
+          "year": 2022,
+          "source": "owner-confirmed",
+          "sourceNote": "Campeã e elenco informados pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": [
+            "Almeida",
+            "Gah",
+            "c0njure",
+            "ry0ta",
+            "Seven",
+            "Doria",
+            "Raku",
+            "Alfa"
+          ]
+        },
+        {
+          "id": "2022:lcleaguecups2tier2",
+          "title": "LC | League Cup Season 2 - Tier 2",
+          "year": 2022,
+          "source": "owner-confirmed",
+          "sourceNote": "Campeã e elenco informados pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": [
+            "Almeida",
+            "c0njure",
+            "ry0ta",
+            "Seven",
+            "Gah",
+            "Raku",
+            "Alfa",
+            "Wasted"
+          ]
+        },
+        {
+          "id": "2022:lhatorneiolatino",
+          "title": "LHA | Torneio Latino",
+          "year": 2022,
+          "source": "owner-confirmed",
+          "sourceNote": "Campeã e elenco informados pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": [
+            "Almeida",
+            "Gah",
+            "c0njure",
+            "ry0ta",
+            "Seven",
+            "Doria",
+            "Raku",
+            "Wasted"
+          ]
+        },
+        {
+          "id": "2021:brbrasileirotier2",
+          "title": "BR | Brasileiro - Tier 2",
+          "year": 2021,
+          "source": "owner-confirmed",
+          "sourceNote": "Campeã e elenco informados pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": [
+            "Almeida",
+            "c0njure",
+            "ry0ta",
+            "Lethal",
+            "Salem",
+            "Niko",
+            "Pássaro",
+            "Doge"
+          ]
+        },
+        {
+          "id": "2021:cpchampionspremiertier2",
+          "title": "CP | Champions PREMIER - Tier 2",
+          "year": 2021,
+          "source": "owner-confirmed",
+          "sourceNote": "Campeã e elenco informados pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": [
+            "Almeida",
+            "Gah",
+            "c0njure",
+            "ry0ta",
+            "Seven",
+            "Doria"
+          ]
+        },
+        {
+          "id": "2020:bzblackzonetier2",
+          "title": "BZ | Black Zone - Tier 2",
+          "year": 2020,
+          "source": "owner-confirmed",
+          "sourceNote": "Campeã e elenco informados pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": [
+            "Almeida",
+            "Seven",
+            "Aboven",
+            "Jairo",
+            "Luigi",
+            "Fly",
+            "Savio",
+            "Polk"
+          ]
+        },
+        {
+          "id": "2020:pcpredatorchampionstier2",
+          "title": "PC | Predator Champions - Tier 2",
+          "year": 2020,
+          "source": "owner-confirmed",
+          "sourceNote": "Campeã e elenco informados pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": [
+            "Almeida",
+            "Seven",
+            "Aboven",
+            "Jairo",
+            "Luigi",
+            "Fly",
+            "Savio",
+            "Polk"
+          ]
+        }
+      ],
+      "members": [
+        {
+          "id": "alfa",
+          "name": "Alfa",
+          "years": [
+            2022
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "almeida",
+          "name": "Almeida",
+          "years": [
+            2022,
+            2021,
+            2020
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "conjure",
+          "name": "c0njure",
+          "years": [
+            2022,
+            2021
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "doria",
+          "name": "Doria",
+          "years": [
+            2022,
+            2021
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "gah",
+          "name": "Gah",
+          "years": [
+            2022,
+            2021
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "raku",
+          "name": "Raku",
+          "years": [
+            2022
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "ryota",
+          "name": "ry0ta",
+          "years": [
+            2022,
+            2021
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "seven",
+          "name": "Seven",
+          "years": [
+            2022,
+            2021,
+            2020
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "wasted",
+          "name": "Wasted",
+          "years": [
+            2022
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "doge",
+          "name": "Doge",
+          "years": [
+            2021
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "lethal",
+          "name": "Lethal",
+          "years": [
+            2021
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "niko",
+          "name": "Niko",
+          "years": [
+            2021
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "passarin",
+          "name": "Passarin",
+          "years": [
+            2021
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "salem",
+          "name": "Salem",
+          "years": [
+            2021
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "aboven",
+          "name": "Aboven",
+          "years": [
+            2020
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "fly",
+          "name": "Fly",
+          "years": [
+            2020
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "jairo",
+          "name": "Jairo",
+          "years": [
+            2020
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "luigi",
+          "name": "Luigi",
+          "years": [
+            2020
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "polk",
+          "name": "Polk",
+          "years": [
+            2020
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "savio",
+          "name": "Savio",
+          "years": [
+            2020
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        }
+      ],
+      "rankings": [],
+      "searchAliases": []
     },
     {
       "id": "d2w",
@@ -39513,6 +41518,156 @@ window.HBSTV_DATABASE = {
       ]
     },
     {
+      "id": "less",
+      "name": "LESS",
+      "aliases": [
+        "LESS"
+      ],
+      "titles": [
+        {
+          "id": "2026:bcnstrikecup",
+          "title": "BCN | Strike Cup 2026",
+          "year": 2026,
+          "source": "owner-confirmed",
+          "sourceNote": "Campeã e elenco da BCN Strike Cup 2026 informados pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": [
+            "Invoke",
+            "Tabsenn",
+            "ZDR",
+            "c0njure",
+            "Salty",
+            "Marvywn",
+            "timeless",
+            "VAT",
+            "hawkeye"
+          ]
+        },
+        {
+          "id": "2026:strikehubmasters",
+          "title": "StrikeHub | Masters 2026",
+          "year": 2026,
+          "source": "owner-confirmed",
+          "sourceNote": "Campeã e elenco da StrikeHub Masters 2026 informados pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": [
+            "Tabsenn",
+            "c0njure",
+            "Salty",
+            "Invoke",
+            "ZDR",
+            "VAT",
+            "Marvywn",
+            "Hawkeye"
+          ]
+        }
+      ],
+      "members": [
+        {
+          "id": "conjure",
+          "name": "c0njure",
+          "years": [
+            2026
+          ],
+          "sources": [
+            "Campeã e elenco da BCN Strike Cup 2026 informados pelo responsável pelo site.",
+            "Campeã e elenco da StrikeHub Masters 2026 informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "hawkeye",
+          "name": "hawkeye",
+          "years": [
+            2026
+          ],
+          "sources": [
+            "Campeã e elenco da BCN Strike Cup 2026 informados pelo responsável pelo site.",
+            "Campeã e elenco da StrikeHub Masters 2026 informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "invoke",
+          "name": "Invoke",
+          "years": [
+            2026
+          ],
+          "sources": [
+            "Campeã e elenco da BCN Strike Cup 2026 informados pelo responsável pelo site.",
+            "Campeã e elenco da StrikeHub Masters 2026 informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "marvywn",
+          "name": "Marvywn",
+          "years": [
+            2026
+          ],
+          "sources": [
+            "Campeã e elenco da BCN Strike Cup 2026 informados pelo responsável pelo site.",
+            "Campeã e elenco da StrikeHub Masters 2026 informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "salty",
+          "name": "Salty",
+          "years": [
+            2026
+          ],
+          "sources": [
+            "Campeã e elenco da BCN Strike Cup 2026 informados pelo responsável pelo site.",
+            "Campeã e elenco da StrikeHub Masters 2026 informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "tabsenn",
+          "name": "Tabsenn",
+          "years": [
+            2026
+          ],
+          "sources": [
+            "Campeã e elenco da BCN Strike Cup 2026 informados pelo responsável pelo site.",
+            "Campeã e elenco da StrikeHub Masters 2026 informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "timeless",
+          "name": "timeless",
+          "years": [
+            2026
+          ],
+          "sources": [
+            "Campeã e elenco da BCN Strike Cup 2026 informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "vat",
+          "name": "VAT",
+          "years": [
+            2026
+          ],
+          "sources": [
+            "Campeã e elenco da BCN Strike Cup 2026 informados pelo responsável pelo site.",
+            "Campeã e elenco da StrikeHub Masters 2026 informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "zdr",
+          "name": "ZDR",
+          "years": [
+            2026
+          ],
+          "sources": [
+            "Campeã e elenco da BCN Strike Cup 2026 informados pelo responsável pelo site.",
+            "Campeã e elenco da StrikeHub Masters 2026 informados pelo responsável pelo site."
+          ]
+        }
+      ],
+      "rankings": [],
+      "searchAliases": []
+    },
+    {
       "id": "primeirocomando",
       "name": "PRIMEIRO COMANDO",
       "aliases": [
@@ -41396,6 +43551,107 @@ window.HBSTV_DATABASE = {
           "h": 1
         }
       }
+    },
+    {
+      "id": "g3x",
+      "name": "G3X",
+      "aliases": [
+        "G3X"
+      ],
+      "titles": [
+        {
+          "id": "2023:bscbsccups2tier2",
+          "title": "BSC | BSC CUP Season 2 - Tier 2",
+          "year": 2023,
+          "source": "owner-confirmed",
+          "sourceNote": "Campeã e elenco informados pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": [
+            "Emize",
+            "Tabsenn",
+            "Alfa",
+            "Yunna",
+            "Brizado",
+            "FooXy",
+            "Rez"
+          ]
+        }
+      ],
+      "members": [
+        {
+          "id": "alfa",
+          "name": "Alfa",
+          "years": [
+            2023
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "brizado",
+          "name": "Brizado",
+          "years": [
+            2023
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "emize",
+          "name": "Emize",
+          "years": [
+            2023
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "fooxy",
+          "name": "FooXy",
+          "years": [
+            2023
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "rez",
+          "name": "Rez",
+          "years": [
+            2023
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "tabsenn",
+          "name": "Tabsenn",
+          "years": [
+            2023
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "yunna",
+          "name": "Yunna",
+          "years": [
+            2023
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        }
+      ],
+      "rankings": [],
+      "searchAliases": []
     },
     {
       "id": "gc2018",

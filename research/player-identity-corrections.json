@@ -1,4 +1,6 @@
 {
+  "emize": {"name": "Emize", "registered": true, "active": true, "retired": false, "nationality": "BR"},
+  "gah": {"name": "Gah", "realName": "Gabriel", "active": true, "retired": false, "nationality": "BR"},
   "nescau": {
     "name": "Nescau",
     "realName": "Kauan"

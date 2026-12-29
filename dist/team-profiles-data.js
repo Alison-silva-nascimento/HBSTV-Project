@@ -1820,6 +1820,358 @@ window.HBSTV_TEAMS = [
     "captainId": "insani"
   },
   {
+    "id": "trs",
+    "name": "TRS",
+    "aliases": [
+      "TRS"
+    ],
+    "titles": [
+      {
+        "id": "2022:esleslcuptier2",
+        "title": "ESL | ESL CUP - Tier 2",
+        "year": 2022,
+        "source": "owner-confirmed",
+        "sourceNote": "Campeã e elenco informados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "Almeida",
+          "Gah",
+          "c0njure",
+          "ry0ta",
+          "Seven",
+          "Doria",
+          "Raku",
+          "Alfa"
+        ]
+      },
+      {
+        "id": "2022:lcleaguecups2tier2",
+        "title": "LC | League Cup Season 2 - Tier 2",
+        "year": 2022,
+        "source": "owner-confirmed",
+        "sourceNote": "Campeã e elenco informados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "Almeida",
+          "c0njure",
+          "ry0ta",
+          "Seven",
+          "Gah",
+          "Raku",
+          "Alfa",
+          "Wasted"
+        ]
+      },
+      {
+        "id": "2022:lhatorneiolatino",
+        "title": "LHA | Torneio Latino",
+        "year": 2022,
+        "source": "owner-confirmed",
+        "sourceNote": "Campeã e elenco informados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "Almeida",
+          "Gah",
+          "c0njure",
+          "ry0ta",
+          "Seven",
+          "Doria",
+          "Raku",
+          "Wasted"
+        ]
+      },
+      {
+        "id": "2021:brbrasileirotier2",
+        "title": "BR | Brasileiro - Tier 2",
+        "year": 2021,
+        "source": "owner-confirmed",
+        "sourceNote": "Campeã e elenco informados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "Almeida",
+          "c0njure",
+          "ry0ta",
+          "Lethal",
+          "Salem",
+          "Niko",
+          "Pássaro",
+          "Doge"
+        ]
+      },
+      {
+        "id": "2021:cpchampionspremiertier2",
+        "title": "CP | Champions PREMIER - Tier 2",
+        "year": 2021,
+        "source": "owner-confirmed",
+        "sourceNote": "Campeã e elenco informados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "Almeida",
+          "Gah",
+          "c0njure",
+          "ry0ta",
+          "Seven",
+          "Doria"
+        ]
+      },
+      {
+        "id": "2020:bzblackzonetier2",
+        "title": "BZ | Black Zone - Tier 2",
+        "year": 2020,
+        "source": "owner-confirmed",
+        "sourceNote": "Campeã e elenco informados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "Almeida",
+          "Seven",
+          "Aboven",
+          "Jairo",
+          "Luigi",
+          "Fly",
+          "Savio",
+          "Polk"
+        ]
+      },
+      {
+        "id": "2020:pcpredatorchampionstier2",
+        "title": "PC | Predator Champions - Tier 2",
+        "year": 2020,
+        "source": "owner-confirmed",
+        "sourceNote": "Campeã e elenco informados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "Almeida",
+          "Seven",
+          "Aboven",
+          "Jairo",
+          "Luigi",
+          "Fly",
+          "Savio",
+          "Polk"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "id": "alfa",
+        "name": "Alfa",
+        "years": [
+          2022
+        ],
+        "sources": [
+          "Campeã e elenco informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "almeida",
+        "name": "Almeida",
+        "years": [
+          2022,
+          2021,
+          2020
+        ],
+        "sources": [
+          "Campeã e elenco informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "conjure",
+        "name": "c0njure",
+        "years": [
+          2022,
+          2021
+        ],
+        "sources": [
+          "Campeã e elenco informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "doria",
+        "name": "Doria",
+        "years": [
+          2022,
+          2021
+        ],
+        "sources": [
+          "Campeã e elenco informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "gah",
+        "name": "Gah",
+        "years": [
+          2022,
+          2021
+        ],
+        "sources": [
+          "Campeã e elenco informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "raku",
+        "name": "Raku",
+        "years": [
+          2022
+        ],
+        "sources": [
+          "Campeã e elenco informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "ryota",
+        "name": "ry0ta",
+        "years": [
+          2022,
+          2021
+        ],
+        "sources": [
+          "Campeã e elenco informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "seven",
+        "name": "Seven",
+        "years": [
+          2022,
+          2021,
+          2020
+        ],
+        "sources": [
+          "Campeã e elenco informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "wasted",
+        "name": "Wasted",
+        "years": [
+          2022
+        ],
+        "sources": [
+          "Campeã e elenco informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "doge",
+        "name": "Doge",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "Campeã e elenco informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "lethal",
+        "name": "Lethal",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "Campeã e elenco informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "niko",
+        "name": "Niko",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "Campeã e elenco informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "passarin",
+        "name": "Passarin",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "Campeã e elenco informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "salem",
+        "name": "Salem",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "Campeã e elenco informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "aboven",
+        "name": "Aboven",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã e elenco informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "fly",
+        "name": "Fly",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã e elenco informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "jairo",
+        "name": "Jairo",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã e elenco informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "luigi",
+        "name": "Luigi",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã e elenco informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "polk",
+        "name": "Polk",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã e elenco informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "savio",
+        "name": "Savio",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã e elenco informados pelo responsável pelo site."
+        ]
+      }
+    ],
+    "rankings": [],
+    "searchAliases": []
+  },
+  {
     "id": "d2w",
     "name": "D2W",
     "aliases": [
@@ -8077,6 +8429,156 @@ window.HBSTV_TEAMS = [
     ]
   },
   {
+    "id": "less",
+    "name": "LESS",
+    "aliases": [
+      "LESS"
+    ],
+    "titles": [
+      {
+        "id": "2026:bcnstrikecup",
+        "title": "BCN | Strike Cup 2026",
+        "year": 2026,
+        "source": "owner-confirmed",
+        "sourceNote": "Campeã e elenco da BCN Strike Cup 2026 informados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "Invoke",
+          "Tabsenn",
+          "ZDR",
+          "c0njure",
+          "Salty",
+          "Marvywn",
+          "timeless",
+          "VAT",
+          "hawkeye"
+        ]
+      },
+      {
+        "id": "2026:strikehubmasters",
+        "title": "StrikeHub | Masters 2026",
+        "year": 2026,
+        "source": "owner-confirmed",
+        "sourceNote": "Campeã e elenco da StrikeHub Masters 2026 informados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "Tabsenn",
+          "c0njure",
+          "Salty",
+          "Invoke",
+          "ZDR",
+          "VAT",
+          "Marvywn",
+          "Hawkeye"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "id": "conjure",
+        "name": "c0njure",
+        "years": [
+          2026
+        ],
+        "sources": [
+          "Campeã e elenco da BCN Strike Cup 2026 informados pelo responsável pelo site.",
+          "Campeã e elenco da StrikeHub Masters 2026 informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "hawkeye",
+        "name": "hawkeye",
+        "years": [
+          2026
+        ],
+        "sources": [
+          "Campeã e elenco da BCN Strike Cup 2026 informados pelo responsável pelo site.",
+          "Campeã e elenco da StrikeHub Masters 2026 informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "invoke",
+        "name": "Invoke",
+        "years": [
+          2026
+        ],
+        "sources": [
+          "Campeã e elenco da BCN Strike Cup 2026 informados pelo responsável pelo site.",
+          "Campeã e elenco da StrikeHub Masters 2026 informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "marvywn",
+        "name": "Marvywn",
+        "years": [
+          2026
+        ],
+        "sources": [
+          "Campeã e elenco da BCN Strike Cup 2026 informados pelo responsável pelo site.",
+          "Campeã e elenco da StrikeHub Masters 2026 informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "salty",
+        "name": "Salty",
+        "years": [
+          2026
+        ],
+        "sources": [
+          "Campeã e elenco da BCN Strike Cup 2026 informados pelo responsável pelo site.",
+          "Campeã e elenco da StrikeHub Masters 2026 informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "tabsenn",
+        "name": "Tabsenn",
+        "years": [
+          2026
+        ],
+        "sources": [
+          "Campeã e elenco da BCN Strike Cup 2026 informados pelo responsável pelo site.",
+          "Campeã e elenco da StrikeHub Masters 2026 informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "timeless",
+        "name": "timeless",
+        "years": [
+          2026
+        ],
+        "sources": [
+          "Campeã e elenco da BCN Strike Cup 2026 informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "vat",
+        "name": "VAT",
+        "years": [
+          2026
+        ],
+        "sources": [
+          "Campeã e elenco da BCN Strike Cup 2026 informados pelo responsável pelo site.",
+          "Campeã e elenco da StrikeHub Masters 2026 informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "zdr",
+        "name": "ZDR",
+        "years": [
+          2026
+        ],
+        "sources": [
+          "Campeã e elenco da BCN Strike Cup 2026 informados pelo responsável pelo site.",
+          "Campeã e elenco da StrikeHub Masters 2026 informados pelo responsável pelo site."
+        ]
+      }
+    ],
+    "rankings": [],
+    "searchAliases": []
+  },
+  {
     "id": "primeirocomando",
     "name": "PRIMEIRO COMANDO",
     "aliases": [
@@ -9939,6 +10441,107 @@ window.HBSTV_TEAMS = [
         "h": 1
       }
     }
+  },
+  {
+    "id": "g3x",
+    "name": "G3X",
+    "aliases": [
+      "G3X"
+    ],
+    "titles": [
+      {
+        "id": "2023:bscbsccups2tier2",
+        "title": "BSC | BSC CUP Season 2 - Tier 2",
+        "year": 2023,
+        "source": "owner-confirmed",
+        "sourceNote": "Campeã e elenco informados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "Emize",
+          "Tabsenn",
+          "Alfa",
+          "Yunna",
+          "Brizado",
+          "FooXy",
+          "Rez"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "id": "alfa",
+        "name": "Alfa",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Campeã e elenco informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "brizado",
+        "name": "Brizado",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Campeã e elenco informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "emize",
+        "name": "Emize",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Campeã e elenco informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "fooxy",
+        "name": "FooXy",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Campeã e elenco informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "rez",
+        "name": "Rez",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Campeã e elenco informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "tabsenn",
+        "name": "Tabsenn",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Campeã e elenco informados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "yunna",
+        "name": "Yunna",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Campeã e elenco informados pelo responsável pelo site."
+        ]
+      }
+    ],
+    "rankings": [],
+    "searchAliases": []
   },
   {
     "id": "gc2018",

@@ -657,5 +657,142 @@
     "players": ["bondrewd", "trex", "tenz", "exotic", "kunta"],
     "rosterConfirmed": true,
     "source": "Campeã e elenco da SEL Season 2 de 2022 confirmados pelo responsável pelo site."
+  },
+  {
+    "team": "LESS",
+    "year": 2026,
+    "titles": ["BCN | Strike Cup 2026"],
+    "players": ["Invoke", "Tabsenn", "ZDR", "c0njure", "Salty", "Marvywn", "timeless", "VAT", "hawkeye"],
+    "rosterConfirmed": true,
+    "source": "Campeã e elenco da BCN Strike Cup 2026 informados pelo responsável pelo site."
+  },
+  {
+    "team": "LESS",
+    "year": 2026,
+    "titles": ["StrikeHub | Masters 2026"],
+    "players": ["Tabsenn", "c0njure", "Salty", "Invoke", "ZDR", "VAT", "Marvywn", "Hawkeye"],
+    "rosterConfirmed": true,
+    "source": "Campeã e elenco da StrikeHub Masters 2026 informados pelo responsável pelo site."
+  },
+  {
+    "team": "TRS",
+    "year": 2020,
+    "titles": [
+      "BZ | Black Zone - Tier 2",
+      "PC | Predator Champions - Tier 2"
+    ],
+    "players": [
+      "Almeida",
+      "Seven",
+      "Aboven",
+      "Jairo",
+      "Luigi",
+      "Fly",
+      "Savio",
+      "Polk"
+    ],
+    "rosterConfirmed": true,
+    "source": "Campeã e elenco informados pelo responsável pelo site."
+  },
+  {
+    "team": "TRS",
+    "year": 2021,
+    "titles": [
+      "BR | Brasileiro - Tier 2"
+    ],
+    "players": [
+      "Almeida",
+      "c0njure",
+      "ry0ta",
+      "Lethal",
+      "Salem",
+      "Niko",
+      "Pássaro",
+      "Doge"
+    ],
+    "rosterConfirmed": true,
+    "source": "Campeã e elenco informados pelo responsável pelo site."
+  },
+  {
+    "team": "TRS",
+    "year": 2021,
+    "titles": [
+      "CP | Champions PREMIER - Tier 2"
+    ],
+    "players": [
+      "Almeida",
+      "Gah",
+      "c0njure",
+      "ry0ta",
+      "Seven",
+      "Doria"
+    ],
+    "rosterConfirmed": true,
+    "source": "Campeã e elenco informados pelo responsável pelo site."
+  },
+  {
+    "team": "TRS",
+    "year": 2022,
+    "titles": [
+      "LHA | Torneio Latino"
+    ],
+    "players": [
+      "Almeida",
+      "Gah",
+      "c0njure",
+      "ry0ta",
+      "Seven",
+      "Doria",
+      "Raku",
+      "Wasted"
+    ],
+    "rosterConfirmed": true,
+    "source": "Campeã e elenco informados pelo responsável pelo site."
+  },
+  {
+    "team": "TRS",
+    "year": 2022,
+    "titles": [
+      "ESL | ESL CUP - Tier 2"
+    ],
+    "players": [
+      "Almeida",
+      "Gah",
+      "c0njure",
+      "ry0ta",
+      "Seven",
+      "Doria",
+      "Raku",
+      "Alfa"
+    ],
+    "rosterConfirmed": true,
+    "source": "Campeã e elenco informados pelo responsável pelo site."
+  },
+  {
+    "team": "TRS",
+    "year": 2022,
+    "titles": [
+      "LC | League Cup Season 2 - Tier 2"
+    ],
+    "players": [
+      "Almeida",
+      "c0njure",
+      "ry0ta",
+      "Seven",
+      "Gah",
+      "Raku",
+      "Alfa",
+      "Wasted"
+    ],
+    "rosterConfirmed": true,
+    "source": "Campeã e elenco informados pelo responsável pelo site."
+  },
+  {
+    "team": "G3X",
+    "year": 2023,
+    "titles": ["BSC | BSC CUP Season 2 - Tier 2"],
+    "players": ["Emize", "Tabsenn", "Alfa", "Yunna", "Brizado", "FooXy", "Rez"],
+    "rosterConfirmed": true,
+    "source": "Campeã e elenco informados pelo responsável pelo site."
   }
 ]

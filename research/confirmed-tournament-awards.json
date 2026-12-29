@@ -776,11 +776,43 @@
     ]
   },
   {
+    "id": "2026:bcnstrikecup",
+    "year": 2026,
+    "title": "BCN | Strike Cup 2026",
+    "mvp": ["tabsenn"],
+    "evps": ["Choppa", "Invoke", "Akashi", "VAT", "Altair", "Insani", "RN", "bleeding eye"]
+  },
+  {
+    "id": "2026:strikehubmasters",
+    "year": 2026,
+    "title": "StrikeHub | Masters 2026",
+    "mvp": ["Invoke"],
+    "evps": ["tabsenn", "ZDR", "T10", "4i20"]
+  },
+  {
+    "id": "2022:lhatorneiolatino",
+    "year": 2022,
+    "title": "LHA | Torneio Latino",
+    "mvp": ["Gah"]
+  },
+  {
+    "id": "2022:esleslcuptier2",
+    "year": 2022,
+    "title": "ESL | ESL CUP - Tier 2",
+    "mvp": ["Gah"]
+  },
+  {
     "id": "2022:llpstrikeonesfive",
     "year": 2022,
     "title": "LLP | STRIKE ONE SEASON 3",
     "mvp": [
       "RN"
     ]
+  },
+  {
+    "id": "2023:bscbsccups2tier2",
+    "year": 2023,
+    "title": "BSC | BSC CUP Season 2 - Tier 2",
+    "mvp": ["Tabsenn"]
   }
 ]
