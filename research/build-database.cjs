@@ -85,40 +85,6 @@ for (const row of confirmedTournaments) {
   }
 }
 const nescau = index.players.find(player => player.id === 'nescau');
-const officialTiers = JSON.parse(fs.readFileSync('research/official-tournament-tiers.json','utf8'));
-const officialNames = {
-  '2020:elitestrike':'ES | Elite Strike 2020',
-  '2020:gsemastersinverno':'GSE | Masters Inverno 2020',
-  '2020:gsetuescup':'GSE | TUES 2020',
-  '2020:mawares':'MAWARE | Season ONE',
-  '2021:gsemasters':'GSE | Masters Inverno 2021',
-  '2021:mundial':'LHA | MUNDIAL 2021',
-  '2023:bscbsccups2tier2':'BSC | Brazil Storm Cup'
-};
-for (const event of events.values()) {
-  event.tier = officialTiers[event.id] ?? null;
-  if (officialNames[event.id]) {
-    event.title = officialNames[event.id];
-    event.organizer = org(event.title);
-  }
-}
-for (const team of c.window.HBSTV_TEAMS) for (const title of team.titles) {
-  const event = events.get(title.id);
-  if (event) Object.assign(title,{title:event.title,tier:event.tier});
-}
-for (const player of index.players) {
-  if (player.teams.some(t=>t.id==='gt2021' && t.years.includes(2021))) {
-    player.historicalTitles = player.historicalTitles?.filter(r=>r.id!=='2021:lcbmasters');
-  }
-  if (player.id==='4i2o' && !player.titles.some(r=>r.id==='2021:lcbmasterss2')) {
-    const event=events.get('2021:lcbmasterss2');
-    player.titles.push({id:event.id,title:event.title,year:event.year,teamId:'gt2021',team:'GT 2021',major:event.major,source:'owner-confirmed'});
-  }
-  for (const field of ['titles','historicalTitles','mvps','evps','mvs']) for (const record of player[field] || []) {
-    const event=events.get(record.id);
-    if (event) Object.assign(record,{title:event.title,organizer:event.organizer,tier:event.tier});
-  }
-}
 nescau.hallOfFame = true;
 for (const id of ['scuba', 'fabri', 'feeh', 'pasha']) index.players.find(player => player.id === id).hallOfFame = true;
 nescau.seasonTitles = [...events.values()]

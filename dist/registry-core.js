@@ -33,8 +33,7 @@
     if(!roster.length)throw Error('Informe a escalação campeã.');
     const note=text(input.note,'Fonte ou justificativa',4000);
     if(typeof input.major!=='boolean')throw Error('Indicação de Major inválida.');
-    if(input.tier != null && !['S+','S','1','2'].includes(input.tier))throw Error('Tier inválido.');
-    return {eventId,title,year,organizer,teamName,teamTag,roster,mvps,evps,major:input.major,...(input.tier?{tier:input.tier}:{}),note,logo:logo(input.logo),teamLogo:logo(input.teamLogo)};
+    return {eventId,title,year,organizer,teamName,teamTag,roster,mvps,evps,major:input.major,note,logo:logo(input.logo),teamLogo:logo(input.teamLogo)};
   }
   function project(db,entries){
     const resolve=s=>key(db.aliases[norm(s)]||s);
@@ -50,10 +49,10 @@
       for(const team of db.teams)team.titles=team.titles.filter(x=>x.id!==id);
       const roster=r.roster.map(n=>person(n).id),mvps=r.mvps.map(n=>person(n).id),evps=r.evps.map(n=>person(n).id);
       const previous=db.events.find(e=>e.id===id);
-      const e={...previous,id,title:r.title,year:r.year,organizer:r.organizer,major:r.major,tier:r.tier??previous?.tier??(id==='community:fc634dec-a0ca-450b-8461-68134aa0d0a9'?'S':null),winners:[t.id],roster,mvps,evps,notes:[r.note],sources:['owner-confirmed'],images:previous?.images||[],logo:r.logo,community:true};
+      const e={...previous,id,title:r.title,year:r.year,organizer:r.organizer,major:r.major,winners:[t.id],roster,mvps,evps,notes:[r.note],sources:['owner-confirmed'],images:previous?.images||[],logo:r.logo,community:true};
       delete e.rosterReference;
       upsert(db.events,e);
-      const award={id,title:r.title,year:r.year,major:r.major,tier:e.tier,source:'owner-confirmed'};
+      const award={id,title:r.title,year:r.year,major:r.major,source:'owner-confirmed'};
       upsert(t.titles,{...award,roster:roster.map(id=>person(id).name),manual:true,sourceNote:r.note});
       for(const playerId of roster){const p=person(playerId);upsert(p.titles,{...award,teamId:t.id,team:t.name});let membership=p.teams.find(x=>x.id===t.id);if(!membership){membership={id:t.id,name:t.name,years:[]};p.teams.push(membership);}membership.years=[...new Set([...membership.years,r.year])].sort();let m=t.members.find(x=>x.id===p.id);if(!m){m={id:p.id,name:p.name,years:[],sources:[]};t.members.push(m);}m.years=[...new Set([...m.years,r.year])].sort();}
       for(const [field,ids] of [['mvps',mvps],['evps',evps]])for(const playerId of ids)upsert(person(playerId)[field],{...award});

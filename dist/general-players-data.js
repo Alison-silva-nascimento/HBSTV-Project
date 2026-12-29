@@ -29,6 +29,7 @@ window.HBSTV_PLAYER_INDEX = {
     "sink": "SinK",
     "sick": "Sick",
     "jhoww": "Jhow",
+    "luc6s": "CheapRain",
     "lucas": "CheapRain",
     "muiaakotuk": "MUIA KOTUK",
     "muiakotuk": "MUIA KOTUK",
@@ -1045,7 +1046,7 @@ window.HBSTV_PLAYER_INDEX = {
       "titles": [
         {
           "id": "2023:bscbsccups2tier2",
-          "title": "BSC | Brazil Storm Season 2 - Tier 2 (2023)",
+          "title": "BSC | BSC CUP Season 2 - Tier 2",
           "year": 2023,
           "teamId": "g3x",
           "team": "G3X",
@@ -2818,38 +2819,6 @@ window.HBSTV_PLAYER_INDEX = {
       "awards": []
     },
     {
-      "id": "bordon",
-      "name": "Bordon",
-      "aliases": [
-        "Bordon"
-      ],
-      "realNames": [],
-      "teams": [
-        {
-          "id": "ence",
-          "name": "ENCE",
-          "years": [
-            2022
-          ]
-        }
-      ],
-      "titles": [
-        {
-          "id": "2022:suvohrevelationscup",
-          "title": "SUVOH | Revelations Cup",
-          "year": 2022,
-          "teamId": "ence",
-          "team": "ENCE",
-          "major": false,
-          "source": "owner-confirmed"
-        }
-      ],
-      "mvps": [],
-      "evps": [],
-      "rankings": [],
-      "awards": []
-    },
-    {
       "id": "brizado",
       "name": "Brizado",
       "aliases": [
@@ -2940,7 +2909,7 @@ window.HBSTV_PLAYER_INDEX = {
         },
         {
           "id": "2023:bscbsccups2tier2",
-          "title": "BSC | Brazil Storm Season 2 - Tier 2 (2023)",
+          "title": "BSC | BSC CUP Season 2 - Tier 2",
           "year": 2023,
           "teamId": "g3x",
           "team": "G3X",
@@ -3033,8 +3002,8 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "awards": [],
-      "retired": true,
-      "active": false
+      "retired": false,
+      "active": true
     },
     {
       "id": "broky",
@@ -3645,6 +3614,7 @@ window.HBSTV_PLAYER_INDEX = {
       "id": "cheaprain",
       "name": "CheapRain",
       "aliases": [
+        "luc6s",
         "Jean",
         "Cheaprain",
         "Lucas",
@@ -3654,6 +3624,13 @@ window.HBSTV_PLAYER_INDEX = {
         "Jean"
       ],
       "teams": [
+        {
+          "id": "iklegends",
+          "name": "IK",
+          "years": [
+            2025
+          ]
+        },
         {
           "id": "sdpinterlude",
           "name": "SDP Interlude",
@@ -3669,13 +3646,6 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
-          "id": "iklegends",
-          "name": "IK",
-          "years": [
-            2025
-          ]
-        },
-        {
           "id": "fenix",
           "name": "FENIX",
           "years": [
@@ -3684,6 +3654,15 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "titles": [
+        {
+          "id": "2025:lcsleagues1",
+          "title": "LCS | LEAGUE S1",
+          "year": 2025,
+          "teamId": "iklegends",
+          "team": "IK",
+          "major": false,
+          "source": "events-2025"
+        },
         {
           "id": "2025:bcnchallengerschampionship",
           "title": "BCN | CHALLENGERS CHAMPIONSHIP",
@@ -4703,9 +4682,7 @@ window.HBSTV_PLAYER_INDEX = {
       "aliases": [
         "Emize"
       ],
-      "realNames": [
-        "Gabriel"
-      ],
+      "realNames": [],
       "teams": [
         {
           "id": "g3x",
@@ -4718,7 +4695,7 @@ window.HBSTV_PLAYER_INDEX = {
       "titles": [
         {
           "id": "2023:bscbsccups2tier2",
-          "title": "BSC | Brazil Storm Season 2 - Tier 2 (2023)",
+          "title": "BSC | BSC CUP Season 2 - Tier 2",
           "year": 2023,
           "teamId": "g3x",
           "team": "G3X",
@@ -5086,15 +5063,6 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         },
         {
-          "id": "major:86ed67893904be137a59",
-          "title": "TSL | MAJOR",
-          "year": 2021,
-          "teamId": "gt2021",
-          "team": "GT 2021",
-          "major": true,
-          "source": "major-history"
-        },
-        {
           "id": "2021:clutcherssone",
           "title": "CLUTCHERS | SEASON ONE",
           "year": 2021,
@@ -5120,6 +5088,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "LUVV",
           "major": false,
           "source": "owner-confirmed"
+        },
+        {
+          "id": "major:86ed67893904be137a59",
+          "title": "TSL | MAJOR",
+          "year": 2021,
+          "teamId": "gt2021",
+          "team": "GT 2021",
+          "major": true,
+          "source": "major-history"
         }
       ],
       "mvps": [],
@@ -5844,7 +5821,7 @@ window.HBSTV_PLAYER_INDEX = {
       "titles": [
         {
           "id": "2023:bscbsccups2tier2",
-          "title": "BSC | Brazil Storm Season 2 - Tier 2 (2023)",
+          "title": "BSC | BSC CUP Season 2 - Tier 2",
           "year": 2023,
           "teamId": "g3x",
           "team": "G3X",
@@ -6344,13 +6321,6 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
-          "id": "ence",
-          "name": "ENCE",
-          "years": [
-            2022
-          ]
-        },
-        {
           "id": "ntc",
           "name": "NTC",
           "years": [
@@ -6473,15 +6443,6 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2022,
           "teamId": "trs",
           "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2022:suvohrevelationscup",
-          "title": "SUVOH | Revelations Cup",
-          "year": 2022,
-          "teamId": "ence",
-          "team": "ENCE",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -9455,43 +9416,6 @@ window.HBSTV_PLAYER_INDEX = {
       "awards": []
     },
     {
-      "id": "luc6s",
-      "name": "luc6s",
-      "aliases": [
-        "luc6s"
-      ],
-      "realNames": [
-        "Lucas"
-      ],
-      "teams": [
-        {
-          "id": "iklegends",
-          "name": "IK",
-          "years": [
-            2025
-          ]
-        }
-      ],
-      "titles": [
-        {
-          "id": "2025:lcsleagues1",
-          "title": "LCS | LEAGUE S1",
-          "year": 2025,
-          "teamId": "iklegends",
-          "team": "IK",
-          "major": false,
-          "source": "events-2025"
-        }
-      ],
-      "mvps": [],
-      "evps": [],
-      "rankings": [],
-      "awards": [],
-      "nationality": "BR",
-      "retired": false,
-      "active": true
-    },
-    {
       "id": "lucastz",
       "name": "LucasTZ",
       "aliases": [
@@ -11165,38 +11089,6 @@ window.HBSTV_PLAYER_INDEX = {
       "awards": []
     },
     {
-      "id": "nezuko",
-      "name": "Nezuko",
-      "aliases": [
-        "Nezuko"
-      ],
-      "realNames": [],
-      "teams": [
-        {
-          "id": "ence",
-          "name": "ENCE",
-          "years": [
-            2022
-          ]
-        }
-      ],
-      "titles": [
-        {
-          "id": "2022:suvohrevelationscup",
-          "title": "SUVOH | Revelations Cup",
-          "year": 2022,
-          "teamId": "ence",
-          "team": "ENCE",
-          "major": false,
-          "source": "owner-confirmed"
-        }
-      ],
-      "mvps": [],
-      "evps": [],
-      "rankings": [],
-      "awards": []
-    },
-    {
       "id": "niko",
       "name": "NIKO",
       "aliases": [
@@ -11240,18 +11132,18 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "miracle",
+          "name": "Miracle",
+          "years": [
+            2024
+          ]
+        },
+        {
           "id": "controlz",
           "name": "CONTROL Z",
           "years": [
             2024,
             2023
-          ]
-        },
-        {
-          "id": "miracle",
-          "name": "Miracle",
-          "years": [
-            2024
           ]
         },
         {
@@ -11331,11 +11223,38 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "events-2025"
         },
         {
+          "id": "2024:gzgamingelite",
+          "title": "GAMEZONE | BRASIL GAMING ELITE [TIER S]",
+          "year": 2024,
+          "teamId": "d2w",
+          "team": "D2W",
+          "major": false,
+          "source": "events-2024"
+        },
+        {
           "id": "2024:whlworldrankings2",
           "title": "WHL | WORLD RANKING S2 [TIER S]",
           "year": 2024,
           "teamId": "d2w",
           "team": "D2W",
+          "major": false,
+          "source": "events-2024"
+        },
+        {
+          "id": "2024:bstvinsanitys1",
+          "title": "BSTV | INSANITY SEASON 1 [TIER S+]",
+          "year": 2024,
+          "teamId": "miracle",
+          "team": "Miracle",
+          "major": false,
+          "source": "events-2024"
+        },
+        {
+          "id": "2024:gzproseriesleague",
+          "title": "GAMEZONE | PRO SERIES LEAGUE [TIER S]",
+          "year": 2024,
+          "teamId": "miracle",
+          "team": "Miracle",
           "major": false,
           "source": "events-2024"
         },
@@ -11363,24 +11282,6 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2024,
           "teamId": "controlz",
           "team": "CONTROL Z",
-          "major": false,
-          "source": "events-2024"
-        },
-        {
-          "id": "2024:bstvinsanitys1",
-          "title": "BSTV | INSANITY SEASON 1 [TIER S+]",
-          "year": 2024,
-          "teamId": "miracle",
-          "team": "Miracle",
-          "major": false,
-          "source": "events-2024"
-        },
-        {
-          "id": "2024:gzproseriesleague",
-          "title": "GAMEZONE | PRO SERIES LEAGUE [TIER S]",
-          "year": 2024,
-          "teamId": "miracle",
-          "team": "Miracle",
           "major": false,
           "source": "events-2024"
         },
@@ -13499,30 +13400,11 @@ window.HBSTV_PLAYER_INDEX = {
       "id": "rbz",
       "name": "Rbz",
       "aliases": [
-        "rbz",
         "Rbz"
       ],
       "realNames": [],
-      "teams": [
-        {
-          "id": "ence",
-          "name": "ENCE",
-          "years": [
-            2022
-          ]
-        }
-      ],
-      "titles": [
-        {
-          "id": "2022:suvohrevelationscup",
-          "title": "SUVOH | Revelations Cup",
-          "year": 2022,
-          "teamId": "ence",
-          "team": "ENCE",
-          "major": false,
-          "source": "owner-confirmed"
-        }
-      ],
+      "teams": [],
+      "titles": [],
       "mvps": [],
       "evps": [],
       "rankings": [],
@@ -13548,7 +13430,7 @@ window.HBSTV_PLAYER_INDEX = {
       "titles": [
         {
           "id": "2023:bscbsccups2tier2",
-          "title": "BSC | Brazil Storm Season 2 - Tier 2 (2023)",
+          "title": "BSC | BSC CUP Season 2 - Tier 2",
           "year": 2023,
           "teamId": "g3x",
           "team": "G3X",
@@ -17244,7 +17126,7 @@ window.HBSTV_PLAYER_INDEX = {
         },
         {
           "id": "2023:bscbsccups2tier2",
-          "title": "BSC | Brazil Storm Season 2 - Tier 2 (2023)",
+          "title": "BSC | BSC CUP Season 2 - Tier 2",
           "year": 2023,
           "teamId": "g3x",
           "team": "G3X",
@@ -17528,18 +17410,18 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "miracle",
+          "name": "Miracle",
+          "years": [
+            2024
+          ]
+        },
+        {
           "id": "controlz",
           "name": "CONTROL Z",
           "years": [
             2024,
             2023
-          ]
-        },
-        {
-          "id": "miracle",
-          "name": "Miracle",
-          "years": [
-            2024
           ]
         }
       ],
@@ -17581,38 +17463,11 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "events-2025"
         },
         {
-          "id": "2024:gzgamingelite",
-          "title": "GAMEZONE | BRASIL GAMING ELITE [TIER S]",
-          "year": 2024,
-          "teamId": "d2w",
-          "team": "D2W",
-          "major": false,
-          "source": "events-2024"
-        },
-        {
           "id": "2024:whlworldrankings2",
           "title": "WHL | WORLD RANKING S2 [TIER S]",
           "year": 2024,
           "teamId": "d2w",
           "team": "D2W",
-          "major": false,
-          "source": "events-2024"
-        },
-        {
-          "id": "2024:gzproseriesleagues2",
-          "title": "GAMEZONE | PRO SERIES LEAGUE SEASON 2 [TIER S]",
-          "year": 2024,
-          "teamId": "controlz",
-          "team": "CONTROL Z",
-          "major": false,
-          "source": "events-2024"
-        },
-        {
-          "id": "2024:xmsextrememasters",
-          "title": "XMS | EXTREME MASTERS [TIER S]",
-          "year": 2024,
-          "teamId": "controlz",
-          "team": "CONTROL Z",
           "major": false,
           "source": "events-2024"
         },
@@ -17631,6 +17486,24 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2024,
           "teamId": "miracle",
           "team": "Miracle",
+          "major": false,
+          "source": "events-2024"
+        },
+        {
+          "id": "2024:gzproseriesleagues2",
+          "title": "GAMEZONE | PRO SERIES LEAGUE SEASON 2 [TIER S]",
+          "year": 2024,
+          "teamId": "controlz",
+          "team": "CONTROL Z",
+          "major": false,
+          "source": "events-2024"
+        },
+        {
+          "id": "2024:xmsextrememasters",
+          "title": "XMS | EXTREME MASTERS [TIER S]",
+          "year": 2024,
+          "teamId": "controlz",
+          "team": "CONTROL Z",
           "major": false,
           "source": "events-2024"
         },
@@ -19649,7 +19522,7 @@ window.HBSTV_PLAYER_INDEX = {
       "titles": [
         {
           "id": "2023:bscbsccups2tier2",
-          "title": "BSC | Brazil Storm Season 2 - Tier 2 (2023)",
+          "title": "BSC | BSC CUP Season 2 - Tier 2",
           "year": 2023,
           "teamId": "g3x",
           "team": "G3X",
@@ -20248,20 +20121,12 @@ window.HBSTV_PLAYER_INDEX = {
     },
     {
       "id": "zunhn",
-      "name": "zunhn",
+      "name": "Zunhn",
       "aliases": [
-        "zunhn",
         "Zunhn"
       ],
       "realNames": [],
       "teams": [
-        {
-          "id": "ence",
-          "name": "ENCE",
-          "years": [
-            2022
-          ]
-        },
         {
           "id": "v7",
           "name": "V7",
@@ -20271,15 +20136,6 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "titles": [
-        {
-          "id": "2022:suvohrevelationscup",
-          "title": "SUVOH | Revelations Cup",
-          "year": 2022,
-          "teamId": "ence",
-          "team": "ENCE",
-          "major": false,
-          "source": "owner-confirmed"
-        },
         {
           "id": "2020:tslsupercopaleaders",
           "title": "TSL | SUPERCOPA LEADERS 2020",

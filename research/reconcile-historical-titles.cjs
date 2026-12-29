@@ -12,11 +12,7 @@ function normalizeTitle(title, year, reviewed = true) {
   let name = match[2].replace(new RegExp('\\b' + year + '\\b', 'g'), '')
     .replace(/[^a-z0-9]/g, '');
   if (year === 2019 && organizer === 'TSL' && name === 'hardnessproleague') organizer = 'GSE';
-  if (year === 2023 && organizer === 'GTR' && name === 'libertadores') organizer = 'ESC';
   const variants = {
-    '2024:GAMEZONE': {bge: 'brasilgamingelite'},
-    '2023:BSC': {brazilianstormcup: 'brazilstormseason2', brazilstormcup: 'brazilstormseason2',
-      bsccupseason2tier2: 'brazilstormseason2', brazilstormseason2tier2: 'brazilstormseason2'},
     '2018:TSL': {cbbs: 'cbbs20'},
     '2019:GSE': {toc: 'toc30', majorextrememasters: 'brasilextrememastersmajor', extrememastersmajor: 'brasilextrememastersmajor',
       tour2: 'tourii', tuesseason1: 'tuesseasonone', hardnessproleague: 'hplseason3', gplseason2: 'hplseason2', hardnessproleagueseason2: 'hplseason2'},
@@ -25,8 +21,7 @@ function normalizeTitle(title, year, reviewed = true) {
     '2020:TSL': {ronovatedgameleague: 'renovatedgameleague'},
     '2020:ACE': {leaguecup: 'cupseason1', cup: 'cupseason1'},
     '2020:MAWARE': {seasonone: 'season'},
-    '2021:GSE': {masters: 'mastersinverno', msters: 'mastersinverno', mastersverao:'mastersinverno'},
-    '2021:LCB': {masters:'mastersseason1', masters20:'mastersseason2'},
+    '2021:GSE': {masters: 'mastersinverno', msters: 'mastersinverno'},
     '2021:SUVOH': {majorcup: 'major', loftuscup: 'loftuscups3'},
     '2021:LLP': {strikeone: 'strikeoneseasonfive', strikeoneseason5: 'strikeoneseasonfive'},
     '2021:TSL': {majorcup: 'major', smack: 'smackcup'}

@@ -18,18 +18,5 @@
     "playerId": "sharp",
     "titleId": "2019:gseevolutionchampionshipiiminor",
     "reason": "SharP não foi campeão da Evolution Championship II MINOR 2019, conforme correção do responsável."
-  },
-  {
-    "playerId": "4i2o",
-    "titleId": "hof:2021:LCB:blockstrikeleague",
-    "reason": "Vínculo de campeão corrigido pelo responsável."
-  },
-  {
-    "playerId": "4i2o",
-    "titleId": "hof:2021:TSL:suzuka",
-    "reason": "Vínculo de campeão corrigido pelo responsável."
-  },
-  {"playerId":"4i2o","titleId":"2021:suvohloftuscups3","reason":"Vínculo de campeão corrigido pelo responsável."}
-  ,
-  {"playerId":"niko","titleId":"2024:gzgamingelite","reason":"NIKO foi EVP e não integrou o elenco campeão confirmado."}
+  }
 ]
