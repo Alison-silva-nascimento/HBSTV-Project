@@ -12,12 +12,23 @@ function normalizeTitle(title, year, reviewed = true) {
   let name = match[2].replace(new RegExp('\\b' + year + '\\b', 'g'), '')
     .replace(/[^a-z0-9]/g, '');
   if (year === 2019 && organizer === 'TSL' && name === 'hardnessproleague') organizer = 'GSE';
+  if (year === 2020 && organizer === '?' && name === 'elitestrike') {
+    organizer = 'ES';
+    name = 'elitestrikeone';
+  }
+  if (year === 2023 && organizer === 'GS' && name === 'superleague') organizer = 'GTR';
+  if (year === 2021 && organizer === 'LHA' && name === 'mundial') organizer = 'MUNDIAL';
+  if (year === 2022 && organizer === 'LLP' && name === 'strikeone') name = 'strikeoneseason3';
   const variants = {
+    '2023:LCB': {championship:'summerchampionship', summerchampioship:'summerchampionship'},
+    '2023:BSC': {brazilianstormcup:'brazilstormcup',bsccupseason2tier2:'brazilstormcup'},
+    '2023:XMS': {leaguecup:'masters'},
     '2018:TSL': {cbbs: 'cbbs20'},
     '2019:GSE': {toc: 'toc30', majorextrememasters: 'brasilextrememastersmajor', extrememastersmajor: 'brasilextrememastersmajor',
       tour2: 'tourii', tuesseason1: 'tuesseasonone', hardnessproleague: 'hplseason3', gplseason2: 'hplseason2', hardnessproleagueseason2: 'hplseason2'},
-    '2022:LLP': {strikeoneseasonfive: 'strikeoneseason3', strikeoneseason5: 'strikeoneseason3'},
-    '2020:GSE': {tour3: 'tour', touriii: 'tour'},
+    '2022:LLP': {strikeone:'strikeoneseason3',strikeoneseasonfive: 'strikeoneseason3', strikeoneseason5: 'strikeoneseason3'},
+    '2020:GSE': {tour3: 'tour', touriii: 'tour', proleague: 'proleagueseason3',tuescup:'tuess3',tues:'tuess3',tuesseason3:'tuess3'},
+    '2020:SUVOH': {loftuscup:'loftuscupseasonone'},
     '2020:TSL': {ronovatedgameleague: 'renovatedgameleague'},
     '2020:ACE': {leaguecup: 'cupseason1', cup: 'cupseason1'},
     '2020:MAWARE': {seasonone: 'season'},
@@ -68,9 +79,14 @@ module.exports = ({ archive, players, events, key }) => {
       const titles = new Map((player.historicalTitles || []).map(title => [title.id, title]));
       for (const match of list.matchAll(/🥇([^\n]+)/g)) {
         const title = match[1].trim();
-        const year = Number(title.match(/20\d{2}/)?.[0]);
-        const name = year && normalizeTitle(title, year);
+        let year = Number(title.match(/20\d{2}/)?.[0]);
+        let name = year && normalizeTitle(title, year);
         if (!name) continue;
+        const strikeOne = events.get('2022:llpstrikeonesfive');
+        if (name.key === '2021:LLP:strikeoneseasonfive' && strikeOne?.roster.includes(player.id)) {
+          year = strikeOne.year;
+          name = normalizeTitle(strikeOne.title, year);
+        }
         const candidates = eventByName.get(name.key) || [];
         let event = candidates.length === 1 ? candidates[0] : null;
         // A title in the Hall of Fame can include a team member absent from the recorded lineup.

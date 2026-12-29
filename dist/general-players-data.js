@@ -29,7 +29,6 @@ window.HBSTV_PLAYER_INDEX = {
     "sink": "SinK",
     "sick": "Sick",
     "jhoww": "Jhow",
-    "luc6s": "CheapRain",
     "lucas": "CheapRain",
     "muiaakotuk": "MUIA KOTUK",
     "muiakotuk": "MUIA KOTUK",
@@ -2220,15 +2219,6 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2020:gsetuescup",
-          "title": "GSE | TUES CUP 2020",
-          "year": 2020,
-          "teamId": "vanx",
-          "team": "VANX",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "2020:suvohloftuscup",
           "title": "SUVOH | Loftus Cup 2020",
           "year": 2020,
@@ -2815,6 +2805,38 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "events-2024"
         }
       ],
+      "rankings": [],
+      "awards": []
+    },
+    {
+      "id": "bordon",
+      "name": "Bordon",
+      "aliases": [
+        "Bordon"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "ence",
+          "name": "ENCE",
+          "years": [
+            2022
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2022:suvohrevelationscup",
+          "title": "SUVOH | Revelations Cup",
+          "year": 2022,
+          "teamId": "ence",
+          "team": "ENCE",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
       "rankings": [],
       "awards": []
     },
@@ -3614,7 +3636,6 @@ window.HBSTV_PLAYER_INDEX = {
       "id": "cheaprain",
       "name": "CheapRain",
       "aliases": [
-        "luc6s",
         "Jean",
         "Cheaprain",
         "Lucas",
@@ -3624,13 +3645,6 @@ window.HBSTV_PLAYER_INDEX = {
         "Jean"
       ],
       "teams": [
-        {
-          "id": "iklegends",
-          "name": "IK",
-          "years": [
-            2025
-          ]
-        },
         {
           "id": "sdpinterlude",
           "name": "SDP Interlude",
@@ -3654,15 +3668,6 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "titles": [
-        {
-          "id": "2025:lcsleagues1",
-          "title": "LCS | LEAGUE S1",
-          "year": 2025,
-          "teamId": "iklegends",
-          "team": "IK",
-          "major": false,
-          "source": "events-2025"
-        },
         {
           "id": "2025:bcnchallengerschampionship",
           "title": "BCN | CHALLENGERS CHAMPIONSHIP",
@@ -5063,6 +5068,15 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         },
         {
+          "id": "major:86ed67893904be137a59",
+          "title": "TSL | MAJOR",
+          "year": 2021,
+          "teamId": "gt2021",
+          "team": "GT 2021",
+          "major": true,
+          "source": "major-history"
+        },
+        {
           "id": "2021:clutcherssone",
           "title": "CLUTCHERS | SEASON ONE",
           "year": 2021,
@@ -5088,15 +5102,6 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "LUVV",
           "major": false,
           "source": "owner-confirmed"
-        },
-        {
-          "id": "major:86ed67893904be137a59",
-          "title": "TSL | MAJOR",
-          "year": 2021,
-          "teamId": "gt2021",
-          "team": "GT 2021",
-          "major": true,
-          "source": "major-history"
         }
       ],
       "mvps": [],
@@ -5916,6 +5921,13 @@ window.HBSTV_PLAYER_INDEX = {
           "years": [
             2020
           ]
+        },
+        {
+          "id": "vanguardelite",
+          "name": "VANGUARD ELITE",
+          "years": [
+            2020
+          ]
         }
       ],
       "titles": [
@@ -5931,15 +5943,6 @@ window.HBSTV_PLAYER_INDEX = {
         {
           "id": "2020:gseevolutionchampionship",
           "title": "GSE | Evolution Championship III",
-          "year": 2020,
-          "teamId": "vanx",
-          "team": "VANX",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2020:gsetuescup",
-          "title": "GSE | TUES CUP 2020",
           "year": 2020,
           "teamId": "vanx",
           "team": "VANX",
@@ -5979,6 +5982,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2020,
           "teamId": "selecaobr2020",
           "team": "SELEÇÃO BR 2020",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:gsetuescup",
+          "title": "GSE | TUES CUP 2020",
+          "year": 2020,
+          "teamId": "vanguardelite",
+          "team": "VANGUARD ELITE",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -6321,6 +6333,13 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "ence",
+          "name": "ENCE",
+          "years": [
+            2022
+          ]
+        },
+        {
           "id": "ntc",
           "name": "NTC",
           "years": [
@@ -6443,6 +6462,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2022,
           "teamId": "trs",
           "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2022:suvohrevelationscup",
+          "title": "SUVOH | Revelations Cup",
+          "year": 2022,
+          "teamId": "ence",
+          "team": "ENCE",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -7523,15 +7551,6 @@ window.HBSTV_PLAYER_INDEX = {
         {
           "id": "2020:gseevolutionchampionship",
           "title": "GSE | Evolution Championship III",
-          "year": 2020,
-          "teamId": "vanx",
-          "team": "VANX",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2020:gsetuescup",
-          "title": "GSE | TUES CUP 2020",
           "year": 2020,
           "teamId": "vanx",
           "team": "VANX",
@@ -9416,6 +9435,43 @@ window.HBSTV_PLAYER_INDEX = {
       "awards": []
     },
     {
+      "id": "luc6s",
+      "name": "luc6s",
+      "aliases": [
+        "luc6s"
+      ],
+      "realNames": [
+        "Lucas"
+      ],
+      "teams": [
+        {
+          "id": "iklegends",
+          "name": "IK",
+          "years": [
+            2025
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2025:lcsleagues1",
+          "title": "LCS | LEAGUE S1",
+          "year": 2025,
+          "teamId": "iklegends",
+          "team": "IK",
+          "major": false,
+          "source": "events-2025"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": [],
+      "nationality": "BR",
+      "retired": false,
+      "active": true
+    },
+    {
       "id": "lucastz",
       "name": "LucasTZ",
       "aliases": [
@@ -11089,6 +11145,38 @@ window.HBSTV_PLAYER_INDEX = {
       "awards": []
     },
     {
+      "id": "nezuko",
+      "name": "Nezuko",
+      "aliases": [
+        "Nezuko"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "ence",
+          "name": "ENCE",
+          "years": [
+            2022
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2022:suvohrevelationscup",
+          "title": "SUVOH | Revelations Cup",
+          "year": 2022,
+          "teamId": "ence",
+          "team": "ENCE",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
       "id": "niko",
       "name": "NIKO",
       "aliases": [
@@ -11132,18 +11220,18 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
-          "id": "miracle",
-          "name": "Miracle",
-          "years": [
-            2024
-          ]
-        },
-        {
           "id": "controlz",
           "name": "CONTROL Z",
           "years": [
             2024,
             2023
+          ]
+        },
+        {
+          "id": "miracle",
+          "name": "Miracle",
+          "years": [
+            2024
           ]
         },
         {
@@ -11241,24 +11329,6 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "events-2024"
         },
         {
-          "id": "2024:bstvinsanitys1",
-          "title": "BSTV | INSANITY SEASON 1 [TIER S+]",
-          "year": 2024,
-          "teamId": "miracle",
-          "team": "Miracle",
-          "major": false,
-          "source": "events-2024"
-        },
-        {
-          "id": "2024:gzproseriesleague",
-          "title": "GAMEZONE | PRO SERIES LEAGUE [TIER S]",
-          "year": 2024,
-          "teamId": "miracle",
-          "team": "Miracle",
-          "major": false,
-          "source": "events-2024"
-        },
-        {
           "id": "2024:llpstrikeones4",
           "title": "LLP | STRIKE ONE SEASON 4 [TIER S]",
           "year": 2024,
@@ -11282,6 +11352,24 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2024,
           "teamId": "controlz",
           "team": "CONTROL Z",
+          "major": false,
+          "source": "events-2024"
+        },
+        {
+          "id": "2024:bstvinsanitys1",
+          "title": "BSTV | INSANITY SEASON 1 [TIER S+]",
+          "year": 2024,
+          "teamId": "miracle",
+          "team": "Miracle",
+          "major": false,
+          "source": "events-2024"
+        },
+        {
+          "id": "2024:gzproseriesleague",
+          "title": "GAMEZONE | PRO SERIES LEAGUE [TIER S]",
+          "year": 2024,
+          "teamId": "miracle",
+          "team": "Miracle",
           "major": false,
           "source": "events-2024"
         },
@@ -11775,6 +11863,13 @@ window.HBSTV_PLAYER_INDEX = {
           "years": [
             2020
           ]
+        },
+        {
+          "id": "vanguardelite",
+          "name": "VANGUARD ELITE",
+          "years": [
+            2020
+          ]
         }
       ],
       "titles": [
@@ -11851,15 +11946,6 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2020:gsetuescup",
-          "title": "GSE | TUES CUP 2020",
-          "year": 2020,
-          "teamId": "vanx",
-          "team": "VANX",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "2020:suvohloftuscup",
           "title": "SUVOH | Loftus Cup 2020",
           "year": 2020,
@@ -11883,6 +11969,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2020,
           "teamId": "chaos2020",
           "team": "CHAOS 2020",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:gsetuescup",
+          "title": "GSE | TUES CUP 2020",
+          "year": 2020,
+          "teamId": "vanguardelite",
+          "team": "VANGUARD ELITE",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -13400,11 +13495,30 @@ window.HBSTV_PLAYER_INDEX = {
       "id": "rbz",
       "name": "Rbz",
       "aliases": [
+        "rbz",
         "Rbz"
       ],
       "realNames": [],
-      "teams": [],
-      "titles": [],
+      "teams": [
+        {
+          "id": "ence",
+          "name": "ENCE",
+          "years": [
+            2022
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2022:suvohrevelationscup",
+          "title": "SUVOH | Revelations Cup",
+          "year": 2022,
+          "teamId": "ence",
+          "team": "ENCE",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "mvps": [],
       "evps": [],
       "rankings": [],
@@ -13962,6 +14076,13 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "vanguardelite",
+          "name": "VANGUARD ELITE",
+          "years": [
+            2020
+          ]
+        },
+        {
           "id": "pentaesports",
           "name": "PENTA eSports",
           "years": [
@@ -14053,6 +14174,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2020,
           "teamId": "selecaobr2020",
           "team": "SELEÇÃO BR 2020",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:gsetuescup",
+          "title": "GSE | TUES CUP 2020",
+          "year": 2020,
+          "teamId": "vanguardelite",
+          "team": "VANGUARD ELITE",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -15200,15 +15330,6 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2020:gsetuescup",
-          "title": "GSE | TUES CUP 2020",
-          "year": 2020,
-          "teamId": "vanx",
-          "team": "VANX",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "2020:suvohloftuscup",
           "title": "SUVOH | Loftus Cup 2020",
           "year": 2020,
@@ -15493,6 +15614,13 @@ window.HBSTV_PLAYER_INDEX = {
           "years": [
             2020
           ]
+        },
+        {
+          "id": "vanguardelite",
+          "name": "VANGUARD ELITE",
+          "years": [
+            2020
+          ]
         }
       ],
       "titles": [
@@ -15556,6 +15684,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2020,
           "teamId": "selecaobr2020",
           "team": "SELEÇÃO BR 2020",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:gsetuescup",
+          "title": "GSE | TUES CUP 2020",
+          "year": 2020,
+          "teamId": "vanguardelite",
+          "team": "VANGUARD ELITE",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -16353,15 +16490,6 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2020:gsetuescup",
-          "title": "GSE | TUES CUP 2020",
-          "year": 2020,
-          "teamId": "vanx",
-          "team": "VANX",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "2020:suvohloftuscup",
           "title": "SUVOH | Loftus Cup 2020",
           "year": 2020,
@@ -17125,20 +17253,20 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "events-2024"
         },
         {
-          "id": "2023:bscbsccups2tier2",
-          "title": "BSC | BSC CUP Season 2 - Tier 2",
-          "year": 2023,
-          "teamId": "g3x",
-          "team": "G3X",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "2023:gtrnationalleague",
           "title": "GTR | NATIONAL LEAGUE",
           "year": 2023,
           "teamId": "pure",
           "team": "PURE",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:bscbsccups2tier2",
+          "title": "BSC | BSC CUP Season 2 - Tier 2",
+          "year": 2023,
+          "teamId": "g3x",
+          "team": "G3X",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -17410,18 +17538,18 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
-          "id": "miracle",
-          "name": "Miracle",
-          "years": [
-            2024
-          ]
-        },
-        {
           "id": "controlz",
           "name": "CONTROL Z",
           "years": [
             2024,
             2023
+          ]
+        },
+        {
+          "id": "miracle",
+          "name": "Miracle",
+          "years": [
+            2024
           ]
         }
       ],
@@ -17472,24 +17600,6 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "events-2024"
         },
         {
-          "id": "2024:bstvinsanitys1",
-          "title": "BSTV | INSANITY SEASON 1 [TIER S+]",
-          "year": 2024,
-          "teamId": "miracle",
-          "team": "Miracle",
-          "major": false,
-          "source": "events-2024"
-        },
-        {
-          "id": "2024:gzproseriesleague",
-          "title": "GAMEZONE | PRO SERIES LEAGUE [TIER S]",
-          "year": 2024,
-          "teamId": "miracle",
-          "team": "Miracle",
-          "major": false,
-          "source": "events-2024"
-        },
-        {
           "id": "2024:gzproseriesleagues2",
           "title": "GAMEZONE | PRO SERIES LEAGUE SEASON 2 [TIER S]",
           "year": 2024,
@@ -17504,6 +17614,24 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2024,
           "teamId": "controlz",
           "team": "CONTROL Z",
+          "major": false,
+          "source": "events-2024"
+        },
+        {
+          "id": "2024:bstvinsanitys1",
+          "title": "BSTV | INSANITY SEASON 1 [TIER S+]",
+          "year": 2024,
+          "teamId": "miracle",
+          "team": "Miracle",
+          "major": false,
+          "source": "events-2024"
+        },
+        {
+          "id": "2024:gzproseriesleague",
+          "title": "GAMEZONE | PRO SERIES LEAGUE [TIER S]",
+          "year": 2024,
+          "teamId": "miracle",
+          "team": "Miracle",
           "major": false,
           "source": "events-2024"
         },
@@ -19826,6 +19954,13 @@ window.HBSTV_PLAYER_INDEX = {
           "years": [
             2020
           ]
+        },
+        {
+          "id": "vanguardelite",
+          "name": "VANGUARD ELITE",
+          "years": [
+            2020
+          ]
         }
       ],
       "titles": [
@@ -19837,6 +19972,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "AST 2020",
           "major": true,
           "source": "major-history"
+        },
+        {
+          "id": "2020:gsetuescup",
+          "title": "GSE | TUES CUP 2020",
+          "year": 2020,
+          "teamId": "vanguardelite",
+          "team": "VANGUARD ELITE",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -20025,15 +20169,6 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2020:gsetuescup",
-          "title": "GSE | TUES CUP 2020",
-          "year": 2020,
-          "teamId": "vanx",
-          "team": "VANX",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "2020:suvohloftuscup",
           "title": "SUVOH | Loftus Cup 2020",
           "year": 2020,
@@ -20121,12 +20256,20 @@ window.HBSTV_PLAYER_INDEX = {
     },
     {
       "id": "zunhn",
-      "name": "Zunhn",
+      "name": "zunhn",
       "aliases": [
+        "zunhn",
         "Zunhn"
       ],
       "realNames": [],
       "teams": [
+        {
+          "id": "ence",
+          "name": "ENCE",
+          "years": [
+            2022
+          ]
+        },
         {
           "id": "v7",
           "name": "V7",
@@ -20136,6 +20279,15 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "titles": [
+        {
+          "id": "2022:suvohrevelationscup",
+          "title": "SUVOH | Revelations Cup",
+          "year": 2022,
+          "teamId": "ence",
+          "team": "ENCE",
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2020:tslsupercopaleaders",
           "title": "TSL | SUPERCOPA LEADERS 2020",

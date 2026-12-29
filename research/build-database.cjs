@@ -16,6 +16,7 @@ for (const row of confirmedTournaments) {
   const existing = events.get(row.id);
   const e = existing || event({ id: row.id, title: row.title, year: row.year });
   if (row.title) e.title = row.title;
+  if (row.tier) e.tier = row.tier;
   if (!e.sources.includes('owner-confirmed')) e.sources.push('owner-confirmed');
   if (row.mvp || row.evps || row.mvs) e.notes.push('Premiações individuais confirmadas pelo responsável pelo site.');
   for (const [field, names] of Object.entries({mvps: row.mvp, evps: row.evps, mvs: row.mvs || []})) {
@@ -30,7 +31,10 @@ for (const row of confirmedTournaments) {
     }
   }
   for (const t of c.window.HBSTV_TEAMS) for (const title of t.titles) {
-    if (title.id === e.id) title.title = e.title;
+    if (title.id === e.id) {
+      title.title = e.title;
+      if (e.tier) title.tier = e.tier;
+    }
   }
 }
 const disputedIds = new Set(JSON.parse(fs.readFileSync('research/disputed-tournaments.json','utf8')).map(row=>row.id));
@@ -69,6 +73,36 @@ for (const row of confirmedTournaments.filter(row => row.confirmedRoster || row.
     }
     if (!member.years.includes(event.year)) member.years.push(event.year);
     if (!member.sources.includes('owner-confirmed')) member.sources.push('owner-confirmed');
+  }
+}
+const reviewedTiers = JSON.parse(fs.readFileSync('research/reviewed-tournament-tiers.json','utf8'));
+const reviewedNames = {
+  '2020:elitestrike':'ES | Elite Strike One',
+  '2020:gsetuescup':'GSE | TUES Season 3',
+  '2020:mawares':'MAWARE | Season ONE',
+  '2020:suvohloftuscup':'SUVOH | Loftus Cup Season One',
+  '2021:mundial':'LHA | Mundial 2021',
+  '2022:llpstrikeonesfive':'LLP | STRIKE ONE Season 3',
+  '2023:lcbchampionship':'LCB | Summer Championship',
+  '2023:bscbsccups2tier2':'BSC | Brazil Storm Cup',
+  '2024:gzgamingelite':'GZ | Brasil Gaming Elite'
+};
+for (const [id,tier] of Object.entries(reviewedTiers)) {
+  const edition=events.get(id);
+  assert(edition,'Tier assigned to missing event: '+id);
+  edition.tier=tier;
+}
+for (const [id,title] of Object.entries(reviewedNames)) {
+  const edition=events.get(id);
+  edition.title=title;
+  if (id==='2021:mundial') edition.organizer='LHA';
+  if (id==='2020:elitestrike') edition.organizer='ES';
+}
+for (const team of c.window.HBSTV_TEAMS) for (const title of team.titles) {
+  const edition=events.get(title.id);
+  if (edition) {
+    title.title=edition.title;
+    if (edition.tier) title.tier=edition.tier;
   }
 }
 require('./reconcile-historical-titles.cjs')({ archive: c.window.RANKS_ARCHIVE, players: index.players, events, key });

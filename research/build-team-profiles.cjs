@@ -113,4 +113,13 @@ for(const row of JSON.parse(fs.readFileSync('research/csr-seasons.json','utf8'))
  teams.set(row.id,t);
 }
 for(const [teamId,playerId] of Object.entries(JSON.parse(fs.readFileSync('research/team-captains.json','utf8')))){const t=teams.get(teamId);if(!t||!t.members.some(m=>m.id===playerId))throw Error('Unknown captain membership: '+teamId+' / '+playerId);t.captainId=playerId;}
+const ik = teams.get('iklegends');
+ik.members = ik.members.filter(member => {
+  if (member.id !== 'cheaprain') return true;
+  member.years = member.years.filter(year => year !== 2025);
+  return member.years.length > 0;
+});
+const mergedTournamentIds = new Set(JSON.parse(fs.readFileSync('research/disputed-tournaments.json', 'utf8'))
+  .filter(row => row.status === 'merged').map(row => row.id));
+for (const team of teams.values()) team.titles = team.titles.filter(title => !mergedTournamentIds.has(title.id));
 const list=[...teams.values()].sort((a,b)=>b.titles.length-a.titles.length||a.name.localeCompare(b.name));fs.writeFileSync('dist/team-profiles-data.js','window.HBSTV_TEAMS = '+JSON.stringify(list,null,2)+';\n');console.log(JSON.stringify({teams:list.length,titles:list.reduce((s,t)=>s+t.titles.length,0),memberships:list.reduce((s,t)=>s+t.members.length,0),championshipsWithRoster:list.flatMap(t=>t.titles).filter(r=>r.roster.length).length}));

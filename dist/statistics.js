@@ -223,7 +223,7 @@ function render() {
       <label>Buscar ${category === 'players' ? 'jogador' : 'equipe'}<input id="stats-search" class="entity-field" type="search" value="${esc(query)}"></label>
     </div>
     <div class="stats-ranking-head"><h3>${esc(label)}</h3><span id="stats-count" aria-live="polite"></span></div>
-    <p class="stats-description">${esc(description)}${scope === 'event' ? ' Tier 2 fica fora desta contagem. Majors são Tier S+.' : ''}</p>
+    <p class="stats-description">${esc(description)}${scope === 'event' ? ' Entre os torneios classificados, esta contagem inclui apenas Tier S e Tier S+.' : ''}</p>
     <nav class="stats-pagination" aria-label="Páginas do ranking">
       <button id="stats-prev">← Anterior</button><span id="stats-page-label" aria-live="polite"></span><button id="stats-next">Próxima →</button>
     </nav>

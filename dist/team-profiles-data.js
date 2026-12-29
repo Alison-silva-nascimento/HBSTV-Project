@@ -890,7 +890,8 @@ window.HBSTV_TEAMS = [
     "id": "iklegends",
     "name": "IK",
     "aliases": [
-      "IK"
+      "IK",
+      "IK Legends"
     ],
     "titles": [
       {
@@ -1594,18 +1595,8 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "top-1-teams-of-years",
-          "events-2025"
-        ]
-      },
-      {
-        "id": "cheaprain",
-        "name": "CheapRain",
-        "years": [
-          2025
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "events-2025"
+          "events-2025",
+          "Elenco do perfil confirmado pelo responsável pelo site."
         ]
       },
       {
@@ -1647,7 +1638,8 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "top-1-teams-of-years",
-          "events-2025"
+          "events-2025",
+          "Elenco do perfil confirmado pelo responsável pelo site."
         ]
       },
       {
@@ -1669,6 +1661,17 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "top-1-teams-of-years",
+          "events-2025",
+          "Elenco do perfil confirmado pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "luc6s",
+        "name": "luc6s",
+        "years": [
+          2025
+        ],
+        "sources": [
           "events-2025"
         ]
       },
@@ -1679,7 +1682,8 @@ window.HBSTV_TEAMS = [
           2025
         ],
         "sources": [
-          "events-2025"
+          "events-2025",
+          "Elenco do perfil confirmado pelo responsável pelo site."
         ]
       },
       {
@@ -1690,7 +1694,8 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "top-1-teams-of-years",
-          "events-2025"
+          "events-2025",
+          "Elenco do perfil confirmado pelo responsável pelo site."
         ]
       },
       {
@@ -1711,7 +1716,8 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "top-1-teams-of-years",
-          "events-2025"
+          "events-2025",
+          "Elenco do perfil confirmado pelo responsável pelo site."
         ]
       },
       {
@@ -1773,7 +1779,8 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "top-1-teams-of-years",
-          "events-2025"
+          "events-2025",
+          "Elenco do perfil confirmado pelo responsável pelo site."
         ]
       },
       {
@@ -1794,7 +1801,8 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "top-1-teams-of-years",
-          "events-2025"
+          "events-2025",
+          "Elenco do perfil confirmado pelo responsável pelo site."
         ]
       }
     ],
@@ -1812,6 +1820,19 @@ window.HBSTV_TEAMS = [
         "w": 0.16445623342175067,
         "h": 0.11625
       }
+    },
+    "seasonLineup": {
+      "year": 2025,
+      "players": [
+        "Insani",
+        "ZDR",
+        "Marvywn",
+        "Tabsenn",
+        "Neguin",
+        "c0njure",
+        "Lucky",
+        "Jeff"
+      ]
     },
     "searchAliases": [
       "ik",
@@ -2919,6 +2940,204 @@ window.HBSTV_TEAMS = [
     "captainId": "tamashi"
   },
   {
+    "id": "gt2021",
+    "name": "GT 2021",
+    "aliases": [
+      "GT 2021",
+      "Legendary TeaM"
+    ],
+    "titles": [
+      {
+        "id": "2021:glbsgameleague",
+        "title": "GLBS | GAME LEAGUE",
+        "year": 2021,
+        "source": "owner-confirmed",
+        "sourceNote": "Títulos da GT em 2021 confirmados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": []
+      },
+      {
+        "id": "2021:lcbmasterss2",
+        "title": "LCB | Masters Season 2",
+        "year": 2021,
+        "source": "owner-confirmed",
+        "sourceNote": "Campeã confirmada pelo responsável. Elenco da edição a confirmar.",
+        "manual": true,
+        "major": false,
+        "roster": []
+      },
+      {
+        "id": "major:86ed67893904be137a59",
+        "title": "TSL | MAJOR",
+        "year": 2021,
+        "source": "major-history",
+        "major": true,
+        "roster": [
+          "4i20",
+          "NIKO",
+          "Ezeq",
+          "Insani",
+          "Valknut",
+          "Alfa",
+          "Zenn"
+        ],
+        "blocks": [
+          {
+            "type": "heading",
+            "text": "TSL | MAJOR [2021]",
+            "level": 4
+          },
+          {
+            "type": "heading",
+            "text": "SUVOH | MAJOR [2021]",
+            "level": 4
+          },
+          {
+            "type": "image",
+            "src": "assets/archive/86ed67893904be137a59.jpeg",
+            "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-02-23%20at%2019.18.43.jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:388,cg:true",
+            "alt": ""
+          },
+          {
+            "type": "text",
+            "text": "CAMPEÃO [Legendary TeaM]"
+          },
+          {
+            "type": "text",
+            "text": "FINAL [GT Vs QNTS]"
+          }
+        ],
+        "legacyEventId": "2021:tslmajor",
+        "rosterSourceImage": "assets/archive/86ed67893904be137a59.jpeg"
+      },
+      {
+        "id": "2021:tslsone",
+        "title": "TSL | SEASON ONE",
+        "year": 2021,
+        "source": "owner-confirmed",
+        "sourceNote": "Títulos da GT em 2021 confirmados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": []
+      },
+      {
+        "id": "2021:tslsmack",
+        "title": "TSL | SMACK",
+        "year": 2021,
+        "source": "owner-confirmed",
+        "sourceNote": "Títulos da GT em 2021 confirmados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": []
+      }
+    ],
+    "members": [
+      {
+        "id": "4i2o",
+        "name": "4i20",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "major-history"
+        ]
+      },
+      {
+        "id": "4kkp",
+        "name": "4kkp",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "Passagem pela GT 2021 confirmada pelo proprietário do site."
+        ]
+      },
+      {
+        "id": "alfa",
+        "name": "Alfa",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "major-history"
+        ]
+      },
+      {
+        "id": "ezeq",
+        "name": "Ezeq",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "major-history"
+        ]
+      },
+      {
+        "id": "insani",
+        "name": "Insani",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "major-history"
+        ]
+      },
+      {
+        "id": "niko",
+        "name": "NIKO",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "major-history"
+        ]
+      },
+      {
+        "id": "valknut",
+        "name": "Valknut",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "major-history"
+        ]
+      },
+      {
+        "id": "zenn",
+        "name": "Zenn",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "major-history"
+        ]
+      }
+    ],
+    "rankings": [
+      {
+        "year": 2021,
+        "rank": 2
+      }
+    ],
+    "logo": {
+      "src": "assets/archive/fe536df0c4f9d35c5061.jpg",
+      "crop": {
+        "x": 0.17274167987321712,
+        "y": 0.2315202231520223,
+        "w": 0.1774960380348653,
+        "h": 0.15620641562064155
+      }
+    },
+    "searchAliases": [
+      "gt",
+      "legendaryteam",
+      "gt2021",
+      "legendaryteam2021"
+    ],
+    "captainId": "4kkp"
+  },
+  {
     "id": "luvv",
     "name": "LUVV",
     "aliases": [
@@ -3379,552 +3598,6 @@ window.HBSTV_TEAMS = [
       "fy"
     ],
     "captainId": "shelzz"
-  },
-  {
-    "id": "gt2021",
-    "name": "GT 2021",
-    "aliases": [
-      "GT 2021",
-      "Legendary TeaM"
-    ],
-    "titles": [
-      {
-        "id": "2021:glbsgameleague",
-        "title": "GLBS | GAME LEAGUE",
-        "year": 2021,
-        "source": "owner-confirmed",
-        "sourceNote": "Títulos da GT em 2021 confirmados pelo responsável pelo site.",
-        "manual": true,
-        "major": false,
-        "roster": []
-      },
-      {
-        "id": "major:86ed67893904be137a59",
-        "title": "TSL | MAJOR",
-        "year": 2021,
-        "source": "major-history",
-        "major": true,
-        "roster": [
-          "4i20",
-          "NIKO",
-          "Ezeq",
-          "Insani",
-          "Valknut",
-          "Alfa",
-          "Zenn"
-        ],
-        "blocks": [
-          {
-            "type": "heading",
-            "text": "TSL | MAJOR [2021]",
-            "level": 4
-          },
-          {
-            "type": "heading",
-            "text": "SUVOH | MAJOR [2021]",
-            "level": 4
-          },
-          {
-            "type": "image",
-            "src": "assets/archive/86ed67893904be137a59.jpeg",
-            "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-02-23%20at%2019.18.43.jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:388,cg:true",
-            "alt": ""
-          },
-          {
-            "type": "text",
-            "text": "CAMPEÃO [Legendary TeaM]"
-          },
-          {
-            "type": "text",
-            "text": "FINAL [GT Vs QNTS]"
-          }
-        ],
-        "legacyEventId": "2021:tslmajor",
-        "rosterSourceImage": "assets/archive/86ed67893904be137a59.jpeg"
-      },
-      {
-        "id": "2021:tslsone",
-        "title": "TSL | SEASON ONE",
-        "year": 2021,
-        "source": "owner-confirmed",
-        "sourceNote": "Títulos da GT em 2021 confirmados pelo responsável pelo site.",
-        "manual": true,
-        "major": false,
-        "roster": []
-      },
-      {
-        "id": "2021:tslsmack",
-        "title": "TSL | SMACK",
-        "year": 2021,
-        "source": "owner-confirmed",
-        "sourceNote": "Títulos da GT em 2021 confirmados pelo responsável pelo site.",
-        "manual": true,
-        "major": false,
-        "roster": []
-      }
-    ],
-    "members": [
-      {
-        "id": "4i2o",
-        "name": "4i20",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "major-history"
-        ]
-      },
-      {
-        "id": "4kkp",
-        "name": "4kkp",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "Passagem pela GT 2021 confirmada pelo proprietário do site."
-        ]
-      },
-      {
-        "id": "alfa",
-        "name": "Alfa",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "major-history"
-        ]
-      },
-      {
-        "id": "ezeq",
-        "name": "Ezeq",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "major-history"
-        ]
-      },
-      {
-        "id": "insani",
-        "name": "Insani",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "major-history"
-        ]
-      },
-      {
-        "id": "niko",
-        "name": "NIKO",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "major-history"
-        ]
-      },
-      {
-        "id": "valknut",
-        "name": "Valknut",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "major-history"
-        ]
-      },
-      {
-        "id": "zenn",
-        "name": "Zenn",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "major-history"
-        ]
-      }
-    ],
-    "rankings": [
-      {
-        "year": 2021,
-        "rank": 2
-      }
-    ],
-    "logo": {
-      "src": "assets/archive/fe536df0c4f9d35c5061.jpg",
-      "crop": {
-        "x": 0.17274167987321712,
-        "y": 0.2315202231520223,
-        "w": 0.1774960380348653,
-        "h": 0.15620641562064155
-      }
-    },
-    "searchAliases": [
-      "gt",
-      "legendaryteam",
-      "gt2021",
-      "legendaryteam2021"
-    ],
-    "captainId": "4kkp"
-  },
-  {
-    "id": "miracle",
-    "name": "Miracle",
-    "aliases": [
-      "MIRACLE"
-    ],
-    "titles": [
-      {
-        "id": "2024:bstvinsanitys1",
-        "title": "BSTV | INSANITY SEASON 1 [TIER S+]",
-        "year": 2024,
-        "source": "events-2024",
-        "major": false,
-        "roster": [
-          "Tamashi",
-          "4I20",
-          "Bonjour",
-          "NIKO",
-          "T10",
-          "Vncx"
-        ],
-        "summary": true,
-        "blocks": [
-          {
-            "type": "heading",
-            "text": "INSANITY",
-            "level": 2
-          },
-          {
-            "type": "heading",
-            "text": "BSTV | INSANITY SEASON 1 [TIER S+]",
-            "level": 4
-          },
-          {
-            "type": "text",
-            "text": "🏅MVP |  Ryan ´´NIKO´´"
-          },
-          {
-            "type": "text",
-            "text": "🎖️EVP´S"
-          },
-          {
-            "type": "text",
-            "text": "´´Ralzee´´"
-          },
-          {
-            "type": "text",
-            "text": "´´MirezZ´´"
-          },
-          {
-            "type": "text",
-            "text": "´´4i20´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Tamashi´´"
-          },
-          {
-            "type": "text",
-            "text": "´´bonjour´´"
-          },
-          {
-            "type": "text",
-            "text": "CAMPEÃO [MIRACLE]"
-          },
-          {
-            "type": "text",
-            "text": "PLAYERS"
-          },
-          {
-            "type": "text",
-            "text": "´´Tamashi´´"
-          },
-          {
-            "type": "text",
-            "text": "´´4I20´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Bonjour´´"
-          },
-          {
-            "type": "text",
-            "text": "´´NIKO´´"
-          },
-          {
-            "type": "text",
-            "text": "´´T10´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Vncx´´"
-          },
-          {
-            "type": "image",
-            "src": "assets/archive/51489bf430474923c909.png",
-            "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/insanity-logo.png/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
-            "alt": ""
-          }
-        ]
-      },
-      {
-        "id": "2024:gzproseriesleague",
-        "title": "GAMEZONE | PRO SERIES LEAGUE [TIER S]",
-        "year": 2024,
-        "source": "events-2024",
-        "major": false,
-        "roster": [
-          "Tamashi",
-          "4i20",
-          "NIKO",
-          "T10",
-          "VNCX",
-          "Altair",
-          "Wentyl",
-          "FlameZ"
-        ],
-        "summary": true,
-        "blocks": [
-          {
-            "type": "heading",
-            "text": "PSL",
-            "level": 2
-          },
-          {
-            "type": "heading",
-            "text": "GAMEZONE | PRO SERIES LEAGUE [TIER S]",
-            "level": 4
-          },
-          {
-            "type": "text",
-            "text": "🏅MVP |  Ysn´´Tamashi´´"
-          },
-          {
-            "type": "text",
-            "text": "🎖️EVP´S"
-          },
-          {
-            "type": "text",
-            "text": "´´ScreaM´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Oskar´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Hazz´´"
-          },
-          {
-            "type": "text",
-            "text": "´´4i20´´"
-          },
-          {
-            "type": "text",
-            "text": "´´NIKO´´"
-          },
-          {
-            "type": "text",
-            "text": "´´PERFECTT´´"
-          },
-          {
-            "type": "text",
-            "text": "🏆CAMPEÃO [MIRACLE]"
-          },
-          {
-            "type": "text",
-            "text": "PLAYERS"
-          },
-          {
-            "type": "text",
-            "text": "´´Tamashi´´"
-          },
-          {
-            "type": "text",
-            "text": "´´4i20´´"
-          },
-          {
-            "type": "text",
-            "text": "´´NIKO´´"
-          },
-          {
-            "type": "text",
-            "text": "´´T10´´"
-          },
-          {
-            "type": "text",
-            "text": "´´VNCX´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Altair´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Wentyl´´"
-          },
-          {
-            "type": "text",
-            "text": "´´FlameZ´´"
-          },
-          {
-            "type": "image",
-            "src": "assets/archive/c41e93cfb1bf8a8eaf69.jpeg",
-            "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-03-06%20at%2009.33.37.jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
-            "alt": ""
-          }
-        ]
-      },
-      {
-        "id": "2024:gzbge",
-        "title": "GZ BGE",
-        "year": 2024,
-        "source": "top-1-teams-of-years",
-        "major": false,
-        "roster": [],
-        "summary": true
-      },
-      {
-        "id": "2024:whlworldranking",
-        "title": "WHL World Ranking",
-        "year": 2024,
-        "source": "top-1-teams-of-years",
-        "major": false,
-        "roster": [],
-        "summary": true
-      }
-    ],
-    "members": [
-      {
-        "id": "4i2o",
-        "name": "4i20",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "events-2024"
-        ]
-      },
-      {
-        "id": "altair",
-        "name": "Altair",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "events-2024"
-        ]
-      },
-      {
-        "id": "bonjour",
-        "name": "Bonjour",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "events-2024"
-        ]
-      },
-      {
-        "id": "dollyn",
-        "name": "Dollyn",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "top-1-teams-of-years"
-        ]
-      },
-      {
-        "id": "flamez",
-        "name": "FlameZ",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "events-2024"
-        ]
-      },
-      {
-        "id": "niko",
-        "name": "NiKo",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "events-2024"
-        ]
-      },
-      {
-        "id": "shelzz",
-        "name": "ShelzZ",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "Passagem pela Miracle em 2024 confirmada pelo proprietário do site."
-        ]
-      },
-      {
-        "id": "t1o",
-        "name": "T10",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "events-2024"
-        ]
-      },
-      {
-        "id": "tamashi",
-        "name": "Tamashi",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "events-2024"
-        ]
-      },
-      {
-        "id": "vncx",
-        "name": "Vncx",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "events-2024"
-        ]
-      }
-    ],
-    "rankings": [
-      {
-        "year": 2024,
-        "rank": 1
-      }
-    ],
-    "logo": {
-      "src": "assets/archive/5a9d7d25ca18d5bcdb7a.jpg",
-      "crop": {
-        "x": 0.06601941747572816,
-        "y": 0.05887445887445888,
-        "w": 0.14563106796116504,
-        "h": 0.12987012987012986
-      }
-    },
-    "searchAliases": [
-      "miracle",
-      "mi"
-    ],
-    "captainId": "tamashi"
   },
   {
     "id": "sdpinterlude",
@@ -4849,183 +4522,6 @@ window.HBSTV_TEAMS = [
     "captainId": "amz"
   },
   {
-    "id": "vanx",
-    "name": "VANX",
-    "aliases": [
-      "VANX"
-    ],
-    "titles": [
-      {
-        "id": "2020:elitestrike",
-        "title": "? | Elite Strike 2020",
-        "year": 2020,
-        "source": "owner-confirmed",
-        "sourceNote": "Títulos e elenco de 2020 informados pelo responsável pelo site.",
-        "manual": true,
-        "major": false,
-        "roster": [
-          "Oskar",
-          "Scuba",
-          "Force",
-          "Bale",
-          "SpinarD",
-          "zMAT",
-          "iNovate"
-        ]
-      },
-      {
-        "id": "2020:gseevolutionchampionship",
-        "title": "GSE | Evolution Championship III",
-        "year": 2020,
-        "source": "owner-confirmed",
-        "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
-        "manual": true,
-        "major": false,
-        "roster": [
-          "Oskar",
-          "Scuba",
-          "Force",
-          "Bale",
-          "SpinarD",
-          "zMAT",
-          "iNovate"
-        ]
-      },
-      {
-        "id": "2020:gsetuescup",
-        "title": "GSE | TUES CUP 2020",
-        "year": 2020,
-        "source": "owner-confirmed",
-        "sourceNote": "Títulos e elenco de 2020 informados pelo responsável pelo site.",
-        "manual": true,
-        "major": false,
-        "roster": [
-          "Oskar",
-          "Scuba",
-          "Force",
-          "Bale",
-          "SpinarD",
-          "zMAT",
-          "iNovate"
-        ]
-      },
-      {
-        "id": "2020:suvohloftuscup",
-        "title": "SUVOH | Loftus Cup 2020",
-        "year": 2020,
-        "source": "owner-confirmed",
-        "sourceNote": "Títulos e elenco de 2020 informados pelo responsável pelo site.",
-        "manual": true,
-        "major": false,
-        "roster": [
-          "Oskar",
-          "Scuba",
-          "Force",
-          "Bale",
-          "SpinarD",
-          "zMAT",
-          "iNovate"
-        ]
-      }
-    ],
-    "members": [
-      {
-        "id": "bale",
-        "name": "Bale",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Títulos e elenco de 2020 informados pelo responsável pelo site.",
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "force",
-        "name": "Force",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Títulos e elenco de 2020 informados pelo responsável pelo site.",
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "inovate",
-        "name": "iNovate",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Títulos e elenco de 2020 informados pelo responsável pelo site.",
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "oskar",
-        "name": "Oskar",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Títulos e elenco de 2020 informados pelo responsável pelo site.",
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "scuba",
-        "name": "Scuba",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Títulos e elenco de 2020 informados pelo responsável pelo site.",
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "spinard",
-        "name": "SpinarD",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Títulos e elenco de 2020 informados pelo responsável pelo site.",
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "zmat",
-        "name": "zMAT",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Títulos e elenco de 2020 informados pelo responsável pelo site.",
-          "owner-confirmed"
-        ]
-      }
-    ],
-    "rankings": [
-      {
-        "year": 2020,
-        "rank": 2
-      }
-    ],
-    "logo": {
-      "src": "assets/archive/dfd80ec13b6069c38926.jpg",
-      "crop": {
-        "x": 0.16185897435897437,
-        "y": 0.22695035460992907,
-        "w": 0.1794871794871795,
-        "h": 0.15886524822695036
-      }
-    },
-    "searchAliases": [],
-    "captainId": "zmat"
-  },
-  {
     "id": "controlz",
     "name": "CONTROL Z",
     "aliases": [
@@ -5672,6 +5168,355 @@ window.HBSTV_TEAMS = [
     "captainId": "jhou"
   },
   {
+    "id": "miracle",
+    "name": "Miracle",
+    "aliases": [
+      "MIRACLE"
+    ],
+    "titles": [
+      {
+        "id": "2024:bstvinsanitys1",
+        "title": "BSTV | INSANITY SEASON 1 [TIER S+]",
+        "year": 2024,
+        "source": "events-2024",
+        "major": false,
+        "roster": [
+          "Tamashi",
+          "4I20",
+          "Bonjour",
+          "NIKO",
+          "T10",
+          "Vncx"
+        ],
+        "summary": true,
+        "blocks": [
+          {
+            "type": "heading",
+            "text": "INSANITY",
+            "level": 2
+          },
+          {
+            "type": "heading",
+            "text": "BSTV | INSANITY SEASON 1 [TIER S+]",
+            "level": 4
+          },
+          {
+            "type": "text",
+            "text": "🏅MVP |  Ryan ´´NIKO´´"
+          },
+          {
+            "type": "text",
+            "text": "🎖️EVP´S"
+          },
+          {
+            "type": "text",
+            "text": "´´Ralzee´´"
+          },
+          {
+            "type": "text",
+            "text": "´´MirezZ´´"
+          },
+          {
+            "type": "text",
+            "text": "´´4i20´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Tamashi´´"
+          },
+          {
+            "type": "text",
+            "text": "´´bonjour´´"
+          },
+          {
+            "type": "text",
+            "text": "CAMPEÃO [MIRACLE]"
+          },
+          {
+            "type": "text",
+            "text": "PLAYERS"
+          },
+          {
+            "type": "text",
+            "text": "´´Tamashi´´"
+          },
+          {
+            "type": "text",
+            "text": "´´4I20´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Bonjour´´"
+          },
+          {
+            "type": "text",
+            "text": "´´NIKO´´"
+          },
+          {
+            "type": "text",
+            "text": "´´T10´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Vncx´´"
+          },
+          {
+            "type": "image",
+            "src": "assets/archive/51489bf430474923c909.png",
+            "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/insanity-logo.png/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
+            "alt": ""
+          }
+        ]
+      },
+      {
+        "id": "2024:gzproseriesleague",
+        "title": "GAMEZONE | PRO SERIES LEAGUE [TIER S]",
+        "year": 2024,
+        "source": "events-2024",
+        "major": false,
+        "roster": [
+          "Tamashi",
+          "4i20",
+          "NIKO",
+          "T10",
+          "VNCX",
+          "Altair",
+          "Wentyl",
+          "FlameZ"
+        ],
+        "summary": true,
+        "blocks": [
+          {
+            "type": "heading",
+            "text": "PSL",
+            "level": 2
+          },
+          {
+            "type": "heading",
+            "text": "GAMEZONE | PRO SERIES LEAGUE [TIER S]",
+            "level": 4
+          },
+          {
+            "type": "text",
+            "text": "🏅MVP |  Ysn´´Tamashi´´"
+          },
+          {
+            "type": "text",
+            "text": "🎖️EVP´S"
+          },
+          {
+            "type": "text",
+            "text": "´´ScreaM´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Oskar´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Hazz´´"
+          },
+          {
+            "type": "text",
+            "text": "´´4i20´´"
+          },
+          {
+            "type": "text",
+            "text": "´´NIKO´´"
+          },
+          {
+            "type": "text",
+            "text": "´´PERFECTT´´"
+          },
+          {
+            "type": "text",
+            "text": "🏆CAMPEÃO [MIRACLE]"
+          },
+          {
+            "type": "text",
+            "text": "PLAYERS"
+          },
+          {
+            "type": "text",
+            "text": "´´Tamashi´´"
+          },
+          {
+            "type": "text",
+            "text": "´´4i20´´"
+          },
+          {
+            "type": "text",
+            "text": "´´NIKO´´"
+          },
+          {
+            "type": "text",
+            "text": "´´T10´´"
+          },
+          {
+            "type": "text",
+            "text": "´´VNCX´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Altair´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Wentyl´´"
+          },
+          {
+            "type": "text",
+            "text": "´´FlameZ´´"
+          },
+          {
+            "type": "image",
+            "src": "assets/archive/c41e93cfb1bf8a8eaf69.jpeg",
+            "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-03-06%20at%2009.33.37.jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
+            "alt": ""
+          }
+        ]
+      },
+      {
+        "id": "2024:whlworldranking",
+        "title": "WHL World Ranking",
+        "year": 2024,
+        "source": "top-1-teams-of-years",
+        "major": false,
+        "roster": [],
+        "summary": true
+      }
+    ],
+    "members": [
+      {
+        "id": "4i2o",
+        "name": "4i20",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "events-2024"
+        ]
+      },
+      {
+        "id": "altair",
+        "name": "Altair",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "events-2024"
+        ]
+      },
+      {
+        "id": "bonjour",
+        "name": "Bonjour",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "events-2024"
+        ]
+      },
+      {
+        "id": "dollyn",
+        "name": "Dollyn",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "top-1-teams-of-years"
+        ]
+      },
+      {
+        "id": "flamez",
+        "name": "FlameZ",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "events-2024"
+        ]
+      },
+      {
+        "id": "niko",
+        "name": "NiKo",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "events-2024"
+        ]
+      },
+      {
+        "id": "shelzz",
+        "name": "ShelzZ",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "Passagem pela Miracle em 2024 confirmada pelo proprietário do site."
+        ]
+      },
+      {
+        "id": "t1o",
+        "name": "T10",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "events-2024"
+        ]
+      },
+      {
+        "id": "tamashi",
+        "name": "Tamashi",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "events-2024"
+        ]
+      },
+      {
+        "id": "vncx",
+        "name": "Vncx",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "events-2024"
+        ]
+      }
+    ],
+    "rankings": [
+      {
+        "year": 2024,
+        "rank": 1
+      }
+    ],
+    "logo": {
+      "src": "assets/archive/5a9d7d25ca18d5bcdb7a.jpg",
+      "crop": {
+        "x": 0.06601941747572816,
+        "y": 0.05887445887445888,
+        "w": 0.14563106796116504,
+        "h": 0.12987012987012986
+      }
+    },
+    "searchAliases": [
+      "miracle",
+      "mi"
+    ],
+    "captainId": "tamashi"
+  },
+  {
     "id": "razer",
     "name": "RAZER",
     "aliases": [
@@ -6050,6 +5895,165 @@ window.HBSTV_TEAMS = [
       "tz"
     ],
     "captainId": "aerial"
+  },
+  {
+    "id": "vanx",
+    "name": "VANX",
+    "aliases": [
+      "VANX"
+    ],
+    "titles": [
+      {
+        "id": "2020:elitestrike",
+        "title": "? | Elite Strike 2020",
+        "year": 2020,
+        "source": "owner-confirmed",
+        "sourceNote": "Títulos e elenco de 2020 informados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "Oskar",
+          "Scuba",
+          "Force",
+          "Bale",
+          "SpinarD",
+          "zMAT",
+          "iNovate"
+        ]
+      },
+      {
+        "id": "2020:gseevolutionchampionship",
+        "title": "GSE | Evolution Championship III",
+        "year": 2020,
+        "source": "owner-confirmed",
+        "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "Oskar",
+          "Scuba",
+          "Force",
+          "Bale",
+          "SpinarD",
+          "zMAT",
+          "iNovate"
+        ]
+      },
+      {
+        "id": "2020:suvohloftuscup",
+        "title": "SUVOH | Loftus Cup 2020",
+        "year": 2020,
+        "source": "owner-confirmed",
+        "sourceNote": "Títulos e elenco de 2020 informados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "Oskar",
+          "Scuba",
+          "Force",
+          "Bale",
+          "SpinarD",
+          "zMAT",
+          "iNovate"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "id": "bale",
+        "name": "Bale",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Títulos e elenco de 2020 informados pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "force",
+        "name": "Force",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Títulos e elenco de 2020 informados pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "inovate",
+        "name": "iNovate",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Títulos e elenco de 2020 informados pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "oskar",
+        "name": "Oskar",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Títulos e elenco de 2020 informados pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "scuba",
+        "name": "Scuba",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Títulos e elenco de 2020 informados pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "spinard",
+        "name": "SpinarD",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Títulos e elenco de 2020 informados pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "zmat",
+        "name": "zMAT",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Títulos e elenco de 2020 informados pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      }
+    ],
+    "rankings": [
+      {
+        "year": 2020,
+        "rank": 2
+      }
+    ],
+    "logo": {
+      "src": "assets/archive/dfd80ec13b6069c38926.jpg",
+      "crop": {
+        "x": 0.16185897435897437,
+        "y": 0.22695035460992907,
+        "w": 0.1794871794871795,
+        "h": 0.15886524822695036
+      }
+    },
+    "searchAliases": [],
+    "captainId": "zmat"
   },
   {
     "id": "vissionary",
@@ -8815,6 +8819,143 @@ window.HBSTV_TEAMS = [
     ]
   },
   {
+    "id": "pure",
+    "name": "PURE",
+    "aliases": [
+      "PURE"
+    ],
+    "titles": [
+      {
+        "id": "2023:gtrnationalleague",
+        "title": "GTR | NATIONAL LEAGUE",
+        "year": 2023,
+        "source": "owner-confirmed",
+        "sourceNote": "Campeã e escalação confirmadas pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "ShelzZ",
+          "Tabsenn",
+          "4i20",
+          "Scuba",
+          "c0njure",
+          "ScreaM"
+        ]
+      },
+      {
+        "id": "2023:xmsmasters",
+        "title": "XMS | Masters 2023",
+        "year": 2023,
+        "source": "owner-confirmed",
+        "sourceNote": "Campeã confirmada pelo responsável. A lista anual não confirma a escalação da edição.",
+        "manual": true,
+        "major": false,
+        "roster": []
+      }
+    ],
+    "members": [
+      {
+        "id": "conjure",
+        "name": "c0njure",
+        "years": [
+          2024,
+          2023
+        ],
+        "sources": [
+          "Passagem registrada no Hall of Fame. Temporada de 2024 corrigida pelo responsável pelo site.",
+          "Campeã e escalação confirmadas pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "hardzera",
+        "name": "Hardzera",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "Passagem registrada no Hall of Fame. Temporada de 2024 corrigida pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "insani",
+        "name": "Insani",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "Passagem registrada no Hall of Fame. Temporada de 2024 corrigida pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "scream",
+        "name": "ScreaM",
+        "years": [
+          2024,
+          2023
+        ],
+        "sources": [
+          "Passagem registrada no Hall of Fame. Temporada de 2024 corrigida pelo responsável pelo site.",
+          "Campeã e escalação confirmadas pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "shelzz",
+        "name": "ShelzZ",
+        "years": [
+          2024,
+          2023
+        ],
+        "sources": [
+          "Passagem registrada no Hall of Fame. Temporada de 2024 corrigida pelo responsável pelo site.",
+          "Campeã e escalação confirmadas pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "tabsenn",
+        "name": "tabsenn",
+        "years": [
+          2024,
+          2023
+        ],
+        "sources": [
+          "Passagem registrada no Hall of Fame. Temporada de 2024 corrigida pelo responsável pelo site.",
+          "Campeã e escalação confirmadas pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "4i2o",
+        "name": "4i20",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Campeã e escalação confirmadas pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "scuba",
+        "name": "Scuba",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Campeã e escalação confirmadas pelo responsável pelo site."
+        ]
+      }
+    ],
+    "rankings": [],
+    "searchAliases": [],
+    "logo": {
+      "src": "assets/pure-logo.png",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      }
+    }
+  },
+  {
     "id": "st",
     "name": "SAINTS TEAM",
     "aliases": [
@@ -10526,6 +10667,104 @@ window.HBSTV_TEAMS = [
     }
   },
   {
+    "id": "ence",
+    "name": "ENCE",
+    "aliases": [
+      "ENCE"
+    ],
+    "titles": [
+      {
+        "id": "2022:suvohrevelationscup",
+        "title": "SUVOH | Revelations Cup",
+        "year": 2022,
+        "source": "owner-confirmed",
+        "sourceNote": "Campeã e elenco confirmados pelo responsável.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "Gah",
+          "Bordon",
+          "rbz",
+          "Nezuko",
+          "zunhn"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "id": "bordon",
+        "name": "Bordon",
+        "years": [
+          2022
+        ],
+        "sources": [
+          "Campeã e elenco confirmados pelo responsável."
+        ]
+      },
+      {
+        "id": "gah",
+        "name": "Gah",
+        "years": [
+          2022
+        ],
+        "sources": [
+          "Campeã e elenco confirmados pelo responsável."
+        ]
+      },
+      {
+        "id": "nezuko",
+        "name": "Nezuko",
+        "years": [
+          2022
+        ],
+        "sources": [
+          "Campeã e elenco confirmados pelo responsável."
+        ]
+      },
+      {
+        "id": "rbz",
+        "name": "rbz",
+        "years": [
+          2022
+        ],
+        "sources": [
+          "Campeã e elenco confirmados pelo responsável."
+        ]
+      },
+      {
+        "id": "zunhn",
+        "name": "zunhn",
+        "years": [
+          2022
+        ],
+        "sources": [
+          "Campeã e elenco confirmados pelo responsável."
+        ]
+      },
+      {
+        "id": "4kkp",
+        "name": "4KKp",
+        "years": [
+          2018
+        ],
+        "sources": [
+          "Passagem e temporada confirmadas pelo responsável pelo site."
+        ]
+      }
+    ],
+    "rankings": [],
+    "searchAliases": [],
+    "logo": {
+      "src": "assets/ence-logo.png",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      }
+    }
+  },
+  {
     "id": "g3x",
     "name": "G3X",
     "aliases": [
@@ -11704,133 +11943,6 @@ window.HBSTV_TEAMS = [
       "p4"
     ],
     "captainId": "4kkp"
-  },
-  {
-    "id": "pure",
-    "name": "PURE",
-    "aliases": [
-      "PURE"
-    ],
-    "titles": [
-      {
-        "id": "2023:gtrnationalleague",
-        "title": "GTR | NATIONAL LEAGUE",
-        "year": 2023,
-        "source": "owner-confirmed",
-        "sourceNote": "Campeã e escalação confirmadas pelo responsável pelo site.",
-        "manual": true,
-        "major": false,
-        "roster": [
-          "ShelzZ",
-          "Tabsenn",
-          "4i20",
-          "Scuba",
-          "c0njure",
-          "ScreaM"
-        ]
-      }
-    ],
-    "members": [
-      {
-        "id": "conjure",
-        "name": "c0njure",
-        "years": [
-          2024,
-          2023
-        ],
-        "sources": [
-          "Passagem registrada no Hall of Fame. Temporada de 2024 corrigida pelo responsável pelo site.",
-          "Campeã e escalação confirmadas pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "hardzera",
-        "name": "Hardzera",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "Passagem registrada no Hall of Fame. Temporada de 2024 corrigida pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "insani",
-        "name": "Insani",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "Passagem registrada no Hall of Fame. Temporada de 2024 corrigida pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "scream",
-        "name": "ScreaM",
-        "years": [
-          2024,
-          2023
-        ],
-        "sources": [
-          "Passagem registrada no Hall of Fame. Temporada de 2024 corrigida pelo responsável pelo site.",
-          "Campeã e escalação confirmadas pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "shelzz",
-        "name": "ShelzZ",
-        "years": [
-          2024,
-          2023
-        ],
-        "sources": [
-          "Passagem registrada no Hall of Fame. Temporada de 2024 corrigida pelo responsável pelo site.",
-          "Campeã e escalação confirmadas pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "tabsenn",
-        "name": "tabsenn",
-        "years": [
-          2024,
-          2023
-        ],
-        "sources": [
-          "Passagem registrada no Hall of Fame. Temporada de 2024 corrigida pelo responsável pelo site.",
-          "Campeã e escalação confirmadas pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "4i2o",
-        "name": "4i20",
-        "years": [
-          2023
-        ],
-        "sources": [
-          "Campeã e escalação confirmadas pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "scuba",
-        "name": "Scuba",
-        "years": [
-          2023
-        ],
-        "sources": [
-          "Campeã e escalação confirmadas pelo responsável pelo site."
-        ]
-      }
-    ],
-    "rankings": [],
-    "searchAliases": [],
-    "logo": {
-      "src": "assets/pure-logo.png",
-      "crop": {
-        "x": 0,
-        "y": 0,
-        "w": 1,
-        "h": 1
-      }
-    }
   },
   {
     "id": "rs4",
@@ -13382,6 +13494,102 @@ window.HBSTV_TEAMS = [
     }
   },
   {
+    "id": "vanguardelite",
+    "name": "VANGUARD ELITE",
+    "aliases": [
+      "VANGUARD ELITE",
+      "VE"
+    ],
+    "titles": [
+      {
+        "id": "2020:gsetuescup",
+        "title": "GSE | TUES CUP 2020",
+        "year": 2020,
+        "source": "owner-confirmed",
+        "sourceNote": "Campeã e elenco confirmados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "Ryota",
+          "SharP",
+          "Oskar",
+          "ZenK",
+          "Force"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "id": "force",
+        "name": "Force",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã e elenco confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "oskar",
+        "name": "Oskar",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã e elenco confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "ryota",
+        "name": "ry0ta",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã e elenco confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "sharp",
+        "name": "SharP",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã e elenco confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "zenk",
+        "name": "ZenK",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã e elenco confirmados pelo responsável pelo site."
+        ]
+      }
+    ],
+    "rankings": [
+      {
+        "year": 2019,
+        "rank": 5
+      }
+    ],
+    "logo": {
+      "src": "assets/archive/11cb7cafd00935923831.jpg",
+      "crop": {
+        "x": 0.16401273885350318,
+        "y": 0.8180535966149506,
+        "w": 0.17834394904458598,
+        "h": 0.15796897038081806
+      }
+    },
+    "searchAliases": [
+      "ve"
+    ]
+  },
+  {
     "id": "ae",
     "name": "AE",
     "aliases": [
@@ -13427,37 +13635,6 @@ window.HBSTV_TEAMS = [
     ],
     "rankings": [],
     "searchAliases": []
-  },
-  {
-    "id": "ence",
-    "name": "ENCE",
-    "aliases": [
-      "ENCE"
-    ],
-    "titles": [],
-    "members": [
-      {
-        "id": "4kkp",
-        "name": "4KKp",
-        "years": [
-          2018
-        ],
-        "sources": [
-          "Passagem e temporada confirmadas pelo responsável pelo site."
-        ]
-      }
-    ],
-    "rankings": [],
-    "searchAliases": [],
-    "logo": {
-      "src": "assets/ence-logo.png",
-      "crop": {
-        "x": 0,
-        "y": 0,
-        "w": 1,
-        "h": 1
-      }
-    }
   },
   {
     "id": "estadoislamico",
@@ -14063,33 +14240,6 @@ window.HBSTV_TEAMS = [
     ],
     "rankings": [],
     "searchAliases": []
-  },
-  {
-    "id": "vanguardelite",
-    "name": "VANGUARD ELITE",
-    "aliases": [
-      "VANGUARD ELITE"
-    ],
-    "titles": [],
-    "members": [],
-    "rankings": [
-      {
-        "year": 2019,
-        "rank": 5
-      }
-    ],
-    "logo": {
-      "src": "assets/archive/11cb7cafd00935923831.jpg",
-      "crop": {
-        "x": 0.16401273885350318,
-        "y": 0.8180535966149506,
-        "w": 0.17834394904458598,
-        "h": 0.15796897038081806
-      }
-    },
-    "searchAliases": [
-      "ve"
-    ]
   },
   {
     "id": "wa",

@@ -1,10 +1,17 @@
 [
   {
+    "team": "IK Legends",
+    "year": 2025,
+    "titles": [],
+    "players": ["Insani", "ZDR", "Marvywn", "Tabsenn", "Neguin", "c0njure", "Lucky", "Jeff"],
+    "seasonLineup": true,
+    "source": "Elenco do perfil confirmado pelo responsável pelo site."
+  },
+  {
     "team": "VANX",
     "year": 2020,
     "titles": [
       "GSE | Evolution Championship 2020",
-      "GSE | TUES CUP 2020",
       "SUVOH | Loftus Cup 2020",
       "? | Elite Strike 2020"
     ],
@@ -18,6 +25,15 @@
       "iNovate"
     ],
     "source": "Títulos e elenco de 2020 informados pelo responsável pelo site.",
+    "rosterConfirmed": true
+  },
+  {
+    "team": "VE",
+    "year": 2020,
+    "titles": ["GSE | TUES CUP 2020"],
+    "players": ["Ryota", "SharP", "Oskar", "ZenK", "Force"],
+    "source": "Campeã e elenco confirmados pelo responsável pelo site.",
+    "exclusiveWinner": true,
     "rosterConfirmed": true
   },
   {
@@ -803,4 +819,7 @@
     "rosterConfirmed": true,
     "source": "Campeã e elenco informados pelo responsável pelo site."
   }
+  ,{"team":"ENCE","year":2022,"titles":["SUVOH | Revelations Cup"],"players":["Gah","Bordon","rbz","Nezuko","zunhn"],"rosterConfirmed":true,"source":"Campeã e elenco confirmados pelo responsável."}
+  ,{"team":"GT 2021","year":2021,"titles":["LCB | Masters Season 2"],"players":[],"rosterConfirmed":false,"source":"Campeã confirmada pelo responsável. Elenco da edição a confirmar."}
+  ,{"team":"PURE","year":2023,"titles":["XMS | Masters 2023"],"players":[],"rosterConfirmed":false,"source":"Campeã confirmada pelo responsável. A lista anual não confirma a escalação da edição."}
 ]

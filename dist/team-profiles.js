@@ -17,7 +17,11 @@ window.renderTeamEmblem=(team,size='')=>logo(team,size);
 const screen=document.createElement('section');screen.id='team-profile-screen';screen.hidden=true;document.querySelector('.content').append(screen);
 let clubYear='',memberQuery='',directoryQuery='';
 const niceTitle=s=>s.replace(/\s*\[TIER[^\]]*\]/gi,'').replace(/\s*\|\s*/g,' | ').replace(/^(GSC|GSE|LCB|PNL|WHL|ESC|TSL|SUVOH|ACE|MAWARE|RANK S|GZ)\s+(?!\|)(.+)$/i,'$1 | $2');
-function tournament(r){return `<button class="club-title ${r.major?'club-major':''}" data-club-tournament="${esc(r.id)}">${window.renderEventEmblem?.(window.HBSTV.event(r.id)||r)||'<span aria-hidden="true">♜</span>'}<strong>${esc(niceTitle(r.title))}</strong><span>${r.year}</span>${r.major?'<b>MAJOR</b>':'<i>↗</i>'}</button>`;}
+function tierLabel(record) {
+  const tier = window.HBSTV.event(record.id)?.tier ?? record.tier;
+  return ['S+','S','1','2'].includes(tier) ? ` <small class="club-tier">Tier ${tier}</small>` : '';
+}
+function tournament(r){return `<button class="club-title ${r.major?'club-major':''}" data-club-tournament="${esc(r.id)}">${window.renderEventEmblem?.(window.HBSTV.event(r.id)||r)||'<span aria-hidden="true">♜</span>'}<strong>${esc(niceTitle(window.HBSTV.event(r.id)?.title || r.title))}${tierLabel(r)}</strong><span>${r.year}</span>${r.major?'<b>MAJOR</b>':'<i>↗</i>'}</button>`;}
 function memberCard(m){const p=hof(m.name);return `<button class="club-member" data-entity-player="${esc(m.id)}">${window.renderPlayerAvatar(m.name,'club-member-initial')}<strong>${esc(window.HBSTV.name(m.name))}</strong><small>${m.years.join(' · ')}</small><span class="club-member-label">${p?'Hall of Fame ↗':'Ver histórico ↗'}</span></button>`;}
 function clubLineup(t,years){
  const rosterYears=t.titles.filter(r=>r.roster.length).map(r=>r.year).sort((a,b)=>b-a);
@@ -31,7 +35,7 @@ function clubLineup(t,years){
  if(!unique.length)return '';
  return '<section class="club-lineup" aria-label="Elenco histórico"><div class="club-lineup-heading"><span>ELENCO REGISTRADO · '+year+'</span></div><div class="club-lineup-track">'+unique.map(name=>{const photo=window.getPlayerPortrait?.(name);return '<button class="club-lineup-player" data-entity-player="'+esc(nickKey(name))+'" aria-label="Ver perfil de '+esc(window.HBSTV.name(name))+'">'+(nickKey(name)===captain?'<span class="club-captain-badge" role="img" aria-label="Capitão / IGL" title="Capitão / IGL"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M3 5l4 4 3-6 3 6 4-4-2 10H5zM5 17h10v1H5z"/></svg></span>':'')+'<span class="club-lineup-photo">'+(photo?'<img src="'+esc(photo.src)+'" alt="" width="1086" height="1448" decoding="async">':'<span class="club-lineup-placeholder" aria-hidden="true">●</span>')+'</span><span class="club-lineup-name">'+'<strong>'+esc(window.HBSTV.name(name))+'</strong></span></button>';}).join('')+'</div></section>';
 }
-function clubTrophyRibbon(titles){return titles.length?'<nav class="club-trophy-ribbon" aria-label="Troféus da equipe">'+titles.map(r=>'<button data-club-tournament="'+esc(r.id)+'" title="'+esc(niceTitle(r.title)+' · '+r.year)+'" aria-label="'+esc(niceTitle(r.title)+' · '+r.year)+'">'+(window.renderEventEmblem?.(window.HBSTV.event(r.id)||r)||'<span aria-hidden="true">♜</span>')+'<small>'+r.year+'</small>'+(r.major?'<b>MAJOR</b>':'')+'</button>').join('')+'</nav>':'';}
+function clubTrophyRibbon(titles){return titles.length?'<nav class="club-trophy-ribbon" aria-label="Troféus da equipe">'+titles.map(r=>'<button data-club-tournament="'+esc(r.id)+'" title="'+esc(niceTitle(r.title)+' · '+r.year)+'" aria-label="'+esc(niceTitle(r.title)+' · '+r.year)+'">'+(window.renderEventEmblem?.(window.HBSTV.event(r.id)||r)||'<span aria-hidden="true">♜</span>')+'<small>'+r.year+'</small>' +tierLabel(r)+(r.major?'<b>MAJOR</b>':'')+'</button>').join('')+'</nav>':'';}
 function clubRankings(t){
  const rows=[...new Map(t.rankings.filter(r=>r.rank>=1&&r.rank<=5).map(r=>[r.year,r])).values()].sort((a,b)=>b.year-a.year);
  return '<div class="club-rankings"><span>Top 5 · Equipes do ano</span><div>'+(rows.length?rows.map(r=>'<a href="#acervo/top-1-teams-of-years" aria-label="'+r.rank+'º lugar em '+r.year+'"><b>#'+r.rank+'</b><small>'+r.year+'</small></a>').join(''):'<small>Sem posição registrada</small>')+'</div></div>';

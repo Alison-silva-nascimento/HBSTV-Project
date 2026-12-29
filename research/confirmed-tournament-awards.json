@@ -172,6 +172,7 @@
     "id": "2019:gseproleague",
     "year": 2019,
     "confirmedRoster": [
+      "WhezZ",
       "Fabri",
       "FeeH",
       "RN"
@@ -234,9 +235,16 @@
     ]
   },
   {
+    "id": "2020:gsetuescup",
+    "year": 2020,
+    "mvp": ["ry0ta"],
+    "evps": ["SharP", "Oskar", "ScreaM", "Nescau", "Force"]
+  },
+  {
     "id": "2019:gsetuessone",
     "year": 2019,
     "confirmedRoster": [
+      "WhezZ",
       "Fabri",
       "FeeH",
       "RN"
@@ -356,6 +364,7 @@
   {
     "id": "2020:gseproleague",
     "title": "GSE | Pro League Season 3",
+    "tier": "S",
     "year": 2020,
     "mvp": [
       "SharP"
@@ -815,4 +824,6 @@
     "title": "BSC | BSC CUP Season 2 - Tier 2",
     "mvp": ["Tabsenn"]
   }
+  ,{"id":"2022:suvohrevelationscup","year":2022,"title":"SUVOH | Revelations Cup","tier":"1","mvp":["Gah"]}
+  ,{"id":"2021:lcbmasterss2","year":2021,"title":"LCB | Masters Season 2","mvp":["4i20"],"confirmedRoster":["4i20"]}
 ]
