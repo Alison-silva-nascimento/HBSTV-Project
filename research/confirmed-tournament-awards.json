@@ -186,7 +186,9 @@
   {
     "id": "2018:tslproleague",
     "year": 2018,
-    "title": "TSL | PRO LEAGUE",
+    "title": "TSL | ONE Cup Brasil",
+    "final": "PENTA vs WINX",
+    "images": ["assets/archive/tsl-one-cup-2018-final.png", "assets/archive/tsl-one-cup-2018-nauts.png"],
     "mvp": [
       "ShelzZ"
     ],
@@ -195,7 +197,8 @@
       "Strong",
       "4kkp",
       "Gury",
-      "Monster"
+      "Theuzz",
+      "DaryL"
     ]
   },
   {

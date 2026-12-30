@@ -978,7 +978,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2018:tslproleague",
-          "title": "TSL | PRO LEAGUE",
+          "title": "TSL | ONE Cup Brasil",
           "year": 2018,
           "teamId": "pentaesports2018",
           "team": "PENTA eSports 2018",
@@ -1013,7 +1013,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2018:tslproleague",
-          "title": "TSL | PRO LEAGUE",
+          "title": "TSL | ONE Cup Brasil",
           "year": 2018,
           "major": false,
           "source": "owner-confirmed"
@@ -5663,6 +5663,29 @@ window.HBSTV_DATABASE = {
       ]
     },
     {
+      "id": "daryl",
+      "name": "DaryL",
+      "aliases": [
+        "DaryL"
+      ],
+      "realNames": [],
+      "teams": [],
+      "titles": [],
+      "mvps": [],
+      "evps": [
+        {
+          "id": "2018:tslproleague",
+          "title": "TSL | ONE Cup Brasil",
+          "year": 2018,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
       "id": "daster",
       "name": "Daster",
       "aliases": [
@@ -9520,7 +9543,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2018:tslproleague",
-          "title": "TSL | PRO LEAGUE",
+          "title": "TSL | ONE Cup Brasil",
           "year": 2018,
           "major": false,
           "source": "owner-confirmed"
@@ -12434,7 +12457,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2018:tslproleague",
-          "title": "TSL | PRO LEAGUE",
+          "title": "TSL | ONE Cup Brasil",
           "year": 2018,
           "teamId": "pentaesports2018",
           "team": "PENTA eSports 2018",
@@ -14485,8 +14508,7 @@ window.HBSTV_DATABASE = {
       "id": "monster",
       "name": "MonsteR",
       "aliases": [
-        "MonsteR",
-        "Monster"
+        "MonsteR"
       ],
       "realNames": [],
       "teams": [],
@@ -14503,13 +14525,6 @@ window.HBSTV_DATABASE = {
         {
           "id": "2018:tslmajorcupoctober",
           "title": "TSL | MAJOR CUP OCTOBER",
-          "year": 2018,
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2018:tslproleague",
-          "title": "TSL | PRO LEAGUE",
           "year": 2018,
           "major": false,
           "source": "owner-confirmed"
@@ -16843,7 +16858,7 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2018:tslproleague",
-          "title": "TSL | PRO LEAGUE",
+          "title": "TSL | ONE Cup Brasil",
           "year": 2018,
           "teamId": "pentaesports2018",
           "team": "PENTA eSports 2018",
@@ -17044,7 +17059,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2018:tslproleague",
-          "title": "TSL | PRO LEAGUE",
+          "title": "TSL | ONE Cup Brasil",
           "year": 2018,
           "teamId": "pentaesports2018",
           "team": "PENTA eSports 2018",
@@ -17072,7 +17087,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2018:tslproleague",
-          "title": "TSL | PRO LEAGUE",
+          "title": "TSL | ONE Cup Brasil",
           "year": 2018,
           "major": false,
           "source": "owner-confirmed"
@@ -22154,7 +22169,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2018:tslproleague",
-          "title": "TSL | PRO LEAGUE",
+          "title": "TSL | ONE Cup Brasil",
           "year": 2018,
           "teamId": "pentaesports2018",
           "team": "PENTA eSports 2018",
@@ -22174,7 +22189,7 @@ window.HBSTV_DATABASE = {
       "mvps": [
         {
           "id": "2018:tslproleague",
-          "title": "TSL | PRO LEAGUE",
+          "title": "TSL | ONE Cup Brasil",
           "year": 2018,
           "major": false,
           "source": "owner-confirmed"
@@ -22963,7 +22978,7 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2018:tslproleague",
-          "title": "TSL | PRO LEAGUE",
+          "title": "TSL | ONE Cup Brasil",
           "year": 2018,
           "teamId": "pentaesports2018",
           "team": "PENTA eSports 2018",
@@ -23286,7 +23301,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2018:tslproleague",
-          "title": "TSL | PRO LEAGUE",
+          "title": "TSL | ONE Cup Brasil",
           "year": 2018,
           "teamId": "pentaesports2018",
           "team": "PENTA eSports 2018",
@@ -23336,7 +23351,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2018:tslproleague",
-          "title": "TSL | PRO LEAGUE",
+          "title": "TSL | ONE Cup Brasil",
           "year": 2018,
           "major": false,
           "source": "owner-confirmed"
@@ -25466,6 +25481,13 @@ window.HBSTV_DATABASE = {
         {
           "id": "2018:tslmajorcup",
           "title": "TSL | MAJOR CUP",
+          "year": 2018,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2018:tslproleague",
+          "title": "TSL | ONE Cup Brasil",
           "year": 2018,
           "major": false,
           "source": "owner-confirmed"
@@ -33940,7 +33962,7 @@ window.HBSTV_DATABASE = {
     },
     {
       "id": "2018:tslproleague",
-      "title": "TSL | PRO LEAGUE",
+      "title": "TSL | ONE Cup Brasil",
       "year": 2018,
       "organizer": "TSL",
       "major": false,
@@ -33964,16 +33986,21 @@ window.HBSTV_DATABASE = {
         "strong",
         "4kkp",
         "gury",
-        "monster"
+        "theuzz",
+        "daryl"
       ],
       "sources": [
         "owner-confirmed"
       ],
       "notes": [
         "Título e escalação informados pelo responsável pelo site.",
+        "Final: PENTA vs WINX",
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
-      "images": [],
+      "images": [
+        "assets/archive/tsl-one-cup-2018-final.png",
+        "assets/archive/tsl-one-cup-2018-nauts.png"
+      ],
       "mvs": [],
       "tier": "S"
     },
@@ -46107,7 +46134,7 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2018:tslproleague",
-          "title": "TSL | PRO LEAGUE",
+          "title": "TSL | ONE Cup Brasil",
           "year": 2018,
           "source": "owner-confirmed",
           "sourceNote": "Título e escalação informados pelo responsável pelo site.",

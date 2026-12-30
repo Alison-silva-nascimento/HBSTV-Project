@@ -23,7 +23,7 @@ function normalizeTitle(title, year, reviewed = true) {
     '2023:LCB': {championship:'summerchampionship', summerchampioship:'summerchampionship'},
     '2023:BSC': {brazilianstormcup:'brazilstormcup',bsccupseason2tier2:'brazilstormcup'},
     '2023:XMS': {leaguecup:'masters'},
-    '2018:TSL': {cbbs: 'cbbs20'},
+    '2018:TSL': {cbbs: 'cbbs20', proleague: 'onecupbrasil'},
     '2019:GSE': {toc: 'toc30', majorextrememasters: 'brasilextrememastersmajor', extrememastersmajor: 'brasilextrememastersmajor',
       tour2: 'tourii', tuesseason1: 'tuesseasonone', hardnessproleague: 'hplseason3', gplseason2: 'hplseason2', hardnessproleagueseason2: 'hplseason2'},
     '2022:LLP': {strikeone:'strikeoneseason3',strikeoneseasonfive: 'strikeoneseason3', strikeoneseason5: 'strikeoneseason3'},

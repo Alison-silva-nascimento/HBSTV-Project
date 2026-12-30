@@ -16,6 +16,8 @@ for (const row of confirmedTournaments) {
   const existing = events.get(row.id);
   const e = existing || event({ id: row.id, title: row.title, year: row.year });
   if (row.title) e.title = row.title;
+  if (row.final) e.notes.push('Final: ' + row.final);
+  if (row.images) e.images = [...new Set([...e.images, ...row.images])];
   if (row.tier) e.tier = row.tier;
   if (!e.sources.includes('owner-confirmed')) e.sources.push('owner-confirmed');
   if (row.mvp || row.evps || row.mvs) e.notes.push('Premiações individuais confirmadas pelo responsável pelo site.');

@@ -4118,6 +4118,20 @@ window.HBSTV_PLAYER_INDEX = {
       "nationality": "BR"
     },
     {
+      "id": "daryl",
+      "name": "DaryL",
+      "aliases": [
+        "DaryL"
+      ],
+      "realNames": [],
+      "teams": [],
+      "titles": [],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
       "id": "daster",
       "name": "Daster",
       "aliases": [
@@ -10854,8 +10868,7 @@ window.HBSTV_PLAYER_INDEX = {
       "id": "monster",
       "name": "MonsteR",
       "aliases": [
-        "MonsteR",
-        "Monster"
+        "MonsteR"
       ],
       "realNames": [],
       "teams": [],

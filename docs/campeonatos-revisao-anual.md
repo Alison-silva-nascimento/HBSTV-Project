@@ -32,7 +32,7 @@ Os elencos de XMS Masters 2023 e LCB Masters Season 2 2021 foram confirmados.
 | TSL \| MAJOR PREMIERE | RAZER | Tier S+ | `major:ba4b48dba7cb6e5526a7` |
 | TSL \| MAJOR PREMIERE 2.0 | GC 2018 | Tier S+ | `major:188f48896736e07cbe4d` |
 | TSL \| MUNDIAL 2018 | SELEÇÃO BR 2018 | Tier S | `2018:tslmundial` |
-| TSL \| PRO LEAGUE | PENTA eSports 2018 | Tier S | `2018:tslproleague` |
+| TSL \| ONE Cup Brasil | PENTA eSports 2018 | Tier S | `2018:tslproleague` |
 
 ## 2019
 
