@@ -34,6 +34,12 @@ for (const row of JSON.parse(fs.readFileSync('research/team-record-corrections.j
   }
 }
 for(const t of teams.values()){t.searchAliases=Object.entries(aliases).filter(([a,label])=>norm(label)===t.id).map(([a])=>a);if(/^gt(2021|2023)$/.test(t.id))t.searchAliases=['gt','legendaryteam',t.id,'legendaryteam'+t.id.slice(2)];if(t.id==='gc2018')t.searchAliases=['gc','gc2018','goblinscheating','goblinscheating2018'];if(t.id==='gc2019')t.searchAliases=['gc','gc2019','goblinscheating','goblinscheating2019','tempstormy','tsy'];t.titles.sort((a,b)=>b.year-a.year||a.title.localeCompare(b.title));t.members.forEach(p=>p.years.sort((a,b)=>b-a));t.members.sort((a,b)=>Math.max(...b.years)-Math.max(...a.years)||a.name.localeCompare(b.name));t.rankings.sort((a,b)=>b.year-a.year);}
+const infinity = teams.get('teaminfinity');
+const ntc = teams.get('ntc');
+const ntcTitles = new Set(['2021:gsemasters', '2021:lcbproleague', '2021:pnlpeninsulacup']);
+ntc.titles.push(...infinity.titles.filter(title => ntcTitles.has(title.id)));
+infinity.titles = infinity.titles.filter(title => !ntcTitles.has(title.id));
+ntc.members = ntc.members.filter(member => member.id !== 'rn');
 if(teams.has("iklegends"))teams.get("iklegends").name="IK";
 for(const t of teams.values())for(const r of t.titles)if(r.rosterSourceImage==="assets/archive/188f48896736e07cbe4d.jpeg")r.roster=r.roster.filter(n=>!/^hard(zera)?$/i.test(n));
 for(const t of teams.values())for(const r of t.titles)if(r.rosterSourceImage==="assets/archive/7713f3c1b8fa50d7e849.jpeg")r.title="GSE | Brasil Extreme Masters MAJOR";
@@ -52,6 +58,10 @@ if (teams.has('csl')) teams.get('csl').logo = {src:'assets/csl-logo.png', crop:{
 if (teams.has('kc')) teams.get('kc').logo = {src:'assets/kc-logo.png', crop:{x:0,y:0,w:1,h:1}};
 if (teams.has('d2w')) teams.get('d2w').logo = {src:'assets/d2w-logo.png', crop:{x:0,y:0,w:1,h:1}};
 if (teams.has('pure')) teams.get('pure').logo = {src:'assets/pure-logo.png', crop:{x:0,y:0,w:1,h:1}};
+const systemMouse = teams.get('systemmouse');
+systemMouse.aliases.push('SYM');
+systemMouse.searchAliases.push('sym');
+systemMouse.logo = {src:'assets/system-mouse-logo.jpeg', crop:{x:0,y:0,w:1,h:1}};
 if (teams.has('00')) teams.get('00').logo = {src:'assets/00-logo.png', crop:{x:0,y:0,w:1,h:1}};
 if (teams.has('ntc')) teams.get('ntc').logo = {src:'assets/ntc-logo.svg', crop:{x:0,y:0,w:1,h:1}};
 if (teams.has('sx')) teams.get('sx').logo = {src:'assets/sx-logo.png', crop:{x:0,y:0,w:1,h:1}};
@@ -72,6 +82,7 @@ const goblinsTitles = goblins2019.titles.filter(title => title.major || title ==
 const stormy = {
   id: 'tsy2019',
   name: 'TSY',
+  seasonLineup: {year: 2019, players: ['amz', 'RN', 'SanSey', 'Ryota', 'WhezZ', 'FeeH', 'SicK', 'DrakeN']},
   aliases: ['Temp Stormy', 'TSY', 'Temp Stormy / GC 2019', 'Temp Stormy / Goblins Cheating'],
   searchAliases: ['tempstormy', 'tsy', 'tsy2019'],
   titles: goblins2019.titles.filter(title => !goblinsTitles.includes(title)),

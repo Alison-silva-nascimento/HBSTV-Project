@@ -1,8 +1,69 @@
 [
   {
+    "team": "System Mouse",
+    "titles": [],
+    "players": ["Michel", "Hard", "Misuuta", "Daster", "RaulBigode", "CheapRain", "Casta", "PKS"],
+    "source": "Elenco confirmado pelo responsável pelo site. Temporada não informada."
+  },
+  {
+    "team": "NTC",
+    "year": 2021,
+    "titles": [],
+    "players": [
+      "ShelzZ",
+      "ScreaM",
+      "Ryota",
+      "c0njure",
+      "zenn",
+      "Nescau",
+      "Gah",
+      "FugLY"
+    ],
+    "seasonLineup": true,
+    "source": "Elenco confirmado pelo responsável pelo site."
+  },
+  {
+    "team": "Team Infinity",
+    "year": 2021,
+    "titles": [],
+    "players": [
+      "ShelzZ",
+      "ScreaM",
+      "Ryota",
+      "c0njure",
+      "RN",
+      "zenn",
+      "Helix",
+      "inovate",
+      "FugLY"
+    ],
+    "seasonLineup": true,
+    "source": "Elenco confirmado pelo responsável pelo site."
+  },
+  {
+    "team": "RZ",
+    "year": 2023,
+    "titles": [
+      "FX | Copa FX"
+    ],
+    "players": [
+      "4i20",
+      "Dollyn",
+      "Tamashi",
+      "NIKO",
+      "Salem",
+      "T10",
+      "Vncx"
+    ],
+    "rosterConfirmed": true,
+    "source": "Campeã e elenco confirmados pelo responsável pelo site."
+  },
+  {
     "team": "SDP Interlude",
     "year": 2024,
-    "titles": ["GS | Copa dos Campeões"],
+    "titles": [
+      "GS | Copa dos Campeões"
+    ],
     "players": [],
     "rosterConfirmed": false,
     "source": "Campeã confirmada pelo responsável pelo site. Elenco da edição a confirmar."
@@ -11,7 +72,16 @@
     "team": "IK Legends",
     "year": 2025,
     "titles": [],
-    "players": ["Insani", "ZDR", "Marvywn", "Tabsenn", "Neguin", "c0njure", "Lucky", "Jeff"],
+    "players": [
+      "Insani",
+      "ZDR",
+      "Marvywn",
+      "Tabsenn",
+      "Neguin",
+      "c0njure",
+      "Lucky",
+      "Jeff"
+    ],
     "seasonLineup": true,
     "source": "Elenco do perfil confirmado pelo responsável pelo site."
   },
@@ -38,8 +108,16 @@
   {
     "team": "VE",
     "year": 2020,
-    "titles": ["GSE | TUES CUP 2020"],
-    "players": ["Ryota", "SharP", "Oskar", "ZenK", "Force"],
+    "titles": [
+      "GSE | TUES CUP 2020"
+    ],
+    "players": [
+      "Ryota",
+      "SharP",
+      "Oskar",
+      "ZenK",
+      "Force"
+    ],
     "source": "Campeã e elenco confirmados pelo responsável pelo site.",
     "exclusiveWinner": true,
     "rosterConfirmed": true
@@ -172,7 +250,17 @@
       "TSL | SMACK",
       "TSL | SEASON ONE"
     ],
-    "players": [],
+    "players": [
+      "4i20",
+      "NIKO",
+      "4kkp",
+      "Valknut",
+      "Alfa",
+      "zenn",
+      "Vncx",
+      "Ezeq"
+    ],
+    "seasonLineup": true,
     "rosterConfirmed": false,
     "source": "Títulos da GT em 2021 confirmados pelo responsável pelo site."
   },
@@ -343,7 +431,20 @@
     "team": "FNX",
     "year": 2023,
     "titles": [],
-    "players": ["Gah", "Misuuta", "Seven", "Almeida", "c0njure", "ry0ta", "FugLY", "Ezeq", "Jhou", "Doria", "NIKO", "Raku"],
+    "players": [
+      "Gah",
+      "Misuuta",
+      "Seven",
+      "Almeida",
+      "c0njure",
+      "ry0ta",
+      "FugLY",
+      "Ezeq",
+      "Jhou",
+      "Doria",
+      "NIKO",
+      "Raku"
+    ],
     "seasonLineup": true,
     "source": "Elenco principal da FNX em 2023 corrigido pelo responsável pelo site."
   },
@@ -684,24 +785,55 @@
   {
     "team": "SKL",
     "year": 2022,
-    "titles": ["SEL | Tournoment Season 2"],
-    "players": ["bondrewd", "trex", "tenz", "exotic", "kunta"],
+    "titles": [
+      "SEL | Tournoment Season 2"
+    ],
+    "players": [
+      "bondrewd",
+      "trex",
+      "tenz",
+      "exotic",
+      "kunta"
+    ],
     "rosterConfirmed": true,
     "source": "Campeã e elenco da SEL Season 2 de 2022 confirmados pelo responsável pelo site."
   },
   {
     "team": "LESS",
     "year": 2026,
-    "titles": ["BCN | Strike Cup 2026"],
-    "players": ["Invoke", "Tabsenn", "ZDR", "c0njure", "Salty", "Marvywn", "timeless", "VAT", "hawkeye"],
+    "titles": [
+      "BCN | Strike Cup 2026"
+    ],
+    "players": [
+      "Invoke",
+      "Tabsenn",
+      "ZDR",
+      "c0njure",
+      "Salty",
+      "Marvywn",
+      "timeless",
+      "VAT",
+      "hawkeye"
+    ],
     "rosterConfirmed": true,
     "source": "Campeã e elenco da BCN Strike Cup 2026 informados pelo responsável pelo site."
   },
   {
     "team": "LESS",
     "year": 2026,
-    "titles": ["StrikeHub | Masters 2026"],
-    "players": ["Tabsenn", "c0njure", "Salty", "Invoke", "ZDR", "VAT", "Marvywn", "Hawkeye"],
+    "titles": [
+      "StrikeHub | Masters 2026"
+    ],
+    "players": [
+      "Tabsenn",
+      "c0njure",
+      "Salty",
+      "Invoke",
+      "ZDR",
+      "VAT",
+      "Marvywn",
+      "Hawkeye"
+    ],
     "rosterConfirmed": true,
     "source": "Campeã e elenco da StrikeHub Masters 2026 informados pelo responsável pelo site."
   },
@@ -821,12 +953,55 @@
   {
     "team": "G3X",
     "year": 2023,
-    "titles": ["BSC | BSC CUP Season 2 - Tier 2"],
-    "players": ["Emize", "Tabsenn", "Alfa", "Yunna", "Brizado", "FooXy", "Rez"],
+    "titles": [
+      "BSC | BSC CUP Season 2 - Tier 2"
+    ],
+    "players": [
+      "Emize",
+      "Tabsenn",
+      "Alfa",
+      "Yunna",
+      "Brizado",
+      "FooXy",
+      "Rez"
+    ],
     "rosterConfirmed": true,
     "source": "Campeã e elenco informados pelo responsável pelo site."
+  },
+  {
+    "team": "ENCE",
+    "year": 2022,
+    "titles": [
+      "SUVOH | Revelations Cup"
+    ],
+    "players": [
+      "Gah",
+      "Bordon",
+      "rbz",
+      "Nezuko",
+      "zunhn"
+    ],
+    "rosterConfirmed": true,
+    "source": "Campeã e elenco confirmados pelo responsável."
+  },
+  {
+    "team": "GT 2021",
+    "year": 2021,
+    "titles": [
+      "LCB | Masters Season 2"
+    ],
+    "players": [],
+    "rosterConfirmed": false,
+    "source": "Campeã confirmada pelo responsável. Elenco da edição a confirmar."
+  },
+  {
+    "team": "PURE",
+    "year": 2023,
+    "titles": [
+      "XMS | Masters 2023"
+    ],
+    "players": [],
+    "rosterConfirmed": false,
+    "source": "Campeã confirmada pelo responsável. A lista anual não confirma a escalação da edição."
   }
-  ,{"team":"ENCE","year":2022,"titles":["SUVOH | Revelations Cup"],"players":["Gah","Bordon","rbz","Nezuko","zunhn"],"rosterConfirmed":true,"source":"Campeã e elenco confirmados pelo responsável."}
-  ,{"team":"GT 2021","year":2021,"titles":["LCB | Masters Season 2"],"players":[],"rosterConfirmed":false,"source":"Campeã confirmada pelo responsável. Elenco da edição a confirmar."}
-  ,{"team":"PURE","year":2023,"titles":["XMS | Masters 2023"],"players":[],"rosterConfirmed":false,"source":"Campeã confirmada pelo responsável. A lista anual não confirma a escalação da edição."}
 ]

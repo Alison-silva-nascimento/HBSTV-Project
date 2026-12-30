@@ -11,7 +11,8 @@
     "realName": "Felipe"
   },
   "sick": {
-    "name": "Sick"
+    "name": "SicK",
+    "nationality": "AR"
   },
   "fabri": {
     "name": "Fabri",
@@ -392,7 +393,8 @@
     "nationality": "BR"
   },
   "michel": {
-    "name": "Michel",
+    "name": "Stonzada",
+    "realName": "Michel",
     "nationality": "BR"
   },
   "mouss": {

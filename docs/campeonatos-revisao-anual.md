@@ -7,8 +7,8 @@ O elenco campeão completo de XMS Masters 2023 e de LCB Masters Season 2 2021 ai
 | Tier | Fichas |
 | --- | ---: |
 | S+ | 15 |
-| S | 96 |
-| 1 | 20 |
+| S | 97 |
+| 1 | 21 |
 | 2 | 8 |
 
 ## 2017
@@ -38,6 +38,7 @@ O elenco campeão completo de XMS Masters 2023 e de LCB Masters Season 2 2021 ai
 
 | Campeonato | Campeã | Tier | ID |
 | --- | --- | --- | --- |
+| GSE \| Brasil Extreme Masters Legends Stage | GC 2019 | Tier S | `2019:gsebrasilextrememasterslegendsstage` |
 | GSE \| Brasil Extreme Masters MAJOR | GC 2019 | Tier S+ | `major:7713f3c1b8fa50d7e849` |
 | GSE \| Evolution Championship I | CSR 2019 | Tier S | `2019:gseevolutionchampionshipi` |
 | GSE \| Evolution Championship II | GO | Tier S | `2019:gseevolutionchampionshipii` |
@@ -93,12 +94,12 @@ O elenco campeão completo de XMS Masters 2023 e de LCB Masters Season 2 2021 ai
 | CLUTCHERS \| SEASON ONE | LUVV | Tier 1 | `2021:clutcherssone` |
 | CP \| Champions PREMIER - Tier 2 | TRS | Tier 2 | `2021:cpchampionspremiertier2` |
 | GLBS \| GAME LEAGUE | GT 2021 | Tier 1 | `2021:glbsgameleague` |
-| GSE \| Masters Inverno | Team Infinity | Tier S | `2021:gsemasters` |
+| GSE \| Masters Inverno | NTC | Tier S | `2021:gsemasters` |
 | LCB \| Masters | Team Infinity | Tier S | `2021:lcbmasters` |
 | LCB \| Masters Season 2 | GT 2021 | Tier S | `2021:lcbmasterss2` |
-| LCB \| Pro League | Team Infinity | Tier S | `2021:lcbproleague` |
+| LCB \| Pro League | NTC | Tier S | `2021:lcbproleague` |
 | LHA \| Mundial 2021 | SELEÇÃO BR 2021 | Tier S | `2021:mundial` |
-| PNL \| Peninsula Cup | Team Infinity | Tier 1 | `2021:pnlpeninsulacup` |
+| PNL \| Peninsula Cup | NTC | Tier 1 | `2021:pnlpeninsulacup` |
 | RISE LEADERS \| SEASON ONE | LUVV | Tier 1 | `2021:riseleaderssone` |
 | SUVOH \| LOFTUS CUP S2 | LUVV | Tier S | `2021:suvohloftuscups2` |
 | SUVOH \| LOFTUS CUP S3 | CSL | Tier S | `2021:suvohloftuscups3` |
@@ -123,6 +124,7 @@ O elenco campeão completo de XMS Masters 2023 e de LCB Masters Season 2 2021 ai
 
 | Campeonato | Campeã | Tier | ID |
 | --- | --- | --- | --- |
+| FX \| Copa FX | CONTROL Z | Tier 1 | `2023:fxcopafx` |
 | BSC \| Brazil Storm Cup | G3X | Tier 2 | `2023:bscbsccups2tier2` |
 | ESC \| Libertadores | Chaos | Tier 1 | `2023:esclibertadores` |
 | G3X \| CUP SEASON 2 2023 | CONTROL Z | Tier 1 | `2023:g3xcups2` |

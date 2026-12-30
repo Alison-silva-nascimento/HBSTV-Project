@@ -3040,7 +3040,8 @@ window.HBSTV_TEAMS = [
           2021
         ],
         "sources": [
-          "major-history"
+          "major-history",
+          "Títulos da GT em 2021 confirmados pelo responsável pelo site."
         ]
       },
       {
@@ -3050,7 +3051,8 @@ window.HBSTV_TEAMS = [
           2021
         ],
         "sources": [
-          "Passagem pela GT 2021 confirmada pelo proprietário do site."
+          "Passagem pela GT 2021 confirmada pelo proprietário do site.",
+          "Títulos da GT em 2021 confirmados pelo responsável pelo site."
         ]
       },
       {
@@ -3060,7 +3062,8 @@ window.HBSTV_TEAMS = [
           2021
         ],
         "sources": [
-          "major-history"
+          "major-history",
+          "Títulos da GT em 2021 confirmados pelo responsável pelo site."
         ]
       },
       {
@@ -3070,7 +3073,8 @@ window.HBSTV_TEAMS = [
           2021
         ],
         "sources": [
-          "major-history"
+          "major-history",
+          "Títulos da GT em 2021 confirmados pelo responsável pelo site."
         ]
       },
       {
@@ -3090,7 +3094,8 @@ window.HBSTV_TEAMS = [
           2021
         ],
         "sources": [
-          "major-history"
+          "major-history",
+          "Títulos da GT em 2021 confirmados pelo responsável pelo site."
         ]
       },
       {
@@ -3100,7 +3105,18 @@ window.HBSTV_TEAMS = [
           2021
         ],
         "sources": [
-          "major-history"
+          "major-history",
+          "Títulos da GT em 2021 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "vncx",
+        "name": "Vncx",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "Títulos da GT em 2021 confirmados pelo responsável pelo site."
         ]
       },
       {
@@ -3110,7 +3126,8 @@ window.HBSTV_TEAMS = [
           2021
         ],
         "sources": [
-          "major-history"
+          "major-history",
+          "Títulos da GT em 2021 confirmados pelo responsável pelo site."
         ]
       }
     ],
@@ -3128,6 +3145,19 @@ window.HBSTV_TEAMS = [
         "w": 0.1774960380348653,
         "h": 0.15620641562064155
       }
+    },
+    "seasonLineup": {
+      "year": 2021,
+      "players": [
+        "4i20",
+        "NIKO",
+        "4kkp",
+        "Valknut",
+        "Alfa",
+        "zenn",
+        "Vncx",
+        "Ezeq"
+      ]
     },
     "searchAliases": [
       "gt",
@@ -4086,453 +4116,6 @@ window.HBSTV_TEAMS = [
     "captainId": "jhou"
   },
   {
-    "id": "teaminfinity",
-    "name": "Team Infinity",
-    "aliases": [
-      "INFINITY",
-      "Team Infinity"
-    ],
-    "titles": [
-      {
-        "id": "2021:gsemasters",
-        "title": "GSE | Masters Inverno",
-        "year": 2021,
-        "source": "top-1-teams-of-years",
-        "major": false,
-        "roster": [],
-        "summary": true
-      },
-      {
-        "id": "2021:lcbmasters",
-        "title": "LCB Masters",
-        "year": 2021,
-        "source": "top-1-teams-of-years",
-        "major": false,
-        "roster": [],
-        "summary": true
-      },
-      {
-        "id": "2021:lcbproleague",
-        "title": "LCB Pro League",
-        "year": 2021,
-        "source": "top-1-teams-of-years",
-        "major": false,
-        "roster": [],
-        "summary": true
-      },
-      {
-        "id": "2021:pnlpeninsulacup",
-        "title": "PNL Peninsula Cup",
-        "year": 2021,
-        "source": "top-1-teams-of-years",
-        "major": false,
-        "roster": [],
-        "summary": true
-      },
-      {
-        "id": "major:007759b02a7d7543b0a1",
-        "title": "SUVOH | MAJOR",
-        "year": 2021,
-        "source": "major-history",
-        "major": true,
-        "roster": [
-          "ShelzZ",
-          "RyOta",
-          "rN",
-          "ScreaM",
-          "Conjure",
-          "Fugly",
-          "Helix",
-          "inovate"
-        ],
-        "summary": true,
-        "blocks": [
-          {
-            "type": "heading",
-            "text": "SUVOH | MAJOR [2021]",
-            "level": 4
-          },
-          {
-            "type": "heading",
-            "text": "RANK S | MAJOR [2023]",
-            "level": 4
-          },
-          {
-            "type": "heading",
-            "text": "SUVOH | MAJOR [2021]",
-            "level": 4
-          },
-          {
-            "type": "image",
-            "src": "assets/archive/007759b02a7d7543b0a1.jpeg",
-            "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-02-27%20at%2017.07.44.jpeg/:/cr=t:1.97%25,l:7.26%25,w:84.75%25,h:84.75%25/rs=w:388,cg:true,m",
-            "alt": ""
-          },
-          {
-            "type": "text",
-            "text": "CAMPEÃO [TeaM Infinity]"
-          },
-          {
-            "type": "text",
-            "text": "FINAL [FY Vs GT]"
-          }
-        ],
-        "legacyEventId": "2021:suvohmajor",
-        "rosterSourceImage": "assets/archive/007759b02a7d7543b0a1.jpeg"
-      }
-    ],
-    "members": [
-      {
-        "id": "conjure",
-        "name": "c0njure",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "major-history"
-        ]
-      },
-      {
-        "id": "fugly",
-        "name": "FugLY",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "major-history"
-        ]
-      },
-      {
-        "id": "helix",
-        "name": "Helix",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "major-history"
-        ]
-      },
-      {
-        "id": "inovate",
-        "name": "iNovate",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "major-history"
-        ]
-      },
-      {
-        "id": "rn",
-        "name": "RN",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "major-history"
-        ]
-      },
-      {
-        "id": "ryota",
-        "name": "ry0ta",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "major-history"
-        ]
-      },
-      {
-        "id": "scream",
-        "name": "ScreaM",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "major-history"
-        ]
-      },
-      {
-        "id": "shelzz",
-        "name": "ShelzZ",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "major-history"
-        ]
-      },
-      {
-        "id": "zenn",
-        "name": "zenn",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "top-1-teams-of-years"
-        ]
-      }
-    ],
-    "rankings": [
-      {
-        "year": 2021,
-        "rank": 1
-      }
-    ],
-    "logo": {
-      "src": "assets/archive/fe536df0c4f9d35c5061.jpg",
-      "crop": {
-        "x": 0.05071315372424723,
-        "y": 0.03486750348675035,
-        "w": 0.15847860538827258,
-        "h": 0.1394700139470014
-      }
-    },
-    "searchAliases": [
-      "infinity",
-      "teaminfinity",
-      "fy"
-    ],
-    "captainId": "shelzz"
-  },
-  {
-    "id": "tsy2019",
-    "name": "TSY",
-    "aliases": [
-      "Temp Stormy",
-      "TSY",
-      "Temp Stormy / GC 2019",
-      "Temp Stormy / Goblins Cheating"
-    ],
-    "searchAliases": [
-      "tempstormy",
-      "tsy",
-      "tsy2019"
-    ],
-    "titles": [
-      {
-        "id": "2019:gsehpls3",
-        "title": "GSE | Hardness Pro League Season 3",
-        "year": 2019,
-        "source": "owner-confirmed",
-        "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
-        "manual": true,
-        "major": false,
-        "roster": [
-          "RN",
-          "amz",
-          "WhezZ",
-          "SanSey",
-          "Draken",
-          "ry0ta",
-          "AdreN",
-          "FeeH"
-        ]
-      },
-      {
-        "id": "2019:gseproleague",
-        "title": "GSE | Pro League Season 2",
-        "year": 2019,
-        "source": "owner-confirmed",
-        "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
-        "manual": true,
-        "major": false,
-        "roster": []
-      },
-      {
-        "id": "2019:gsetourii",
-        "title": "GSE | Tour II 2019",
-        "year": 2019,
-        "source": "top-1-teams-of-years",
-        "major": false,
-        "roster": [],
-        "summary": true
-      },
-      {
-        "id": "2019:gsetuessone",
-        "title": "GSE | TUES Season 1",
-        "year": 2019,
-        "source": "owner-confirmed",
-        "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
-        "manual": true,
-        "major": false,
-        "roster": []
-      }
-    ],
-    "members": [
-      {
-        "id": "adren",
-        "name": "AdreN",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "amz",
-        "name": "Amz",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "major-history",
-          "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "draken",
-        "name": "Draken",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "fabri",
-        "name": "Fabri",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years"
-        ]
-      },
-      {
-        "id": "feeh",
-        "name": "FeeH",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "major-history",
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "jhow",
-        "name": "Jhow",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "major-history",
-          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "rn",
-        "name": "RN",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "major-history",
-          "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "ryota",
-        "name": "ry0ta",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "scream",
-        "name": "ScreaM",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years"
-        ]
-      },
-      {
-        "id": "sick",
-        "name": "Sick",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "whezz",
-        "name": "Whezz",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "major-history",
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "xacau",
-        "name": "Xacau",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "major-history"
-        ]
-      },
-      {
-        "id": "sansey",
-        "name": "SanSey",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "owner-confirmed"
-        ]
-      }
-    ],
-    "rankings": [
-      {
-        "year": 2019,
-        "rank": 1
-      }
-    ],
-    "logo": {
-      "src": "assets/archive/11cb7cafd00935923831.jpg",
-      "crop": {
-        "x": 0.027070063694267517,
-        "y": 0.031029619181946404,
-        "w": 0.17834394904458598,
-        "h": 0.15796897038081806
-      }
-    },
-    "captainId": "amz"
-  },
-  {
     "id": "controlz",
     "name": "CONTROL Z",
     "aliases": [
@@ -4746,6 +4329,24 @@ window.HBSTV_TEAMS = [
         ]
       },
       {
+        "id": "2023:fxcopafx",
+        "title": "FX | Copa FX",
+        "year": 2023,
+        "source": "owner-confirmed",
+        "sourceNote": "Campeã e elenco confirmados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "4i20",
+          "Dollyn",
+          "Tamashi",
+          "NIKO",
+          "Salem",
+          "T10",
+          "Vncx"
+        ]
+      },
+      {
         "id": "2023:g3xcups2",
         "title": "G3X | CUP SEASON 2 2023",
         "year": 2023,
@@ -4767,6 +4368,19 @@ window.HBSTV_TEAMS = [
       }
     ],
     "members": [
+      {
+        "id": "4i2o",
+        "name": "4i20",
+        "years": [
+          2024,
+          2023
+        ],
+        "sources": [
+          "Passagem pela RZ em 2024 confirmada pelo responsável pelo site.",
+          "Campeã e elenco confirmados pelo responsável pelo site.",
+          "Título e jogadores confirmados pelo proprietário do site."
+        ]
+      },
       {
         "id": "insani",
         "name": "INSANI",
@@ -4790,16 +4404,6 @@ window.HBSTV_TEAMS = [
       {
         "id": "kzl",
         "name": "KZL",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "events-2024"
-        ]
-      },
-      {
-        "id": "mistery",
-        "name": "mistery",
         "years": [
           2024
         ],
@@ -4836,6 +4440,7 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "events-2024",
+          "Campeã e elenco confirmados pelo responsável pelo site.",
           "Título e jogadores confirmados pelo proprietário do site."
         ]
       },
@@ -4850,6 +4455,19 @@ window.HBSTV_TEAMS = [
         ]
       },
       {
+        "id": "salem",
+        "name": "Salem",
+        "years": [
+          2024,
+          2023
+        ],
+        "sources": [
+          "events-2024",
+          "Campeã e elenco confirmados pelo responsável pelo site.",
+          "Título e jogadores confirmados pelo proprietário do site."
+        ]
+      },
+      {
         "id": "tamashi",
         "name": "tamashi",
         "years": [
@@ -4858,16 +4476,7 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "events-2024",
-          "Título e jogadores confirmados pelo proprietário do site."
-        ]
-      },
-      {
-        "id": "4i2o",
-        "name": "4i20",
-        "years": [
-          2023
-        ],
-        "sources": [
+          "Campeã e elenco confirmados pelo responsável pelo site.",
           "Título e jogadores confirmados pelo proprietário do site."
         ]
       },
@@ -4892,18 +4501,18 @@ window.HBSTV_TEAMS = [
         ]
       },
       {
-        "id": "exotic",
-        "name": "Ex0tic",
+        "id": "dollyn",
+        "name": "Dollyn",
         "years": [
           2023
         ],
         "sources": [
-          "Título e jogadores confirmados pelo proprietário do site."
+          "Campeã e elenco confirmados pelo responsável pelo site."
         ]
       },
       {
-        "id": "salem",
-        "name": "SALEM",
+        "id": "exotic",
+        "name": "Ex0tic",
         "years": [
           2023
         ],
@@ -4918,16 +4527,18 @@ window.HBSTV_TEAMS = [
           2023
         ],
         "sources": [
+          "Campeã e elenco confirmados pelo responsável pelo site.",
           "Título e jogadores confirmados pelo proprietário do site."
         ]
       },
       {
         "id": "vncx",
-        "name": "VNCX",
+        "name": "Vncx",
         "years": [
           2023
         ],
         "sources": [
+          "Campeã e elenco confirmados pelo responsável pelo site.",
           "Título e jogadores confirmados pelo proprietário do site."
         ]
       }
@@ -4952,6 +4563,250 @@ window.HBSTV_TEAMS = [
       "controlz"
     ],
     "captainId": "salem"
+  },
+  {
+    "id": "tsy2019",
+    "name": "TSY",
+    "seasonLineup": {
+      "year": 2019,
+      "players": [
+        "amz",
+        "RN",
+        "SanSey",
+        "Ryota",
+        "WhezZ",
+        "FeeH",
+        "SicK",
+        "DrakeN"
+      ]
+    },
+    "aliases": [
+      "Temp Stormy",
+      "TSY",
+      "Temp Stormy / GC 2019",
+      "Temp Stormy / Goblins Cheating"
+    ],
+    "searchAliases": [
+      "tempstormy",
+      "tsy",
+      "tsy2019"
+    ],
+    "titles": [
+      {
+        "id": "2019:gsehpls3",
+        "title": "GSE | Hardness Pro League Season 3",
+        "year": 2019,
+        "source": "owner-confirmed",
+        "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "RN",
+          "amz",
+          "WhezZ",
+          "SanSey",
+          "Draken",
+          "ry0ta",
+          "AdreN",
+          "FeeH"
+        ]
+      },
+      {
+        "id": "2019:gseproleague",
+        "title": "GSE | Pro League Season 2",
+        "year": 2019,
+        "source": "owner-confirmed",
+        "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": []
+      },
+      {
+        "id": "2019:gsetourii",
+        "title": "GSE | Tour II 2019",
+        "year": 2019,
+        "source": "top-1-teams-of-years",
+        "major": false,
+        "roster": [],
+        "summary": true
+      },
+      {
+        "id": "2019:gsetuessone",
+        "title": "GSE | TUES Season 1",
+        "year": 2019,
+        "source": "owner-confirmed",
+        "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": []
+      }
+    ],
+    "members": [
+      {
+        "id": "adren",
+        "name": "AdreN",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "amz",
+        "name": "Amz",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "major-history",
+          "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "draken",
+        "name": "Draken",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "fabri",
+        "name": "Fabri",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years"
+        ]
+      },
+      {
+        "id": "feeh",
+        "name": "FeeH",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "major-history",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "jhow",
+        "name": "Jhow",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "major-history",
+          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "rn",
+        "name": "RN",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "major-history",
+          "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "ryota",
+        "name": "ry0ta",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "scream",
+        "name": "ScreaM",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years"
+        ]
+      },
+      {
+        "id": "sick",
+        "name": "Sick",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "whezz",
+        "name": "Whezz",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "major-history",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "xacau",
+        "name": "Xacau",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "major-history"
+        ]
+      },
+      {
+        "id": "sansey",
+        "name": "SanSey",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      }
+    ],
+    "rankings": [
+      {
+        "year": 2019,
+        "rank": 1
+      }
+    ],
+    "logo": {
+      "src": "assets/archive/11cb7cafd00935923831.jpg",
+      "crop": {
+        "x": 0.027070063694267517,
+        "y": 0.031029619181946404,
+        "w": 0.17834394904458598,
+        "h": 0.15796897038081806
+      }
+    },
+    "captainId": "amz"
   },
   {
     "id": "fnx",
@@ -5463,16 +5318,6 @@ window.HBSTV_TEAMS = [
         ]
       },
       {
-        "id": "shelzz",
-        "name": "ShelzZ",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "Passagem pela Miracle em 2024 confirmada pelo proprietário do site."
-        ]
-      },
-      {
         "id": "t1o",
         "name": "T10",
         "years": [
@@ -5526,6 +5371,156 @@ window.HBSTV_TEAMS = [
       "mi"
     ],
     "captainId": "tamashi"
+  },
+  {
+    "id": "ntc",
+    "name": "NTC",
+    "aliases": [
+      "NTC"
+    ],
+    "titles": [
+      {
+        "id": "2021:gsemasters",
+        "title": "GSE | Masters Inverno",
+        "year": 2021,
+        "source": "top-1-teams-of-years",
+        "major": false,
+        "roster": [],
+        "summary": true
+      },
+      {
+        "id": "2021:lcbproleague",
+        "title": "LCB Pro League",
+        "year": 2021,
+        "source": "top-1-teams-of-years",
+        "major": false,
+        "roster": [],
+        "summary": true
+      },
+      {
+        "id": "2021:pnlpeninsulacup",
+        "title": "PNL Peninsula Cup",
+        "year": 2021,
+        "source": "top-1-teams-of-years",
+        "major": false,
+        "roster": [],
+        "summary": true
+      }
+    ],
+    "members": [
+      {
+        "id": "conjure",
+        "name": "c0njure",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "Passagem registrada no Hall of Fame. Temporada da equipe confirmada pelo responsável pelo site.",
+          "Elenco confirmado pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "fugly",
+        "name": "FugLY",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "Passagem registrada no Hall of Fame. Temporada da equipe confirmada pelo responsável pelo site.",
+          "Elenco confirmado pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "gah",
+        "name": "Gah",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "Passagem registrada no Hall of Fame. Temporada da equipe confirmada pelo responsável pelo site.",
+          "Elenco confirmado pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "nescau",
+        "name": "Nescau",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "Elenco confirmado pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "ryota",
+        "name": "ry0ta",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "Passagem registrada no Hall of Fame. Temporada da equipe confirmada pelo responsável pelo site.",
+          "Elenco confirmado pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "scream",
+        "name": "ScreaM",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "Passagem registrada no Hall of Fame. Temporada da equipe confirmada pelo responsável pelo site.",
+          "Elenco confirmado pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "shelzz",
+        "name": "ShelzZ",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "Passagem registrada no Hall of Fame. Temporada da equipe confirmada pelo responsável pelo site.",
+          "Elenco confirmado pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "zenn",
+        "name": "zenn",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "Passagem registrada no Hall of Fame. Temporada da equipe confirmada pelo responsável pelo site.",
+          "Elenco confirmado pelo responsável pelo site."
+        ]
+      }
+    ],
+    "rankings": [],
+    "seasonLineup": {
+      "year": 2021,
+      "players": [
+        "ShelzZ",
+        "ScreaM",
+        "Ryota",
+        "c0njure",
+        "zenn",
+        "Nescau",
+        "Gah",
+        "FugLY"
+      ]
+    },
+    "searchAliases": [],
+    "logo": {
+      "src": "assets/ntc-logo.svg",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      }
+    },
+    "captainId": "shelzz"
   },
   {
     "id": "razer",
@@ -8014,6 +8009,261 @@ window.HBSTV_TEAMS = [
     "captainId": "h1o"
   },
   {
+    "id": "gc2019",
+    "name": "GC 2019",
+    "aliases": [
+      "GC 2019",
+      "Goblins Cheating",
+      "GC"
+    ],
+    "titles": [
+      {
+        "id": "2019:gsebrasilextrememasterslegendsstage",
+        "title": "GSE | Brasil Extreme Masters Legends Stage",
+        "year": 2019,
+        "source": "owner-confirmed",
+        "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "RN",
+          "SanSey",
+          "WhezZ",
+          "Amz",
+          "FeeH",
+          "DrakeN",
+          "SicK"
+        ]
+      },
+      {
+        "id": "major:7713f3c1b8fa50d7e849",
+        "title": "GSE | Brasil Extreme Masters MAJOR",
+        "year": 2019,
+        "source": "major-history",
+        "major": true,
+        "roster": [
+          "rN",
+          "Amz",
+          "FeeH",
+          "JhowW",
+          "Sansey",
+          "WhezZ",
+          "XACAU",
+          "NESK"
+        ],
+        "summary": true,
+        "blocks": [
+          {
+            "type": "heading",
+            "text": "GSE | MAJOR [2019]",
+            "level": 4
+          },
+          {
+            "type": "image",
+            "src": "assets/archive/7713f3c1b8fa50d7e849.jpeg",
+            "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-03-01%20at%2010.45.18.jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:388,cg:true",
+            "alt": ""
+          },
+          {
+            "type": "text",
+            "text": "CAMPEÃO [Goblins Cheating]"
+          },
+          {
+            "type": "text",
+            "text": "FINAL [GC Vs VE]"
+          }
+        ],
+        "legacyEventId": "2019:gsebrasilextrememasters",
+        "rosterSourceImage": "assets/archive/7713f3c1b8fa50d7e849.jpeg"
+      }
+    ],
+    "members": [
+      {
+        "id": "amz",
+        "name": "Amz",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "major-history",
+          "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "brizado",
+        "name": "Brizado",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "feeh",
+        "name": "FeeH",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "major-history",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "felps",
+        "name": "Felps",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "hardzera",
+        "name": "Hardzera",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "jhow",
+        "name": "Jhow",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "major-history",
+          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "nesk",
+        "name": "NESK",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "major-history"
+        ]
+      },
+      {
+        "id": "rn",
+        "name": "RN",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "major-history",
+          "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "sansey",
+        "name": "Sansey",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "major-history",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "sick",
+        "name": "Sick",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "vamp",
+        "name": "Vamp",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "whezz",
+        "name": "Whezz",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "major-history",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "xacau",
+        "name": "Xacau",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "major-history"
+        ]
+      },
+      {
+        "id": "zori",
+        "name": "Zori",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "draken",
+        "name": "DrakeN",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      }
+    ],
+    "rankings": [],
+    "logo": {
+      "src": "assets/archive/450cbb3f1a617981795b.jpg",
+      "crop": {
+        "x": 0.16719745222929935,
+        "y": 0.42715700141442714,
+        "w": 0.17834394904458598,
+        "h": 0.15841584158415842
+      }
+    },
+    "searchAliases": [
+      "gc",
+      "gc2019",
+      "goblinscheating",
+      "goblinscheating2019"
+    ],
+    "captainId": "amz"
+  },
+  {
     "id": "go",
     "name": "GO",
     "aliases": [
@@ -9429,6 +9679,219 @@ window.HBSTV_TEAMS = [
       "sv",
       "svicious"
     ]
+  },
+  {
+    "id": "teaminfinity",
+    "name": "Team Infinity",
+    "aliases": [
+      "INFINITY",
+      "Team Infinity"
+    ],
+    "titles": [
+      {
+        "id": "2021:lcbmasters",
+        "title": "LCB Masters",
+        "year": 2021,
+        "source": "top-1-teams-of-years",
+        "major": false,
+        "roster": [],
+        "summary": true
+      },
+      {
+        "id": "major:007759b02a7d7543b0a1",
+        "title": "SUVOH | MAJOR",
+        "year": 2021,
+        "source": "major-history",
+        "major": true,
+        "roster": [
+          "ShelzZ",
+          "RyOta",
+          "rN",
+          "ScreaM",
+          "Conjure",
+          "Fugly",
+          "Helix",
+          "inovate"
+        ],
+        "summary": true,
+        "blocks": [
+          {
+            "type": "heading",
+            "text": "SUVOH | MAJOR [2021]",
+            "level": 4
+          },
+          {
+            "type": "heading",
+            "text": "RANK S | MAJOR [2023]",
+            "level": 4
+          },
+          {
+            "type": "heading",
+            "text": "SUVOH | MAJOR [2021]",
+            "level": 4
+          },
+          {
+            "type": "image",
+            "src": "assets/archive/007759b02a7d7543b0a1.jpeg",
+            "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-02-27%20at%2017.07.44.jpeg/:/cr=t:1.97%25,l:7.26%25,w:84.75%25,h:84.75%25/rs=w:388,cg:true,m",
+            "alt": ""
+          },
+          {
+            "type": "text",
+            "text": "CAMPEÃO [TeaM Infinity]"
+          },
+          {
+            "type": "text",
+            "text": "FINAL [FY Vs GT]"
+          }
+        ],
+        "legacyEventId": "2021:suvohmajor",
+        "rosterSourceImage": "assets/archive/007759b02a7d7543b0a1.jpeg"
+      }
+    ],
+    "members": [
+      {
+        "id": "conjure",
+        "name": "c0njure",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "major-history",
+          "Elenco confirmado pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "fugly",
+        "name": "FugLY",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "major-history",
+          "Elenco confirmado pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "helix",
+        "name": "Helix",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "major-history",
+          "Elenco confirmado pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "inovate",
+        "name": "iNovate",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "major-history",
+          "Elenco confirmado pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "rn",
+        "name": "RN",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "major-history",
+          "Elenco confirmado pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "ryota",
+        "name": "ry0ta",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "major-history",
+          "Elenco confirmado pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "scream",
+        "name": "ScreaM",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "major-history",
+          "Elenco confirmado pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "shelzz",
+        "name": "ShelzZ",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "major-history",
+          "Elenco confirmado pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "zenn",
+        "name": "zenn",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "Elenco confirmado pelo responsável pelo site."
+        ]
+      }
+    ],
+    "rankings": [
+      {
+        "year": 2021,
+        "rank": 1
+      }
+    ],
+    "logo": {
+      "src": "assets/archive/fe536df0c4f9d35c5061.jpg",
+      "crop": {
+        "x": 0.05071315372424723,
+        "y": 0.03486750348675035,
+        "w": 0.15847860538827258,
+        "h": 0.1394700139470014
+      }
+    },
+    "seasonLineup": {
+      "year": 2021,
+      "players": [
+        "ShelzZ",
+        "ScreaM",
+        "Ryota",
+        "c0njure",
+        "RN",
+        "zenn",
+        "Helix",
+        "inovate",
+        "FugLY"
+      ]
+    },
+    "searchAliases": [
+      "infinity",
+      "teaminfinity",
+      "fy"
+    ],
+    "captainId": "shelzz"
   },
   {
     "id": "tecz2019",
@@ -10995,231 +11458,6 @@ window.HBSTV_TEAMS = [
       "goblinscheating",
       "goblinscheating2018"
     ]
-  },
-  {
-    "id": "gc2019",
-    "name": "GC 2019",
-    "aliases": [
-      "GC 2019",
-      "Goblins Cheating",
-      "GC"
-    ],
-    "titles": [
-      {
-        "id": "major:7713f3c1b8fa50d7e849",
-        "title": "GSE | Brasil Extreme Masters MAJOR",
-        "year": 2019,
-        "source": "major-history",
-        "major": true,
-        "roster": [
-          "rN",
-          "Amz",
-          "FeeH",
-          "JhowW",
-          "Sansey",
-          "WhezZ",
-          "XACAU",
-          "NESK"
-        ],
-        "summary": true,
-        "blocks": [
-          {
-            "type": "heading",
-            "text": "GSE | MAJOR [2019]",
-            "level": 4
-          },
-          {
-            "type": "image",
-            "src": "assets/archive/7713f3c1b8fa50d7e849.jpeg",
-            "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-03-01%20at%2010.45.18.jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:388,cg:true",
-            "alt": ""
-          },
-          {
-            "type": "text",
-            "text": "CAMPEÃO [Goblins Cheating]"
-          },
-          {
-            "type": "text",
-            "text": "FINAL [GC Vs VE]"
-          }
-        ],
-        "legacyEventId": "2019:gsebrasilextrememasters",
-        "rosterSourceImage": "assets/archive/7713f3c1b8fa50d7e849.jpeg"
-      }
-    ],
-    "members": [
-      {
-        "id": "amz",
-        "name": "Amz",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "major-history",
-          "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "brizado",
-        "name": "Brizado",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "feeh",
-        "name": "FeeH",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "major-history",
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "felps",
-        "name": "Felps",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "hardzera",
-        "name": "Hardzera",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "jhow",
-        "name": "Jhow",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "major-history",
-          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "nesk",
-        "name": "NESK",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "major-history"
-        ]
-      },
-      {
-        "id": "rn",
-        "name": "RN",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "major-history",
-          "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "sansey",
-        "name": "Sansey",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "major-history"
-        ]
-      },
-      {
-        "id": "sick",
-        "name": "Sick",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "vamp",
-        "name": "Vamp",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "whezz",
-        "name": "Whezz",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "major-history",
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "xacau",
-        "name": "Xacau",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "major-history"
-        ]
-      },
-      {
-        "id": "zori",
-        "name": "Zori",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
-        ]
-      }
-    ],
-    "rankings": [],
-    "logo": {
-      "src": "assets/archive/450cbb3f1a617981795b.jpg",
-      "crop": {
-        "x": 0.16719745222929935,
-        "y": 0.42715700141442714,
-        "w": 0.17834394904458598,
-        "h": 0.15841584158415842
-      }
-    },
-    "searchAliases": [
-      "gc",
-      "gc2019",
-      "goblinscheating",
-      "goblinscheating2019"
-    ],
-    "captainId": "amz"
   },
   {
     "id": "i2n",
@@ -13864,98 +14102,6 @@ window.HBSTV_TEAMS = [
     "searchAliases": []
   },
   {
-    "id": "ntc",
-    "name": "NTC",
-    "aliases": [
-      "NTC"
-    ],
-    "titles": [],
-    "members": [
-      {
-        "id": "conjure",
-        "name": "c0njure",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "Passagem registrada no Hall of Fame. Temporada da equipe confirmada pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "fugly",
-        "name": "FugLY",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "Passagem registrada no Hall of Fame. Temporada da equipe confirmada pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "gah",
-        "name": "Gah",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "Passagem registrada no Hall of Fame. Temporada da equipe confirmada pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "ryota",
-        "name": "ry0ta",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "Passagem registrada no Hall of Fame. Temporada da equipe confirmada pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "scream",
-        "name": "ScreaM",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "Passagem registrada no Hall of Fame. Temporada da equipe confirmada pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "shelzz",
-        "name": "ShelzZ",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "Passagem registrada no Hall of Fame. Temporada da equipe confirmada pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "zenn",
-        "name": "zenn",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "Passagem registrada no Hall of Fame. Temporada da equipe confirmada pelo responsável pelo site."
-        ]
-      }
-    ],
-    "rankings": [],
-    "searchAliases": [],
-    "logo": {
-      "src": "assets/ntc-logo.svg",
-      "crop": {
-        "x": 0,
-        "y": 0,
-        "w": 1,
-        "h": 1
-      }
-    },
-    "captainId": "shelzz"
-  },
-  {
     "id": "pyro",
     "name": "PYRO",
     "aliases": [
@@ -14240,6 +14386,94 @@ window.HBSTV_TEAMS = [
     ],
     "rankings": [],
     "searchAliases": []
+  },
+  {
+    "id": "systemmouse",
+    "name": "System Mouse",
+    "aliases": [
+      "System Mouse",
+      "SYM"
+    ],
+    "titles": [],
+    "members": [
+      {
+        "id": "casta",
+        "name": "Casta",
+        "years": [],
+        "sources": [
+          "Elenco confirmado pelo responsável pelo site. Temporada não informada."
+        ]
+      },
+      {
+        "id": "cheaprain",
+        "name": "CheapRain",
+        "years": [],
+        "sources": [
+          "Elenco confirmado pelo responsável pelo site. Temporada não informada."
+        ]
+      },
+      {
+        "id": "daster",
+        "name": "Daster",
+        "years": [],
+        "sources": [
+          "Elenco confirmado pelo responsável pelo site. Temporada não informada."
+        ]
+      },
+      {
+        "id": "hardzera",
+        "name": "Hardzera",
+        "years": [],
+        "sources": [
+          "Elenco confirmado pelo responsável pelo site. Temporada não informada."
+        ]
+      },
+      {
+        "id": "michel",
+        "name": "Michel",
+        "years": [],
+        "sources": [
+          "Elenco confirmado pelo responsável pelo site. Temporada não informada."
+        ]
+      },
+      {
+        "id": "misuuta",
+        "name": "Misuuta",
+        "years": [],
+        "sources": [
+          "Elenco confirmado pelo responsável pelo site. Temporada não informada."
+        ]
+      },
+      {
+        "id": "pks",
+        "name": "PKS",
+        "years": [],
+        "sources": [
+          "Elenco confirmado pelo responsável pelo site. Temporada não informada."
+        ]
+      },
+      {
+        "id": "raulbigode",
+        "name": "RaulBigode",
+        "years": [],
+        "sources": [
+          "Elenco confirmado pelo responsável pelo site. Temporada não informada."
+        ]
+      }
+    ],
+    "rankings": [],
+    "searchAliases": [
+      "sym"
+    ],
+    "logo": {
+      "src": "assets/system-mouse-logo.jpeg",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      }
+    }
   },
   {
     "id": "wa",

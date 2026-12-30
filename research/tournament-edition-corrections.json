@@ -1,5 +1,12 @@
 [
   {
+    "id": "2019:gsebrasilextrememasterslegendsstage",
+    "title": "GSE | Brasil Extreme Masters Legends Stage",
+    "year": 2019,
+    "teamId": "gc2019",
+    "roster": ["RN", "SanSey", "WhezZ", "Amz", "FeeH", "DrakeN", "SicK"]
+  },
+  {
     "previousId": "2019:gsehardnessproleagues2",
     "id": "2018:tslhardnessproleagues2",
     "title": "TSL | Hardness Pro League Season 2",

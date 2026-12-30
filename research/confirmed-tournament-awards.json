@@ -1,19 +1,53 @@
 [
   {
+    "id": "2021:tslsone",
+    "year": 2021,
+    "mvp": [
+      "4i20"
+    ],
+    "confirmedRoster": [
+      "4i20",
+      "NIKO",
+      "4kkp",
+      "Valknut",
+      "Alfa",
+      "zenn",
+      "Vncx",
+      "Ezeq"
+    ],
+    "excludedRoster": [
+      "Insani"
+    ]
+  },
+  {
     "id": "2021:lcbmasters",
     "year": 2021,
-    "confirmedRoster": ["c0njure"]
+    "confirmedRoster": [
+      "ShelzZ",
+      "ScreaM",
+      "Ryota",
+      "c0njure",
+      "zenn",
+      "FugLY"
+    ],
+    "excludedRoster": [
+      "4i20",
+      "4kkp",
+      "NIKO",
+      "RN",
+      "Helix",
+      "inovate"
+    ]
   },
   {
     "id": "2023:xmsmasters",
     "year": 2023,
-    "mvp": ["Tabsenn"],
-    "excludedRoster": ["4i20"]
-  },
-  {
-    "id": "2021:gsemasters",
-    "year": 2021,
-    "confirmedRoster": ["4i20"]
+    "mvp": [
+      "Tabsenn"
+    ],
+    "excludedRoster": [
+      "4i20"
+    ]
   },
   {
     "id": "2020:acecup",
@@ -63,6 +97,21 @@
     ],
     "mvs": [
       "c0njure"
+    ],
+    "confirmedRoster": [
+      "ShelzZ",
+      "ScreaM",
+      "Ryota",
+      "c0njure",
+      "zenn",
+      "Nescau",
+      "FugLY"
+    ],
+    "excludedRoster": [
+      "Gah",
+      "RN",
+      "Helix",
+      "inovate"
     ]
   },
   {
@@ -82,12 +131,20 @@
       "c0njure"
     ],
     "excludedRoster": [
+      "Gah",
       "RN",
-      "inovate"
+      "Helix",
+      "inovate",
+      "4i20"
     ],
     "confirmedRoster": [
+      "ShelzZ",
+      "ScreaM",
+      "Ryota",
+      "c0njure",
+      "zenn",
       "Nescau",
-      "zenn"
+      "FugLY"
     ]
   },
   {
@@ -253,8 +310,16 @@
   {
     "id": "2020:gsetuescup",
     "year": 2020,
-    "mvp": ["ry0ta"],
-    "evps": ["SharP", "Oskar", "ScreaM", "Nescau", "Force"]
+    "mvp": [
+      "ry0ta"
+    ],
+    "evps": [
+      "SharP",
+      "Oskar",
+      "ScreaM",
+      "Nescau",
+      "Force"
+    ]
   },
   {
     "id": "2019:gsetuessone",
@@ -454,7 +519,9 @@
   {
     "id": "2020:mawares",
     "year": 2020,
-    "mvp": ["Ry0ta"],
+    "mvp": [
+      "Ry0ta"
+    ],
     "evps": [
       "SharP",
       "RN",
@@ -551,7 +618,9 @@
     "id": "2019:tslnodusleague",
     "title": "TSL | NODUS LEAGUE",
     "year": 2019,
-    "confirmedRoster": ["RN"],
+    "confirmedRoster": [
+      "RN"
+    ],
     "mvp": [
       "Sk4rpier"
     ],
@@ -797,8 +866,16 @@
     "id": "2022:seltournoments2",
     "year": 2022,
     "title": "SEL | Tournoment Season 2",
-    "mvp": ["misuuta"],
-    "evps": ["gah", "t10", "sledge", "exotic", "salsicha"]
+    "mvp": [
+      "misuuta"
+    ],
+    "evps": [
+      "gah",
+      "t10",
+      "sledge",
+      "exotic",
+      "salsicha"
+    ]
   },
   {
     "id": "2021:clutcherssone",
@@ -812,27 +889,49 @@
     "id": "2026:bcnstrikecup",
     "year": 2026,
     "title": "BCN | Strike Cup 2026",
-    "mvp": ["tabsenn"],
-    "evps": ["Choppa", "Invoke", "Akashi", "VAT", "Altair", "Insani", "RN", "bleeding eye"]
+    "mvp": [
+      "tabsenn"
+    ],
+    "evps": [
+      "Choppa",
+      "Invoke",
+      "Akashi",
+      "VAT",
+      "Altair",
+      "Insani",
+      "RN",
+      "bleeding eye"
+    ]
   },
   {
     "id": "2026:strikehubmasters",
     "year": 2026,
     "title": "StrikeHub | Masters 2026",
-    "mvp": ["Invoke"],
-    "evps": ["tabsenn", "ZDR", "T10", "4i20"]
+    "mvp": [
+      "Invoke"
+    ],
+    "evps": [
+      "tabsenn",
+      "ZDR",
+      "T10",
+      "4i20"
+    ]
   },
   {
     "id": "2022:lhatorneiolatino",
     "year": 2022,
     "title": "LHA | Torneio Latino",
-    "mvp": ["Gah"]
+    "mvp": [
+      "Gah"
+    ]
   },
   {
     "id": "2022:esleslcuptier2",
     "year": 2022,
     "title": "ESL | ESL CUP - Tier 2",
-    "mvp": ["Gah"]
+    "mvp": [
+      "Gah"
+    ]
   },
   {
     "id": "2022:llpstrikeonesfive",
@@ -846,8 +945,71 @@
     "id": "2023:bscbsccups2tier2",
     "year": 2023,
     "title": "BSC | BSC CUP Season 2 - Tier 2",
-    "mvp": ["Tabsenn"]
+    "mvp": [
+      "Tabsenn"
+    ]
+  },
+  {
+    "id": "2022:suvohrevelationscup",
+    "year": 2022,
+    "title": "SUVOH | Revelations Cup",
+    "tier": "1",
+    "mvp": [
+      "Gah"
+    ]
+  },
+  {
+    "id": "2021:lcbmasterss2",
+    "year": 2021,
+    "title": "LCB | Masters Season 2",
+    "mvp": [
+      "4i20"
+    ],
+    "confirmedRoster": [
+      "4i20",
+      "4kkp",
+      "Alfa",
+      "Ezeq",
+      "Vncx",
+      "NIKO",
+      "Valknut",
+      "zenn"
+    ],
+    "excludedRoster": [
+      "Insani"
+    ]
+  },
+  {
+    "id": "2021:tslsmack",
+    "year": 2021,
+    "excludedRoster": [
+      "Insani"
+    ]
+  },
+  {
+    "id": "2021:glbsgameleague",
+    "year": 2021,
+    "excludedRoster": [
+      "Insani"
+    ]
+  },
+  {
+    "id": "2021:lcbproleague",
+    "year": 2021,
+    "confirmedRoster": [
+      "ShelzZ",
+      "ScreaM",
+      "Ryota",
+      "c0njure",
+      "zenn",
+      "Nescau",
+      "FugLY"
+    ],
+    "excludedRoster": [
+      "Gah",
+      "RN",
+      "Helix",
+      "inovate"
+    ]
   }
-  ,{"id":"2022:suvohrevelationscup","year":2022,"title":"SUVOH | Revelations Cup","tier":"1","mvp":["Gah"]}
-  ,{"id":"2021:lcbmasterss2","year":2021,"title":"LCB | Masters Season 2","mvp":["4i20"],"confirmedRoster":["4i20"]}
 ]

@@ -22,14 +22,15 @@ function events(rows, kind) {
   });
   return `<div class="gp-titles gp-trophy-gallery gp-award-gallery" aria-label="${esc(kind)}">${cards.join('')}</div>`;
 }
-window.getPlayerTitleRecords = (player, fallback = []) => {
-  const rows = player
-    ? [...new Map([...(player.historicalTitles || []), ...player.titles].map(record => [record.id, record])).values()]
-    : fallback.map(title => ({ title, year: Number(title.match(/20\d{2}/)?.[0]) }));
-  for (const record of player?.seasonTitles || []) {
-    if (!rows.some(title => title.id === record.id)) rows.push(record);
+window.getPlayerTitleRecords = player => {
+  if (!player) return [];
+  const titles = new Map();
+  for (const record of [...(player.historicalTitles || []), ...(player.seasonTitles || []), ...player.titles]) {
+    const edition = window.HBSTV?.event(record.id);
+    if (!edition || titles.get(edition.id)?.teamId && !record.teamId) continue;
+    titles.set(edition.id, {...record, id: edition.id, title: edition.title, year: edition.year, major: edition.major});
   }
-  return rows.sort((a,b) => b.year - a.year);
+  return [...titles.values()].sort((a,b) => b.year - a.year);
 };
 window.getPlayerAwardRecords = (player, kind) => {
  if(!player || !['mvps','evps','mvs'].includes(kind))return [];

@@ -1,6 +1,8 @@
 window.HBSTV_PLAYER_INDEX = {
   "aliases": {
     "420": "4i20",
+    "stonzada": "Michel",
+    "mistery": "Salem",
     "arthur14io": "Arthur14o",
     "jeffin": "Jeff",
     "bigode": "Raul Bigode",
@@ -158,6 +160,14 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "controlz",
+          "name": "CONTROL Z",
+          "years": [
+            2024,
+            2023
+          ]
+        },
+        {
           "id": "miracle",
           "name": "Miracle",
           "years": [
@@ -169,13 +179,6 @@ window.HBSTV_PLAYER_INDEX = {
           "name": "CSL",
           "years": [
             2024
-          ]
-        },
-        {
-          "id": "controlz",
-          "name": "CONTROL Z",
-          "years": [
-            2023
           ]
         },
         {
@@ -320,6 +323,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "CSL",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2023:fxcopafx",
+          "title": "FX | Copa FX",
+          "year": 2023,
+          "teamId": "controlz",
+          "team": "CONTROL Z",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2023:g3xcups2",
@@ -1595,6 +1607,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2019,
           "teamId": "tsy2019",
           "team": "TSY",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsebrasilextrememasterslegendsstage",
+          "title": "GSE | Brasil Extreme Masters Legends Stage",
+          "year": 2019,
+          "teamId": "gc2019",
+          "team": "GC 2019",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -3522,6 +3543,11 @@ window.HBSTV_PLAYER_INDEX = {
           "years": [
             2018
           ]
+        },
+        {
+          "id": "systemmouse",
+          "name": "System Mouse",
+          "years": []
         }
       ],
       "titles": [
@@ -3623,6 +3649,7 @@ window.HBSTV_PLAYER_INDEX = {
         "Jean",
         "Cheaprain",
         "Lucas",
+        "CheapRain",
         "CheapRaiN"
       ],
       "realNames": [
@@ -3649,6 +3676,11 @@ window.HBSTV_PLAYER_INDEX = {
           "years": [
             2024
           ]
+        },
+        {
+          "id": "systemmouse",
+          "name": "System Mouse",
+          "years": []
         }
       ],
       "titles": [
@@ -3996,6 +4028,11 @@ window.HBSTV_PLAYER_INDEX = {
           "years": [
             2019
           ]
+        },
+        {
+          "id": "systemmouse",
+          "name": "System Mouse",
+          "years": []
         }
       ],
       "titles": [
@@ -4256,6 +4293,13 @@ window.HBSTV_PLAYER_INDEX = {
           "years": [
             2024
           ]
+        },
+        {
+          "id": "controlz",
+          "name": "CONTROL Z",
+          "years": [
+            2023
+          ]
         }
       ],
       "titles": [
@@ -4276,6 +4320,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "D2W",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2023:fxcopafx",
+          "title": "FX | Copa FX",
+          "year": 2023,
+          "teamId": "controlz",
+          "team": "CONTROL Z",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -4501,13 +4554,21 @@ window.HBSTV_PLAYER_INDEX = {
       "id": "draken",
       "name": "Draken",
       "aliases": [
-        "Draken"
+        "Draken",
+        "DrakeN"
       ],
       "realNames": [],
       "teams": [
         {
           "id": "tsy2019",
           "name": "TSY",
+          "years": [
+            2019
+          ]
+        },
+        {
+          "id": "gc2019",
+          "name": "GC 2019",
           "years": [
             2019
           ]
@@ -4527,6 +4588,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2019,
           "teamId": "tsy2019",
           "team": "TSY",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsebrasilextrememasterslegendsstage",
+          "title": "GSE | Brasil Extreme Masters Legends Stage",
+          "year": 2019,
+          "teamId": "gc2019",
+          "team": "GC 2019",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -5271,15 +5341,15 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
-          "id": "tecz2019",
-          "name": "TECZ 2019",
+          "id": "gc2019",
+          "name": "GC 2019",
           "years": [
             2019
           ]
         },
         {
-          "id": "gc2019",
-          "name": "GC 2019",
+          "id": "tecz2019",
+          "name": "TECZ 2019",
           "years": [
             2019
           ]
@@ -5296,11 +5366,11 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2019:tslapsleague",
-          "title": "TSL | APS Pro Series 2019",
+          "id": "2019:gsebrasilextrememasterslegendsstage",
+          "title": "GSE | Brasil Extreme Masters Legends Stage",
           "year": 2019,
-          "teamId": "tecz2019",
-          "team": "TECZ 2019",
+          "teamId": "gc2019",
+          "team": "GC 2019",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -5312,6 +5382,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "GC 2019",
           "major": true,
           "source": "major-history"
+        },
+        {
+          "id": "2019:tslapsleague",
+          "title": "TSL | APS Pro Series 2019",
+          "year": 2019,
+          "teamId": "tecz2019",
+          "team": "TECZ 2019",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -6022,10 +6101,10 @@ window.HBSTV_PLAYER_INDEX = {
     },
     {
       "id": "fugly",
-      "name": "Fugly",
+      "name": "FugLY",
       "aliases": [
-        "Fugly",
         "FugLY",
+        "Fugly",
         "FuGLY",
         "fugLY",
         "FUGLY"
@@ -7004,6 +7083,11 @@ window.HBSTV_PLAYER_INDEX = {
           "years": [
             2018
           ]
+        },
+        {
+          "id": "systemmouse",
+          "name": "System Mouse",
+          "years": []
         }
       ],
       "titles": [
@@ -7483,10 +7567,10 @@ window.HBSTV_PLAYER_INDEX = {
     },
     {
       "id": "inovate",
-      "name": "inovate",
+      "name": "iNovate",
       "aliases": [
-        "inovate",
         "iNovate",
+        "inovate",
         "Inovate"
       ],
       "realNames": [],
@@ -10119,39 +10203,6 @@ window.HBSTV_PLAYER_INDEX = {
       "awards": []
     },
     {
-      "id": "michel",
-      "name": "Michel",
-      "aliases": [
-        "robertinha"
-      ],
-      "realNames": [],
-      "teams": [
-        {
-          "id": "sdpinterlude",
-          "name": "SDP Interlude",
-          "years": [
-            2024
-          ]
-        }
-      ],
-      "titles": [
-        {
-          "id": "2024:bcnchallengers",
-          "title": "BCN | CHALLENGERS BRAZIL [TIER S]",
-          "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
-          "major": false,
-          "source": "events-2024"
-        }
-      ],
-      "mvps": [],
-      "evps": [],
-      "rankings": [],
-      "awards": [],
-      "nationality": "BR"
-    },
-    {
       "id": "micho",
       "name": "Micho",
       "aliases": [
@@ -10279,55 +10330,6 @@ window.HBSTV_PLAYER_INDEX = {
       "awards": []
     },
     {
-      "id": "mistery",
-      "name": "mistery",
-      "aliases": [
-        "mistery",
-        "Mistery"
-      ],
-      "realNames": [],
-      "teams": [
-        {
-          "id": "controlz",
-          "name": "CONTROL Z",
-          "years": [
-            2024
-          ]
-        }
-      ],
-      "titles": [
-        {
-          "id": "2024:gzproseriesleagues2",
-          "title": "GAMEZONE | PRO SERIES LEAGUE SEASON 2 [TIER S]",
-          "year": 2024,
-          "teamId": "controlz",
-          "team": "CONTROL Z",
-          "major": false,
-          "source": "events-2024"
-        },
-        {
-          "id": "2024:xmsextrememasters",
-          "title": "XMS | EXTREME MASTERS [TIER S]",
-          "year": 2024,
-          "teamId": "controlz",
-          "team": "CONTROL Z",
-          "major": false,
-          "source": "events-2024"
-        }
-      ],
-      "mvps": [],
-      "evps": [
-        {
-          "id": "2024:bsgchallengersprotour",
-          "title": "BS:G | CHALLENGERS PRO TOUR [TIER S]",
-          "year": 2024,
-          "source": "events-2024"
-        }
-      ],
-      "rankings": [],
-      "awards": []
-    },
-    {
       "id": "misuuta",
       "name": "misuuta",
       "aliases": [
@@ -10378,6 +10380,11 @@ window.HBSTV_PLAYER_INDEX = {
           "years": [
             2023
           ]
+        },
+        {
+          "id": "systemmouse",
+          "name": "System Mouse",
+          "years": []
         }
       ],
       "titles": [
@@ -11022,6 +11029,13 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "teams": [
         {
+          "id": "ntc",
+          "name": "NTC",
+          "years": [
+            2021
+          ]
+        },
+        {
           "id": "selecaobr2020",
           "name": "SELEÇÃO BR 2020",
           "years": [
@@ -11356,6 +11370,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "Miracle",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2023:fxcopafx",
+          "title": "FX | Copa FX",
+          "year": 2023,
+          "teamId": "controlz",
+          "team": "CONTROL Z",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2023:g3xcups2",
@@ -12759,6 +12782,26 @@ window.HBSTV_PLAYER_INDEX = {
       "awards": []
     },
     {
+      "id": "pks",
+      "name": "PKS",
+      "aliases": [
+        "PKS"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "systemmouse",
+          "name": "System Mouse",
+          "years": []
+        }
+      ],
+      "titles": [],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
       "id": "pokpi",
       "name": "pokpi",
       "aliases": [
@@ -13357,6 +13400,11 @@ window.HBSTV_PLAYER_INDEX = {
           "years": [
             2024
           ]
+        },
+        {
+          "id": "systemmouse",
+          "name": "System Mouse",
+          "years": []
         }
       ],
       "titles": [
@@ -13611,15 +13659,15 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
-          "id": "tecz2019",
-          "name": "TECZ 2019",
+          "id": "gc2019",
+          "name": "GC 2019",
           "years": [
             2019
           ]
         },
         {
-          "id": "gc2019",
-          "name": "GC 2019",
+          "id": "tecz2019",
+          "name": "TECZ 2019",
           "years": [
             2019
           ]
@@ -13735,11 +13783,11 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2019:tslforcefield",
-          "title": "TSL | Force Field League 2019",
+          "id": "2019:gsebrasilextrememasterslegendsstage",
+          "title": "GSE | Brasil Extreme Masters Legends Stage",
           "year": 2019,
-          "teamId": "tecz2019",
-          "team": "TECZ 2019",
+          "teamId": "gc2019",
+          "team": "GC 2019",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -13751,6 +13799,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "GC 2019",
           "major": true,
           "source": "major-history"
+        },
+        {
+          "id": "2019:tslforcefield",
+          "title": "TSL | Force Field League 2019",
+          "year": 2019,
+          "teamId": "tecz2019",
+          "team": "TECZ 2019",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [
@@ -14442,6 +14499,8 @@ window.HBSTV_PLAYER_INDEX = {
       "name": "Salem",
       "aliases": [
         "Salem",
+        "mistery",
+        "Mistery",
         "SALEM"
       ],
       "realNames": [],
@@ -14457,6 +14516,7 @@ window.HBSTV_PLAYER_INDEX = {
           "id": "controlz",
           "name": "CONTROL Z",
           "years": [
+            2024,
             2023
           ]
         },
@@ -14479,6 +14539,33 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "events-2025"
         },
         {
+          "id": "2024:gzproseriesleagues2",
+          "title": "GAMEZONE | PRO SERIES LEAGUE SEASON 2 [TIER S]",
+          "year": 2024,
+          "teamId": "controlz",
+          "team": "CONTROL Z",
+          "major": false,
+          "source": "events-2024"
+        },
+        {
+          "id": "2024:xmsextrememasters",
+          "title": "XMS | EXTREME MASTERS [TIER S]",
+          "year": 2024,
+          "teamId": "controlz",
+          "team": "CONTROL Z",
+          "major": false,
+          "source": "events-2024"
+        },
+        {
+          "id": "2023:fxcopafx",
+          "title": "FX | Copa FX",
+          "year": 2023,
+          "teamId": "controlz",
+          "team": "CONTROL Z",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2023:g3xcups2",
           "title": "G3X | CUP SEASON 2 2023",
           "year": 2023,
@@ -14498,7 +14585,14 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "mvps": [],
-      "evps": [],
+      "evps": [
+        {
+          "id": "2024:bsgchallengersprotour",
+          "title": "BS:G | CHALLENGERS PRO TOUR [TIER S]",
+          "year": 2024,
+          "source": "events-2024"
+        }
+      ],
       "rankings": [],
       "awards": []
     },
@@ -14693,6 +14787,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2019,
           "teamId": "tsy2019",
           "team": "TSY",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsebrasilextrememasterslegendsstage",
+          "title": "GSE | Brasil Extreme Masters Legends Stage",
+          "year": 2019,
+          "teamId": "gc2019",
+          "team": "GC 2019",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -15753,13 +15856,6 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
-          "id": "miracle",
-          "name": "Miracle",
-          "years": [
-            2024
-          ]
-        },
-        {
           "id": "vissionary",
           "name": "Vissionary",
           "years": [
@@ -16053,30 +16149,40 @@ window.HBSTV_PLAYER_INDEX = {
     },
     {
       "id": "sick",
-      "name": "Sick",
+      "name": "SicK",
       "aliases": [
+        "SicK",
         "Sick",
-        "SICK",
-        "SicK"
+        "SICK"
       ],
       "realNames": [],
       "teams": [
-        {
-          "id": "tsy2019",
-          "name": "TSY",
-          "years": [
-            2019
-          ]
-        },
         {
           "id": "gc2019",
           "name": "GC 2019",
           "years": [
             2019
           ]
+        },
+        {
+          "id": "tsy2019",
+          "name": "TSY",
+          "years": [
+            2019
+          ]
         }
       ],
-      "titles": [],
+      "titles": [
+        {
+          "id": "2019:gsebrasilextrememasterslegendsstage",
+          "title": "GSE | Brasil Extreme Masters Legends Stage",
+          "year": 2019,
+          "teamId": "gc2019",
+          "team": "GC 2019",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "mvps": [],
       "evps": [
         {
@@ -16104,7 +16210,8 @@ window.HBSTV_PLAYER_INDEX = {
           "sourceImage": "assets/archive/9427c471a43e4f8317c6.png",
           "source": "ak-de-ouro-awards"
         }
-      ]
+      ],
+      "nationality": "AR"
     },
     {
       "id": "sink",
@@ -16512,6 +16619,47 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "ak-de-ouro-awards"
         }
       ]
+    },
+    {
+      "id": "michel",
+      "name": "Stonzada",
+      "aliases": [
+        "robertinha",
+        "Michel"
+      ],
+      "realNames": [
+        "Michel"
+      ],
+      "teams": [
+        {
+          "id": "sdpinterlude",
+          "name": "SDP Interlude",
+          "years": [
+            2024
+          ]
+        },
+        {
+          "id": "systemmouse",
+          "name": "System Mouse",
+          "years": []
+        }
+      ],
+      "titles": [
+        {
+          "id": "2024:bcnchallengers",
+          "title": "BCN | CHALLENGERS BRAZIL [TIER S]",
+          "year": 2024,
+          "teamId": "sdpinterlude",
+          "team": "SDP Interlude",
+          "major": false,
+          "source": "events-2024"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "strong",
@@ -16967,6 +17115,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "Miracle",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2023:fxcopafx",
+          "title": "FX | Copa FX",
+          "year": 2023,
+          "teamId": "controlz",
+          "team": "CONTROL Z",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2023:g3xcups2",
@@ -17637,6 +17794,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "D2W",
           "major": false,
           "source": "events-2023"
+        },
+        {
+          "id": "2023:fxcopafx",
+          "title": "FX | Copa FX",
+          "year": 2023,
+          "teamId": "controlz",
+          "team": "CONTROL Z",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2023:g3xcups2",
@@ -18828,6 +18994,13 @@ window.HBSTV_PLAYER_INDEX = {
           "years": [
             2023
           ]
+        },
+        {
+          "id": "gt2021",
+          "name": "GT 2021",
+          "years": [
+            2021
+          ]
         }
       ],
       "titles": [
@@ -18857,6 +19030,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "Miracle",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2023:fxcopafx",
+          "title": "FX | Copa FX",
+          "year": 2023,
+          "teamId": "controlz",
+          "team": "CONTROL Z",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2023:g3xcups2",
@@ -19146,15 +19328,15 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
-          "id": "tecz2019",
-          "name": "TECZ 2019",
+          "id": "gc2019",
+          "name": "GC 2019",
           "years": [
             2019
           ]
         },
         {
-          "id": "gc2019",
-          "name": "GC 2019",
+          "id": "tecz2019",
+          "name": "TECZ 2019",
           "years": [
             2019
           ]
@@ -19216,6 +19398,24 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         },
         {
+          "id": "2019:gsebrasilextrememasterslegendsstage",
+          "title": "GSE | Brasil Extreme Masters Legends Stage",
+          "year": 2019,
+          "teamId": "gc2019",
+          "team": "GC 2019",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "major:7713f3c1b8fa50d7e849",
+          "title": "GSE | Brasil Extreme Masters MAJOR",
+          "year": 2019,
+          "teamId": "gc2019",
+          "team": "GC 2019",
+          "major": true,
+          "source": "major-history"
+        },
+        {
           "id": "2019:tslapsleague",
           "title": "TSL | APS Pro Series 2019",
           "year": 2019,
@@ -19232,15 +19432,6 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "TECZ 2019",
           "major": false,
           "source": "owner-confirmed"
-        },
-        {
-          "id": "major:7713f3c1b8fa50d7e849",
-          "title": "GSE | Brasil Extreme Masters MAJOR",
-          "year": 2019,
-          "teamId": "gc2019",
-          "team": "GC 2019",
-          "major": true,
-          "source": "major-history"
         }
       ],
       "mvps": [],
@@ -19993,15 +20184,15 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
-          "id": "teaminfinity",
-          "name": "Team Infinity",
+          "id": "ntc",
+          "name": "NTC",
           "years": [
             2021
           ]
         },
         {
-          "id": "ntc",
-          "name": "NTC",
+          "id": "teaminfinity",
+          "name": "Team Infinity",
           "years": [
             2021
           ]
