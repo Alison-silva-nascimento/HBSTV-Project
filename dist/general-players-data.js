@@ -1,6 +1,7 @@
 window.HBSTV_PLAYER_INDEX = {
   "aliases": {
     "420": "4i20",
+    "yuna": "Yunna",
     "trex999": "Trex",
     "stonzada": "Michel",
     "mistery": "Salem",
@@ -18661,6 +18662,11 @@ window.HBSTV_PLAYER_INDEX = {
             2018,
             2017
           ]
+        },
+        {
+          "id": "systemmouse",
+          "name": "System Mouse",
+          "years": []
         }
       ],
       "titles": [
@@ -20179,12 +20185,35 @@ window.HBSTV_PLAYER_INDEX = {
       "nationality": "BR"
     },
     {
-      "id": "yunna",
-      "name": "Yunna",
+      "id": "yummy",
+      "name": "Yummy",
       "aliases": [
-        "Yunna"
+        "Yummy"
       ],
       "realNames": [],
+      "teams": [
+        {
+          "id": "systemmouse",
+          "name": "System Mouse",
+          "years": []
+        }
+      ],
+      "titles": [],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
+      "id": "yunna",
+      "name": "Yuna",
+      "aliases": [
+        "Yunna",
+        "Yuna"
+      ],
+      "realNames": [
+        "Luis"
+      ],
       "teams": [
         {
           "id": "g3x",
@@ -20208,7 +20237,10 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "BR",
+      "retired": false,
+      "active": true
     },
     {
       "id": "zangado",

@@ -67,13 +67,14 @@ export async function accountStatsRequest({request,env,path,readBody,authorize,j
     const player=url.searchParams.get('player');
     if (!players.has(player)) return json({error:'Jogador não encontrado.'},404);
     const {results}=await db.prepare(`
-      SELECT r.payload,r.reviewed_at FROM account_stat_reviews r
+      SELECT r.payload,r.reviewed_at,s.content_type FROM account_stat_reviews r
       JOIN account_stat_submissions s ON s.id=r.submission_id
       WHERE s.player_id=? AND r.status='approved'
       ORDER BY COALESCE(json_extract(r.payload,'$.capturedAt'),s.submitted_at) DESC,r.reviewed_at DESC LIMIT 12`).bind(player).all();
     const records=results.map(row=>{
       const {accountId,playerId,nick,accountCreatedAt,reportedKd,reportedHk,...data}=JSON.parse(row.payload);
       return {...accountMetrics(data),approvedAt:row.reviewed_at,
+        ...(row.content_type === 'application/x-hbstv-manual' ? {manual:true} : {}),
         ...(experimentalLocal ? {allTimeRating:experimentalAllTime(data)} : {})};
     });
     return json({records,submissionsEnabled:!!(env.PLAYER_STATS_EVIDENCE && env.ADMIN_TOKEN?.length>=24)});
@@ -105,6 +106,21 @@ export async function accountStatsRequest({request,env,path,readBody,authorize,j
   }
   if (!path.startsWith('account-stats/review')) return json({error:'Rota não encontrada.'},404);
   if (!await authorize()) return json({error:'Acesso de revisão inválido.'},401);
+  if (path==='account-stats/review/manual' && method==='POST') {
+    const data=validateAccountStats(await readBody());
+    const id=crypto.randomUUID(), now=new Date().toISOString(), payload=JSON.stringify(data);
+    const result=await db.batch([
+      db.prepare('INSERT OR IGNORE INTO account_stat_links VALUES (?,?,?)').bind(data.accountId,data.playerId,now),
+      db.prepare(`INSERT INTO account_stat_submissions (id,evidence_key,content_type,player_id,account_id,payload,submitted_at,status)
+        SELECT ?,?,'application/x-hbstv-manual',?,?,?,?,'approved'
+        WHERE EXISTS(SELECT 1 FROM account_stat_links WHERE account_id=? AND player_id=?)`)
+        .bind(id,'manual:'+id,data.playerId,data.accountId,payload,now,data.accountId,data.playerId),
+      db.prepare(`INSERT INTO account_stat_reviews SELECT ?,id,'approved',?,'Cadastro administrativo manual',?
+        FROM account_stat_submissions WHERE id=?`).bind(crypto.randomUUID(),payload,now,id)
+    ]);
+    if (!result[1].meta.changes) return json({error:'Conta já vinculada a outro perfil.'},409);
+    return json({saved:true},201);
+  }
   if (path==='account-stats/review/evidence' && method==='GET') {
     const id=url.searchParams.get('id');
     if (!uriId(id)) return json({error:'Protocolo inválido.'},400);
@@ -116,7 +132,7 @@ export async function accountStatsRequest({request,env,path,readBody,authorize,j
   if (path==='account-stats/review' && method==='GET') {
     const id=url.searchParams.get('id');
     if (!id) {
-      const {results}=await db.prepare('SELECT id,player_id,status,submitted_at FROM account_stat_submissions ORDER BY submitted_at DESC LIMIT 100').all();
+      const {results}=await db.prepare("SELECT id,player_id,status,submitted_at FROM account_stat_submissions WHERE content_type!='application/x-hbstv-manual' ORDER BY submitted_at DESC LIMIT 100").all();
       return json({submissions:results});
     }
     if (!uriId(id)) return json({error:'Protocolo inválido.'},400);

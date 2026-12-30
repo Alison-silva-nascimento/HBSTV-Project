@@ -14781,6 +14781,22 @@ window.HBSTV_TEAMS = [
         "sources": [
           "Elenco confirmado pelo responsável pelo site. Temporada não informada."
         ]
+      },
+      {
+        "id": "theuzz",
+        "name": "Theuzz",
+        "years": [],
+        "sources": [
+          "Elenco confirmado pelo responsável pelo site. Temporada não informada."
+        ]
+      },
+      {
+        "id": "yummy",
+        "name": "Yummy",
+        "years": [],
+        "sources": [
+          "Elenco confirmado pelo responsável pelo site. Temporada não informada."
+        ]
       }
     ],
     "rankings": [],

@@ -4061,6 +4061,13 @@ window.HBSTV_DATABASE = {
           "source": "events-2025"
         },
         {
+          "id": "2023:bscbsccups2tier2",
+          "title": "BSC | Brazil Storm Cup",
+          "year": 2023,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "major:7713f3c1b8fa50d7e849",
           "title": "GSE | Brasil Extreme Masters MAJOR",
           "year": 2019,
@@ -6589,7 +6596,15 @@ window.HBSTV_DATABASE = {
         }
       ],
       "mvps": [],
-      "evps": [],
+      "evps": [
+        {
+          "id": "2023:bscbsccups2tier2",
+          "title": "BSC | Brazil Storm Cup",
+          "year": 2023,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "rankings": [],
       "awards": [],
       "nationality": "BR",
@@ -18741,6 +18756,13 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         },
         {
+          "id": "2023:bscbsccups2tier2",
+          "title": "BSC | Brazil Storm Cup",
+          "year": 2023,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2023:gzgtrleague",
           "title": "GAMEZONE | GTR LEAGUE",
           "year": 2023,
@@ -25445,6 +25467,11 @@ window.HBSTV_DATABASE = {
             2018,
             2017
           ]
+        },
+        {
+          "id": "systemmouse",
+          "name": "System Mouse",
+          "years": []
         }
       ],
       "titles": [
@@ -27472,12 +27499,36 @@ window.HBSTV_DATABASE = {
       ]
     },
     {
-      "id": "yunna",
-      "name": "Yunna",
+      "id": "yummy",
+      "name": "Yummy",
       "aliases": [
-        "Yunna"
+        "Yummy"
       ],
       "realNames": [],
+      "teams": [
+        {
+          "id": "systemmouse",
+          "name": "System Mouse",
+          "years": []
+        }
+      ],
+      "titles": [],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
+      "id": "yunna",
+      "name": "Yuna",
+      "aliases": [
+        "Yunna",
+        "Yuna"
+      ],
+      "realNames": [
+        "Luis"
+      ],
       "teams": [
         {
           "id": "g3x",
@@ -27499,9 +27550,20 @@ window.HBSTV_DATABASE = {
         }
       ],
       "mvps": [],
-      "evps": [],
+      "evps": [
+        {
+          "id": "2023:bscbsccups2tier2",
+          "title": "BSC | Brazil Storm Cup",
+          "year": 2023,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "rankings": [],
       "awards": [],
+      "nationality": "BR",
+      "retired": false,
+      "active": true,
       "topFiveTeams": []
     },
     {
@@ -28591,6 +28653,7 @@ window.HBSTV_DATABASE = {
   ],
   "aliases": {
     "420": "4i20",
+    "yuna": "Yunna",
     "trex999": "Trex",
     "stonzada": "Michel",
     "mistery": "Salem",
@@ -30149,7 +30212,12 @@ window.HBSTV_DATABASE = {
       "mvps": [
         "tabsenn"
       ],
-      "evps": [],
+      "evps": [
+        "emize",
+        "brizado",
+        "yunna",
+        "rn"
+      ],
       "sources": [
         "owner-confirmed"
       ],
@@ -33547,7 +33615,7 @@ window.HBSTV_DATABASE = {
       ],
       "notes": [
         "Campeão e elenco corrigidos pelo responsável pelo site.",
-        "Premiações individuais confirmadas pelo responsável pelo site."
+        "Premiações individuais confirmadas pelo dono da TSL Victor “Encon”"
       ],
       "images": [],
       "mvs": [],
@@ -33579,7 +33647,7 @@ window.HBSTV_DATABASE = {
       ],
       "notes": [
         "Campeão e elenco confirmados pelo responsável pelo site. Sem MVP ou EVPs registrados nesta edição.",
-        "Premiações individuais confirmadas pelo responsável pelo site."
+        "Premiações individuais confirmadas pelo dono da TSL Victor “Encon”"
       ],
       "images": [],
       "mvs": [],
@@ -33621,7 +33689,7 @@ window.HBSTV_DATABASE = {
       ],
       "notes": [
         "Título e jogadores confirmados pelo proprietário do site.",
-        "Premiações individuais confirmadas pelo responsável pelo site."
+        "Premiações individuais confirmadas pelo dono da TSL Victor “Encon”"
       ],
       "images": [],
       "mvs": [],
@@ -33655,7 +33723,7 @@ window.HBSTV_DATABASE = {
         "owner-confirmed"
       ],
       "notes": [
-        "Premiações individuais confirmadas pelo responsável pelo site."
+        "Premiações individuais confirmadas pelo dono da TSL Victor “Encon”"
       ],
       "images": [],
       "mvs": [],
@@ -33708,7 +33776,7 @@ window.HBSTV_DATABASE = {
       ],
       "notes": [
         "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
-        "Premiações individuais confirmadas pelo responsável pelo site."
+        "Premiações individuais confirmadas pelo dono da TSL Victor “Encon”"
       ],
       "images": [],
       "mvs": [],
@@ -33742,7 +33810,7 @@ window.HBSTV_DATABASE = {
         "owner-confirmed"
       ],
       "notes": [
-        "Premiações individuais confirmadas pelo responsável pelo site."
+        "Premiações individuais confirmadas pelo dono da TSL Victor “Encon”"
       ],
       "images": [],
       "mvs": [],
@@ -33799,7 +33867,7 @@ window.HBSTV_DATABASE = {
       ],
       "notes": [
         "Campeão e elenco da edição December confirmados pelo responsável pelo site.",
-        "Premiações individuais confirmadas pelo responsável pelo site."
+        "Premiações individuais confirmadas pelo dono da TSL Victor “Encon”"
       ],
       "images": [],
       "mvs": [],
@@ -33840,7 +33908,7 @@ window.HBSTV_DATABASE = {
       ],
       "notes": [
         "Campeão e elenco da edição October confirmados pelo responsável pelo site.",
-        "Premiações individuais confirmadas pelo responsável pelo site."
+        "Premiações individuais confirmadas pelo dono da TSL Victor “Encon”"
       ],
       "images": [],
       "mvs": [],
@@ -33884,7 +33952,9 @@ window.HBSTV_DATABASE = {
         "major-history",
         "owner-confirmed"
       ],
-      "notes": [],
+      "notes": [
+        "Premiações individuais confirmadas pelo dono da TSL Victor “Encon”"
+      ],
       "images": [
         "assets/archive/ba4b48dba7cb6e5526a7.jpeg"
       ],
@@ -33924,7 +33994,9 @@ window.HBSTV_DATABASE = {
       "sources": [
         "major-history"
       ],
-      "notes": [],
+      "notes": [
+        "Premiações individuais confirmadas pelo dono da TSL Victor “Encon”"
+      ],
       "images": [
         "assets/archive/188f48896736e07cbe4d.jpeg"
       ],
@@ -33955,7 +34027,8 @@ window.HBSTV_DATABASE = {
         "owner-confirmed"
       ],
       "notes": [
-        "Campeã e elenco da TSL Mundial 2018 confirmados pelo responsável pelo site."
+        "Campeã e elenco da TSL Mundial 2018 confirmados pelo responsável pelo site.",
+        "Premiações individuais confirmadas pelo dono da TSL Victor “Encon”"
       ],
       "images": [],
       "tier": "S"
@@ -33995,7 +34068,7 @@ window.HBSTV_DATABASE = {
       "notes": [
         "Título e escalação informados pelo responsável pelo site.",
         "Final: PENTA vs WINX",
-        "Premiações individuais confirmadas pelo responsável pelo site."
+        "Premiações individuais confirmadas pelo dono da TSL Victor “Encon”"
       ],
       "images": [
         "assets/archive/tsl-one-cup-2018-final.png",
@@ -49090,6 +49163,22 @@ window.HBSTV_DATABASE = {
         {
           "id": "raulbigode",
           "name": "RaulBigode",
+          "years": [],
+          "sources": [
+            "Elenco confirmado pelo responsável pelo site. Temporada não informada."
+          ]
+        },
+        {
+          "id": "theuzz",
+          "name": "Theuzz",
+          "years": [],
+          "sources": [
+            "Elenco confirmado pelo responsável pelo site. Temporada não informada."
+          ]
+        },
+        {
+          "id": "yummy",
+          "name": "Yummy",
           "years": [],
           "sources": [
             "Elenco confirmado pelo responsável pelo site. Temporada não informada."

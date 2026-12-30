@@ -1,4 +1,5 @@
 {
+  "yunna": {"name": "Yuna", "realName": "Luis", "nationality": "BR", "active": true, "retired": false},
   "felps": {"name": "FELPS", "nationality": "BR"},
   "ralzee": {"name": "RALZEE", "nationality": "RU"},
   "scr1mx": {"name": "Scr1mx", "realName": "Yan", "hallOfFame": true, "retired": true},

@@ -13,7 +13,7 @@
     const metrics=[['kd','K/D'],['headshotRate','HS%','%'],['hours','Horas jogadas','h'],
       ['kills','Kills'],['deaths','Deaths'],['headshots','Headshots']];
     return `<div class="ps-career ps-account-metrics"><h4>Estatísticas All-Time</h4><div>${metrics.map(([key,label,suffix])=>`<div><b>${format(record[key])}${Number.isFinite(record[key])?suffix||'':''}</b><span>${label}</span></div>`).join('')}</div></div>
-      <p class="ps-source">${Number.isFinite(record.level)?'Nível '+format(record.level)+' · ':''}Captura in-game verificada · Atualização ${esc(record.approvedAt.slice(0,10))}${record.capturedAt?' · Captura '+esc(record.capturedAt):''}</p>`;
+      <p class="ps-source">${Number.isFinite(record.level)?'Nível '+format(record.level)+' · ':''}${record.manual?'Cadastro administrativo manual':'Captura in-game verificada'} · Atualização ${esc(record.approvedAt.slice(0,10))}${record.capturedAt?' · Captura '+esc(record.capturedAt):''}</p>`;
   }
   function installForm(host,playerId,enabled) {
     host.insertAdjacentHTML('beforeend',`<details class="ps-account-form"><summary>Enviar minhas estatísticas</summary>
@@ -123,6 +123,28 @@
     }finally{delete panel.dataset.accountLoaded;}
   };
   window.mountAccountStatsReview=(root,api,getToken)=>{
+    const players = [...window.HBSTV.db.players].sort((a,b)=>a.name.localeCompare(b.name,'pt-BR'));
+    root.insertAdjacentHTML('beforeend',`<details class="hub-section"><summary>Registrar estatísticas manualmente</summary>
+      <form class="hub-form"><label>Jogador<select name="playerId" required><option value="">Selecione o jogador</option>${players.map(p=>`<option value="${esc(p.id)}">${esc(p.name)}</option>`).join('')}</select></label>
+      <div class="ps-account-fields">${fields.map(([key,label,type])=>`<label>${label}<input name="${key}" type="${type}" ${key==='accountId'?'required inputmode="numeric" pattern="[0-9]{1,24}"':''} ${type==='number'?'step="any" min="0"':''}></label>`).join('')}</div>
+      <button class="hub-button" type="submit">Salvar no perfil</button><p role="status"></p></form></details>`);
+    const manualForm=root.lastElementChild.querySelector('form');
+    manualForm.onsubmit=async event=>{
+      event.preventDefault();
+      const button=manualForm.querySelector('button'), status=manualForm.querySelector('[role=status]');
+      button.disabled=true;
+      try{
+        const payload={playerId:manualForm.elements.playerId.value};
+        for(const [key,,type] of fields){
+          const value=manualForm.elements[key].value.trim();
+          if(value)payload[key]=type==='number'?Number(value):value;
+        }
+        await api('account-stats/review/manual',{method:'POST',body:JSON.stringify(payload)});
+        manualForm.reset();
+        status.textContent='Estatísticas salvas no perfil. O histórico foi preservado.';
+      }catch(error){status.textContent=error.message;}
+      finally{button.disabled=false;}
+    };
     root.insertAdjacentHTML('beforeend','<details class="hub-section"><summary>Revisar estatísticas in-game</summary><button type="button" class="hub-button">Carregar envios</button><p role="status"></p><div></div></details>');
     const section=root.lastElementChild, output=section.querySelector('[role=status]'), content=section.lastElementChild;
     let evidenceUrl;

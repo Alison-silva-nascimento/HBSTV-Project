@@ -20,7 +20,7 @@ for (const row of confirmedTournaments) {
   if (row.images) e.images = [...new Set([...e.images, ...row.images])];
   if (row.tier) e.tier = row.tier;
   if (!e.sources.includes('owner-confirmed')) e.sources.push('owner-confirmed');
-  if (row.mvp || row.evps || row.mvs) e.notes.push('Premiações individuais confirmadas pelo responsável pelo site.');
+  if (e.year !== 2018 && (row.mvp || row.evps || row.mvs)) e.notes.push('Premiações individuais confirmadas pelo responsável pelo site.');
   for (const [field, names] of Object.entries({mvps: row.mvp, evps: row.evps, mvs: row.mvs || []})) {
     if (!names) continue;
     e[field] = [...new Set(names.map(key))];
@@ -40,6 +40,9 @@ for (const row of confirmedTournaments) {
   }
 }
 const disputedIds = new Set(JSON.parse(fs.readFileSync('research/disputed-tournaments.json','utf8')).map(row=>row.id));
+for (const edition of events.values()) {
+  if (edition.year === 2018) edition.notes.push('Premiações individuais confirmadas pelo dono da TSL Victor “Encon”');
+}
 for (const id of disputedIds) events.delete(id);
 for (const player of index.players) for (const field of ['titles','mvps','evps','mvs','historicalTitles']) if (player[field]) player[field] = player[field].filter(row=>!disputedIds.has(row.id));
 const annualCtx={window:{}};vm.runInNewContext(fs.readFileSync('dist/team-years-data.js','utf8'),annualCtx);const annual=annualCtx.window.RANKS_TEAM_YEARS;
