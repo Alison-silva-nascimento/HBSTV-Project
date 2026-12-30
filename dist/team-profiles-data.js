@@ -6493,16 +6493,6 @@ window.HBSTV_TEAMS = [
         ]
       },
       {
-        "id": "shelzz",
-        "name": "ShelzZ",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "Passagem pela VISS em 2024 confirmada pelo proprietário do site."
-        ]
-      },
-      {
         "id": "shiver",
         "name": "Shiver",
         "years": [
@@ -8651,7 +8641,8 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "events-2023",
-          "major-history"
+          "major-history",
+          "Elenco principal confirmado pelo responsável pelo site."
         ]
       },
       {
@@ -8673,7 +8664,8 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "events-2023",
-          "major-history"
+          "major-history",
+          "Elenco principal confirmado pelo responsável pelo site."
         ]
       },
       {
@@ -8684,7 +8676,8 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "events-2023",
-          "major-history"
+          "major-history",
+          "Elenco principal confirmado pelo responsável pelo site."
         ]
       },
       {
@@ -8695,7 +8688,8 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "events-2023",
-          "major-history"
+          "major-history",
+          "Elenco principal confirmado pelo responsável pelo site."
         ]
       },
       {
@@ -8706,7 +8700,8 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "events-2023",
-          "major-history"
+          "major-history",
+          "Elenco principal confirmado pelo responsável pelo site."
         ]
       },
       {
@@ -8717,7 +8712,8 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "events-2023",
-          "major-history"
+          "major-history",
+          "Elenco principal confirmado pelo responsável pelo site."
         ]
       },
       {
@@ -8728,7 +8724,8 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "events-2023",
-          "major-history"
+          "major-history",
+          "Elenco principal confirmado pelo responsável pelo site."
         ]
       },
       {
@@ -8739,7 +8736,8 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "events-2023",
-          "major-history"
+          "major-history",
+          "Elenco principal confirmado pelo responsável pelo site."
         ]
       },
       {
@@ -8750,7 +8748,8 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "events-2023",
-          "major-history"
+          "major-history",
+          "Elenco principal confirmado pelo responsável pelo site."
         ]
       }
     ],
@@ -8769,12 +8768,27 @@ window.HBSTV_TEAMS = [
         "h": 0.16017316017316016
       }
     },
+    "seasonLineup": {
+      "year": 2023,
+      "players": [
+        "Helix",
+        "RN",
+        "NIKO",
+        "Misuuta",
+        "Roggers",
+        "T10",
+        "Doria",
+        "Lako",
+        "Seven"
+      ]
+    },
     "searchAliases": [
       "gt",
       "legendaryteam",
       "gt2023",
       "legendaryteam2023"
-    ]
+    ],
+    "iglId": "helix"
   },
   {
     "id": "less",

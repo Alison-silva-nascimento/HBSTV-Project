@@ -1,5 +1,13 @@
 [
   {
+    "team": "GT 2023",
+    "year": 2023,
+    "titles": [],
+    "players": ["Helix", "RN", "NIKO", "Misuuta", "Roggers", "T10", "Doria", "Lako", "Seven"],
+    "seasonLineup": true,
+    "source": "Elenco principal confirmado pelo responsável pelo site."
+  },
+  {
     "team": "System Mouse",
     "titles": [],
     "players": ["Michel", "Hard", "Misuuta", "Daster", "RaulBigode", "CheapRain", "Casta", "PKS"],

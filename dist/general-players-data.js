@@ -15856,13 +15856,6 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
-          "id": "vissionary",
-          "name": "Vissionary",
-          "years": [
-            2024
-          ]
-        },
-        {
           "id": "00",
           "name": "00",
           "years": [

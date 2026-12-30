@@ -21637,13 +21637,6 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
-          "id": "vissionary",
-          "name": "Vissionary",
-          "years": [
-            2024
-          ]
-        },
-        {
           "id": "00",
           "name": "00",
           "years": [
@@ -22122,12 +22115,6 @@ window.HBSTV_DATABASE = {
           "name": "SDP Interlude",
           "year": 2024,
           "rank": 2
-        },
-        {
-          "teamId": "vissionary",
-          "name": "Vissionary",
-          "year": 2024,
-          "rank": 4
         },
         {
           "teamId": "teaminfinity",
@@ -40267,16 +40254,6 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
-          "id": "shelzz",
-          "name": "ShelzZ",
-          "years": [
-            2024
-          ],
-          "sources": [
-            "Passagem pela VISS em 2024 confirmada pelo proprietário do site."
-          ]
-        },
-        {
           "id": "shiver",
           "name": "Shiver",
           "years": [
@@ -42454,7 +42431,8 @@ window.HBSTV_DATABASE = {
           ],
           "sources": [
             "events-2023",
-            "major-history"
+            "major-history",
+            "Elenco principal confirmado pelo responsável pelo site."
           ]
         },
         {
@@ -42476,7 +42454,8 @@ window.HBSTV_DATABASE = {
           ],
           "sources": [
             "events-2023",
-            "major-history"
+            "major-history",
+            "Elenco principal confirmado pelo responsável pelo site."
           ]
         },
         {
@@ -42487,7 +42466,8 @@ window.HBSTV_DATABASE = {
           ],
           "sources": [
             "events-2023",
-            "major-history"
+            "major-history",
+            "Elenco principal confirmado pelo responsável pelo site."
           ]
         },
         {
@@ -42498,7 +42478,8 @@ window.HBSTV_DATABASE = {
           ],
           "sources": [
             "events-2023",
-            "major-history"
+            "major-history",
+            "Elenco principal confirmado pelo responsável pelo site."
           ]
         },
         {
@@ -42509,7 +42490,8 @@ window.HBSTV_DATABASE = {
           ],
           "sources": [
             "events-2023",
-            "major-history"
+            "major-history",
+            "Elenco principal confirmado pelo responsável pelo site."
           ]
         },
         {
@@ -42520,7 +42502,8 @@ window.HBSTV_DATABASE = {
           ],
           "sources": [
             "events-2023",
-            "major-history"
+            "major-history",
+            "Elenco principal confirmado pelo responsável pelo site."
           ]
         },
         {
@@ -42531,7 +42514,8 @@ window.HBSTV_DATABASE = {
           ],
           "sources": [
             "events-2023",
-            "major-history"
+            "major-history",
+            "Elenco principal confirmado pelo responsável pelo site."
           ]
         },
         {
@@ -42542,7 +42526,8 @@ window.HBSTV_DATABASE = {
           ],
           "sources": [
             "events-2023",
-            "major-history"
+            "major-history",
+            "Elenco principal confirmado pelo responsável pelo site."
           ]
         },
         {
@@ -42553,7 +42538,8 @@ window.HBSTV_DATABASE = {
           ],
           "sources": [
             "events-2023",
-            "major-history"
+            "major-history",
+            "Elenco principal confirmado pelo responsável pelo site."
           ]
         }
       ],
@@ -42572,12 +42558,27 @@ window.HBSTV_DATABASE = {
           "h": 0.16017316017316016
         }
       },
+      "seasonLineup": {
+        "year": 2023,
+        "players": [
+          "Helix",
+          "RN",
+          "NIKO",
+          "Misuuta",
+          "Roggers",
+          "T10",
+          "Doria",
+          "Lako",
+          "Seven"
+        ]
+      },
       "searchAliases": [
         "gt",
         "legendaryteam",
         "gt2023",
         "legendaryteam2023"
-      ]
+      ],
+      "iglId": "helix"
     },
     {
       "id": "less",
