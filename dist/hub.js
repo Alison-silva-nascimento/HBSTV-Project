@@ -6,7 +6,7 @@ document.querySelector('.side-nav').insertAdjacentHTML('afterbegin','<a href="#j
 document.querySelector('footer').insertAdjacentHTML('beforeend','<a href="#manutencao">Manutenção dos registros ↗</a>');
 const linkPlayer=id=>`<a class="hub-person" href="${H.playerHref(id)}">${window.renderPlayerAvatar(H.name(id),'hub-silhouette')}<strong>${esc(H.name(id))}</strong><span>↗</span></a>`;
 const header=(eyebrow,title,description)=>`<header class="hub-header"><span class="eyebrow">${esc(eyebrow)}</span><h2>${esc(title)}</h2><p>${esc(description)}</p></header>`;
-const share=`<button class="hub-button" data-copy-link>Copiar link</button><span class="hub-feedback" role="status"></span>`;
+const share=`<button class="hub-button" data-copy-link><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a4 4 0 0 0 6 .5l3-3a4 4 0 0 0-5.7-5.7l-1.7 1.7M14 11a4 4 0 0 0-6-.5l-3 3a4 4 0 0 0 5.7 5.7l1.7-1.7"/></svg>Copiar link</button><span class="hub-feedback" role="status"></span>`;
 let query='',year='',organizer='',majorOnly=false,playerQuery='';
 const yearOptions=()=>[...new Set(db.events.map(e=>e.year))].sort((a,b)=>b-a).map(y=>`<option value="${y}" ${year===String(y)?'selected':''}>${y}</option>`).join('');
 const orgOptions=()=>[...new Set(db.events.map(e=>e.organizer))].sort().map(o=>`<option ${organizer===o?'selected':''}>${esc(o)}</option>`).join('');

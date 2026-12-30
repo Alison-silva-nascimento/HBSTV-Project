@@ -116,6 +116,7 @@ window.renderUnifiedPlayerProfile = (p, summary = {}) => {
  ${window.renderHofStatsNavigation()}
  <div data-hof-panel="overview" role="tabpanel" aria-label="Perfil">
  ${window.renderPlayerAchievementRibbon?.(p)||''}
+ ${window.renderPlayerComparisonEntry?.(p)||''}
  <div class="gp-metrics"><div><b>${titles.length}</b><span>Títulos registrados</span></div><div><b>${mvps}</b><span>MVPs</span></div><div><b>${evpRecords.length}</b><span>EVPs</span></div><div><b>${rankings.length}</b><span>Top 20 anuais</span></div></div>
  ${awards.length?`<section class="gp-section"><div class="gp-section-head"><h3>Awards vencidos</h3><span>${awards.length} REGISTROS</span></div>${awardContent}</section>`:''}
  <section class="gp-section"><div class="gp-section-head"><h3>MVPs</h3><span>${mvpRecords.length} REGISTROS</span></div>${events(mvpRecords,'MVP')}</section>
