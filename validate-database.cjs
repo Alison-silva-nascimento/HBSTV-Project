@@ -40,7 +40,7 @@ for (const player of d.players) for (const field of ['mvps', 'evps']) {
 
 const extreme2018=d.events.find(e=>e.id==='2018:tslextrememasters');
 assert.equal(extreme2018.winners.join(','),'crazyshadows');
-assert.equal(extreme2018.roster.join(','),'cookie,h2d,andr3,fabri,kmblack,fooxy,s1mple,coldzeragod');
+assert.equal(extreme2018.roster.join(','),'cookie,h2d,andr3,fabri,kmblack,fooxy,s1mple,coldzeragod,whartog');
 assert.equal(extreme2018.mvps.join(','),'andr3');
 assert.equal(extreme2018.evps.join(','),'kurt,kmblack,s1mple,h2d,over');
 assert(!d.players.find(p=>p.id==='4i2o').mvps.some(r=>r.id===extreme2018.id));

@@ -2,12 +2,12 @@
 
 Base estática após o rollback. O campo Tier segue a classificação revisada; “A revisar” indica uma ficha sem classificação confirmada. O feed de aprovações é separado da base estática.
 
-O elenco campeão completo de XMS Masters 2023 e de LCB Masters Season 2 2021 ainda precisa de confirmação.
+Os elencos de XMS Masters 2023 e LCB Masters Season 2 2021 foram confirmados.
 
 | Tier | Fichas |
 | --- | ---: |
-| S+ | 15 |
-| S | 97 |
+| S+ | 16 |
+| S | 96 |
 | 1 | 21 |
 | 2 | 8 |
 
@@ -131,7 +131,7 @@ O elenco campeão completo de XMS Masters 2023 e de LCB Masters Season 2 2021 ai
 | GAMEZONE \| GTR LEAGUE | Svicious | Tier S | `2023:gzgtrleague` |
 | GSC \| Pro League | Chaos | Tier S | `2023:gscproleague` |
 | GSC \| Pro Series | Chaos | Tier S | `2023:gscproseries` |
-| GTR \| NATIONAL LEAGUE | PURE | Tier 1 | `2023:gtrnationalleague` |
+| GTR \| NATIONAL LEAGUE | CLT | Tier 1 | `2023:gtrnationalleague` |
 | GTR \| SUPER LEAGUE 2023 | FNX | Tier 1 | `2023:gtrsuperleague` |
 | GZ \| Sanity Cup | Chaos | Tier S | `2023:gzsanitycup` |
 | LCB \| Summer Championship | FNX | Tier S | `2023:lcbchampionship` |
@@ -154,20 +154,20 @@ O elenco campeão completo de XMS Masters 2023 e de LCB Masters Season 2 2021 ai
 
 | Campeonato | Campeã | Tier | ID |
 | --- | --- | --- | --- |
-| GS \| Copa dos Campeões | SDP Interlude | Tier 1 | `2024:gscopadoscampeoes` |
-| BCN \| CHALLENGERS BRAZIL | SDP Interlude | Tier S | `2024:bcnchallengers` |
+| GS \| Copa dos Campeões | SDP 2024 | Tier 1 | `2024:gscopadoscampeoes` |
+| BCN \| CHALLENGERS BRAZIL | SDP 2024 | Tier S | `2024:bcnchallengers` |
 | BCN \| YALLA COMPASS 2024 | AURA | Tier S | `2024:bcnyallacompass` |
 | BS:G \| CHALLENGERS PRO TOUR | CSL | Tier S | `2024:bsgchallengersprotour` |
 | BSTV \| INSANITY SEASON 1 | Miracle | Tier S+ | `2024:bstvinsanitys1` |
 | GAMEZONE \| NEW AGE | AURA | Tier S | `2024:gznewage` |
 | GAMEZONE \| PRO SERIES LEAGUE | Miracle | Tier S | `2024:gzproseriesleague` |
 | GAMEZONE \| PRO SERIES LEAGUE SEASON 2 | CONTROL Z | Tier S | `2024:gzproseriesleagues2` |
-| GAMEZONE \| PRO SERIES LEAGUE SEASON 3 | Vissionary | Tier S | `2024:gzproseriesleagues3` |
+| GAMEZONE \| PRO SERIES LEAGUE SEASON 3 | Vissionary | Tier S+ | `2024:gzproseriesleagues3` |
 | GBL \| STARS CUP SEASON 2 | FENIX | Tier S | `2024:gblstarscups2` |
 | GZ \| ALPHA CUP | 00 | Tier 1 | `2024:gzalphacup` |
 | GZ \| Brasil Gaming Elite | D2W | Tier S | `2024:gzgamingelite` |
-| LLP \| STRIKE ONE SEASON 4 | SDP Interlude | Tier S | `2024:llpstrikeones4` |
-| PREMIER \| PREMIER LEAGUE A | SDP Interlude | Tier S | `2024:premierpremierleaguea` |
+| LLP \| STRIKE ONE SEASON 4 | SDP 2024 | Tier S | `2024:llpstrikeones4` |
+| PREMIER \| PREMIER LEAGUE A | SDP 2024 | Tier S | `2024:premierpremierleaguea` |
 | WHL \| World Ranking | Miracle | Tier S | `2024:whlworldranking` |
 | WHL \| WORLD RANKING S2 | D2W | Tier S | `2024:whlworldrankings2` |
 | XMS \| EXTREME MASTERS | CONTROL Z | Tier S | `2024:xmsextrememasters` |
@@ -179,7 +179,7 @@ O elenco campeão completo de XMS Masters 2023 e de LCB Masters Season 2 2021 ai
 
 | Campeonato | Campeã | Tier | ID |
 | --- | --- | --- | --- |
-| BCN \| CHALLENGERS CHAMPIONSHIP | SDP Interlude | Tier S | `2025:bcnchallengerschampionship` |
+| BCN \| CHALLENGERS CHAMPIONSHIP | SDP 2025 | Tier S | `2025:bcnchallengerschampionship` |
 | BCN \| CHAMPIONSHIP 2.0 | SX | Tier S | `2025:bcnchampionship20` |
 | BCN \| EMULABILE CUP | D2W | Tier S | `2025:bcnemulabilecup` |
 | BCN \| FINALS 25 | IK | Tier S | `2025:bcnfinals` |

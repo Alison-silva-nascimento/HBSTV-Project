@@ -1,4 +1,7 @@
 {
+  "felps": {"name": "FELPS", "nationality": "BR"},
+  "ralzee": {"name": "RALZEE", "nationality": "RU"},
+  "scr1mx": {"name": "Scr1mx", "realName": "Yan", "hallOfFame": true, "retired": true},
   "luc6s": {"name":"luc6s","realName":"Lucas","nationality":"BR","active":true,"retired":false},
   "emize": {"name": "Emize", "registered": true, "active": true, "retired": false, "nationality": "BR"},
   "gah": {"name": "Gah", "realName": "Gabriel", "active": true, "retired": false, "nationality": "BR"},
@@ -8,7 +11,8 @@
   },
   "sink": {
     "name": "SinK",
-    "realName": "Felipe"
+    "realName": "Felipe",
+    "nationality": "BR"
   },
   "sick": {
     "name": "SicK",
@@ -555,6 +559,8 @@
   },
   "whartog": {
     "name": "Whartog",
+    "hallOfFame": true,
+    "retired": true,
     "nationality": "BR"
   },
   "wash6k": {
@@ -596,7 +602,8 @@
     "name": "TENZ"
   },
   "bonjour": {
-    "name": "Bonjour"
+    "name": "Bonjour",
+    "nationality": "FR"
   },
   "invoke": {
     "name": "Invoke",
@@ -679,8 +686,8 @@
   },
   "oskar": {
     "name": "Oskar",
-    "active": true,
-    "retired": false
+    "active": false,
+    "retired": true
   },
   "tamashi": {
     "name": "Tamashi",

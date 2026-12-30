@@ -27,7 +27,7 @@
 
 .club-lineup-player[data-entity-player="h1o"] .club-lineup-photo img{transform:scale(1.5);transform-origin:50% 100%}
 .club-lineup-player[data-entity-player="ezeq"] .club-lineup-photo img{transform:scale(1.45);transform-origin:50% 100%}
-.club-lineup-player:is([data-entity-player="michel"],[data-entity-player="raulbigode"]) .club-lineup-photo img{transform:scale(1.4);transform-origin:50% 100%}
+.club-lineup-player:is([data-entity-player="michel"],[data-entity-player="raulbigode"],[data-entity-player="gah"]) .club-lineup-photo img{transform:scale(1.4);transform-origin:50% 100%}
 .tournament-tier{display:inline-flex;align-items:center;justify-content:center;gap:3px;width:max-content;max-width:100%;padding:2px 4px;border:1px solid currentColor;border-radius:4px;background:#19242c;color:var(--tier-color);font-size:9px;font-weight:700;line-height:1;white-space:nowrap}
 .tournament-tier svg{width:10px;height:10px;flex:none}
 .tier-s-plus{--tier-color:#f0cf79}

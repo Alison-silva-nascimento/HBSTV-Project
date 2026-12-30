@@ -1,6 +1,7 @@
 window.HBSTV_PLAYER_INDEX = {
   "aliases": {
     "420": "4i20",
+    "trex999": "Trex",
     "stonzada": "Michel",
     "mistery": "Salem",
     "arthur14io": "Arthur14o",
@@ -182,6 +183,13 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "clt",
+          "name": "CLT",
+          "years": [
+            2023
+          ]
+        },
+        {
           "id": "gt2021",
           "name": "GT 2021",
           "years": [
@@ -339,6 +347,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2023,
           "teamId": "controlz",
           "team": "CONTROL Z",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:gtrnationalleague",
+          "title": "GTR | NATIONAL LEAGUE",
+          "year": 2023,
+          "teamId": "clt",
+          "team": "CLT",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -1133,6 +1150,20 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "sdpinterlude",
+          "name": "SDP 2025",
+          "years": [
+            2025
+          ]
+        },
+        {
+          "id": "sdp2024",
+          "name": "SDP 2024",
+          "years": [
+            2024
+          ]
+        },
+        {
           "id": "fnx",
           "name": "FNX",
           "years": [
@@ -1151,11 +1182,6 @@ window.HBSTV_PLAYER_INDEX = {
         {
           "id": "fenix",
           "name": "FENIX",
-          "years": []
-        },
-        {
-          "id": "sdpinterlude",
-          "name": "SDP Interlude",
           "years": []
         }
       ],
@@ -2272,6 +2298,15 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "titles": [
         {
+          "id": "2023:esclibertadores",
+          "title": "ESC Libertadores",
+          "year": 2023,
+          "teamId": "chaos",
+          "team": "Chaos",
+          "major": false,
+          "source": "top-1-teams-of-years"
+        },
+        {
           "id": "2023:whlesls2",
           "title": "WHL | ELETRONIC SPORTS LEAGUE SEASON 2 [TIER S]",
           "year": 2023,
@@ -2811,7 +2846,8 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "FR"
     },
     {
       "id": "bordon",
@@ -3079,6 +3115,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "AURA",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2023:esclibertadores",
+          "title": "ESC Libertadores",
+          "year": 2023,
+          "teamId": "chaos",
+          "team": "Chaos",
+          "major": false,
+          "source": "top-1-teams-of-years"
         }
       ],
       "mvps": [],
@@ -3116,10 +3161,9 @@ window.HBSTV_PLAYER_INDEX = {
         },
         {
           "id": "sdpinterlude",
-          "name": "SDP Interlude",
+          "name": "SDP 2025",
           "years": [
-            2025,
-            2024
+            2025
           ]
         },
         {
@@ -3128,6 +3172,13 @@ window.HBSTV_PLAYER_INDEX = {
           "years": [
             2025,
             2023
+          ]
+        },
+        {
+          "id": "sdp2024",
+          "name": "SDP 2024",
+          "years": [
+            2024
           ]
         },
         {
@@ -3143,6 +3194,13 @@ window.HBSTV_PLAYER_INDEX = {
           "name": "00",
           "years": [
             2024
+          ]
+        },
+        {
+          "id": "clt",
+          "name": "CLT",
+          "years": [
+            2023
           ]
         },
         {
@@ -3240,7 +3298,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "BCN | CHALLENGERS CHAMPIONSHIP",
           "year": 2025,
           "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "team": "SDP 2025",
           "major": false,
           "source": "events-2025"
         },
@@ -3257,17 +3315,26 @@ window.HBSTV_PLAYER_INDEX = {
           "id": "2024:bcnchallengers",
           "title": "BCN | CHALLENGERS BRAZIL [TIER S]",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2024:gscopadoscampeoes",
+          "title": "GS | Copa dos Campeões",
+          "year": 2024,
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2024:llpstrikeones4",
           "title": "LLP | STRIKE ONE SEASON 4 [TIER S]",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
         },
@@ -3275,14 +3342,23 @@ window.HBSTV_PLAYER_INDEX = {
           "id": "2024:premierpremierleaguea",
           "title": "PREMIER | PREMIER LEAGUE A [TIER S]",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
         },
         {
           "id": "2023:gtrnationalleague",
           "title": "GTR | NATIONAL LEAGUE",
+          "year": 2023,
+          "teamId": "clt",
+          "team": "CLT",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:xmsmasters",
+          "title": "XMS | Masters 2023",
           "year": 2023,
           "teamId": "pure",
           "team": "PURE",
@@ -3583,7 +3659,17 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         }
       ],
-      "titles": [],
+      "titles": [
+        {
+          "id": "2023:esclibertadores",
+          "title": "ESC Libertadores",
+          "year": 2023,
+          "teamId": "chaos",
+          "team": "Chaos",
+          "major": false,
+          "source": "top-1-teams-of-years"
+        }
+      ],
       "mvps": [],
       "evps": [],
       "rankings": [],
@@ -3646,10 +3732,10 @@ window.HBSTV_PLAYER_INDEX = {
       "id": "cheaprain",
       "name": "CheapRain",
       "aliases": [
-        "Jean",
         "Cheaprain",
-        "Lucas",
         "CheapRain",
+        "Jean",
+        "Lucas",
         "CheapRaiN"
       ],
       "realNames": [
@@ -3658,7 +3744,7 @@ window.HBSTV_PLAYER_INDEX = {
       "teams": [
         {
           "id": "sdpinterlude",
-          "name": "SDP Interlude",
+          "name": "SDP 2025",
           "years": [
             2025
           ]
@@ -3678,6 +3764,13 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "sdp2024",
+          "name": "SDP 2024",
+          "years": [
+            2024
+          ]
+        },
+        {
           "id": "systemmouse",
           "name": "System Mouse",
           "years": []
@@ -3689,7 +3782,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "BCN | CHALLENGERS CHAMPIONSHIP",
           "year": 2025,
           "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "team": "SDP 2025",
           "major": false,
           "source": "events-2025"
         },
@@ -4007,7 +4100,17 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         }
       ],
-      "titles": [],
+      "titles": [
+        {
+          "id": "2023:esclibertadores",
+          "title": "ESC Libertadores",
+          "year": 2023,
+          "teamId": "chaos",
+          "team": "Chaos",
+          "major": false,
+          "source": "top-1-teams-of-years"
+        }
+      ],
       "mvps": [],
       "evps": [],
       "rankings": [],
@@ -4432,8 +4535,8 @@ window.HBSTV_PLAYER_INDEX = {
       "realNames": [],
       "teams": [
         {
-          "id": "sdpinterlude",
-          "name": "SDP Interlude",
+          "id": "sdp2024",
+          "name": "SDP 2024",
           "years": [
             2024
           ]
@@ -4463,11 +4566,20 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "titles": [
         {
+          "id": "2024:gscopadoscampeoes",
+          "title": "GS | Copa dos Campeões",
+          "year": 2024,
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2024:premierpremierleaguea",
           "title": "PREMIER | PREMIER LEAGUE A [TIER S]",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
         },
@@ -5532,7 +5644,8 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "finland",
@@ -5662,10 +5775,10 @@ window.HBSTV_PLAYER_INDEX = {
     },
     {
       "id": "fnx",
-      "name": "Fnx",
+      "name": "FNX",
       "aliases": [
-        "Fnx",
         "FNX",
+        "Fnx",
         "fnx"
       ],
       "realNames": [],
@@ -5703,6 +5816,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "AURA",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2023:esclibertadores",
+          "title": "ESC Libertadores",
+          "year": 2023,
+          "teamId": "chaos",
+          "team": "Chaos",
+          "major": false,
+          "source": "top-1-teams-of-years"
         },
         {
           "id": "2023:ranksdreamhack",
@@ -6256,8 +6378,8 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "teams": [
         {
-          "id": "sdpinterlude",
-          "name": "SDP Interlude",
+          "id": "sdp2024",
+          "name": "SDP 2024",
           "years": [
             2024
           ]
@@ -6272,11 +6394,20 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "titles": [
         {
+          "id": "2024:gscopadoscampeoes",
+          "title": "GS | Copa dos Campeões",
+          "year": 2024,
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2024:llpstrikeones4",
           "title": "LLP | STRIKE ONE SEASON 4 [TIER S]",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
         },
@@ -6284,8 +6415,8 @@ window.HBSTV_PLAYER_INDEX = {
           "id": "2024:premierpremierleaguea",
           "title": "PREMIER | PREMIER LEAGUE A [TIER S]",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
         }
@@ -6366,10 +6497,9 @@ window.HBSTV_PLAYER_INDEX = {
         },
         {
           "id": "sdpinterlude",
-          "name": "SDP Interlude",
+          "name": "SDP 2025",
           "years": [
-            2025,
-            2024
+            2025
           ]
         },
         {
@@ -6378,6 +6508,13 @@ window.HBSTV_PLAYER_INDEX = {
           "years": [
             2025,
             2023
+          ]
+        },
+        {
+          "id": "sdp2024",
+          "name": "SDP 2024",
+          "years": [
+            2024
           ]
         },
         {
@@ -6434,7 +6571,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "BCN | CHALLENGERS CHAMPIONSHIP",
           "year": 2025,
           "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "team": "SDP 2025",
           "major": false,
           "source": "events-2025"
         },
@@ -6451,17 +6588,26 @@ window.HBSTV_PLAYER_INDEX = {
           "id": "2024:bcnchallengers",
           "title": "BCN | CHALLENGERS BRAZIL [TIER S]",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2024:gscopadoscampeoes",
+          "title": "GS | Copa dos Campeões",
+          "year": 2024,
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2024:llpstrikeones4",
           "title": "LLP | STRIKE ONE SEASON 4 [TIER S]",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
         },
@@ -6469,8 +6615,8 @@ window.HBSTV_PLAYER_INDEX = {
           "id": "2024:premierpremierleaguea",
           "title": "PREMIER | PREMIER LEAGUE A [TIER S]",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
         },
@@ -6636,9 +6782,15 @@ window.HBSTV_PLAYER_INDEX = {
       "teams": [
         {
           "id": "sdpinterlude",
-          "name": "SDP Interlude",
+          "name": "SDP 2025",
           "years": [
-            2025,
+            2025
+          ]
+        },
+        {
+          "id": "sdp2024",
+          "name": "SDP 2024",
+          "years": [
             2024
           ]
         },
@@ -6656,16 +6808,34 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "BCN | CHALLENGERS CHAMPIONSHIP",
           "year": 2025,
           "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "team": "SDP 2025",
           "major": false,
           "source": "events-2025"
+        },
+        {
+          "id": "2024:bcnchallengers",
+          "title": "BCN | CHALLENGERS BRAZIL [TIER S]",
+          "year": 2024,
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
+          "major": false,
+          "source": "events-2024"
+        },
+        {
+          "id": "2024:gscopadoscampeoes",
+          "title": "GS | Copa dos Campeões",
+          "year": 2024,
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2024:llpstrikeones4",
           "title": "LLP | STRIKE ONE SEASON 4 [TIER S]",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
         },
@@ -7039,7 +7209,8 @@ window.HBSTV_PLAYER_INDEX = {
           "id": "pure",
           "name": "PURE",
           "years": [
-            2024
+            2024,
+            2023
           ]
         },
         {
@@ -7047,6 +7218,13 @@ window.HBSTV_PLAYER_INDEX = {
           "name": "00",
           "years": [
             2024
+          ]
+        },
+        {
+          "id": "clt",
+          "name": "CLT",
+          "years": [
+            2023
           ]
         },
         {
@@ -7135,6 +7313,24 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "D2W",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2023:gtrnationalleague",
+          "title": "GTR | NATIONAL LEAGUE",
+          "year": 2023,
+          "teamId": "clt",
+          "team": "CLT",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:xmsmasters",
+          "title": "XMS | Masters 2023",
+          "year": 2023,
+          "teamId": "pure",
+          "team": "PURE",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2018:tslmajorcupoctober",
@@ -7691,8 +7887,8 @@ window.HBSTV_PLAYER_INDEX = {
       "aliases": [
         "INSANI",
         "Insani",
-        "insani",
         "Hazz",
+        "insani",
         "BETÃO",
         "BETAO"
       ],
@@ -7703,13 +7899,6 @@ window.HBSTV_PLAYER_INDEX = {
         {
           "id": "iklegends",
           "name": "IK",
-          "years": [
-            2025
-          ]
-        },
-        {
-          "id": "sdpinterlude",
-          "name": "SDP Interlude",
           "years": [
             2025
           ]
@@ -7807,15 +7996,6 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2025,
           "teamId": "iklegends",
           "team": "IK",
-          "major": false,
-          "source": "events-2025"
-        },
-        {
-          "id": "2025:bcnchallengerschampionship",
-          "title": "BCN | CHALLENGERS CHAMPIONSHIP",
-          "year": 2025,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
           "major": false,
           "source": "events-2025"
         },
@@ -8431,9 +8611,8 @@ window.HBSTV_PLAYER_INDEX = {
       "id": "jhou",
       "name": "Jh0u",
       "aliases": [
-        "jh0u",
         "Jhou",
-        "Jhou``"
+        "jh0u"
       ],
       "realNames": [
         "João"
@@ -8441,9 +8620,15 @@ window.HBSTV_PLAYER_INDEX = {
       "teams": [
         {
           "id": "sdpinterlude",
-          "name": "SDP Interlude",
+          "name": "SDP 2025",
           "years": [
-            2025,
+            2025
+          ]
+        },
+        {
+          "id": "sdp2024",
+          "name": "SDP 2024",
+          "years": [
             2024
           ]
         },
@@ -8461,7 +8646,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "BCN | CHALLENGERS CHAMPIONSHIP",
           "year": 2025,
           "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "team": "SDP 2025",
           "major": false,
           "source": "events-2025"
         },
@@ -8469,17 +8654,26 @@ window.HBSTV_PLAYER_INDEX = {
           "id": "2024:bcnchallengers",
           "title": "BCN | CHALLENGERS BRAZIL [TIER S]",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2024:gscopadoscampeoes",
+          "title": "GS | Copa dos Campeões",
+          "year": 2024,
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2024:llpstrikeones4",
           "title": "LLP | STRIKE ONE SEASON 4 [TIER S]",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
         },
@@ -8487,8 +8681,8 @@ window.HBSTV_PLAYER_INDEX = {
           "id": "2024:premierpremierleaguea",
           "title": "PREMIER | PREMIER LEAGUE A [TIER S]",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
         },
@@ -8875,6 +9069,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "AURA",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2023:esclibertadores",
+          "title": "ESC Libertadores",
+          "year": 2023,
+          "teamId": "chaos",
+          "team": "Chaos",
+          "major": false,
+          "source": "top-1-teams-of-years"
         },
         {
           "id": "2023:ranksdreamhack",
@@ -9614,18 +9817,24 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
-          "id": "sdpinterlude",
-          "name": "SDP Interlude",
-          "years": [
-            2025,
-            2024
-          ]
-        },
-        {
           "id": "vissionary",
           "name": "Vissionary",
           "years": [
             2025
+          ]
+        },
+        {
+          "id": "sdpinterlude",
+          "name": "SDP 2025",
+          "years": [
+            2025
+          ]
+        },
+        {
+          "id": "sdp2024",
+          "name": "SDP 2024",
+          "years": [
+            2024
           ]
         },
         {
@@ -9647,15 +9856,6 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "events-2025"
         },
         {
-          "id": "2025:bcnchallengerschampionship",
-          "title": "BCN | CHALLENGERS CHAMPIONSHIP",
-          "year": 2025,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
-          "major": false,
-          "source": "events-2025"
-        },
-        {
           "id": "2025:bsgbpl",
           "title": "BSG | BPL",
           "year": 2025,
@@ -9665,11 +9865,29 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "events-2025"
         },
         {
+          "id": "2025:bcnchallengerschampionship",
+          "title": "BCN | CHALLENGERS CHAMPIONSHIP",
+          "year": 2025,
+          "teamId": "sdpinterlude",
+          "team": "SDP 2025",
+          "major": false,
+          "source": "events-2025"
+        },
+        {
+          "id": "2024:gscopadoscampeoes",
+          "title": "GS | Copa dos Campeões",
+          "year": 2024,
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2024:premierpremierleaguea",
           "title": "PREMIER | PREMIER LEAGUE A [TIER S]",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
         },
@@ -10335,11 +10553,10 @@ window.HBSTV_PLAYER_INDEX = {
       "aliases": [
         "Misuta",
         "Misuuta",
-        "misutaa",
-        "Misutaa",
         "Misuutaa",
         "Misutaaa",
         "misuuta",
+        "Misutaa",
         "MISUUTA"
       ],
       "realNames": [],
@@ -10353,10 +10570,9 @@ window.HBSTV_PLAYER_INDEX = {
         },
         {
           "id": "sdpinterlude",
-          "name": "SDP Interlude",
+          "name": "SDP 2025",
           "years": [
-            2025,
-            2024
+            2025
           ]
         },
         {
@@ -10365,6 +10581,13 @@ window.HBSTV_PLAYER_INDEX = {
           "years": [
             2025,
             2023
+          ]
+        },
+        {
+          "id": "sdp2024",
+          "name": "SDP 2024",
+          "years": [
+            2024
           ]
         },
         {
@@ -10411,7 +10634,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "BCN | CHALLENGERS CHAMPIONSHIP",
           "year": 2025,
           "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "team": "SDP 2025",
           "major": false,
           "source": "events-2025"
         },
@@ -10428,17 +10651,26 @@ window.HBSTV_PLAYER_INDEX = {
           "id": "2024:bcnchallengers",
           "title": "BCN | CHALLENGERS BRAZIL [TIER S]",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2024:gscopadoscampeoes",
+          "title": "GS | Copa dos Campeões",
+          "year": 2024,
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2024:llpstrikeones4",
           "title": "LLP | STRIKE ONE SEASON 4 [TIER S]",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
         },
@@ -10446,8 +10678,8 @@ window.HBSTV_PLAYER_INDEX = {
           "id": "2024:premierpremierleaguea",
           "title": "PREMIER | PREMIER LEAGUE A [TIER S]",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
         },
@@ -11203,14 +11435,6 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
-          "id": "sdpinterlude",
-          "name": "SDP Interlude",
-          "years": [
-            2025,
-            2024
-          ]
-        },
-        {
           "id": "i2n",
           "name": "I2N",
           "years": [
@@ -11223,6 +11447,13 @@ window.HBSTV_PLAYER_INDEX = {
           "years": [
             2024,
             2023
+          ]
+        },
+        {
+          "id": "sdp2024",
+          "name": "SDP 2024",
+          "years": [
+            2024
           ]
         },
         {
@@ -11291,15 +11522,6 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "events-2025"
         },
         {
-          "id": "2025:bcnchallengerschampionship",
-          "title": "BCN | CHALLENGERS CHAMPIONSHIP",
-          "year": 2025,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
-          "major": false,
-          "source": "events-2025"
-        },
-        {
           "id": "2025:bcnimpactleague",
           "title": "BCN | IMPACT LEAGUE",
           "year": 2025,
@@ -11327,15 +11549,6 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "events-2024"
         },
         {
-          "id": "2024:llpstrikeones4",
-          "title": "LLP | STRIKE ONE SEASON 4 [TIER S]",
-          "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
-          "major": false,
-          "source": "events-2024"
-        },
-        {
           "id": "2024:gzproseriesleagues2",
           "title": "GAMEZONE | PRO SERIES LEAGUE SEASON 2 [TIER S]",
           "year": 2024,
@@ -11350,6 +11563,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2024,
           "teamId": "controlz",
           "team": "CONTROL Z",
+          "major": false,
+          "source": "events-2024"
+        },
+        {
+          "id": "2024:llpstrikeones4",
+          "title": "LLP | STRIKE ONE SEASON 4 [TIER S]",
+          "year": 2024,
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
         },
@@ -11633,6 +11855,15 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "titles": [
         {
+          "id": "2023:esclibertadores",
+          "title": "ESC Libertadores",
+          "year": 2023,
+          "teamId": "chaos",
+          "team": "Chaos",
+          "major": false,
+          "source": "top-1-teams-of-years"
+        },
+        {
           "id": "2023:ranksdreamhack",
           "title": "RANK S | DREAM HACK BRAZIL [TIER S]",
           "year": 2023,
@@ -11716,6 +11947,15 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "titles": [
+        {
+          "id": "2023:esclibertadores",
+          "title": "ESC Libertadores",
+          "year": 2023,
+          "teamId": "chaos",
+          "team": "Chaos",
+          "major": false,
+          "source": "top-1-teams-of-years"
+        },
         {
           "id": "2023:ranksinvitational",
           "title": "RANK S | INVITATIONAL LEAGUE 2023 [TIER S]",
@@ -11897,6 +12137,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "AURA",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2023:esclibertadores",
+          "title": "ESC Libertadores",
+          "year": 2023,
+          "teamId": "chaos",
+          "team": "Chaos",
+          "major": false,
+          "source": "top-1-teams-of-years"
         },
         {
           "id": "2023:ranksdreamhack",
@@ -12164,8 +12413,8 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "awards"
         }
       ],
-      "retired": false,
-      "active": true
+      "retired": true,
+      "active": false
     },
     {
       "id": "over",
@@ -13325,7 +13574,8 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "FR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "nationality": "RU"
     },
     {
       "id": "rapunzel",
@@ -13376,10 +13626,9 @@ window.HBSTV_PLAYER_INDEX = {
       "id": "raulbigode",
       "name": "Raul Bigode",
       "aliases": [
-        "Bigode",
-        "Raul bigode",
         "Raul Bigode",
         "RaulBigode",
+        "Bigode",
         "``Raul Bigode"
       ],
       "realNames": [
@@ -13388,9 +13637,15 @@ window.HBSTV_PLAYER_INDEX = {
       "teams": [
         {
           "id": "sdpinterlude",
-          "name": "SDP Interlude",
+          "name": "SDP 2025",
           "years": [
-            2025,
+            2025
+          ]
+        },
+        {
+          "id": "sdp2024",
+          "name": "SDP 2024",
+          "years": [
             2024
           ]
         },
@@ -13413,7 +13668,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "BCN | CHALLENGERS CHAMPIONSHIP",
           "year": 2025,
           "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "team": "SDP 2025",
           "major": false,
           "source": "events-2025"
         },
@@ -13421,17 +13676,26 @@ window.HBSTV_PLAYER_INDEX = {
           "id": "2024:bcnchallengers",
           "title": "BCN | CHALLENGERS BRAZIL [TIER S]",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2024:gscopadoscampeoes",
+          "title": "GS | Copa dos Campeões",
+          "year": 2024,
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2024:premierpremierleaguea",
           "title": "PREMIER | PREMIER LEAGUE A [TIER S]",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
         },
@@ -13603,7 +13867,7 @@ window.HBSTV_PLAYER_INDEX = {
       "teams": [
         {
           "id": "sdpinterlude",
-          "name": "SDP Interlude",
+          "name": "SDP 2025",
           "years": [
             2025
           ]
@@ -13679,7 +13943,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "BCN | CHALLENGERS CHAMPIONSHIP",
           "year": 2025,
           "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "team": "SDP 2025",
           "major": false,
           "source": "events-2025"
         },
@@ -14984,7 +15248,9 @@ window.HBSTV_PLAYER_INDEX = {
         "Scrimx",
         "SCR1MX"
       ],
-      "realNames": [],
+      "realNames": [
+        "Yan"
+      ],
       "teams": [
         {
           "id": "aura",
@@ -15019,6 +15285,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "AURA",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2023:esclibertadores",
+          "title": "ESC Libertadores",
+          "year": 2023,
+          "teamId": "chaos",
+          "team": "Chaos",
+          "major": false,
+          "source": "top-1-teams-of-years"
         },
         {
           "id": "2023:ranksdreamhack",
@@ -15114,7 +15389,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": true,
+      "hallOfFame": true
     },
     {
       "id": "scream",
@@ -15140,6 +15417,13 @@ window.HBSTV_PLAYER_INDEX = {
           "name": "00",
           "years": [
             2024
+          ]
+        },
+        {
+          "id": "clt",
+          "name": "CLT",
+          "years": [
+            2023
           ]
         },
         {
@@ -15224,6 +15508,15 @@ window.HBSTV_PLAYER_INDEX = {
         {
           "id": "2023:gtrnationalleague",
           "title": "GTR | NATIONAL LEAGUE",
+          "year": 2023,
+          "teamId": "clt",
+          "team": "CLT",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:xmsmasters",
+          "title": "XMS | Masters 2023",
           "year": 2023,
           "teamId": "pure",
           "team": "PURE",
@@ -15347,6 +15640,13 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "clt",
+          "name": "CLT",
+          "years": [
+            2023
+          ]
+        },
+        {
           "id": "pure",
           "name": "PURE",
           "years": [
@@ -15393,6 +15693,15 @@ window.HBSTV_PLAYER_INDEX = {
         {
           "id": "2023:gtrnationalleague",
           "title": "GTR | NATIONAL LEAGUE",
+          "year": 2023,
+          "teamId": "clt",
+          "team": "CLT",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:xmsmasters",
+          "title": "XMS | Masters 2023",
           "year": 2023,
           "teamId": "pure",
           "team": "PURE",
@@ -15478,14 +15787,20 @@ window.HBSTV_PLAYER_INDEX = {
       "id": "seven",
       "name": "seven",
       "aliases": [
-        "Seven",
-        "seven"
+        "Seven"
       ],
       "realNames": [],
       "teams": [
         {
           "id": "sdpinterlude",
-          "name": "SDP Interlude",
+          "name": "SDP 2025",
+          "years": [
+            2025
+          ]
+        },
+        {
+          "id": "sdp2024",
+          "name": "SDP 2024",
           "years": [
             2024
           ]
@@ -15522,24 +15837,6 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "titles": [
-        {
-          "id": "2024:bcnchallengers",
-          "title": "BCN | CHALLENGERS BRAZIL [TIER S]",
-          "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
-          "major": false,
-          "source": "events-2024"
-        },
-        {
-          "id": "2024:llpstrikeones4",
-          "title": "LLP | STRIKE ONE SEASON 4 [TIER S]",
-          "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
-          "major": false,
-          "source": "events-2024"
-        },
         {
           "id": "2023:gtrsuperleague",
           "title": "GTR | SUPER LEAGUE 2023",
@@ -15841,8 +16138,8 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
-          "id": "sdpinterlude",
-          "name": "SDP Interlude",
+          "id": "sdp2024",
+          "name": "SDP 2024",
           "years": [
             2024
           ]
@@ -15860,6 +16157,13 @@ window.HBSTV_PLAYER_INDEX = {
           "name": "00",
           "years": [
             2024
+          ]
+        },
+        {
+          "id": "clt",
+          "name": "CLT",
+          "years": [
+            2023
           ]
         },
         {
@@ -15933,8 +16237,8 @@ window.HBSTV_PLAYER_INDEX = {
           "id": "2024:llpstrikeones4",
           "title": "LLP | STRIKE ONE SEASON 4 [TIER S]",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
         },
@@ -15942,14 +16246,23 @@ window.HBSTV_PLAYER_INDEX = {
           "id": "2024:premierpremierleaguea",
           "title": "PREMIER | PREMIER LEAGUE A [TIER S]",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
         },
         {
           "id": "2023:gtrnationalleague",
           "title": "GTR | NATIONAL LEAGUE",
+          "year": 2023,
+          "teamId": "clt",
+          "team": "CLT",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:xmsmasters",
+          "title": "XMS | Masters 2023",
           "year": 2023,
           "teamId": "pure",
           "team": "PURE",
@@ -16277,7 +16590,8 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "AR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "nationality": "BR"
     },
     {
       "id": "sk4rpier",
@@ -16617,16 +16931,17 @@ window.HBSTV_PLAYER_INDEX = {
       "id": "michel",
       "name": "Stonzada",
       "aliases": [
-        "robertinha",
-        "Michel"
+        "Stonzada",
+        "Michel",
+        "robertinha"
       ],
       "realNames": [
         "Michel"
       ],
       "teams": [
         {
-          "id": "sdpinterlude",
-          "name": "SDP Interlude",
+          "id": "sdp2024",
+          "name": "SDP 2024",
           "years": [
             2024
           ]
@@ -16642,10 +16957,19 @@ window.HBSTV_PLAYER_INDEX = {
           "id": "2024:bcnchallengers",
           "title": "BCN | CHALLENGERS BRAZIL [TIER S]",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2024:gscopadoscampeoes",
+          "title": "GS | Copa dos Campeões",
+          "year": 2024,
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -17257,6 +17581,13 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "clt",
+          "name": "CLT",
+          "years": [
+            2023
+          ]
+        },
+        {
           "id": "g3x",
           "name": "G3X",
           "years": [
@@ -17391,8 +17722,8 @@ window.HBSTV_PLAYER_INDEX = {
           "id": "2023:gtrnationalleague",
           "title": "GTR | NATIONAL LEAGUE",
           "year": 2023,
-          "teamId": "pure",
-          "team": "PURE",
+          "teamId": "clt",
+          "team": "CLT",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -17402,6 +17733,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2023,
           "teamId": "g3x",
           "team": "G3X",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:xmsmasters",
+          "title": "XMS | Masters 2023",
+          "year": 2023,
+          "teamId": "pure",
+          "team": "PURE",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -18459,7 +18799,8 @@ window.HBSTV_PLAYER_INDEX = {
       "id": "trex",
       "name": "trex",
       "aliases": [
-        "trex"
+        "trex",
+        "Trex999"
       ],
       "realNames": [],
       "teams": [
@@ -18482,20 +18823,6 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         }
       ],
-      "mvps": [],
-      "evps": [],
-      "rankings": [],
-      "awards": []
-    },
-    {
-      "id": "trex999",
-      "name": "Trex999",
-      "aliases": [
-        "Trex999"
-      ],
-      "realNames": [],
-      "teams": [],
-      "titles": [],
       "mvps": [],
       "evps": [],
       "rankings": [],
@@ -18623,6 +18950,15 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "events-2024"
         },
         {
+          "id": "2023:esclibertadores",
+          "title": "ESC Libertadores",
+          "year": 2023,
+          "teamId": "chaos",
+          "team": "Chaos",
+          "major": false,
+          "source": "top-1-teams-of-years"
+        },
+        {
           "id": "2023:ranksdreamhack",
           "title": "RANK S | DREAM HACK BRAZIL [TIER S]",
           "year": 2023,
@@ -18691,6 +19027,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "AURA",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2023:esclibertadores",
+          "title": "ESC Libertadores",
+          "year": 2023,
+          "teamId": "chaos",
+          "team": "Chaos",
+          "major": false,
+          "source": "top-1-teams-of-years"
         },
         {
           "id": "2023:ranksdreamhack",
@@ -19268,6 +19613,24 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "titles": [
         {
+          "id": "2019:gseevolutionchampionshipi",
+          "title": "GSE | Evolution Championship I",
+          "year": 2019,
+          "teamId": "crazyshadows2019",
+          "team": "CSR 2019",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2018:tslextrememasters",
+          "title": "TSL | Brasil extreme Masters 2018",
+          "year": 2018,
+          "teamId": "crazyshadows",
+          "team": "CSR 2018",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2018:tslmajorcupoctober",
           "title": "TSL | MAJOR CUP OCTOBER 2018",
           "year": 2018,
@@ -19292,7 +19655,9 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "awards": [],
-      "nationality": "BR"
+      "nationality": "BR",
+      "retired": true,
+      "hallOfFame": true
     },
     {
       "id": "whezz",
@@ -19850,9 +20215,9 @@ window.HBSTV_PLAYER_INDEX = {
       "id": "zdr",
       "name": "ZDR",
       "aliases": [
+        "ZDR",
         "Zdr",
         "Zeldris",
-        "ZDR",
         "zeldris",
         "ZELDRIS"
       ],
@@ -20012,6 +20377,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "AURA",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2023:esclibertadores",
+          "title": "ESC Libertadores",
+          "year": 2023,
+          "teamId": "chaos",
+          "team": "Chaos",
+          "major": false,
+          "source": "top-1-teams-of-years"
         },
         {
           "id": "major:67b535053e8ba3d242da",

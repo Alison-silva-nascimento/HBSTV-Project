@@ -1,5 +1,16 @@
 [
   {
+    "id": "2024:xmsxbstvewcproleague",
+    "year": 2024,
+    "excludedRoster": ["Amber"]
+  },
+  {
+    "id": "2023:gtrnationalleague",
+    "year": 2023,
+    "mvp": ["Scr1mx"],
+    "evps": ["4i20", "Tabsenn", "KMX", "Oskar", "FNX"]
+  },
+  {
     "id": "2021:tslsone",
     "year": 2021,
     "mvp": [

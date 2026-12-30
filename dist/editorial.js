@@ -131,7 +131,7 @@ window.HBSTV_EDITORIAL_FEATURES = [
   },
   {
     id: 'rz3r-primeira-campea-major-2018', category: 'Major History', season: 2018,
-    title: 'RZ3R: A primeira campeã de Major da TSL — 2018', mark: 'RZ3R', teamId: 'razer',
+    title: 'RZ3R: A primeira Major Champion da história', mark: 'RZ3R', teamId: 'razer',
     carouselCover: 'assets/rz3r-carousel.png',
     image: 'assets/razer-major-premiere-2018.jpeg',
     imageAlt: 'Arte da Razer Team celebrando a conquista da TSL Major Premiere 2018.',

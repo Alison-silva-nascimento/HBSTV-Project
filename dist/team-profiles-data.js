@@ -13,8 +13,24 @@ window.HBSTV_TEAMS = [
         "year": 2023,
         "source": "top-1-teams-of-years",
         "major": false,
-        "roster": [],
-        "summary": true
+        "roster": [
+          "Oskar",
+          "Scr1mx",
+          "Valknut",
+          "FNX",
+          "Noway",
+          "KMX",
+          "ZDR",
+          "UCH",
+          "NooN",
+          "Bronkz",
+          "Cauajr",
+          "DarK",
+          "Bee"
+        ],
+        "summary": true,
+        "sourceNote": "Escalação campeã confirmada pelo responsável pelo site.",
+        "manual": true
       },
       {
         "id": "2023:gscproleague",
@@ -517,7 +533,8 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "top-1-teams-of-years",
-          "events-2023"
+          "events-2023",
+          "Escalação campeã confirmada pelo responsável pelo site."
         ]
       },
       {
@@ -527,7 +544,8 @@ window.HBSTV_TEAMS = [
           2023
         ],
         "sources": [
-          "top-1-teams-of-years"
+          "top-1-teams-of-years",
+          "Escalação campeã confirmada pelo responsável pelo site."
         ]
       },
       {
@@ -537,7 +555,8 @@ window.HBSTV_TEAMS = [
           2023
         ],
         "sources": [
-          "top-1-teams-of-years"
+          "top-1-teams-of-years",
+          "Escalação campeã confirmada pelo responsável pelo site."
         ]
       },
       {
@@ -547,7 +566,8 @@ window.HBSTV_TEAMS = [
           2023
         ],
         "sources": [
-          "top-1-teams-of-years"
+          "top-1-teams-of-years",
+          "Escalação campeã confirmada pelo responsável pelo site."
         ]
       },
       {
@@ -559,7 +579,8 @@ window.HBSTV_TEAMS = [
         "sources": [
           "top-1-teams-of-years",
           "events-2023",
-          "major-history"
+          "major-history",
+          "Escalação campeã confirmada pelo responsável pelo site."
         ]
       },
       {
@@ -571,7 +592,8 @@ window.HBSTV_TEAMS = [
         "sources": [
           "top-1-teams-of-years",
           "events-2023",
-          "major-history"
+          "major-history",
+          "Escalação campeã confirmada pelo responsável pelo site."
         ]
       },
       {
@@ -582,7 +604,8 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "top-1-teams-of-years",
-          "events-2023"
+          "events-2023",
+          "Escalação campeã confirmada pelo responsável pelo site."
         ]
       },
       {
@@ -593,7 +616,8 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "top-1-teams-of-years",
-          "events-2023"
+          "events-2023",
+          "Escalação campeã confirmada pelo responsável pelo site."
         ]
       },
       {
@@ -605,7 +629,8 @@ window.HBSTV_TEAMS = [
         "sources": [
           "top-1-teams-of-years",
           "events-2023",
-          "major-history"
+          "major-history",
+          "Escalação campeã confirmada pelo responsável pelo site."
         ]
       },
       {
@@ -617,7 +642,8 @@ window.HBSTV_TEAMS = [
         "sources": [
           "top-1-teams-of-years",
           "events-2023",
-          "major-history"
+          "major-history",
+          "Escalação campeã confirmada pelo responsável pelo site."
         ]
       },
       {
@@ -638,7 +664,8 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "top-1-teams-of-years",
-          "events-2023"
+          "events-2023",
+          "Escalação campeã confirmada pelo responsável pelo site."
         ]
       },
       {
@@ -650,7 +677,8 @@ window.HBSTV_TEAMS = [
         "sources": [
           "top-1-teams-of-years",
           "events-2023",
-          "major-history"
+          "major-history",
+          "Escalação campeã confirmada pelo responsável pelo site."
         ]
       },
       {
@@ -662,7 +690,8 @@ window.HBSTV_TEAMS = [
         "sources": [
           "top-1-teams-of-years",
           "events-2023",
-          "major-history"
+          "major-history",
+          "Escalação campeã confirmada pelo responsável pelo site."
         ]
       }
     ],
@@ -3414,708 +3443,6 @@ window.HBSTV_TEAMS = [
     "iglId": "mary"
   },
   {
-    "id": "sdpinterlude",
-    "name": "SDP Interlude",
-    "aliases": [
-      "SDP INTERLUDE",
-      "SDP"
-    ],
-    "titles": [
-      {
-        "id": "2025:bcnchallengerschampionship",
-        "title": "BCN | CHALLENGERS CHAMPIONSHIP",
-        "year": 2025,
-        "source": "events-2025",
-        "major": false,
-        "roster": [
-          "insani",
-          "NIKO",
-          "Jean",
-          "Bigode",
-          "Misuuta",
-          "c0njure",
-          "Lucky",
-          "RN",
-          "jh0u",
-          "Gah",
-          "Ghost"
-        ],
-        "blocks": [
-          {
-            "type": "heading",
-            "text": "BCN | CHALLENGERS 2025 [TIER S]",
-            "level": 2
-          },
-          {
-            "type": "heading",
-            "text": "BCN | CHALLENGERS CHAMPIONSHIP",
-            "level": 4
-          },
-          {
-            "type": "text",
-            "text": "🏅 MVP  Kaua´´c0njure´´"
-          },
-          {
-            "type": "text",
-            "text": "🎖️ EVP´S"
-          },
-          {
-            "type": "text",
-            "text": "´´Helix´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Tabsenn´´"
-          },
-          {
-            "type": "text",
-            "text": "´´H10´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Bigode´´"
-          },
-          {
-            "type": "text",
-            "text": "´´CovisK´´"
-          },
-          {
-            "type": "text",
-            "text": "´´RN´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Insani´´"
-          },
-          {
-            "type": "text",
-            "text": "🏆 CAMPEÃO [ SDP ]"
-          },
-          {
-            "type": "text",
-            "text": "PLAYERS"
-          },
-          {
-            "type": "text",
-            "text": "´´insani´´"
-          },
-          {
-            "type": "text",
-            "text": "´´NIKO´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Jean´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Bigode´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Misuuta´´"
-          },
-          {
-            "type": "text",
-            "text": "´´c0njure´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Lucky´´"
-          },
-          {
-            "type": "text",
-            "text": "´´RN´´"
-          },
-          {
-            "type": "text",
-            "text": "´´jh0u´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Gah´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Ghost´´"
-          },
-          {
-            "type": "image",
-            "src": "assets/archive/140360d71af2ad14ce2e.png",
-            "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp_Image_2025-01-06_at_09.39.22-removebg.png/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,cg:true",
-            "alt": ""
-          }
-        ]
-      },
-      {
-        "id": "2024:bcnchallengers",
-        "title": "BCN | CHALLENGERS BRAZIL [TIER S]",
-        "year": 2024,
-        "source": "events-2024",
-        "major": false,
-        "roster": [
-          "Jhou",
-          "Gah",
-          "misutaa",
-          "seven",
-          "c0njure",
-          "robertinha",
-          "Raul bigode"
-        ],
-        "blocks": [
-          {
-            "type": "heading",
-            "text": "CHALLENGERS",
-            "level": 2
-          },
-          {
-            "type": "heading",
-            "text": "BCN | CHALLENGERS BRAZIL [TIER S]",
-            "level": 4
-          },
-          {
-            "type": "text",
-            "text": "🏅MVP | Ysn´´Tamashi´´"
-          },
-          {
-            "type": "text",
-            "text": "🏅MVS | Kaua´´c0njure´´"
-          },
-          {
-            "type": "text",
-            "text": "🎖️EVP´S"
-          },
-          {
-            "type": "text",
-            "text": "´´Hazz´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Gah´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Misutaa´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Raul Bigode´´"
-          },
-          {
-            "type": "text",
-            "text": "´´4i20´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Zeldris´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Inovate´´"
-          },
-          {
-            "type": "text",
-            "text": "´´NIKO´´"
-          },
-          {
-            "type": "text",
-            "text": "🏆CAMPEÃO [SDP]"
-          },
-          {
-            "type": "text",
-            "text": "PLAYERS"
-          },
-          {
-            "type": "text",
-            "text": "´´Jhou´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Gah´´"
-          },
-          {
-            "type": "text",
-            "text": "´´misutaa´´"
-          },
-          {
-            "type": "text",
-            "text": "´´seven´´"
-          },
-          {
-            "type": "text",
-            "text": "´´c0njure´´"
-          },
-          {
-            "type": "text",
-            "text": "´´robertinha´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Raul bigode´´"
-          },
-          {
-            "type": "image",
-            "src": "assets/archive/45a94791190f76f2512b.jpg",
-            "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/Imagem%20do%20WhatsApp%20de%202024-06-07%20%C3%A0(s)%2023.01.55.jpg/:/cr=t:0%25,l:1.9%25,w:96.2%25,h:100%25/rs=w:400,h:400,cg:true",
-            "alt": ""
-          }
-        ]
-      },
-      {
-        "id": "2024:gscopadoscampeoes",
-        "title": "GS | Copa dos Campeões",
-        "year": 2024,
-        "source": "owner-confirmed",
-        "sourceNote": "Campeã confirmada pelo responsável pelo site. Elenco da edição a confirmar.",
-        "manual": true,
-        "major": false,
-        "roster": []
-      },
-      {
-        "id": "2024:llpstrikeones4",
-        "title": "LLP | STRIKE ONE SEASON 4 [TIER S]",
-        "year": 2024,
-        "source": "events-2024",
-        "major": false,
-        "roster": [
-          "Seven",
-          "Misutaa",
-          "c0njure",
-          "Fway",
-          "NIKO",
-          "Gah",
-          "Jhou``",
-          "ShelzZ",
-          "Ghost"
-        ],
-        "blocks": [
-          {
-            "type": "heading",
-            "text": "STRIKE ONE",
-            "level": 2
-          },
-          {
-            "type": "heading",
-            "text": "LLP | STRIKE ONE SEASON 4 [TIER S]",
-            "level": 4
-          },
-          {
-            "type": "text",
-            "text": "🏅MVP | Erick´´Raul Bigode´´"
-          },
-          {
-            "type": "text",
-            "text": "🏅MVS | Kaua´´c0njure´´"
-          },
-          {
-            "type": "text",
-            "text": "🎖️EVP´S"
-          },
-          {
-            "type": "text",
-            "text": "´´c0njure´´\n´´Hazz´´\n´´Valknut´´\n´´Aspen´´\n´`Zont1x´´\n´´Misutaa´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Inovate´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Seven´´"
-          },
-          {
-            "type": "text",
-            "text": "🏆CAMPEÃO [SDP]"
-          },
-          {
-            "type": "text",
-            "text": "PLAYERS"
-          },
-          {
-            "type": "text",
-            "text": "´´Seven´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Misutaa´´"
-          },
-          {
-            "type": "text",
-            "text": "´´c0njure´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Fway´´"
-          },
-          {
-            "type": "text",
-            "text": "´´NIKO´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Gah´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Jhou``"
-          },
-          {
-            "type": "text",
-            "text": "´´ShelzZ´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Ghost´´"
-          },
-          {
-            "type": "image",
-            "src": "assets/archive/10b7e0a76f3fad0998ca.jpg",
-            "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/Imagem%20do%20WhatsApp%20de%202024-06-10%20%C3%A0(s)%2017.50.01.jpg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
-            "alt": ""
-          }
-        ]
-      },
-      {
-        "id": "2024:premierpremierleaguea",
-        "title": "PREMIER | PREMIER LEAGUE A [TIER S]",
-        "year": 2024,
-        "source": "events-2024",
-        "major": false,
-        "roster": [
-          "Jhou",
-          "Misutaa",
-          "Gah",
-          "Raul Bigode",
-          "Fway",
-          "Lucky",
-          "c0njure",
-          "ShelzZ",
-          "Doria"
-        ],
-        "blocks": [
-          {
-            "type": "heading",
-            "text": "PREMIER LEAGUE SERIE A",
-            "level": 2
-          },
-          {
-            "type": "heading",
-            "text": "PREMIER | PREMIER LEAGUE A [TIER S]",
-            "level": 4
-          },
-          {
-            "type": "text",
-            "text": "🏅MVP | Ysn´´Tamashi´´"
-          },
-          {
-            "type": "text",
-            "text": "🏅MVS | Leonardo´´4i20´´"
-          },
-          {
-            "type": "text",
-            "text": "🎖️ EVP´S"
-          },
-          {
-            "type": "text",
-            "text": "´´Oskar´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Valknut´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Madara´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Scrimx´´"
-          },
-          {
-            "type": "text",
-            "text": "´´NIKO´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Fway´´"
-          },
-          {
-            "type": "text",
-            "text": "``Raul Bigode´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Inovate´´"
-          },
-          {
-            "type": "text",
-            "text": "´´H10´´"
-          },
-          {
-            "type": "text",
-            "text": "🏆CAMPEÃO [SDP]"
-          },
-          {
-            "type": "text",
-            "text": "PLAYERS"
-          },
-          {
-            "type": "text",
-            "text": "´´Jhou´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Misutaa´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Gah´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Raul Bigode´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Fway´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Lucky´´"
-          },
-          {
-            "type": "text",
-            "text": "´´c0njure´´"
-          },
-          {
-            "type": "text",
-            "text": "´´ShelzZ´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Doria´´"
-          },
-          {
-            "type": "image",
-            "src": "assets/archive/57dfbe098da4ca49fadb.jpeg",
-            "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-07-23%20at%2020.28.59.jpeg/:/cr=t:0.4%25,l:0%25,w:100%25,h:99.2%25/rs=w:400,h:400,cg:true",
-            "alt": ""
-          }
-        ]
-      }
-    ],
-    "members": [
-      {
-        "id": "conjure",
-        "name": "c0njure",
-        "years": [
-          2025,
-          2024
-        ],
-        "sources": [
-          "events-2025",
-          "events-2024"
-        ]
-      },
-      {
-        "id": "cheaprain",
-        "name": "CheapRain",
-        "years": [
-          2025
-        ],
-        "sources": [
-          "events-2025"
-        ]
-      },
-      {
-        "id": "gah",
-        "name": "Gah",
-        "years": [
-          2025,
-          2024
-        ],
-        "sources": [
-          "events-2025",
-          "events-2024"
-        ]
-      },
-      {
-        "id": "ghost",
-        "name": "Ghost",
-        "years": [
-          2025,
-          2024
-        ],
-        "sources": [
-          "events-2025",
-          "events-2024"
-        ]
-      },
-      {
-        "id": "insani",
-        "name": "insani",
-        "years": [
-          2025
-        ],
-        "sources": [
-          "events-2025"
-        ]
-      },
-      {
-        "id": "jhou",
-        "name": "jh0u",
-        "years": [
-          2025,
-          2024
-        ],
-        "sources": [
-          "events-2025",
-          "events-2024"
-        ]
-      },
-      {
-        "id": "lucky",
-        "name": "Lucky",
-        "years": [
-          2025,
-          2024
-        ],
-        "sources": [
-          "events-2025",
-          "events-2024"
-        ]
-      },
-      {
-        "id": "misuuta",
-        "name": "Misuuta",
-        "years": [
-          2025,
-          2024
-        ],
-        "sources": [
-          "events-2025",
-          "events-2024"
-        ]
-      },
-      {
-        "id": "niko",
-        "name": "NIKO",
-        "years": [
-          2025,
-          2024
-        ],
-        "sources": [
-          "events-2025",
-          "events-2024"
-        ]
-      },
-      {
-        "id": "raulbigode",
-        "name": "Raul Bigode",
-        "years": [
-          2025,
-          2024
-        ],
-        "sources": [
-          "events-2025",
-          "events-2024"
-        ]
-      },
-      {
-        "id": "rn",
-        "name": "RN",
-        "years": [
-          2025
-        ],
-        "sources": [
-          "events-2025"
-        ]
-      },
-      {
-        "id": "doria",
-        "name": "Doria",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "events-2024"
-        ]
-      },
-      {
-        "id": "fway",
-        "name": "Fway",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "events-2024"
-        ]
-      },
-      {
-        "id": "michel",
-        "name": "Michel",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "events-2024"
-        ]
-      },
-      {
-        "id": "seven",
-        "name": "seven",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "events-2024"
-        ]
-      },
-      {
-        "id": "shelzz",
-        "name": "ShelzZ",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "events-2024"
-        ]
-      },
-      {
-        "id": "almeida",
-        "name": "Almeida",
-        "years": [],
-        "sources": [
-          "Passagem confirmada pelo responsável pelo site. Temporada não informada."
-        ]
-      }
-    ],
-    "rankings": [
-      {
-        "year": 2025,
-        "rank": 3
-      },
-      {
-        "year": 2024,
-        "rank": 2
-      }
-    ],
-    "logo": {
-      "src": "assets/archive/2d55e6aeb97cfc25120f.jpeg",
-      "crop": {
-        "x": 0.16268788682581786,
-        "y": 0.415625,
-        "w": 0.16357206012378425,
-        "h": 0.115625
-      }
-    },
-    "searchAliases": [
-      "sdp",
-      "sdpinterlude"
-    ],
-    "captainId": "jhou"
-  },
-  {
     "id": "controlz",
     "name": "CONTROL Z",
     "aliases": [
@@ -4563,6 +3890,574 @@ window.HBSTV_TEAMS = [
       "controlz"
     ],
     "captainId": "salem"
+  },
+  {
+    "id": "sdp2024",
+    "name": "SDP 2024",
+    "aliases": [
+      "SDP 2024"
+    ],
+    "titles": [
+      {
+        "id": "2024:bcnchallengers",
+        "title": "BCN | CHALLENGERS BRAZIL [TIER S]",
+        "year": 2024,
+        "source": "events-2024",
+        "major": false,
+        "roster": [
+          "Jhou",
+          "Misuuta",
+          "c0njure",
+          "Raul Bigode",
+          "Gah",
+          "Stonzada",
+          "Ghost"
+        ],
+        "blocks": [
+          {
+            "type": "heading",
+            "text": "CHALLENGERS",
+            "level": 2
+          },
+          {
+            "type": "heading",
+            "text": "BCN | CHALLENGERS BRAZIL [TIER S]",
+            "level": 4
+          },
+          {
+            "type": "text",
+            "text": "🏅MVP | Ysn´´Tamashi´´"
+          },
+          {
+            "type": "text",
+            "text": "🏅MVS | Kaua´´c0njure´´"
+          },
+          {
+            "type": "text",
+            "text": "🎖️EVP´S"
+          },
+          {
+            "type": "text",
+            "text": "´´Hazz´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Gah´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Misutaa´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Raul Bigode´´"
+          },
+          {
+            "type": "text",
+            "text": "´´4i20´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Zeldris´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Inovate´´"
+          },
+          {
+            "type": "text",
+            "text": "´´NIKO´´"
+          },
+          {
+            "type": "text",
+            "text": "🏆CAMPEÃO [SDP]"
+          },
+          {
+            "type": "text",
+            "text": "PLAYERS"
+          },
+          {
+            "type": "text",
+            "text": "´´Jhou´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Gah´´"
+          },
+          {
+            "type": "text",
+            "text": "´´misutaa´´"
+          },
+          {
+            "type": "text",
+            "text": "´´seven´´"
+          },
+          {
+            "type": "text",
+            "text": "´´c0njure´´"
+          },
+          {
+            "type": "text",
+            "text": "´´robertinha´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Raul bigode´´"
+          },
+          {
+            "type": "image",
+            "src": "assets/archive/45a94791190f76f2512b.jpg",
+            "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/Imagem%20do%20WhatsApp%20de%202024-06-07%20%C3%A0(s)%2023.01.55.jpg/:/cr=t:0%25,l:1.9%25,w:96.2%25,h:100%25/rs=w:400,h:400,cg:true",
+            "alt": ""
+          }
+        ],
+        "manual": true
+      },
+      {
+        "id": "2024:gscopadoscampeoes",
+        "title": "GS | Copa dos Campeões",
+        "year": 2024,
+        "source": "owner-confirmed",
+        "sourceNote": "Campeã confirmada pelo responsável pelo site. Elenco da edição a confirmar.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "c0njure",
+          "Gah",
+          "Jhou",
+          "Lucky",
+          "Doria",
+          "Stonzada",
+          "Misuuta",
+          "Raul Bigode",
+          "Fway",
+          "Ghost"
+        ]
+      },
+      {
+        "id": "2024:llpstrikeones4",
+        "title": "LLP | STRIKE ONE SEASON 4 [TIER S]",
+        "year": 2024,
+        "source": "events-2024",
+        "major": false,
+        "roster": [
+          "c0njure",
+          "NIKO",
+          "Jhou",
+          "Misuuta",
+          "Fway",
+          "Gah",
+          "ShelzZ",
+          "Ghost"
+        ],
+        "blocks": [
+          {
+            "type": "heading",
+            "text": "STRIKE ONE",
+            "level": 2
+          },
+          {
+            "type": "heading",
+            "text": "LLP | STRIKE ONE SEASON 4 [TIER S]",
+            "level": 4
+          },
+          {
+            "type": "text",
+            "text": "🏅MVP | Erick´´Raul Bigode´´"
+          },
+          {
+            "type": "text",
+            "text": "🏅MVS | Kaua´´c0njure´´"
+          },
+          {
+            "type": "text",
+            "text": "🎖️EVP´S"
+          },
+          {
+            "type": "text",
+            "text": "´´c0njure´´\n´´Hazz´´\n´´Valknut´´\n´´Aspen´´\n´`Zont1x´´\n´´Misutaa´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Inovate´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Seven´´"
+          },
+          {
+            "type": "text",
+            "text": "🏆CAMPEÃO [SDP]"
+          },
+          {
+            "type": "text",
+            "text": "PLAYERS"
+          },
+          {
+            "type": "text",
+            "text": "´´Seven´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Misutaa´´"
+          },
+          {
+            "type": "text",
+            "text": "´´c0njure´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Fway´´"
+          },
+          {
+            "type": "text",
+            "text": "´´NIKO´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Gah´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Jhou``"
+          },
+          {
+            "type": "text",
+            "text": "´´ShelzZ´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Ghost´´"
+          },
+          {
+            "type": "image",
+            "src": "assets/archive/10b7e0a76f3fad0998ca.jpg",
+            "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/Imagem%20do%20WhatsApp%20de%202024-06-10%20%C3%A0(s)%2017.50.01.jpg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
+            "alt": ""
+          }
+        ],
+        "manual": true
+      },
+      {
+        "id": "2024:premierpremierleaguea",
+        "title": "PREMIER | PREMIER LEAGUE A [TIER S]",
+        "year": 2024,
+        "source": "events-2024",
+        "major": false,
+        "roster": [
+          "Jhou",
+          "Gah",
+          "Misuuta",
+          "Fway",
+          "Raul Bigode",
+          "Lucky",
+          "c0njure",
+          "Doria",
+          "ShelzZ"
+        ],
+        "blocks": [
+          {
+            "type": "heading",
+            "text": "PREMIER LEAGUE SERIE A",
+            "level": 2
+          },
+          {
+            "type": "heading",
+            "text": "PREMIER | PREMIER LEAGUE A [TIER S]",
+            "level": 4
+          },
+          {
+            "type": "text",
+            "text": "🏅MVP | Ysn´´Tamashi´´"
+          },
+          {
+            "type": "text",
+            "text": "🏅MVS | Leonardo´´4i20´´"
+          },
+          {
+            "type": "text",
+            "text": "🎖️ EVP´S"
+          },
+          {
+            "type": "text",
+            "text": "´´Oskar´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Valknut´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Madara´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Scrimx´´"
+          },
+          {
+            "type": "text",
+            "text": "´´NIKO´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Fway´´"
+          },
+          {
+            "type": "text",
+            "text": "``Raul Bigode´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Inovate´´"
+          },
+          {
+            "type": "text",
+            "text": "´´H10´´"
+          },
+          {
+            "type": "text",
+            "text": "🏆CAMPEÃO [SDP]"
+          },
+          {
+            "type": "text",
+            "text": "PLAYERS"
+          },
+          {
+            "type": "text",
+            "text": "´´Jhou´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Misutaa´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Gah´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Raul Bigode´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Fway´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Lucky´´"
+          },
+          {
+            "type": "text",
+            "text": "´´c0njure´´"
+          },
+          {
+            "type": "text",
+            "text": "´´ShelzZ´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Doria´´"
+          },
+          {
+            "type": "image",
+            "src": "assets/archive/57dfbe098da4ca49fadb.jpeg",
+            "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-07-23%20at%2020.28.59.jpeg/:/cr=t:0.4%25,l:0%25,w:100%25,h:99.2%25/rs=w:400,h:400,cg:true",
+            "alt": ""
+          }
+        ],
+        "manual": true
+      }
+    ],
+    "members": [
+      {
+        "id": "jhou",
+        "name": "Jhou",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "gah",
+        "name": "Gah",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "misuuta",
+        "name": "Misuuta",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "conjure",
+        "name": "c0njure",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "raulbigode",
+        "name": "Raul Bigode",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "fway",
+        "name": "Fway",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "shelzz",
+        "name": "ShelzZ",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "cheaprain",
+        "name": "CheapRain",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "seven",
+        "name": "Seven",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "almeida",
+        "name": "Almeida",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "ghost",
+        "name": "Ghost",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "michel",
+        "name": "Michel",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "lucky",
+        "name": "Lucky",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "doria",
+        "name": "Doria",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "niko",
+        "name": "NIKO",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      }
+    ],
+    "rankings": [
+      {
+        "year": 2024,
+        "rank": 2
+      }
+    ],
+    "logo": {
+      "src": "assets/archive/2d55e6aeb97cfc25120f.jpeg",
+      "crop": {
+        "x": 0.16268788682581786,
+        "y": 0.415625,
+        "w": 0.16357206012378425,
+        "h": 0.115625
+      }
+    },
+    "searchAliases": [
+      "sdp",
+      "sdpinterlude",
+      "sdp2024"
+    ],
+    "captainId": "jhou",
+    "seasonLineup": {
+      "year": 2024,
+      "players": [
+        "Jhou",
+        "Gah",
+        "Misuuta",
+        "c0njure",
+        "Raul Bigode",
+        "Fway",
+        "ShelzZ",
+        "CheapRain",
+        "Seven",
+        "Almeida",
+        "Ghost"
+      ]
+    },
+    "iglId": "jhou"
   },
   {
     "id": "tsy2019",
@@ -5512,7 +5407,7 @@ window.HBSTV_TEAMS = [
     },
     "searchAliases": [],
     "logo": {
-      "src": "assets/ntc-logo.svg",
+      "src": "assets/ntc-logo-gold.png",
       "crop": {
         "x": 0,
         "y": 0,
@@ -6779,7 +6674,8 @@ window.HBSTV_TEAMS = [
             "alt": ""
           }
         ],
-        "sourceNote": "Perfect e KMX incluídos na escalação campeã por confirmação do responsável pelo site."
+        "sourceNote": "Perfect e KMX incluídos na escalação campeã por confirmação do responsável pelo site.",
+        "manual": true
       }
     ],
     "members": [
@@ -7111,7 +7007,8 @@ window.HBSTV_TEAMS = [
           "Kmblack",
           "FooXy",
           "s1mple",
-          "ColdzeraGOD"
+          "ColdzeraGOD",
+          "Whartog"
         ]
       },
       {
@@ -8938,7 +8835,16 @@ window.HBSTV_TEAMS = [
       }
     ],
     "rankings": [],
-    "searchAliases": []
+    "searchAliases": [],
+    "logo": {
+      "src": "assets/less-logo.jpeg",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      }
+    }
   },
   {
     "id": "primeirocomando",
@@ -9092,132 +8998,6 @@ window.HBSTV_TEAMS = [
     "searchAliases": [
       "pc"
     ]
-  },
-  {
-    "id": "pure",
-    "name": "PURE",
-    "aliases": [
-      "PURE"
-    ],
-    "titles": [
-      {
-        "id": "2023:gtrnationalleague",
-        "title": "GTR | NATIONAL LEAGUE",
-        "year": 2023,
-        "source": "owner-confirmed",
-        "sourceNote": "Campeã e escalação confirmadas pelo responsável pelo site.",
-        "manual": true,
-        "major": false,
-        "roster": [
-          "ShelzZ",
-          "Tabsenn",
-          "Scuba",
-          "c0njure",
-          "ScreaM"
-        ]
-      },
-      {
-        "id": "2023:xmsmasters",
-        "title": "XMS | Masters 2023",
-        "year": 2023,
-        "source": "owner-confirmed",
-        "sourceNote": "Campeã confirmada pelo responsável. A lista anual não confirma a escalação da edição.",
-        "manual": true,
-        "major": false,
-        "roster": []
-      }
-    ],
-    "members": [
-      {
-        "id": "conjure",
-        "name": "c0njure",
-        "years": [
-          2024,
-          2023
-        ],
-        "sources": [
-          "Passagem registrada no Hall of Fame. Temporada de 2024 corrigida pelo responsável pelo site.",
-          "Campeã e escalação confirmadas pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "hardzera",
-        "name": "Hardzera",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "Passagem registrada no Hall of Fame. Temporada de 2024 corrigida pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "insani",
-        "name": "Insani",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "Passagem registrada no Hall of Fame. Temporada de 2024 corrigida pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "scream",
-        "name": "ScreaM",
-        "years": [
-          2024,
-          2023
-        ],
-        "sources": [
-          "Passagem registrada no Hall of Fame. Temporada de 2024 corrigida pelo responsável pelo site.",
-          "Campeã e escalação confirmadas pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "shelzz",
-        "name": "ShelzZ",
-        "years": [
-          2024,
-          2023
-        ],
-        "sources": [
-          "Passagem registrada no Hall of Fame. Temporada de 2024 corrigida pelo responsável pelo site.",
-          "Campeã e escalação confirmadas pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "tabsenn",
-        "name": "tabsenn",
-        "years": [
-          2024,
-          2023
-        ],
-        "sources": [
-          "Passagem registrada no Hall of Fame. Temporada de 2024 corrigida pelo responsável pelo site.",
-          "Campeã e escalação confirmadas pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "scuba",
-        "name": "Scuba",
-        "years": [
-          2023
-        ],
-        "sources": [
-          "Campeã e escalação confirmadas pelo responsável pelo site."
-        ]
-      }
-    ],
-    "rankings": [],
-    "searchAliases": [],
-    "logo": {
-      "src": "assets/pure-logo.png",
-      "crop": {
-        "x": 0,
-        "y": 0,
-        "w": 1,
-        "h": 1
-      }
-    }
   },
   {
     "id": "st",
@@ -10806,6 +10586,116 @@ window.HBSTV_TEAMS = [
     "captainId": "zmat"
   },
   {
+    "id": "clt",
+    "name": "CLT",
+    "aliases": [
+      "CLT"
+    ],
+    "titles": [
+      {
+        "id": "2023:gtrnationalleague",
+        "title": "GTR | NATIONAL LEAGUE",
+        "year": 2023,
+        "source": "owner-confirmed",
+        "sourceNote": "Campeã e escalação confirmadas pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "ShelzZ",
+          "Tabsenn",
+          "Scuba",
+          "c0njure",
+          "ScreaM",
+          "4i20",
+          "Hardzera"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "id": "4i2o",
+        "name": "4i20",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Campeã e escalação confirmadas pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "conjure",
+        "name": "c0njure",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Campeã e escalação confirmadas pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "hardzera",
+        "name": "Hardzera",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Campeã e escalação confirmadas pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "scream",
+        "name": "ScreaM",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Campeã e escalação confirmadas pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "scuba",
+        "name": "Scuba",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Campeã e escalação confirmadas pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "shelzz",
+        "name": "ShelzZ",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Campeã e escalação confirmadas pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "tabsenn",
+        "name": "Tabsenn",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Campeã e escalação confirmadas pelo responsável pelo site."
+        ]
+      }
+    ],
+    "rankings": [],
+    "searchAliases": [],
+    "logo": {
+      "src": "assets/clt-logo.png",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      }
+    }
+  },
+  {
     "id": "crz",
     "name": "CRZ",
     "aliases": [
@@ -10902,7 +10792,9 @@ window.HBSTV_TEAMS = [
         "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
         "manual": true,
         "major": false,
-        "roster": []
+        "roster": [
+          "Whartog"
+        ]
       }
     ],
     "members": [
@@ -11232,7 +11124,7 @@ window.HBSTV_TEAMS = [
     "rankings": [],
     "searchAliases": [],
     "logo": {
-      "src": "assets/ence-logo.png",
+      "src": "assets/ence-logo-transparent.png",
       "crop": {
         "x": 0,
         "y": 0,
@@ -12197,6 +12089,137 @@ window.HBSTV_TEAMS = [
     "captainId": "4kkp"
   },
   {
+    "id": "pure",
+    "name": "PURE",
+    "aliases": [
+      "PURE"
+    ],
+    "titles": [
+      {
+        "id": "2023:xmsmasters",
+        "title": "XMS | Masters 2023",
+        "year": 2023,
+        "source": "owner-confirmed",
+        "sourceNote": "Campeã e escalação confirmadas pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "ShelzZ",
+          "c0njure",
+          "Tabsenn",
+          "Scuba",
+          "ScreaM",
+          "Hardzera"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "id": "conjure",
+        "name": "c0njure",
+        "years": [
+          2024,
+          2023
+        ],
+        "sources": [
+          "Passagem registrada no Hall of Fame. Temporada de 2024 corrigida pelo responsável pelo site.",
+          "Campeã e escalação confirmadas pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "hardzera",
+        "name": "Hardzera",
+        "years": [
+          2024,
+          2023
+        ],
+        "sources": [
+          "Passagem registrada no Hall of Fame. Temporada de 2024 corrigida pelo responsável pelo site.",
+          "Campeã e escalação confirmadas pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "insani",
+        "name": "Insani",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "Passagem registrada no Hall of Fame. Temporada de 2024 corrigida pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "scream",
+        "name": "ScreaM",
+        "years": [
+          2024,
+          2023
+        ],
+        "sources": [
+          "Passagem registrada no Hall of Fame. Temporada de 2024 corrigida pelo responsável pelo site.",
+          "Campeã e escalação confirmadas pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "shelzz",
+        "name": "ShelzZ",
+        "years": [
+          2024,
+          2023
+        ],
+        "sources": [
+          "Passagem registrada no Hall of Fame. Temporada de 2024 corrigida pelo responsável pelo site.",
+          "Campeã e escalação confirmadas pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "tabsenn",
+        "name": "tabsenn",
+        "years": [
+          2024,
+          2023
+        ],
+        "sources": [
+          "Passagem registrada no Hall of Fame. Temporada de 2024 corrigida pelo responsável pelo site.",
+          "Campeã e escalação confirmadas pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "scuba",
+        "name": "Scuba",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Campeã e escalação confirmadas pelo responsável pelo site."
+        ]
+      }
+    ],
+    "rankings": [],
+    "seasonLineup": {
+      "year": 2023,
+      "players": [
+        "ShelzZ",
+        "c0njure",
+        "Tabsenn",
+        "Scuba",
+        "ScreaM",
+        "Hardzera"
+      ]
+    },
+    "searchAliases": [],
+    "logo": {
+      "src": "assets/pure-logo.png",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      }
+    },
+    "iglId": "shelzz"
+  },
+  {
     "id": "rs4",
     "name": "RS4",
     "aliases": [
@@ -12460,6 +12483,291 @@ window.HBSTV_TEAMS = [
     ],
     "rankings": [],
     "searchAliases": []
+  },
+  {
+    "id": "sdpinterlude",
+    "name": "SDP 2025",
+    "aliases": [
+      "SDP INTERLUDE",
+      "SDP",
+      "SDP 2025"
+    ],
+    "titles": [
+      {
+        "id": "2025:bcnchallengerschampionship",
+        "title": "BCN | CHALLENGERS CHAMPIONSHIP",
+        "year": 2025,
+        "source": "events-2025",
+        "major": false,
+        "roster": [
+          "Jhou",
+          "Gah",
+          "Misuuta",
+          "Raul Bigode",
+          "RN",
+          "c0njure",
+          "Lucky",
+          "CheapRain",
+          "Ghost"
+        ],
+        "blocks": [
+          {
+            "type": "heading",
+            "text": "BCN | CHALLENGERS 2025 [TIER S]",
+            "level": 2
+          },
+          {
+            "type": "heading",
+            "text": "BCN | CHALLENGERS CHAMPIONSHIP",
+            "level": 4
+          },
+          {
+            "type": "text",
+            "text": "🏅 MVP  Kaua´´c0njure´´"
+          },
+          {
+            "type": "text",
+            "text": "🎖️ EVP´S"
+          },
+          {
+            "type": "text",
+            "text": "´´Helix´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Tabsenn´´"
+          },
+          {
+            "type": "text",
+            "text": "´´H10´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Bigode´´"
+          },
+          {
+            "type": "text",
+            "text": "´´CovisK´´"
+          },
+          {
+            "type": "text",
+            "text": "´´RN´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Insani´´"
+          },
+          {
+            "type": "text",
+            "text": "🏆 CAMPEÃO [ SDP ]"
+          },
+          {
+            "type": "text",
+            "text": "PLAYERS"
+          },
+          {
+            "type": "text",
+            "text": "´´insani´´"
+          },
+          {
+            "type": "text",
+            "text": "´´NIKO´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Jean´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Bigode´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Misuuta´´"
+          },
+          {
+            "type": "text",
+            "text": "´´c0njure´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Lucky´´"
+          },
+          {
+            "type": "text",
+            "text": "´´RN´´"
+          },
+          {
+            "type": "text",
+            "text": "´´jh0u´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Gah´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Ghost´´"
+          },
+          {
+            "type": "image",
+            "src": "assets/archive/140360d71af2ad14ce2e.png",
+            "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp_Image_2025-01-06_at_09.39.22-removebg.png/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,cg:true",
+            "alt": ""
+          }
+        ],
+        "manual": true
+      }
+    ],
+    "members": [
+      {
+        "id": "jhou",
+        "name": "Jhou",
+        "years": [
+          2025
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "gah",
+        "name": "Gah",
+        "years": [
+          2025
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "misuuta",
+        "name": "Misuuta",
+        "years": [
+          2025
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "raulbigode",
+        "name": "Raul Bigode",
+        "years": [
+          2025
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "rn",
+        "name": "RN",
+        "years": [
+          2025
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "conjure",
+        "name": "c0njure",
+        "years": [
+          2025
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "lucky",
+        "name": "Lucky",
+        "years": [
+          2025
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "cheaprain",
+        "name": "CheapRain",
+        "years": [
+          2025
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "seven",
+        "name": "Seven",
+        "years": [
+          2025
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "almeida",
+        "name": "Almeida",
+        "years": [
+          2025
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "ghost",
+        "name": "Ghost",
+        "years": [
+          2025
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      }
+    ],
+    "rankings": [
+      {
+        "year": 2025,
+        "rank": 3
+      }
+    ],
+    "logo": {
+      "src": "assets/archive/2d55e6aeb97cfc25120f.jpeg",
+      "crop": {
+        "x": 0.16268788682581786,
+        "y": 0.415625,
+        "w": 0.16357206012378425,
+        "h": 0.115625
+      }
+    },
+    "searchAliases": [
+      "sdp",
+      "sdpinterlude",
+      "sdp2025"
+    ],
+    "captainId": "jhou",
+    "seasonLineup": {
+      "year": 2025,
+      "players": [
+        "Jhou",
+        "Gah",
+        "Misuuta",
+        "Raul Bigode",
+        "RN",
+        "c0njure",
+        "Lucky",
+        "CheapRain",
+        "Seven",
+        "Almeida"
+      ]
+    },
+    "iglId": "jhou"
   },
   {
     "id": "selecaobr2018",
@@ -13935,7 +14243,7 @@ window.HBSTV_TEAMS = [
     "rankings": [],
     "searchAliases": [],
     "logo": {
-      "src": "assets/fanatic-logo.png",
+      "src": "assets/fanatic-logo-2026.png",
       "crop": {
         "x": 0,
         "y": 0,
@@ -13989,7 +14297,7 @@ window.HBSTV_TEAMS = [
     "rankings": [],
     "searchAliases": [],
     "logo": {
-      "src": "assets/g2-logo.png",
+      "src": "assets/g2-logo-2026.png",
       "crop": {
         "x": 0,
         "y": 0,

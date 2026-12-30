@@ -1,5 +1,13 @@
 [
   {
+    "team": "Chaos",
+    "year": 2023,
+    "titles": ["ESC | Libertadores"],
+    "players": ["Oskar", "Scr1mx", "Valknut", "FNX", "Noway", "KMX", "ZDR", "UCH", "NooN", "Bronkz", "Cauajr", "DarK", "Bee"],
+    "rosterConfirmed": true,
+    "source": "Escalação campeã confirmada pelo responsável pelo site."
+  },
+  {
     "team": "GT 2023",
     "year": 2023,
     "titles": [],
@@ -216,7 +224,7 @@
     "source": "Título da GZ Alpha Cup 2024 confirmado pelo responsável pelo site."
   },
   {
-    "team": "PURE",
+    "team": "CLT",
     "year": 2023,
     "titles": [
       "GTR | NATIONAL LEAGUE"
@@ -226,7 +234,9 @@
       "Tabsenn",
       "Scuba",
       "c0njure",
-      "ScreaM"
+      "ScreaM",
+      "4i20",
+      "Hardzera"
     ],
     "rosterConfirmed": true,
     "source": "Campeã e escalação confirmadas pelo responsável pelo site."
@@ -1008,8 +1018,9 @@
     "titles": [
       "XMS | Masters 2023"
     ],
-    "players": [],
-    "rosterConfirmed": false,
-    "source": "Campeã confirmada pelo responsável. A lista anual não confirma a escalação da edição."
+    "players": ["ShelzZ", "c0njure", "Tabsenn", "Scuba", "ScreaM", "Hardzera"],
+    "rosterConfirmed": true,
+    "seasonLineup": true,
+    "source": "Campeã e escalação confirmadas pelo responsável pelo site."
   }
 ]

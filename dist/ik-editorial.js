@@ -9,7 +9,12 @@ const carousel=document.createElement('section');carousel.className='editorial-c
 const track=document.createElement('div');track.className='editorial-track';
 first.before(carousel);track.append(first);carousel.append(track);
 const second=document.createElement('a');second.className='editorial-banner ik-banner editorial-team-cover';second.href='#noticia/ik-legends-2025';second.style.setProperty('--team-cover',`url(${ikCover})`);second.innerHTML=`<div class="editorial-copy"><span class="eyebrow">DESTAQUE · EQUIPES DO ANO</span><h2>IK em 2025.<br>Sete títulos. Um ano no topo.</h2><p>Quatro conquistas na BCN, duas na LCS e uma na XMS. Conheça a campanha da equipe #1 do ano.</p><strong>Ler a matéria ↗</strong></div><div class="editorial-years"><span><small>BCN</small><b>4 títulos</b></span><span><small>LCS</small><b>2 títulos</b></span><span><small>XMS</small><b>1 título</b></span></div>`;track.append(second);
-const slides=[first,second,...window.HBSTV_EDITORIAL_FEATURES.map(feature=>{
+const quickFeatures = [
+  {id:'awards-2025', title:'Os vencedores das premiações de 2025', category:'Awards', season:2025, mark:'Awards', text:'Confira os destaques individuais e coletivos da temporada.', stats:[]},
+  {id:'majors-tsl', title:'Os Majors da TSL e seus registros históricos', category:'Circuitos', season:'Histórico', mark:'TSL', text:'Consulte campeões, elencos e premiações das edições registradas.', stats:[]},
+  {id:'top20-2025', title:'tabsenn no topo do ranking de 2025', category:'Rankings', season:2025, mark:'TOP 20', text:'Gustavo conquista o primeiro lugar de 2025, seguido por ZDR e 4i20.', stats:[['#1','tabsenn'],['#2','ZDR'],['#3','4i20']]}
+];
+const available=[first,second,...[...window.HBSTV_EDITORIAL_FEATURES,...quickFeatures].map(feature=>{
   const slide=document.createElement('a');
   slide.className='editorial-banner'+(feature.carouselCover?' editorial-team-cover':feature.image?' editorial-image-banner':'');
   if(feature.carouselCover) slide.style.setProperty('--team-cover',`url(${feature.carouselCover})`);
@@ -26,8 +31,15 @@ const slides=[first,second,...window.HBSTV_EDITORIAL_FEATURES.map(feature=>{
   track.append(slide);
   return slide;
 })];
-const featuredIndex=slides.findIndex(slide=>slide.getAttribute('href')==='#noticia/'+window.HBSTV_EDITORIAL_FEATURES.find(feature=>feature.featured)?.id);
-if(featuredIndex>0){const [featured]=slides.splice(featuredIndex,1);slides.unshift(featured);track.prepend(featured);}
+const order = [
+  'block-strike-2-esta-por-vir', 'zdr-player-of-the-month-2026-12', 'top20-2025',
+  'ik-legends-2025', 'awards-2025', 'pir4tas-primeiro-titulo-2017', 'sansey-top1-2017',
+  'rz3r-primeira-campea-major-2018', 'majors-tsl', '4i20-sete-temporadas',
+  'rn-gc-tsy-2019', 'sharp-top1-2020', 'why-is-goat'
+];
+const byHref = new Map(available.map(slide => [slide.getAttribute('href'), slide]));
+const slides = order.map(id => byHref.get('#noticia/'+id)).filter(Boolean);
+track.replaceChildren(...slides);
 const slideButtons=slides.map((slide,i)=>`<button type="button" data-slide="${i}" aria-label="${esc(slide.querySelector('h2').textContent)}"></button>`).join('');
 carousel.insertAdjacentHTML('beforeend',`<div class="editorial-controls"><button type="button" data-slide-prev aria-label="Matéria anterior">←</button><div role="group" aria-label="Escolher matéria">${slideButtons}</div><button type="button" data-slide-next aria-label="Próxima matéria">→</button><button type="button" data-slide-pause aria-pressed="false">Pausar</button><span class="editorial-slide-status" aria-live="off"></span></div>`);
 let current=0,paused=false,hover=false,focused=false;

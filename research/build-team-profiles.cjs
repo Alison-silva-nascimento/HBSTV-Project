@@ -28,6 +28,7 @@ for (const row of JSON.parse(fs.readFileSync('research/team-record-corrections.j
     if (existing && row.rosterConfirmed) {
       existing.roster = [...new Map([...existing.roster,...row.players].map(name => [nickKey(name),name])).values()];
       existing.sourceNote = row.source;
+      existing.manual = true;
       continue;
     }
     addTitle(t,{title,year:row.year,source:'owner-confirmed',sourceNote:row.source,manual:true,major:false,roster:row.rosterConfirmed?row.players:[]});
@@ -52,7 +53,9 @@ for(const t of teams.values())for(const r of t.titles)if(r.rosterSourceImage==="
 for(const t of teams.values())for(const r of t.titles)if(r.id==="2018:tslcbbs20")r.title="TSL | CBBS 2.0";
 for(const t of teams.values())for(const r of t.titles)if(r.id==="2018:tslmajorcup")r.title="TSL | MAJOR CUP";
 if (teams.has('yeah')) teams.get('yeah').logo = {src:'assets/yeah-logo.png', crop:{x:0,y:0,w:1,h:1}};
-if (teams.has('ence')) teams.get('ence').logo = {src:'assets/ence-logo.png', crop:{x:0,y:0,w:1,h:1}};
+if (teams.has('ence')) teams.get('ence').logo = {src:'assets/ence-logo-transparent.png', crop:{x:0,y:0,w:1,h:1}};
+if (teams.has('less')) teams.get('less').logo = {src:'assets/less-logo.jpeg', crop:{x:0,y:0,w:1,h:1}};
+if (teams.has('clt')) teams.get('clt').logo = {src:'assets/clt-logo.png', crop:{x:0,y:0,w:1,h:1}};
 if (teams.has('wa')) teams.get('wa').logo = {src:'assets/wa-logo.png', crop:{x:0,y:0,w:1,h:1}};
 if (teams.has('csl')) teams.get('csl').logo = {src:'assets/csl-logo.png', crop:{x:0,y:0,w:1,h:1}};
 if (teams.has('kc')) teams.get('kc').logo = {src:'assets/kc-logo.png', crop:{x:0,y:0,w:1,h:1}};
@@ -63,10 +66,10 @@ systemMouse.aliases.push('SYM');
 systemMouse.searchAliases.push('sym');
 systemMouse.logo = {src:'assets/system-mouse-logo.jpeg', crop:{x:0,y:0,w:1,h:1}};
 if (teams.has('00')) teams.get('00').logo = {src:'assets/00-logo.png', crop:{x:0,y:0,w:1,h:1}};
-if (teams.has('ntc')) teams.get('ntc').logo = {src:'assets/ntc-logo.svg', crop:{x:0,y:0,w:1,h:1}};
+if (teams.has('ntc')) teams.get('ntc').logo = {src:'assets/ntc-logo-gold.png', crop:{x:0,y:0,w:1,h:1}};
 if (teams.has('sx')) teams.get('sx').logo = {src:'assets/sx-logo.png', crop:{x:0,y:0,w:1,h:1}};
-if (teams.has('g2')) teams.get('g2').logo = {src:'assets/g2-logo.png', crop:{x:0,y:0,w:1,h:1}};
-if (teams.has('fanatic')) teams.get('fanatic').logo = {src:'assets/fanatic-logo.png', crop:{x:0,y:0,w:1,h:1}};
+if (teams.has('g2')) teams.get('g2').logo = {src:'assets/g2-logo-2026.png', crop:{x:0,y:0,w:1,h:1}};
+if (teams.has('fanatic')) teams.get('fanatic').logo = {src:'assets/fanatic-logo-2026.png', crop:{x:0,y:0,w:1,h:1}};
 if (teams.has('chaos2020') && teams.has('chaos')) teams.get('chaos2020').logo = teams.get('chaos').logo;
 if (teams.has('pentaesports2018') && teams.has('pentaesports')) teams.get('pentaesports2018').logo = teams.get('pentaesports').logo;
 if (teams.has('ibp')) teams.get('ibp').logo = {src:'assets/ibp-logo.png', crop:{x:0,y:0,w:1,h:1}};
@@ -125,8 +128,29 @@ for(const row of JSON.parse(fs.readFileSync('research/csr-seasons.json','utf8'))
 }
 for(const [teamId,playerId] of Object.entries(JSON.parse(fs.readFileSync('research/team-captains.json','utf8')))){const t=teams.get(teamId);if(!t||!t.members.some(m=>m.id===playerId))throw Error('Unknown captain membership: '+teamId+' / '+playerId);t.captainId=playerId;}
 const ik = teams.get('iklegends');
+const sdp = teams.get('sdpinterlude');
+for (const [season, config] of Object.entries(JSON.parse(fs.readFileSync('research/sdp-seasons.json', 'utf8')))) {
+  const year = Number(season);
+  const titles = sdp.titles.filter(title => title.year === year);
+  for (const title of titles) {
+    title.roster = config.champions[title.id];
+    if (!title.roster) throw Error('Missing SDP roster: ' + title.id);
+    title.manual = true;
+  }
+  const team = {
+    ...sdp, id: config.id, name: 'SDP ' + season, titles, members: [],
+    aliases: config.id === sdp.id ? [...sdp.aliases, 'SDP 2025'] : ['SDP 2024'],
+    searchAliases: [...sdp.searchAliases, 'sdp' + season],
+    rankings: sdp.rankings.filter(ranking => ranking.year === year),
+    seasonLineup: {year, players: config.lineup},
+    iglId: 'jhou'
+  };
+  for (const name of [...config.lineup, ...titles.flatMap(title => title.roster)]) member(team, name, year, 'owner-confirmed');
+  teams.set(team.id, team);
+}
 teams.get('luvv').iglId = 'mary';
 teams.get('gt2023').iglId = 'helix';
+teams.get('pure').iglId = 'shelzz';
 ik.members = ik.members.filter(member => {
   if (member.id !== 'cheaprain') return true;
   member.years = member.years.filter(year => year !== 2025);
@@ -135,4 +159,14 @@ ik.members = ik.members.filter(member => {
 const mergedTournamentIds = new Set(JSON.parse(fs.readFileSync('research/disputed-tournaments.json', 'utf8'))
   .filter(row => row.status === 'merged').map(row => row.id));
 for (const team of teams.values()) team.titles = team.titles.filter(title => !mergedTournamentIds.has(title.id));
+for (const id of ['crazyshadows', 'crazyshadows2019']) {
+  const csr = teams.get(id);
+  for (const title of csr.titles) {
+    if (!title.roster.some(name => nickKey(name) === 'whartog')) {
+      title.roster.push('Whartog');
+      title.manual = true;
+    }
+    member(csr, 'Whartog', title.year, 'owner-confirmed');
+  }
+}
 const list=[...teams.values()].sort((a,b)=>b.titles.length-a.titles.length||a.name.localeCompare(b.name));fs.writeFileSync('dist/team-profiles-data.js','window.HBSTV_TEAMS = '+JSON.stringify(list,null,2)+';\n');console.log(JSON.stringify({teams:list.length,titles:list.reduce((s,t)=>s+t.titles.length,0),memberships:list.reduce((s,t)=>s+t.members.length,0),championshipsWithRoster:list.flatMap(t=>t.titles).filter(r=>r.roster.length).length}));

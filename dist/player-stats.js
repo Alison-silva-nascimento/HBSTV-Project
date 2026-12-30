@@ -89,17 +89,26 @@
   async function loadSnapshots(panel) {
     if (!panel || panel.dataset.statsLoaded) return;
     panel.dataset.statsLoaded = 'true';
+    const documented = window.HBSTV_DOCUMENTED_COMPETITIVE_STATS?.[panel.dataset.playerId] || [];
+    let records = [];
     try {
       const response = await fetch('/api/player-stats?player='+encodeURIComponent(panel.dataset.playerId));
       if (!response.ok) throw new Error('Stats unavailable');
-      const {records} = await response.json();
-      if (records?.length) {
-        const sorted = [...records].sort((a,b)=>b.collected_at.localeCompare(a.collected_at));
-        showSnapshot(panel, sorted, 0);
-      }
+      records = (await response.json()).records || [];
     } catch {
-      delete panel.dataset.statsLoaded;
+      if (!documented.length) delete panel.dataset.statsLoaded;
     }
+    const recorte = row => [row.mode, row.scope, row.period].join(':');
+    const combined = new Map(documented.map(row => [recorte(row), row]));
+    for (const row of records) {
+      const key = recorte(row);
+      const fallback = combined.get(key);
+      combined.set(key, fallback && !number(row.rating)
+        ? {...row, rating: fallback.rating, ratingVersion: fallback.ratingVersion}
+        : row);
+    }
+    const sorted = [...combined.values()].sort((a,b)=>b.collected_at.localeCompare(a.collected_at));
+    if (sorted.length) showSnapshot(panel, sorted, 0);
   }
   window.renderHofStatsNavigation = () => `<nav class="hof-view-tabs" role="tablist" aria-label="Visualização do jogador"><button type="button" role="tab" aria-selected="true" tabindex="0" data-hof-view="overview">Perfil</button><button type="button" role="tab" aria-selected="false" tabindex="-1" data-hof-view="stats">Player stats</button></nav>`;
   window.renderHofPlayerStats = (player, summary = {}) => {

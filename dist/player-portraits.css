@@ -2,7 +2,12 @@
 .player-portrait-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
 .has-player-photo .hof-player-label,.has-player-photo .hof-portrait-footer{z-index:1}
 .has-player-photo .hof-portrait-footer{left:0;right:0;bottom:0;padding:30px 14px 16px;background:linear-gradient(transparent,#07121ee8);text-shadow:0 1px 3px #000}
-@media(max-width:700px){.hub-full-profile .hof-portrait.has-player-photo{opacity:1}.hub-full-profile .has-player-photo .player-portrait-photo{object-position:50% 20%}.hof-collection-profile .has-player-photo .player-portrait-photo{object-fit:contain;object-position:center bottom}}
+@media(max-width:700px){
+ .hub-full-profile .hof-portrait.has-player-photo{opacity:1}
+ .hub-full-profile .has-player-photo .player-portrait-photo{object-position:50% 20%}
+ .hof-collection-profile .hof-identity{grid-template-columns:clamp(96px,29vw,130px) minmax(0,1fr)}
+ .hof-collection-profile .has-player-photo .player-portrait-photo{top:auto;height:clamp(145px,44vw,205px);object-fit:cover;object-position:center top}
+}
 /* Mobile player header follows the same photo-left, facts-right layout for every player. */
 @media(max-width:700px){
  .hub-full-profile .hof-identity{display:grid;grid-template-columns:minmax(0,35%) minmax(0,65%);min-height:0;background:#293b49;align-items:stretch}

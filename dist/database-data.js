@@ -83,6 +83,13 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
+          "id": "clt",
+          "name": "CLT",
+          "years": [
+            2023
+          ]
+        },
+        {
           "id": "gt2021",
           "name": "GT 2021",
           "years": [
@@ -240,6 +247,15 @@ window.HBSTV_DATABASE = {
           "year": 2023,
           "teamId": "controlz",
           "team": "CONTROL Z",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:gtrnationalleague",
+          "title": "GTR | NATIONAL LEAGUE",
+          "year": 2023,
+          "teamId": "clt",
+          "team": "CLT",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -494,6 +510,13 @@ window.HBSTV_DATABASE = {
           "title": "XMS x BSTV | DREAM MASTERS STARS S2",
           "year": 2024,
           "source": "events-2024"
+        },
+        {
+          "id": "2023:gtrnationalleague",
+          "title": "GTR | NATIONAL LEAGUE",
+          "year": 2023,
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2023:ranksdreamhack",
@@ -1720,6 +1743,20 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
+          "id": "sdpinterlude",
+          "name": "SDP 2025",
+          "years": [
+            2025
+          ]
+        },
+        {
+          "id": "sdp2024",
+          "name": "SDP 2024",
+          "years": [
+            2024
+          ]
+        },
+        {
           "id": "fnx",
           "name": "FNX",
           "years": [
@@ -1738,11 +1775,6 @@ window.HBSTV_DATABASE = {
         {
           "id": "fenix",
           "name": "FENIX",
-          "years": []
-        },
-        {
-          "id": "sdpinterlude",
-          "name": "SDP Interlude",
           "years": []
         }
       ],
@@ -1887,6 +1919,18 @@ window.HBSTV_DATABASE = {
           "name": "IK",
           "year": 2025,
           "rank": 1
+        },
+        {
+          "teamId": "sdpinterlude",
+          "name": "SDP 2025",
+          "year": 2025,
+          "rank": 3
+        },
+        {
+          "teamId": "sdp2024",
+          "name": "SDP 2024",
+          "year": 2024,
+          "rank": 2
         }
       ]
     },
@@ -2123,15 +2167,6 @@ window.HBSTV_DATABASE = {
           "year": 2024,
           "teamId": "vissionary",
           "team": "Vissionary",
-          "major": false,
-          "source": "events-2024"
-        },
-        {
-          "id": "2024:xmsxbstvewcproleague",
-          "title": "XMS x BSTV | EWC PRO LEAGUE",
-          "year": 2024,
-          "teamId": "rs4",
-          "team": "RS4",
           "major": false,
           "source": "events-2024"
         }
@@ -3167,6 +3202,15 @@ window.HBSTV_DATABASE = {
       ],
       "titles": [
         {
+          "id": "2023:esclibertadores",
+          "title": "ESC | Libertadores",
+          "year": 2023,
+          "teamId": "chaos",
+          "team": "Chaos",
+          "major": false,
+          "source": "top-1-teams-of-years"
+        },
+        {
           "id": "2023:whlesls2",
           "title": "WHL | ELETRONIC SPORTS LEAGUE SEASON 2",
           "year": 2023,
@@ -3815,6 +3859,7 @@ window.HBSTV_DATABASE = {
       ],
       "rankings": [],
       "awards": [],
+      "nationality": "FR",
       "topFiveTeams": [
         {
           "teamId": "miracle",
@@ -4183,6 +4228,15 @@ window.HBSTV_DATABASE = {
           "team": "AURA",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2023:esclibertadores",
+          "title": "ESC | Libertadores",
+          "year": 2023,
+          "teamId": "chaos",
+          "team": "Chaos",
+          "major": false,
+          "source": "top-1-teams-of-years"
         }
       ],
       "mvps": [],
@@ -4242,10 +4296,9 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "sdpinterlude",
-          "name": "SDP Interlude",
+          "name": "SDP 2025",
           "years": [
-            2025,
-            2024
+            2025
           ]
         },
         {
@@ -4254,6 +4307,13 @@ window.HBSTV_DATABASE = {
           "years": [
             2025,
             2023
+          ]
+        },
+        {
+          "id": "sdp2024",
+          "name": "SDP 2024",
+          "years": [
+            2024
           ]
         },
         {
@@ -4269,6 +4329,13 @@ window.HBSTV_DATABASE = {
           "name": "00",
           "years": [
             2024
+          ]
+        },
+        {
+          "id": "clt",
+          "name": "CLT",
+          "years": [
+            2023
           ]
         },
         {
@@ -4339,7 +4406,7 @@ window.HBSTV_DATABASE = {
           "title": "BCN | CHALLENGERS CHAMPIONSHIP",
           "year": 2025,
           "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "team": "SDP 2025",
           "major": false,
           "source": "events-2025"
         },
@@ -4383,17 +4450,26 @@ window.HBSTV_DATABASE = {
           "id": "2024:bcnchallengers",
           "title": "BCN | CHALLENGERS BRAZIL",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2024:gscopadoscampeoes",
+          "title": "GS | Copa dos Campeões",
+          "year": 2024,
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2024:llpstrikeones4",
           "title": "LLP | STRIKE ONE SEASON 4",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
         },
@@ -4401,14 +4477,23 @@ window.HBSTV_DATABASE = {
           "id": "2024:premierpremierleaguea",
           "title": "PREMIER | PREMIER LEAGUE A",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
         },
         {
           "id": "2023:gtrnationalleague",
           "title": "GTR | NATIONAL LEAGUE",
+          "year": 2023,
+          "teamId": "clt",
+          "team": "CLT",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:xmsmasters",
+          "title": "XMS | Masters 2023",
           "year": 2023,
           "teamId": "pure",
           "team": "PURE",
@@ -4822,13 +4907,13 @@ window.HBSTV_DATABASE = {
         },
         {
           "teamId": "sdpinterlude",
-          "name": "SDP Interlude",
+          "name": "SDP 2025",
           "year": 2025,
           "rank": 3
         },
         {
-          "teamId": "sdpinterlude",
-          "name": "SDP Interlude",
+          "teamId": "sdp2024",
+          "name": "SDP 2024",
           "year": 2024,
           "rank": 2
         },
@@ -5003,7 +5088,17 @@ window.HBSTV_DATABASE = {
           ]
         }
       ],
-      "titles": [],
+      "titles": [
+        {
+          "id": "2023:esclibertadores",
+          "title": "ESC | Libertadores",
+          "year": 2023,
+          "teamId": "chaos",
+          "team": "Chaos",
+          "major": false,
+          "source": "top-1-teams-of-years"
+        }
+      ],
       "mvps": [],
       "evps": [],
       "rankings": [],
@@ -5083,10 +5178,10 @@ window.HBSTV_DATABASE = {
       "id": "cheaprain",
       "name": "CheapRain",
       "aliases": [
-        "Jean",
         "Cheaprain",
-        "Lucas",
         "CheapRain",
+        "Jean",
+        "Lucas",
         "CheapRaiN"
       ],
       "realNames": [
@@ -5095,7 +5190,7 @@ window.HBSTV_DATABASE = {
       "teams": [
         {
           "id": "sdpinterlude",
-          "name": "SDP Interlude",
+          "name": "SDP 2025",
           "years": [
             2025
           ]
@@ -5115,6 +5210,13 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
+          "id": "sdp2024",
+          "name": "SDP 2024",
+          "years": [
+            2024
+          ]
+        },
+        {
           "id": "systemmouse",
           "name": "System Mouse",
           "years": []
@@ -5126,7 +5228,7 @@ window.HBSTV_DATABASE = {
           "title": "BCN | CHALLENGERS CHAMPIONSHIP",
           "year": 2025,
           "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "team": "SDP 2025",
           "major": false,
           "source": "events-2025"
         },
@@ -5191,9 +5293,15 @@ window.HBSTV_DATABASE = {
       "topFiveTeams": [
         {
           "teamId": "sdpinterlude",
-          "name": "SDP Interlude",
+          "name": "SDP 2025",
           "year": 2025,
           "rank": 3
+        },
+        {
+          "teamId": "sdp2024",
+          "name": "SDP 2024",
+          "year": 2024,
+          "rank": 2
         },
         {
           "teamId": "fenix",
@@ -5529,7 +5637,17 @@ window.HBSTV_DATABASE = {
           ]
         }
       ],
-      "titles": [],
+      "titles": [
+        {
+          "id": "2023:esclibertadores",
+          "title": "ESC | Libertadores",
+          "year": 2023,
+          "teamId": "chaos",
+          "team": "Chaos",
+          "major": false,
+          "source": "top-1-teams-of-years"
+        }
+      ],
       "mvps": [],
       "evps": [],
       "rankings": [],
@@ -6066,8 +6184,8 @@ window.HBSTV_DATABASE = {
       "realNames": [],
       "teams": [
         {
-          "id": "sdpinterlude",
-          "name": "SDP Interlude",
+          "id": "sdp2024",
+          "name": "SDP 2024",
           "years": [
             2024
           ]
@@ -6097,11 +6215,20 @@ window.HBSTV_DATABASE = {
       ],
       "titles": [
         {
+          "id": "2024:gscopadoscampeoes",
+          "title": "GS | Copa dos Campeões",
+          "year": 2024,
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2024:premierpremierleaguea",
           "title": "PREMIER | PREMIER LEAGUE A",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
         },
@@ -6185,8 +6312,8 @@ window.HBSTV_DATABASE = {
       "nationality": "BR",
       "topFiveTeams": [
         {
-          "teamId": "sdpinterlude",
-          "name": "SDP Interlude",
+          "teamId": "sdp2024",
+          "name": "SDP 2024",
           "year": 2024,
           "rank": 2
         },
@@ -7493,6 +7620,7 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "nationality": "BR",
       "topFiveTeams": [
         {
           "teamId": "gc2018",
@@ -7651,8 +7779,8 @@ window.HBSTV_DATABASE = {
       "id": "fnx",
       "name": "FNX",
       "aliases": [
-        "Fnx",
         "FNX",
+        "Fnx",
         "fnx"
       ],
       "realNames": [],
@@ -7690,6 +7818,15 @@ window.HBSTV_DATABASE = {
           "team": "AURA",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2023:esclibertadores",
+          "title": "ESC | Libertadores",
+          "year": 2023,
+          "teamId": "chaos",
+          "team": "Chaos",
+          "major": false,
+          "source": "top-1-teams-of-years"
         },
         {
           "id": "2023:ranksdreamhack",
@@ -7738,6 +7875,13 @@ window.HBSTV_DATABASE = {
           "title": "GAMEZONE | PRO SERIES LEAGUE SEASON 3",
           "year": 2024,
           "source": "events-2024"
+        },
+        {
+          "id": "2023:gtrnationalleague",
+          "title": "GTR | NATIONAL LEAGUE",
+          "year": 2023,
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2023:ranksdreamhack",
@@ -8608,8 +8752,8 @@ window.HBSTV_DATABASE = {
       ],
       "teams": [
         {
-          "id": "sdpinterlude",
-          "name": "SDP Interlude",
+          "id": "sdp2024",
+          "name": "SDP 2024",
           "years": [
             2024
           ]
@@ -8624,11 +8768,20 @@ window.HBSTV_DATABASE = {
       ],
       "titles": [
         {
+          "id": "2024:gscopadoscampeoes",
+          "title": "GS | Copa dos Campeões",
+          "year": 2024,
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2024:llpstrikeones4",
           "title": "LLP | STRIKE ONE SEASON 4",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
         },
@@ -8636,8 +8789,8 @@ window.HBSTV_DATABASE = {
           "id": "2024:premierpremierleaguea",
           "title": "PREMIER | PREMIER LEAGUE A",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
         }
@@ -8697,8 +8850,8 @@ window.HBSTV_DATABASE = {
       "active": true,
       "topFiveTeams": [
         {
-          "teamId": "sdpinterlude",
-          "name": "SDP Interlude",
+          "teamId": "sdp2024",
+          "name": "SDP 2024",
           "year": 2024,
           "rank": 2
         },
@@ -8732,10 +8885,9 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "sdpinterlude",
-          "name": "SDP Interlude",
+          "name": "SDP 2025",
           "years": [
-            2025,
-            2024
+            2025
           ]
         },
         {
@@ -8744,6 +8896,13 @@ window.HBSTV_DATABASE = {
           "years": [
             2025,
             2023
+          ]
+        },
+        {
+          "id": "sdp2024",
+          "name": "SDP 2024",
+          "years": [
+            2024
           ]
         },
         {
@@ -8782,7 +8941,7 @@ window.HBSTV_DATABASE = {
           "title": "BCN | CHALLENGERS CHAMPIONSHIP",
           "year": 2025,
           "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "team": "SDP 2025",
           "major": false,
           "source": "events-2025"
         },
@@ -8817,17 +8976,26 @@ window.HBSTV_DATABASE = {
           "id": "2024:bcnchallengers",
           "title": "BCN | CHALLENGERS BRAZIL",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2024:gscopadoscampeoes",
+          "title": "GS | Copa dos Campeões",
+          "year": 2024,
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2024:llpstrikeones4",
           "title": "LLP | STRIKE ONE SEASON 4",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
         },
@@ -8835,8 +9003,8 @@ window.HBSTV_DATABASE = {
           "id": "2024:premierpremierleaguea",
           "title": "PREMIER | PREMIER LEAGUE A",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
         },
@@ -9057,13 +9225,13 @@ window.HBSTV_DATABASE = {
         },
         {
           "teamId": "sdpinterlude",
-          "name": "SDP Interlude",
+          "name": "SDP 2025",
           "year": 2025,
           "rank": 3
         },
         {
-          "teamId": "sdpinterlude",
-          "name": "SDP Interlude",
+          "teamId": "sdp2024",
+          "name": "SDP 2024",
           "year": 2024,
           "rank": 2
         }
@@ -9146,9 +9314,15 @@ window.HBSTV_DATABASE = {
       "teams": [
         {
           "id": "sdpinterlude",
-          "name": "SDP Interlude",
+          "name": "SDP 2025",
           "years": [
-            2025,
+            2025
+          ]
+        },
+        {
+          "id": "sdp2024",
+          "name": "SDP 2024",
+          "years": [
             2024
           ]
         },
@@ -9166,16 +9340,34 @@ window.HBSTV_DATABASE = {
           "title": "BCN | CHALLENGERS CHAMPIONSHIP",
           "year": 2025,
           "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "team": "SDP 2025",
           "major": false,
           "source": "events-2025"
+        },
+        {
+          "id": "2024:bcnchallengers",
+          "title": "BCN | CHALLENGERS BRAZIL",
+          "year": 2024,
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
+          "major": false,
+          "source": "events-2024"
+        },
+        {
+          "id": "2024:gscopadoscampeoes",
+          "title": "GS | Copa dos Campeões",
+          "year": 2024,
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2024:llpstrikeones4",
           "title": "LLP | STRIKE ONE SEASON 4",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
         },
@@ -9214,13 +9406,13 @@ window.HBSTV_DATABASE = {
       "topFiveTeams": [
         {
           "teamId": "sdpinterlude",
-          "name": "SDP Interlude",
+          "name": "SDP 2025",
           "year": 2025,
           "rank": 3
         },
         {
-          "teamId": "sdpinterlude",
-          "name": "SDP Interlude",
+          "teamId": "sdp2024",
+          "name": "SDP 2024",
           "year": 2024,
           "rank": 2
         }
@@ -9634,7 +9826,8 @@ window.HBSTV_DATABASE = {
           "id": "pure",
           "name": "PURE",
           "years": [
-            2024
+            2024,
+            2023
           ]
         },
         {
@@ -9642,6 +9835,13 @@ window.HBSTV_DATABASE = {
           "name": "00",
           "years": [
             2024
+          ]
+        },
+        {
+          "id": "clt",
+          "name": "CLT",
+          "years": [
+            2023
           ]
         },
         {
@@ -9730,6 +9930,24 @@ window.HBSTV_DATABASE = {
           "team": "D2W",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2023:gtrnationalleague",
+          "title": "GTR | NATIONAL LEAGUE",
+          "year": 2023,
+          "teamId": "clt",
+          "team": "CLT",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:xmsmasters",
+          "title": "XMS | Masters 2023",
+          "year": 2023,
+          "teamId": "pure",
+          "team": "PURE",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2018:tslcbbs20",
@@ -9858,6 +10076,14 @@ window.HBSTV_DATABASE = {
           "title": "XMS | Masters 2023",
           "year": 2023,
           "organizer": "XMS",
+          "major": false,
+          "source": "hall-of-fame"
+        },
+        {
+          "id": "2023:gtrnationalleague",
+          "title": "GTR | NATIONAL LEAGUE",
+          "year": 2023,
+          "organizer": "GTR",
           "major": false,
           "source": "hall-of-fame"
         },
@@ -10562,8 +10788,8 @@ window.HBSTV_DATABASE = {
       "aliases": [
         "INSANI",
         "Insani",
-        "insani",
         "Hazz",
+        "insani",
         "BETÃO",
         "BETAO"
       ],
@@ -10574,13 +10800,6 @@ window.HBSTV_DATABASE = {
         {
           "id": "iklegends",
           "name": "IK",
-          "years": [
-            2025
-          ]
-        },
-        {
-          "id": "sdpinterlude",
-          "name": "SDP Interlude",
           "years": [
             2025
           ]
@@ -10636,15 +10855,6 @@ window.HBSTV_DATABASE = {
         }
       ],
       "titles": [
-        {
-          "id": "2025:bcnchallengerschampionship",
-          "title": "BCN | CHALLENGERS CHAMPIONSHIP",
-          "year": 2025,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
-          "major": false,
-          "source": "events-2025"
-        },
         {
           "id": "2025:bcnleague",
           "title": "BCN | LEAGUE 2025",
@@ -10907,14 +11117,6 @@ window.HBSTV_DATABASE = {
           "source": "hall-of-fame"
         },
         {
-          "id": "2023:xmsmasters",
-          "title": "XMS | Masters 2023",
-          "year": 2023,
-          "organizer": "XMS",
-          "major": false,
-          "source": "hall-of-fame"
-        },
-        {
           "id": "2024:xmsextrememasters",
           "title": "XMS | EXTREME MASTERS",
           "year": 2024,
@@ -11009,12 +11211,6 @@ window.HBSTV_DATABASE = {
           "name": "IK",
           "year": 2025,
           "rank": 1
-        },
-        {
-          "teamId": "sdpinterlude",
-          "name": "SDP Interlude",
-          "year": 2025,
-          "rank": 3
         },
         {
           "teamId": "vissionary",
@@ -11515,9 +11711,8 @@ window.HBSTV_DATABASE = {
       "id": "jhou",
       "name": "Jh0u",
       "aliases": [
-        "jh0u",
         "Jhou",
-        "Jhou``",
+        "jh0u",
         "Jh0u"
       ],
       "realNames": [
@@ -11526,9 +11721,15 @@ window.HBSTV_DATABASE = {
       "teams": [
         {
           "id": "sdpinterlude",
-          "name": "SDP Interlude",
+          "name": "SDP 2025",
           "years": [
-            2025,
+            2025
+          ]
+        },
+        {
+          "id": "sdp2024",
+          "name": "SDP 2024",
+          "years": [
             2024
           ]
         },
@@ -11546,7 +11747,7 @@ window.HBSTV_DATABASE = {
           "title": "BCN | CHALLENGERS CHAMPIONSHIP",
           "year": 2025,
           "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "team": "SDP 2025",
           "major": false,
           "source": "events-2025"
         },
@@ -11554,17 +11755,26 @@ window.HBSTV_DATABASE = {
           "id": "2024:bcnchallengers",
           "title": "BCN | CHALLENGERS BRAZIL",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2024:gscopadoscampeoes",
+          "title": "GS | Copa dos Campeões",
+          "year": 2024,
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2024:llpstrikeones4",
           "title": "LLP | STRIKE ONE SEASON 4",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
         },
@@ -11572,8 +11782,8 @@ window.HBSTV_DATABASE = {
           "id": "2024:premierpremierleaguea",
           "title": "PREMIER | PREMIER LEAGUE A",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
         },
@@ -11615,13 +11825,13 @@ window.HBSTV_DATABASE = {
       "topFiveTeams": [
         {
           "teamId": "sdpinterlude",
-          "name": "SDP Interlude",
+          "name": "SDP 2025",
           "year": 2025,
           "rank": 3
         },
         {
-          "teamId": "sdpinterlude",
-          "name": "SDP Interlude",
+          "teamId": "sdp2024",
+          "name": "SDP 2024",
           "year": 2024,
           "rank": 2
         }
@@ -12089,6 +12299,15 @@ window.HBSTV_DATABASE = {
           "source": "events-2024"
         },
         {
+          "id": "2023:esclibertadores",
+          "title": "ESC | Libertadores",
+          "year": 2023,
+          "teamId": "chaos",
+          "team": "Chaos",
+          "major": false,
+          "source": "top-1-teams-of-years"
+        },
+        {
           "id": "2023:ranksdreamhack",
           "title": "RANK S | DREAM HACK BRAZIL",
           "year": 2023,
@@ -12109,6 +12328,13 @@ window.HBSTV_DATABASE = {
       ],
       "mvps": [],
       "evps": [
+        {
+          "id": "2023:gtrnationalleague",
+          "title": "GTR | NATIONAL LEAGUE",
+          "year": 2023,
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2023:ranksdreamhack",
           "title": "RANK S | DREAM HACK BRAZIL",
@@ -13008,18 +13234,24 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
-          "id": "sdpinterlude",
-          "name": "SDP Interlude",
-          "years": [
-            2025,
-            2024
-          ]
-        },
-        {
           "id": "vissionary",
           "name": "Vissionary",
           "years": [
             2025
+          ]
+        },
+        {
+          "id": "sdpinterlude",
+          "name": "SDP 2025",
+          "years": [
+            2025
+          ]
+        },
+        {
+          "id": "sdp2024",
+          "name": "SDP 2024",
+          "years": [
+            2024
           ]
         },
         {
@@ -13036,7 +13268,7 @@ window.HBSTV_DATABASE = {
           "title": "BCN | CHALLENGERS CHAMPIONSHIP",
           "year": 2025,
           "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "team": "SDP 2025",
           "major": false,
           "source": "events-2025"
         },
@@ -13068,11 +13300,20 @@ window.HBSTV_DATABASE = {
           "source": "events-2024"
         },
         {
+          "id": "2024:gscopadoscampeoes",
+          "title": "GS | Copa dos Campeões",
+          "year": 2024,
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2024:premierpremierleaguea",
           "title": "PREMIER | PREMIER LEAGUE A",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
         },
@@ -13150,7 +13391,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "teamId": "sdpinterlude",
-          "name": "SDP Interlude",
+          "name": "SDP 2025",
           "year": 2025,
           "rank": 3
         },
@@ -13161,8 +13402,8 @@ window.HBSTV_DATABASE = {
           "rank": 4
         },
         {
-          "teamId": "sdpinterlude",
-          "name": "SDP Interlude",
+          "teamId": "sdp2024",
+          "name": "SDP 2024",
           "year": 2024,
           "rank": 2
         },
@@ -13810,11 +14051,10 @@ window.HBSTV_DATABASE = {
       "aliases": [
         "Misuta",
         "Misuuta",
-        "misutaa",
-        "Misutaa",
         "Misuutaa",
         "Misutaaa",
         "misuuta",
+        "Misutaa",
         "MISUUTA"
       ],
       "realNames": [],
@@ -13828,10 +14068,9 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "sdpinterlude",
-          "name": "SDP Interlude",
+          "name": "SDP 2025",
           "years": [
-            2025,
-            2024
+            2025
           ]
         },
         {
@@ -13840,6 +14079,13 @@ window.HBSTV_DATABASE = {
           "years": [
             2025,
             2023
+          ]
+        },
+        {
+          "id": "sdp2024",
+          "name": "SDP 2024",
+          "years": [
+            2024
           ]
         },
         {
@@ -13868,7 +14114,7 @@ window.HBSTV_DATABASE = {
           "title": "BCN | CHALLENGERS CHAMPIONSHIP",
           "year": 2025,
           "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "team": "SDP 2025",
           "major": false,
           "source": "events-2025"
         },
@@ -13903,17 +14149,26 @@ window.HBSTV_DATABASE = {
           "id": "2024:bcnchallengers",
           "title": "BCN | CHALLENGERS BRAZIL",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2024:gscopadoscampeoes",
+          "title": "GS | Copa dos Campeões",
+          "year": 2024,
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2024:llpstrikeones4",
           "title": "LLP | STRIKE ONE SEASON 4",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
         },
@@ -13921,8 +14176,8 @@ window.HBSTV_DATABASE = {
           "id": "2024:premierpremierleaguea",
           "title": "PREMIER | PREMIER LEAGUE A",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
         },
@@ -14164,13 +14419,13 @@ window.HBSTV_DATABASE = {
         },
         {
           "teamId": "sdpinterlude",
-          "name": "SDP Interlude",
+          "name": "SDP 2025",
           "year": 2025,
           "rank": 3
         },
         {
-          "teamId": "sdpinterlude",
-          "name": "SDP Interlude",
+          "teamId": "sdp2024",
+          "name": "SDP 2024",
           "year": 2024,
           "rank": 2
         },
@@ -15009,14 +15264,6 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
-          "id": "sdpinterlude",
-          "name": "SDP Interlude",
-          "years": [
-            2025,
-            2024
-          ]
-        },
-        {
           "id": "i2n",
           "name": "I2N",
           "years": [
@@ -15029,6 +15276,13 @@ window.HBSTV_DATABASE = {
           "years": [
             2024,
             2023
+          ]
+        },
+        {
+          "id": "sdp2024",
+          "name": "SDP 2024",
+          "years": [
+            2024
           ]
         },
         {
@@ -15078,15 +15332,6 @@ window.HBSTV_DATABASE = {
         }
       ],
       "titles": [
-        {
-          "id": "2025:bcnchallengerschampionship",
-          "title": "BCN | CHALLENGERS CHAMPIONSHIP",
-          "year": 2025,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
-          "major": false,
-          "source": "events-2025"
-        },
         {
           "id": "2025:bcnemulabilecup",
           "title": "BCN | EMULABILE CUP",
@@ -15154,8 +15399,8 @@ window.HBSTV_DATABASE = {
           "id": "2024:llpstrikeones4",
           "title": "LLP | STRIKE ONE SEASON 4",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
         },
@@ -15512,20 +15757,14 @@ window.HBSTV_DATABASE = {
           "rank": 1
         },
         {
-          "teamId": "sdpinterlude",
-          "name": "SDP Interlude",
-          "year": 2025,
-          "rank": 3
-        },
-        {
           "teamId": "miracle",
           "name": "Miracle",
           "year": 2024,
           "rank": 1
         },
         {
-          "teamId": "sdpinterlude",
-          "name": "SDP Interlude",
+          "teamId": "sdp2024",
+          "name": "SDP 2024",
           "year": 2024,
           "rank": 2
         },
@@ -15624,6 +15863,15 @@ window.HBSTV_DATABASE = {
         }
       ],
       "titles": [
+        {
+          "id": "2023:esclibertadores",
+          "title": "ESC | Libertadores",
+          "year": 2023,
+          "teamId": "chaos",
+          "team": "Chaos",
+          "major": false,
+          "source": "top-1-teams-of-years"
+        },
         {
           "id": "2023:ranksdreamhack",
           "title": "RANK S | DREAM HACK BRAZIL",
@@ -15725,6 +15973,15 @@ window.HBSTV_DATABASE = {
         }
       ],
       "titles": [
+        {
+          "id": "2023:esclibertadores",
+          "title": "ESC | Libertadores",
+          "year": 2023,
+          "teamId": "chaos",
+          "team": "Chaos",
+          "major": false,
+          "source": "top-1-teams-of-years"
+        },
         {
           "id": "2023:ranksinvitational",
           "title": "RANK S | INVITATIONAL LEAGUE 2023",
@@ -15940,6 +16197,15 @@ window.HBSTV_DATABASE = {
           "source": "events-2024"
         },
         {
+          "id": "2023:esclibertadores",
+          "title": "ESC | Libertadores",
+          "year": 2023,
+          "teamId": "chaos",
+          "team": "Chaos",
+          "major": false,
+          "source": "top-1-teams-of-years"
+        },
+        {
           "id": "2023:ranksdreamhack",
           "title": "RANK S | DREAM HACK BRAZIL",
           "year": 2023,
@@ -16118,6 +16384,13 @@ window.HBSTV_DATABASE = {
           "source": "events-2024"
         },
         {
+          "id": "2023:gtrnationalleague",
+          "title": "GTR | NATIONAL LEAGUE",
+          "year": 2023,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2023:ranksdreamhack",
           "title": "RANK S | DREAM HACK BRAZIL",
           "year": 2023,
@@ -16232,8 +16505,8 @@ window.HBSTV_DATABASE = {
           "source": "awards"
         }
       ],
-      "retired": false,
-      "active": true,
+      "retired": true,
+      "active": false,
       "historicalTitles": [
         {
           "id": "2020:tslcbbs40",
@@ -17763,6 +18036,7 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "nationality": "RU",
       "topFiveTeams": []
     },
     {
@@ -17816,10 +18090,9 @@ window.HBSTV_DATABASE = {
       "id": "raulbigode",
       "name": "Raul Bigode",
       "aliases": [
-        "Bigode",
-        "Raul bigode",
         "Raul Bigode",
         "RaulBigode",
+        "Bigode",
         "``Raul Bigode"
       ],
       "realNames": [
@@ -17828,9 +18101,15 @@ window.HBSTV_DATABASE = {
       "teams": [
         {
           "id": "sdpinterlude",
-          "name": "SDP Interlude",
+          "name": "SDP 2025",
           "years": [
-            2025,
+            2025
+          ]
+        },
+        {
+          "id": "sdp2024",
+          "name": "SDP 2024",
+          "years": [
             2024
           ]
         },
@@ -17853,7 +18132,7 @@ window.HBSTV_DATABASE = {
           "title": "BCN | CHALLENGERS CHAMPIONSHIP",
           "year": 2025,
           "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "team": "SDP 2025",
           "major": false,
           "source": "events-2025"
         },
@@ -17861,8 +18140,8 @@ window.HBSTV_DATABASE = {
           "id": "2024:bcnchallengers",
           "title": "BCN | CHALLENGERS BRAZIL",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
         },
@@ -17876,11 +18155,20 @@ window.HBSTV_DATABASE = {
           "source": "events-2024"
         },
         {
+          "id": "2024:gscopadoscampeoes",
+          "title": "GS | Copa dos Campeões",
+          "year": 2024,
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2024:premierpremierleaguea",
           "title": "PREMIER | PREMIER LEAGUE A",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
         },
@@ -17933,13 +18221,13 @@ window.HBSTV_DATABASE = {
       "topFiveTeams": [
         {
           "teamId": "sdpinterlude",
-          "name": "SDP Interlude",
+          "name": "SDP 2025",
           "year": 2025,
           "rank": 3
         },
         {
-          "teamId": "sdpinterlude",
-          "name": "SDP Interlude",
+          "teamId": "sdp2024",
+          "name": "SDP 2024",
           "year": 2024,
           "rank": 2
         },
@@ -18074,7 +18362,7 @@ window.HBSTV_DATABASE = {
       "teams": [
         {
           "id": "sdpinterlude",
-          "name": "SDP Interlude",
+          "name": "SDP 2025",
           "years": [
             2025
           ]
@@ -18164,7 +18452,7 @@ window.HBSTV_DATABASE = {
           "title": "BCN | CHALLENGERS CHAMPIONSHIP",
           "year": 2025,
           "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "team": "SDP 2025",
           "major": false,
           "source": "events-2025"
         },
@@ -18735,7 +19023,7 @@ window.HBSTV_DATABASE = {
       "topFiveTeams": [
         {
           "teamId": "sdpinterlude",
-          "name": "SDP Interlude",
+          "name": "SDP 2025",
           "year": 2025,
           "rank": 3
         },
@@ -20253,7 +20541,9 @@ window.HBSTV_DATABASE = {
         "Scrimx",
         "SCR1MX"
       ],
-      "realNames": [],
+      "realNames": [
+        "Yan"
+      ],
       "teams": [
         {
           "id": "aura",
@@ -20288,6 +20578,15 @@ window.HBSTV_DATABASE = {
           "team": "AURA",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2023:esclibertadores",
+          "title": "ESC | Libertadores",
+          "year": 2023,
+          "teamId": "chaos",
+          "team": "Chaos",
+          "major": false,
+          "source": "top-1-teams-of-years"
         },
         {
           "id": "2023:ranksdreamhack",
@@ -20326,7 +20625,15 @@ window.HBSTV_DATABASE = {
           "source": "events-2023"
         }
       ],
-      "mvps": [],
+      "mvps": [
+        {
+          "id": "2023:gtrnationalleague",
+          "title": "GTR | NATIONAL LEAGUE",
+          "year": 2023,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "evps": [
         {
           "id": "2024:gznewage",
@@ -20384,6 +20691,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": true,
+      "hallOfFame": true,
       "topFiveTeams": [
         {
           "teamId": "aura",
@@ -20423,6 +20732,13 @@ window.HBSTV_DATABASE = {
           "name": "00",
           "years": [
             2024
+          ]
+        },
+        {
+          "id": "clt",
+          "name": "CLT",
+          "years": [
+            2023
           ]
         },
         {
@@ -20507,6 +20823,15 @@ window.HBSTV_DATABASE = {
         {
           "id": "2023:gtrnationalleague",
           "title": "GTR | NATIONAL LEAGUE",
+          "year": 2023,
+          "teamId": "clt",
+          "team": "CLT",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:xmsmasters",
+          "title": "XMS | Masters 2023",
           "year": 2023,
           "teamId": "pure",
           "team": "PURE",
@@ -20900,6 +21225,13 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
+          "id": "clt",
+          "name": "CLT",
+          "years": [
+            2023
+          ]
+        },
+        {
           "id": "pure",
           "name": "PURE",
           "years": [
@@ -20946,6 +21278,15 @@ window.HBSTV_DATABASE = {
         {
           "id": "2023:gtrnationalleague",
           "title": "GTR | NATIONAL LEAGUE",
+          "year": 2023,
+          "teamId": "clt",
+          "team": "CLT",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:xmsmasters",
+          "title": "XMS | Masters 2023",
           "year": 2023,
           "teamId": "pure",
           "team": "PURE",
@@ -21073,7 +21414,14 @@ window.HBSTV_DATABASE = {
       "teams": [
         {
           "id": "sdpinterlude",
-          "name": "SDP Interlude",
+          "name": "SDP 2025",
+          "years": [
+            2025
+          ]
+        },
+        {
+          "id": "sdp2024",
+          "name": "SDP 2024",
           "years": [
             2024
           ]
@@ -21110,24 +21458,6 @@ window.HBSTV_DATABASE = {
         }
       ],
       "titles": [
-        {
-          "id": "2024:bcnchallengers",
-          "title": "BCN | CHALLENGERS BRAZIL",
-          "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
-          "major": false,
-          "source": "events-2024"
-        },
-        {
-          "id": "2024:llpstrikeones4",
-          "title": "LLP | STRIKE ONE SEASON 4",
-          "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
-          "major": false,
-          "source": "events-2024"
-        },
         {
           "id": "2023:gtrsuperleague",
           "title": "GTR | SUPER LEAGUE 2023",
@@ -21259,7 +21589,13 @@ window.HBSTV_DATABASE = {
       "topFiveTeams": [
         {
           "teamId": "sdpinterlude",
-          "name": "SDP Interlude",
+          "name": "SDP 2025",
+          "year": 2025,
+          "rank": 3
+        },
+        {
+          "teamId": "sdp2024",
+          "name": "SDP 2024",
           "year": 2024,
           "rank": 2
         },
@@ -21622,8 +21958,8 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
-          "id": "sdpinterlude",
-          "name": "SDP Interlude",
+          "id": "sdp2024",
+          "name": "SDP 2024",
           "years": [
             2024
           ]
@@ -21641,6 +21977,13 @@ window.HBSTV_DATABASE = {
           "name": "00",
           "years": [
             2024
+          ]
+        },
+        {
+          "id": "clt",
+          "name": "CLT",
+          "years": [
+            2023
           ]
         },
         {
@@ -21714,8 +22057,8 @@ window.HBSTV_DATABASE = {
           "id": "2024:llpstrikeones4",
           "title": "LLP | STRIKE ONE SEASON 4",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
         },
@@ -21723,14 +22066,23 @@ window.HBSTV_DATABASE = {
           "id": "2024:premierpremierleaguea",
           "title": "PREMIER | PREMIER LEAGUE A",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
         },
         {
           "id": "2023:gtrnationalleague",
           "title": "GTR | NATIONAL LEAGUE",
+          "year": 2023,
+          "teamId": "clt",
+          "team": "CLT",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:xmsmasters",
+          "title": "XMS | Masters 2023",
           "year": 2023,
           "teamId": "pure",
           "team": "PURE",
@@ -22111,8 +22463,8 @@ window.HBSTV_DATABASE = {
       ],
       "topFiveTeams": [
         {
-          "teamId": "sdpinterlude",
-          "name": "SDP Interlude",
+          "teamId": "sdp2024",
+          "name": "SDP 2024",
           "year": 2024,
           "rank": 2
         },
@@ -22388,6 +22740,7 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "nationality": "BR",
       "topFiveTeams": [
         {
           "teamId": "gc2018",
@@ -22795,17 +23148,17 @@ window.HBSTV_DATABASE = {
       "id": "michel",
       "name": "Stonzada",
       "aliases": [
-        "robertinha",
+        "Stonzada",
         "Michel",
-        "Stonzada"
+        "robertinha"
       ],
       "realNames": [
         "Michel"
       ],
       "teams": [
         {
-          "id": "sdpinterlude",
-          "name": "SDP Interlude",
+          "id": "sdp2024",
+          "name": "SDP 2024",
           "years": [
             2024
           ]
@@ -22821,10 +23174,19 @@ window.HBSTV_DATABASE = {
           "id": "2024:bcnchallengers",
           "title": "BCN | CHALLENGERS BRAZIL",
           "year": 2024,
-          "teamId": "sdpinterlude",
-          "team": "SDP Interlude",
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2024:gscopadoscampeoes",
+          "title": "GS | Copa dos Campeões",
+          "year": 2024,
+          "teamId": "sdp2024",
+          "team": "SDP 2024",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -22834,8 +23196,8 @@ window.HBSTV_DATABASE = {
       "nationality": "BR",
       "topFiveTeams": [
         {
-          "teamId": "sdpinterlude",
-          "name": "SDP Interlude",
+          "teamId": "sdp2024",
+          "name": "SDP 2024",
           "year": 2024,
           "rank": 2
         }
@@ -23600,6 +23962,13 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
+          "id": "clt",
+          "name": "CLT",
+          "years": [
+            2023
+          ]
+        },
+        {
           "id": "g3x",
           "name": "G3X",
           "years": [
@@ -23742,6 +24111,15 @@ window.HBSTV_DATABASE = {
         {
           "id": "2023:gtrnationalleague",
           "title": "GTR | NATIONAL LEAGUE",
+          "year": 2023,
+          "teamId": "clt",
+          "team": "CLT",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:xmsmasters",
+          "title": "XMS | Masters 2023",
           "year": 2023,
           "teamId": "pure",
           "team": "PURE",
@@ -23886,6 +24264,13 @@ window.HBSTV_DATABASE = {
           "title": "XMS x BSTV | DREAM MASTERS STARS S2",
           "year": 2024,
           "source": "events-2024"
+        },
+        {
+          "id": "2023:gtrnationalleague",
+          "title": "GTR | NATIONAL LEAGUE",
+          "year": 2023,
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2023:lhaworldcupofclans",
@@ -25249,7 +25634,8 @@ window.HBSTV_DATABASE = {
       "id": "trex",
       "name": "trex",
       "aliases": [
-        "trex"
+        "trex",
+        "Trex999"
       ],
       "realNames": [],
       "teams": [
@@ -25272,21 +25658,6 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         }
       ],
-      "mvps": [],
-      "evps": [],
-      "rankings": [],
-      "awards": [],
-      "topFiveTeams": []
-    },
-    {
-      "id": "trex999",
-      "name": "Trex999",
-      "aliases": [
-        "Trex999"
-      ],
-      "realNames": [],
-      "teams": [],
-      "titles": [],
       "mvps": [],
       "evps": [
         {
@@ -25441,6 +25812,15 @@ window.HBSTV_DATABASE = {
           "source": "events-2024"
         },
         {
+          "id": "2023:esclibertadores",
+          "title": "ESC | Libertadores",
+          "year": 2023,
+          "teamId": "chaos",
+          "team": "Chaos",
+          "major": false,
+          "source": "top-1-teams-of-years"
+        },
+        {
           "id": "2023:ranksdreamhack",
           "title": "RANK S | DREAM HACK BRAZIL",
           "year": 2023,
@@ -25523,6 +25903,15 @@ window.HBSTV_DATABASE = {
           "team": "AURA",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2023:esclibertadores",
+          "title": "ESC | Libertadores",
+          "year": 2023,
+          "teamId": "chaos",
+          "team": "Chaos",
+          "major": false,
+          "source": "top-1-teams-of-years"
         },
         {
           "id": "2023:ranksdreamhack",
@@ -26289,6 +26678,24 @@ window.HBSTV_DATABASE = {
       ],
       "titles": [
         {
+          "id": "2019:gseevolutionchampionshipi",
+          "title": "GSE | Evolution Championship I",
+          "year": 2019,
+          "teamId": "crazyshadows2019",
+          "team": "CSR 2019",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2018:tslextrememasters",
+          "title": "TSL | Brasil extreme Masters 2018",
+          "year": 2018,
+          "teamId": "crazyshadows",
+          "team": "CSR 2018",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2018:tslmajorcupoctober",
           "title": "TSL | MAJOR CUP OCTOBER",
           "year": 2018,
@@ -26350,6 +26757,8 @@ window.HBSTV_DATABASE = {
       ],
       "awards": [],
       "nationality": "BR",
+      "retired": true,
+      "hallOfFame": true,
       "topFiveTeams": [
         {
           "teamId": "crazyshadows2019",
@@ -27100,9 +27509,9 @@ window.HBSTV_DATABASE = {
       "id": "zdr",
       "name": "ZDR",
       "aliases": [
+        "ZDR",
         "Zdr",
         "Zeldris",
-        "ZDR",
         "zeldris",
         "ZELDRIS"
       ],
@@ -27262,6 +27671,15 @@ window.HBSTV_DATABASE = {
           "team": "AURA",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2023:esclibertadores",
+          "title": "ESC | Libertadores",
+          "year": 2023,
+          "teamId": "chaos",
+          "team": "Chaos",
+          "major": false,
+          "source": "top-1-teams-of-years"
         },
         {
           "id": "major:67b535053e8ba3d242da",
@@ -28151,6 +28569,7 @@ window.HBSTV_DATABASE = {
   ],
   "aliases": {
     "420": "4i20",
+    "trex999": "Trex",
     "stonzada": "Michel",
     "mistery": "Salem",
     "arthur14io": "Arthur14o",
@@ -28345,16 +28764,14 @@ window.HBSTV_DATABASE = {
         "sdpinterlude"
       ],
       "roster": [
-        "insani",
-        "niko",
-        "cheaprain",
-        "raulbigode",
-        "misuuta",
-        "conjure",
-        "lucky",
-        "rn",
         "jhou",
         "gah",
+        "misuuta",
+        "raulbigode",
+        "rn",
+        "conjure",
+        "lucky",
+        "cheaprain",
         "ghost"
       ],
       "mvps": [
@@ -28923,16 +29340,16 @@ window.HBSTV_DATABASE = {
       "organizer": "BCN",
       "major": false,
       "winners": [
-        "sdpinterlude"
+        "sdp2024"
       ],
       "roster": [
         "jhou",
-        "gah",
         "misuuta",
-        "seven",
         "conjure",
+        "raulbigode",
+        "gah",
         "michel",
-        "raulbigode"
+        "ghost"
       ],
       "mvps": [
         "tamashi"
@@ -29224,7 +29641,7 @@ window.HBSTV_DATABASE = {
       "images": [
         "assets/archive/e4cc05d38f859b5f06c0.png"
       ],
-      "tier": "S"
+      "tier": "S+"
     },
     {
       "id": "2024:gblstarscups2",
@@ -29272,9 +29689,20 @@ window.HBSTV_DATABASE = {
       "organizer": "GS",
       "major": false,
       "winners": [
-        "sdpinterlude"
+        "sdp2024"
       ],
-      "roster": [],
+      "roster": [
+        "conjure",
+        "gah",
+        "jhou",
+        "lucky",
+        "doria",
+        "michel",
+        "misuuta",
+        "raulbigode",
+        "fway",
+        "ghost"
+      ],
       "mvps": [],
       "evps": [],
       "sources": [
@@ -29284,26 +29712,6 @@ window.HBSTV_DATABASE = {
         "Campeã confirmada pelo responsável pelo site. Elenco da edição a confirmar."
       ],
       "images": [],
-      "rosterReference": {
-        "players": [
-          "conjure",
-          "gah",
-          "ghost",
-          "jhou",
-          "lucky",
-          "misuuta",
-          "niko",
-          "raulbigode",
-          "doria",
-          "fway",
-          "michel",
-          "seven",
-          "shelzz"
-        ],
-        "year": 2024,
-        "source": "Elenco anual da equipe em 2024",
-        "kind": "annual-team"
-      },
       "tier": "1"
     },
     {
@@ -29395,16 +29803,15 @@ window.HBSTV_DATABASE = {
       "organizer": "LLP",
       "major": false,
       "winners": [
-        "sdpinterlude"
+        "sdp2024"
       ],
       "roster": [
-        "seven",
-        "misuuta",
         "conjure",
-        "fway",
         "niko",
-        "gah",
         "jhou",
+        "misuuta",
+        "fway",
+        "gah",
         "shelzz",
         "ghost"
       ],
@@ -29437,18 +29844,18 @@ window.HBSTV_DATABASE = {
       "organizer": "PREMIER",
       "major": false,
       "winners": [
-        "sdpinterlude"
+        "sdp2024"
       ],
       "roster": [
         "jhou",
-        "misuuta",
         "gah",
-        "raulbigode",
+        "misuuta",
         "fway",
+        "raulbigode",
         "lucky",
         "conjure",
-        "shelzz",
-        "doria"
+        "doria",
+        "shelzz"
       ],
       "mvps": [
         "tamashi"
@@ -29674,7 +30081,6 @@ window.HBSTV_DATABASE = {
         "mirezz",
         "wiem",
         "bezdarnost",
-        "amber",
         "pala4",
         "rawrry",
         "sawpai"
@@ -29690,12 +30096,14 @@ window.HBSTV_DATABASE = {
         "sawpay"
       ],
       "sources": [
-        "events-2024"
+        "events-2024",
+        "owner-confirmed"
       ],
       "notes": [],
       "images": [
         "assets/archive/b283d79e5560b038128a.jpeg"
       ],
+      "mvs": [],
       "tier": "S+"
     },
     {
@@ -29740,34 +30148,30 @@ window.HBSTV_DATABASE = {
       "winners": [
         "chaos"
       ],
-      "roster": [],
+      "roster": [
+        "oskar",
+        "scr1mx",
+        "valknut",
+        "fnx",
+        "noway",
+        "kmx",
+        "zdr",
+        "uch",
+        "noon",
+        "bronkz",
+        "cauajr",
+        "dark",
+        "bee"
+      ],
       "mvps": [],
       "evps": [],
       "sources": [
         "top-1-teams-of-years"
       ],
-      "notes": [],
+      "notes": [
+        "Escalação campeã confirmada pelo responsável pelo site."
+      ],
       "images": [],
-      "rosterReference": {
-        "players": [
-          "oskar",
-          "scr1mx",
-          "valknut",
-          "fnx",
-          "noway",
-          "kmx",
-          "zdr",
-          "uch",
-          "noon",
-          "bronkz",
-          "cauajr",
-          "dark",
-          "bee"
-        ],
-        "year": 2023,
-        "source": "Elenco anual da equipe em 2023",
-        "kind": "annual-team"
-      },
       "tier": "1"
     },
     {
@@ -29958,24 +30362,36 @@ window.HBSTV_DATABASE = {
       "organizer": "GTR",
       "major": false,
       "winners": [
-        "pure"
+        "clt"
       ],
       "roster": [
         "shelzz",
         "tabsenn",
         "scuba",
         "conjure",
-        "scream"
+        "scream",
+        "4i2o",
+        "hardzera"
       ],
-      "mvps": [],
-      "evps": [],
+      "mvps": [
+        "scr1mx"
+      ],
+      "evps": [
+        "4i2o",
+        "tabsenn",
+        "kmx",
+        "oskar",
+        "fnx"
+      ],
       "sources": [
         "owner-confirmed"
       ],
       "notes": [
-        "Campeã e escalação confirmadas pelo responsável pelo site."
+        "Campeã e escalação confirmadas pelo responsável pelo site.",
+        "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
+      "mvs": [],
       "tier": "1"
     },
     {
@@ -30583,7 +30999,14 @@ window.HBSTV_DATABASE = {
       "winners": [
         "pure"
       ],
-      "roster": [],
+      "roster": [
+        "shelzz",
+        "conjure",
+        "tabsenn",
+        "scuba",
+        "scream",
+        "hardzera"
+      ],
       "mvps": [
         "tabsenn"
       ],
@@ -30592,23 +31015,11 @@ window.HBSTV_DATABASE = {
         "owner-confirmed"
       ],
       "notes": [
-        "Campeã confirmada pelo responsável. A lista anual não confirma a escalação da edição.",
+        "Campeã e escalação confirmadas pelo responsável pelo site.",
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
       "mvs": [],
-      "rosterReference": {
-        "players": [
-          "conjure",
-          "scream",
-          "shelzz",
-          "tabsenn",
-          "scuba"
-        ],
-        "year": 2023,
-        "source": "Elenco anual da equipe em 2023",
-        "kind": "annual-team"
-      },
       "tier": "1"
     },
     {
@@ -31931,7 +32342,7 @@ window.HBSTV_DATABASE = {
       "evps": [
         "rn",
         "adren",
-        "trex999",
+        "trex",
         "zenn",
         "shelzz"
       ],
@@ -32446,7 +32857,9 @@ window.HBSTV_DATABASE = {
       "winners": [
         "crazyshadows2019"
       ],
-      "roster": [],
+      "roster": [
+        "whartog"
+      ],
       "mvps": [
         "sansey"
       ],
@@ -32466,24 +32879,6 @@ window.HBSTV_DATABASE = {
       ],
       "images": [],
       "mvs": [],
-      "rosterReference": {
-        "players": [
-          "fabri",
-          "cookie",
-          "s1mple",
-          "kmblack",
-          "andr3",
-          "hardzera",
-          "fooxy",
-          "fomezero",
-          "whartog",
-          "vamp",
-          "coldzeragod"
-        ],
-        "year": 2019,
-        "source": "Elenco anual da equipe em 2019",
-        "kind": "annual-team"
-      },
       "tier": "S"
     },
     {
@@ -33112,7 +33507,8 @@ window.HBSTV_DATABASE = {
         "kmblack",
         "fooxy",
         "s1mple",
-        "coldzeragod"
+        "coldzeragod",
+        "whartog"
       ],
       "mvps": [
         "andr3"
@@ -33634,8 +34030,24 @@ window.HBSTV_DATABASE = {
           "year": 2023,
           "source": "top-1-teams-of-years",
           "major": false,
-          "roster": [],
+          "roster": [
+            "Oskar",
+            "Scr1mx",
+            "Valknut",
+            "FNX",
+            "Noway",
+            "KMX",
+            "ZDR",
+            "UCH",
+            "NooN",
+            "Bronkz",
+            "Cauajr",
+            "DarK",
+            "Bee"
+          ],
           "summary": true,
+          "sourceNote": "Escalação campeã confirmada pelo responsável pelo site.",
+          "manual": true,
           "tier": "1"
         },
         {
@@ -34146,7 +34558,8 @@ window.HBSTV_DATABASE = {
           ],
           "sources": [
             "top-1-teams-of-years",
-            "events-2023"
+            "events-2023",
+            "Escalação campeã confirmada pelo responsável pelo site."
           ]
         },
         {
@@ -34156,7 +34569,8 @@ window.HBSTV_DATABASE = {
             2023
           ],
           "sources": [
-            "top-1-teams-of-years"
+            "top-1-teams-of-years",
+            "Escalação campeã confirmada pelo responsável pelo site."
           ]
         },
         {
@@ -34166,7 +34580,8 @@ window.HBSTV_DATABASE = {
             2023
           ],
           "sources": [
-            "top-1-teams-of-years"
+            "top-1-teams-of-years",
+            "Escalação campeã confirmada pelo responsável pelo site."
           ]
         },
         {
@@ -34176,7 +34591,8 @@ window.HBSTV_DATABASE = {
             2023
           ],
           "sources": [
-            "top-1-teams-of-years"
+            "top-1-teams-of-years",
+            "Escalação campeã confirmada pelo responsável pelo site."
           ]
         },
         {
@@ -34188,7 +34604,8 @@ window.HBSTV_DATABASE = {
           "sources": [
             "top-1-teams-of-years",
             "events-2023",
-            "major-history"
+            "major-history",
+            "Escalação campeã confirmada pelo responsável pelo site."
           ]
         },
         {
@@ -34200,7 +34617,8 @@ window.HBSTV_DATABASE = {
           "sources": [
             "top-1-teams-of-years",
             "events-2023",
-            "major-history"
+            "major-history",
+            "Escalação campeã confirmada pelo responsável pelo site."
           ]
         },
         {
@@ -34211,7 +34629,8 @@ window.HBSTV_DATABASE = {
           ],
           "sources": [
             "top-1-teams-of-years",
-            "events-2023"
+            "events-2023",
+            "Escalação campeã confirmada pelo responsável pelo site."
           ]
         },
         {
@@ -34222,7 +34641,8 @@ window.HBSTV_DATABASE = {
           ],
           "sources": [
             "top-1-teams-of-years",
-            "events-2023"
+            "events-2023",
+            "Escalação campeã confirmada pelo responsável pelo site."
           ]
         },
         {
@@ -34234,7 +34654,8 @@ window.HBSTV_DATABASE = {
           "sources": [
             "top-1-teams-of-years",
             "events-2023",
-            "major-history"
+            "major-history",
+            "Escalação campeã confirmada pelo responsável pelo site."
           ]
         },
         {
@@ -34246,7 +34667,8 @@ window.HBSTV_DATABASE = {
           "sources": [
             "top-1-teams-of-years",
             "events-2023",
-            "major-history"
+            "major-history",
+            "Escalação campeã confirmada pelo responsável pelo site."
           ]
         },
         {
@@ -34267,7 +34689,8 @@ window.HBSTV_DATABASE = {
           ],
           "sources": [
             "top-1-teams-of-years",
-            "events-2023"
+            "events-2023",
+            "Escalação campeã confirmada pelo responsável pelo site."
           ]
         },
         {
@@ -34279,7 +34702,8 @@ window.HBSTV_DATABASE = {
           "sources": [
             "top-1-teams-of-years",
             "events-2023",
-            "major-history"
+            "major-history",
+            "Escalação campeã confirmada pelo responsável pelo site."
           ]
         },
         {
@@ -34291,7 +34715,8 @@ window.HBSTV_DATABASE = {
           "sources": [
             "top-1-teams-of-years",
             "events-2023",
-            "major-history"
+            "major-history",
+            "Escalação campeã confirmada pelo responsável pelo site."
           ]
         }
       ],
@@ -37112,715 +37537,6 @@ window.HBSTV_DATABASE = {
       "iglId": "mary"
     },
     {
-      "id": "sdpinterlude",
-      "name": "SDP Interlude",
-      "aliases": [
-        "SDP INTERLUDE",
-        "SDP",
-        "sdp",
-        "sdpinterlude"
-      ],
-      "titles": [
-        {
-          "id": "2025:bcnchallengerschampionship",
-          "title": "BCN | CHALLENGERS CHAMPIONSHIP",
-          "year": 2025,
-          "source": "events-2025",
-          "major": false,
-          "roster": [
-            "insani",
-            "NIKO",
-            "Jean",
-            "Bigode",
-            "Misuuta",
-            "c0njure",
-            "Lucky",
-            "RN",
-            "jh0u",
-            "Gah",
-            "Ghost"
-          ],
-          "blocks": [
-            {
-              "type": "heading",
-              "text": "BCN | CHALLENGERS 2025 [TIER S]",
-              "level": 2
-            },
-            {
-              "type": "heading",
-              "text": "BCN | CHALLENGERS CHAMPIONSHIP",
-              "level": 4
-            },
-            {
-              "type": "text",
-              "text": "🏅 MVP  Kaua´´c0njure´´"
-            },
-            {
-              "type": "text",
-              "text": "🎖️ EVP´S"
-            },
-            {
-              "type": "text",
-              "text": "´´Helix´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Tabsenn´´"
-            },
-            {
-              "type": "text",
-              "text": "´´H10´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Bigode´´"
-            },
-            {
-              "type": "text",
-              "text": "´´CovisK´´"
-            },
-            {
-              "type": "text",
-              "text": "´´RN´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Insani´´"
-            },
-            {
-              "type": "text",
-              "text": "🏆 CAMPEÃO [ SDP ]"
-            },
-            {
-              "type": "text",
-              "text": "PLAYERS"
-            },
-            {
-              "type": "text",
-              "text": "´´insani´´"
-            },
-            {
-              "type": "text",
-              "text": "´´NIKO´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Jean´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Bigode´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Misuuta´´"
-            },
-            {
-              "type": "text",
-              "text": "´´c0njure´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Lucky´´"
-            },
-            {
-              "type": "text",
-              "text": "´´RN´´"
-            },
-            {
-              "type": "text",
-              "text": "´´jh0u´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Gah´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Ghost´´"
-            },
-            {
-              "type": "image",
-              "src": "assets/archive/140360d71af2ad14ce2e.png",
-              "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp_Image_2025-01-06_at_09.39.22-removebg.png/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,cg:true",
-              "alt": ""
-            }
-          ],
-          "tier": "S"
-        },
-        {
-          "id": "2024:bcnchallengers",
-          "title": "BCN | CHALLENGERS BRAZIL",
-          "year": 2024,
-          "source": "events-2024",
-          "major": false,
-          "roster": [
-            "Jhou",
-            "Gah",
-            "misutaa",
-            "seven",
-            "c0njure",
-            "robertinha",
-            "Raul bigode"
-          ],
-          "blocks": [
-            {
-              "type": "heading",
-              "text": "CHALLENGERS",
-              "level": 2
-            },
-            {
-              "type": "heading",
-              "text": "BCN | CHALLENGERS BRAZIL [TIER S]",
-              "level": 4
-            },
-            {
-              "type": "text",
-              "text": "🏅MVP | Ysn´´Tamashi´´"
-            },
-            {
-              "type": "text",
-              "text": "🏅MVS | Kaua´´c0njure´´"
-            },
-            {
-              "type": "text",
-              "text": "🎖️EVP´S"
-            },
-            {
-              "type": "text",
-              "text": "´´Hazz´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Gah´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Misutaa´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Raul Bigode´´"
-            },
-            {
-              "type": "text",
-              "text": "´´4i20´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Zeldris´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Inovate´´"
-            },
-            {
-              "type": "text",
-              "text": "´´NIKO´´"
-            },
-            {
-              "type": "text",
-              "text": "🏆CAMPEÃO [SDP]"
-            },
-            {
-              "type": "text",
-              "text": "PLAYERS"
-            },
-            {
-              "type": "text",
-              "text": "´´Jhou´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Gah´´"
-            },
-            {
-              "type": "text",
-              "text": "´´misutaa´´"
-            },
-            {
-              "type": "text",
-              "text": "´´seven´´"
-            },
-            {
-              "type": "text",
-              "text": "´´c0njure´´"
-            },
-            {
-              "type": "text",
-              "text": "´´robertinha´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Raul bigode´´"
-            },
-            {
-              "type": "image",
-              "src": "assets/archive/45a94791190f76f2512b.jpg",
-              "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/Imagem%20do%20WhatsApp%20de%202024-06-07%20%C3%A0(s)%2023.01.55.jpg/:/cr=t:0%25,l:1.9%25,w:96.2%25,h:100%25/rs=w:400,h:400,cg:true",
-              "alt": ""
-            }
-          ],
-          "tier": "S"
-        },
-        {
-          "id": "2024:gscopadoscampeoes",
-          "title": "GS | Copa dos Campeões",
-          "year": 2024,
-          "source": "owner-confirmed",
-          "sourceNote": "Campeã confirmada pelo responsável pelo site. Elenco da edição a confirmar.",
-          "manual": true,
-          "major": false,
-          "roster": [],
-          "tier": "1"
-        },
-        {
-          "id": "2024:llpstrikeones4",
-          "title": "LLP | STRIKE ONE SEASON 4",
-          "year": 2024,
-          "source": "events-2024",
-          "major": false,
-          "roster": [
-            "Seven",
-            "Misutaa",
-            "c0njure",
-            "Fway",
-            "NIKO",
-            "Gah",
-            "Jhou``",
-            "ShelzZ",
-            "Ghost"
-          ],
-          "blocks": [
-            {
-              "type": "heading",
-              "text": "STRIKE ONE",
-              "level": 2
-            },
-            {
-              "type": "heading",
-              "text": "LLP | STRIKE ONE SEASON 4 [TIER S]",
-              "level": 4
-            },
-            {
-              "type": "text",
-              "text": "🏅MVP | Erick´´Raul Bigode´´"
-            },
-            {
-              "type": "text",
-              "text": "🏅MVS | Kaua´´c0njure´´"
-            },
-            {
-              "type": "text",
-              "text": "🎖️EVP´S"
-            },
-            {
-              "type": "text",
-              "text": "´´c0njure´´\n´´Hazz´´\n´´Valknut´´\n´´Aspen´´\n´`Zont1x´´\n´´Misutaa´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Inovate´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Seven´´"
-            },
-            {
-              "type": "text",
-              "text": "🏆CAMPEÃO [SDP]"
-            },
-            {
-              "type": "text",
-              "text": "PLAYERS"
-            },
-            {
-              "type": "text",
-              "text": "´´Seven´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Misutaa´´"
-            },
-            {
-              "type": "text",
-              "text": "´´c0njure´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Fway´´"
-            },
-            {
-              "type": "text",
-              "text": "´´NIKO´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Gah´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Jhou``"
-            },
-            {
-              "type": "text",
-              "text": "´´ShelzZ´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Ghost´´"
-            },
-            {
-              "type": "image",
-              "src": "assets/archive/10b7e0a76f3fad0998ca.jpg",
-              "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/Imagem%20do%20WhatsApp%20de%202024-06-10%20%C3%A0(s)%2017.50.01.jpg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
-              "alt": ""
-            }
-          ],
-          "tier": "S"
-        },
-        {
-          "id": "2024:premierpremierleaguea",
-          "title": "PREMIER | PREMIER LEAGUE A",
-          "year": 2024,
-          "source": "events-2024",
-          "major": false,
-          "roster": [
-            "Jhou",
-            "Misutaa",
-            "Gah",
-            "Raul Bigode",
-            "Fway",
-            "Lucky",
-            "c0njure",
-            "ShelzZ",
-            "Doria"
-          ],
-          "blocks": [
-            {
-              "type": "heading",
-              "text": "PREMIER LEAGUE SERIE A",
-              "level": 2
-            },
-            {
-              "type": "heading",
-              "text": "PREMIER | PREMIER LEAGUE A [TIER S]",
-              "level": 4
-            },
-            {
-              "type": "text",
-              "text": "🏅MVP | Ysn´´Tamashi´´"
-            },
-            {
-              "type": "text",
-              "text": "🏅MVS | Leonardo´´4i20´´"
-            },
-            {
-              "type": "text",
-              "text": "🎖️ EVP´S"
-            },
-            {
-              "type": "text",
-              "text": "´´Oskar´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Valknut´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Madara´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Scrimx´´"
-            },
-            {
-              "type": "text",
-              "text": "´´NIKO´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Fway´´"
-            },
-            {
-              "type": "text",
-              "text": "``Raul Bigode´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Inovate´´"
-            },
-            {
-              "type": "text",
-              "text": "´´H10´´"
-            },
-            {
-              "type": "text",
-              "text": "🏆CAMPEÃO [SDP]"
-            },
-            {
-              "type": "text",
-              "text": "PLAYERS"
-            },
-            {
-              "type": "text",
-              "text": "´´Jhou´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Misutaa´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Gah´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Raul Bigode´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Fway´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Lucky´´"
-            },
-            {
-              "type": "text",
-              "text": "´´c0njure´´"
-            },
-            {
-              "type": "text",
-              "text": "´´ShelzZ´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Doria´´"
-            },
-            {
-              "type": "image",
-              "src": "assets/archive/57dfbe098da4ca49fadb.jpeg",
-              "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-07-23%20at%2020.28.59.jpeg/:/cr=t:0.4%25,l:0%25,w:100%25,h:99.2%25/rs=w:400,h:400,cg:true",
-              "alt": ""
-            }
-          ],
-          "tier": "S"
-        }
-      ],
-      "members": [
-        {
-          "id": "conjure",
-          "name": "c0njure",
-          "years": [
-            2025,
-            2024
-          ],
-          "sources": [
-            "events-2025",
-            "events-2024"
-          ]
-        },
-        {
-          "id": "cheaprain",
-          "name": "CheapRain",
-          "years": [
-            2025
-          ],
-          "sources": [
-            "events-2025"
-          ]
-        },
-        {
-          "id": "gah",
-          "name": "Gah",
-          "years": [
-            2025,
-            2024
-          ],
-          "sources": [
-            "events-2025",
-            "events-2024"
-          ]
-        },
-        {
-          "id": "ghost",
-          "name": "Ghost",
-          "years": [
-            2025,
-            2024
-          ],
-          "sources": [
-            "events-2025",
-            "events-2024"
-          ]
-        },
-        {
-          "id": "insani",
-          "name": "insani",
-          "years": [
-            2025
-          ],
-          "sources": [
-            "events-2025"
-          ]
-        },
-        {
-          "id": "jhou",
-          "name": "jh0u",
-          "years": [
-            2025,
-            2024
-          ],
-          "sources": [
-            "events-2025",
-            "events-2024"
-          ]
-        },
-        {
-          "id": "lucky",
-          "name": "Lucky",
-          "years": [
-            2025,
-            2024
-          ],
-          "sources": [
-            "events-2025",
-            "events-2024"
-          ]
-        },
-        {
-          "id": "misuuta",
-          "name": "Misuuta",
-          "years": [
-            2025,
-            2024
-          ],
-          "sources": [
-            "events-2025",
-            "events-2024"
-          ]
-        },
-        {
-          "id": "niko",
-          "name": "NIKO",
-          "years": [
-            2025,
-            2024
-          ],
-          "sources": [
-            "events-2025",
-            "events-2024"
-          ]
-        },
-        {
-          "id": "raulbigode",
-          "name": "Raul Bigode",
-          "years": [
-            2025,
-            2024
-          ],
-          "sources": [
-            "events-2025",
-            "events-2024"
-          ]
-        },
-        {
-          "id": "rn",
-          "name": "RN",
-          "years": [
-            2025
-          ],
-          "sources": [
-            "events-2025"
-          ]
-        },
-        {
-          "id": "doria",
-          "name": "Doria",
-          "years": [
-            2024
-          ],
-          "sources": [
-            "events-2024"
-          ]
-        },
-        {
-          "id": "fway",
-          "name": "Fway",
-          "years": [
-            2024
-          ],
-          "sources": [
-            "events-2024"
-          ]
-        },
-        {
-          "id": "michel",
-          "name": "Michel",
-          "years": [
-            2024
-          ],
-          "sources": [
-            "events-2024"
-          ]
-        },
-        {
-          "id": "seven",
-          "name": "seven",
-          "years": [
-            2024
-          ],
-          "sources": [
-            "events-2024"
-          ]
-        },
-        {
-          "id": "shelzz",
-          "name": "ShelzZ",
-          "years": [
-            2024
-          ],
-          "sources": [
-            "events-2024"
-          ]
-        },
-        {
-          "id": "almeida",
-          "name": "Almeida",
-          "years": [],
-          "sources": [
-            "Passagem confirmada pelo responsável pelo site. Temporada não informada."
-          ]
-        }
-      ],
-      "rankings": [
-        {
-          "year": 2025,
-          "rank": 3
-        },
-        {
-          "year": 2024,
-          "rank": 2
-        }
-      ],
-      "logo": {
-        "src": "assets/archive/2d55e6aeb97cfc25120f.jpeg",
-        "crop": {
-          "x": 0.16268788682581786,
-          "y": 0.415625,
-          "w": 0.16357206012378425,
-          "h": 0.115625
-        }
-      },
-      "searchAliases": [
-        "sdp",
-        "sdpinterlude"
-      ],
-      "captainId": "jhou"
-    },
-    {
       "id": "controlz",
       "name": "CONTROL Z",
       "aliases": [
@@ -38274,6 +37990,581 @@ window.HBSTV_DATABASE = {
         "controlz"
       ],
       "captainId": "salem"
+    },
+    {
+      "id": "sdp2024",
+      "name": "SDP 2024",
+      "aliases": [
+        "SDP 2024",
+        "sdp",
+        "sdpinterlude",
+        "sdp2024"
+      ],
+      "titles": [
+        {
+          "id": "2024:bcnchallengers",
+          "title": "BCN | CHALLENGERS BRAZIL",
+          "year": 2024,
+          "source": "events-2024",
+          "major": false,
+          "roster": [
+            "Jhou",
+            "Misuuta",
+            "c0njure",
+            "Raul Bigode",
+            "Gah",
+            "Stonzada",
+            "Ghost"
+          ],
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "CHALLENGERS",
+              "level": 2
+            },
+            {
+              "type": "heading",
+              "text": "BCN | CHALLENGERS BRAZIL [TIER S]",
+              "level": 4
+            },
+            {
+              "type": "text",
+              "text": "🏅MVP | Ysn´´Tamashi´´"
+            },
+            {
+              "type": "text",
+              "text": "🏅MVS | Kaua´´c0njure´´"
+            },
+            {
+              "type": "text",
+              "text": "🎖️EVP´S"
+            },
+            {
+              "type": "text",
+              "text": "´´Hazz´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Gah´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Misutaa´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Raul Bigode´´"
+            },
+            {
+              "type": "text",
+              "text": "´´4i20´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Zeldris´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Inovate´´"
+            },
+            {
+              "type": "text",
+              "text": "´´NIKO´´"
+            },
+            {
+              "type": "text",
+              "text": "🏆CAMPEÃO [SDP]"
+            },
+            {
+              "type": "text",
+              "text": "PLAYERS"
+            },
+            {
+              "type": "text",
+              "text": "´´Jhou´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Gah´´"
+            },
+            {
+              "type": "text",
+              "text": "´´misutaa´´"
+            },
+            {
+              "type": "text",
+              "text": "´´seven´´"
+            },
+            {
+              "type": "text",
+              "text": "´´c0njure´´"
+            },
+            {
+              "type": "text",
+              "text": "´´robertinha´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Raul bigode´´"
+            },
+            {
+              "type": "image",
+              "src": "assets/archive/45a94791190f76f2512b.jpg",
+              "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/Imagem%20do%20WhatsApp%20de%202024-06-07%20%C3%A0(s)%2023.01.55.jpg/:/cr=t:0%25,l:1.9%25,w:96.2%25,h:100%25/rs=w:400,h:400,cg:true",
+              "alt": ""
+            }
+          ],
+          "manual": true,
+          "tier": "S"
+        },
+        {
+          "id": "2024:gscopadoscampeoes",
+          "title": "GS | Copa dos Campeões",
+          "year": 2024,
+          "source": "owner-confirmed",
+          "sourceNote": "Campeã confirmada pelo responsável pelo site. Elenco da edição a confirmar.",
+          "manual": true,
+          "major": false,
+          "roster": [
+            "c0njure",
+            "Gah",
+            "Jhou",
+            "Lucky",
+            "Doria",
+            "Stonzada",
+            "Misuuta",
+            "Raul Bigode",
+            "Fway",
+            "Ghost"
+          ],
+          "tier": "1"
+        },
+        {
+          "id": "2024:llpstrikeones4",
+          "title": "LLP | STRIKE ONE SEASON 4",
+          "year": 2024,
+          "source": "events-2024",
+          "major": false,
+          "roster": [
+            "c0njure",
+            "NIKO",
+            "Jhou",
+            "Misuuta",
+            "Fway",
+            "Gah",
+            "ShelzZ",
+            "Ghost"
+          ],
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "STRIKE ONE",
+              "level": 2
+            },
+            {
+              "type": "heading",
+              "text": "LLP | STRIKE ONE SEASON 4 [TIER S]",
+              "level": 4
+            },
+            {
+              "type": "text",
+              "text": "🏅MVP | Erick´´Raul Bigode´´"
+            },
+            {
+              "type": "text",
+              "text": "🏅MVS | Kaua´´c0njure´´"
+            },
+            {
+              "type": "text",
+              "text": "🎖️EVP´S"
+            },
+            {
+              "type": "text",
+              "text": "´´c0njure´´\n´´Hazz´´\n´´Valknut´´\n´´Aspen´´\n´`Zont1x´´\n´´Misutaa´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Inovate´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Seven´´"
+            },
+            {
+              "type": "text",
+              "text": "🏆CAMPEÃO [SDP]"
+            },
+            {
+              "type": "text",
+              "text": "PLAYERS"
+            },
+            {
+              "type": "text",
+              "text": "´´Seven´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Misutaa´´"
+            },
+            {
+              "type": "text",
+              "text": "´´c0njure´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Fway´´"
+            },
+            {
+              "type": "text",
+              "text": "´´NIKO´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Gah´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Jhou``"
+            },
+            {
+              "type": "text",
+              "text": "´´ShelzZ´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Ghost´´"
+            },
+            {
+              "type": "image",
+              "src": "assets/archive/10b7e0a76f3fad0998ca.jpg",
+              "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/Imagem%20do%20WhatsApp%20de%202024-06-10%20%C3%A0(s)%2017.50.01.jpg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
+              "alt": ""
+            }
+          ],
+          "manual": true,
+          "tier": "S"
+        },
+        {
+          "id": "2024:premierpremierleaguea",
+          "title": "PREMIER | PREMIER LEAGUE A",
+          "year": 2024,
+          "source": "events-2024",
+          "major": false,
+          "roster": [
+            "Jhou",
+            "Gah",
+            "Misuuta",
+            "Fway",
+            "Raul Bigode",
+            "Lucky",
+            "c0njure",
+            "Doria",
+            "ShelzZ"
+          ],
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "PREMIER LEAGUE SERIE A",
+              "level": 2
+            },
+            {
+              "type": "heading",
+              "text": "PREMIER | PREMIER LEAGUE A [TIER S]",
+              "level": 4
+            },
+            {
+              "type": "text",
+              "text": "🏅MVP | Ysn´´Tamashi´´"
+            },
+            {
+              "type": "text",
+              "text": "🏅MVS | Leonardo´´4i20´´"
+            },
+            {
+              "type": "text",
+              "text": "🎖️ EVP´S"
+            },
+            {
+              "type": "text",
+              "text": "´´Oskar´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Valknut´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Madara´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Scrimx´´"
+            },
+            {
+              "type": "text",
+              "text": "´´NIKO´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Fway´´"
+            },
+            {
+              "type": "text",
+              "text": "``Raul Bigode´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Inovate´´"
+            },
+            {
+              "type": "text",
+              "text": "´´H10´´"
+            },
+            {
+              "type": "text",
+              "text": "🏆CAMPEÃO [SDP]"
+            },
+            {
+              "type": "text",
+              "text": "PLAYERS"
+            },
+            {
+              "type": "text",
+              "text": "´´Jhou´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Misutaa´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Gah´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Raul Bigode´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Fway´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Lucky´´"
+            },
+            {
+              "type": "text",
+              "text": "´´c0njure´´"
+            },
+            {
+              "type": "text",
+              "text": "´´ShelzZ´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Doria´´"
+            },
+            {
+              "type": "image",
+              "src": "assets/archive/57dfbe098da4ca49fadb.jpeg",
+              "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-07-23%20at%2020.28.59.jpeg/:/cr=t:0.4%25,l:0%25,w:100%25,h:99.2%25/rs=w:400,h:400,cg:true",
+              "alt": ""
+            }
+          ],
+          "manual": true,
+          "tier": "S"
+        }
+      ],
+      "members": [
+        {
+          "id": "jhou",
+          "name": "Jhou",
+          "years": [
+            2024
+          ],
+          "sources": [
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "gah",
+          "name": "Gah",
+          "years": [
+            2024
+          ],
+          "sources": [
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "misuuta",
+          "name": "Misuuta",
+          "years": [
+            2024
+          ],
+          "sources": [
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "conjure",
+          "name": "c0njure",
+          "years": [
+            2024
+          ],
+          "sources": [
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "raulbigode",
+          "name": "Raul Bigode",
+          "years": [
+            2024
+          ],
+          "sources": [
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "fway",
+          "name": "Fway",
+          "years": [
+            2024
+          ],
+          "sources": [
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "shelzz",
+          "name": "ShelzZ",
+          "years": [
+            2024
+          ],
+          "sources": [
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "cheaprain",
+          "name": "CheapRain",
+          "years": [
+            2024
+          ],
+          "sources": [
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "seven",
+          "name": "Seven",
+          "years": [
+            2024
+          ],
+          "sources": [
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "almeida",
+          "name": "Almeida",
+          "years": [
+            2024
+          ],
+          "sources": [
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "ghost",
+          "name": "Ghost",
+          "years": [
+            2024
+          ],
+          "sources": [
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "michel",
+          "name": "Michel",
+          "years": [
+            2024
+          ],
+          "sources": [
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "lucky",
+          "name": "Lucky",
+          "years": [
+            2024
+          ],
+          "sources": [
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "doria",
+          "name": "Doria",
+          "years": [
+            2024
+          ],
+          "sources": [
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "niko",
+          "name": "NIKO",
+          "years": [
+            2024
+          ],
+          "sources": [
+            "owner-confirmed"
+          ]
+        }
+      ],
+      "rankings": [
+        {
+          "year": 2024,
+          "rank": 2
+        }
+      ],
+      "logo": {
+        "src": "assets/archive/2d55e6aeb97cfc25120f.jpeg",
+        "crop": {
+          "x": 0.16268788682581786,
+          "y": 0.415625,
+          "w": 0.16357206012378425,
+          "h": 0.115625
+        }
+      },
+      "searchAliases": [
+        "sdp",
+        "sdpinterlude",
+        "sdp2024"
+      ],
+      "captainId": "jhou",
+      "seasonLineup": {
+        "year": 2024,
+        "players": [
+          "Jhou",
+          "Gah",
+          "Misuuta",
+          "c0njure",
+          "Raul Bigode",
+          "Fway",
+          "ShelzZ",
+          "CheapRain",
+          "Seven",
+          "Almeida",
+          "Ghost"
+        ]
+      },
+      "iglId": "jhou"
     },
     {
       "id": "tsy2019",
@@ -39249,7 +39540,7 @@ window.HBSTV_DATABASE = {
       },
       "searchAliases": [],
       "logo": {
-        "src": "assets/ntc-logo.svg",
+        "src": "assets/ntc-logo-gold.png",
         "crop": {
           "x": 0,
           "y": 0,
@@ -40024,7 +40315,7 @@ window.HBSTV_DATABASE = {
               "alt": ""
             }
           ],
-          "tier": "S"
+          "tier": "S+"
         },
         {
           "id": "2024:xmsxbstvdreammastersstarss2",
@@ -40542,6 +40833,7 @@ window.HBSTV_DATABASE = {
             }
           ],
           "sourceNote": "Perfect e KMX incluídos na escalação campeã por confirmação do responsável pelo site.",
+          "manual": true,
           "tier": "S"
         }
       ],
@@ -40879,7 +41171,8 @@ window.HBSTV_DATABASE = {
             "Kmblack",
             "FooXy",
             "s1mple",
-            "ColdzeraGOD"
+            "ColdzeraGOD",
+            "Whartog"
           ],
           "tier": "S"
         },
@@ -42730,7 +43023,16 @@ window.HBSTV_DATABASE = {
         }
       ],
       "rankings": [],
-      "searchAliases": []
+      "searchAliases": [],
+      "logo": {
+        "src": "assets/less-logo.jpeg",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        }
+      }
     },
     {
       "id": "primeirocomando",
@@ -42897,134 +43199,6 @@ window.HBSTV_DATABASE = {
       "searchAliases": [
         "pc"
       ]
-    },
-    {
-      "id": "pure",
-      "name": "PURE",
-      "aliases": [
-        "PURE"
-      ],
-      "titles": [
-        {
-          "id": "2023:gtrnationalleague",
-          "title": "GTR | NATIONAL LEAGUE",
-          "year": 2023,
-          "source": "owner-confirmed",
-          "sourceNote": "Campeã e escalação confirmadas pelo responsável pelo site.",
-          "manual": true,
-          "major": false,
-          "roster": [
-            "ShelzZ",
-            "Tabsenn",
-            "Scuba",
-            "c0njure",
-            "ScreaM"
-          ],
-          "tier": "1"
-        },
-        {
-          "id": "2023:xmsmasters",
-          "title": "XMS | Masters 2023",
-          "year": 2023,
-          "source": "owner-confirmed",
-          "sourceNote": "Campeã confirmada pelo responsável. A lista anual não confirma a escalação da edição.",
-          "manual": true,
-          "major": false,
-          "roster": [],
-          "tier": "1"
-        }
-      ],
-      "members": [
-        {
-          "id": "conjure",
-          "name": "c0njure",
-          "years": [
-            2024,
-            2023
-          ],
-          "sources": [
-            "Passagem registrada no Hall of Fame. Temporada de 2024 corrigida pelo responsável pelo site.",
-            "Campeã e escalação confirmadas pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "hardzera",
-          "name": "Hardzera",
-          "years": [
-            2024
-          ],
-          "sources": [
-            "Passagem registrada no Hall of Fame. Temporada de 2024 corrigida pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "insani",
-          "name": "Insani",
-          "years": [
-            2024
-          ],
-          "sources": [
-            "Passagem registrada no Hall of Fame. Temporada de 2024 corrigida pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "scream",
-          "name": "ScreaM",
-          "years": [
-            2024,
-            2023
-          ],
-          "sources": [
-            "Passagem registrada no Hall of Fame. Temporada de 2024 corrigida pelo responsável pelo site.",
-            "Campeã e escalação confirmadas pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "shelzz",
-          "name": "ShelzZ",
-          "years": [
-            2024,
-            2023
-          ],
-          "sources": [
-            "Passagem registrada no Hall of Fame. Temporada de 2024 corrigida pelo responsável pelo site.",
-            "Campeã e escalação confirmadas pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "tabsenn",
-          "name": "tabsenn",
-          "years": [
-            2024,
-            2023
-          ],
-          "sources": [
-            "Passagem registrada no Hall of Fame. Temporada de 2024 corrigida pelo responsável pelo site.",
-            "Campeã e escalação confirmadas pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "scuba",
-          "name": "Scuba",
-          "years": [
-            2023
-          ],
-          "sources": [
-            "Campeã e escalação confirmadas pelo responsável pelo site."
-          ]
-        }
-      ],
-      "rankings": [],
-      "searchAliases": [],
-      "logo": {
-        "src": "assets/pure-logo.png",
-        "crop": {
-          "x": 0,
-          "y": 0,
-          "w": 1,
-          "h": 1
-        }
-      }
     },
     {
       "id": "st",
@@ -44653,6 +44827,117 @@ window.HBSTV_DATABASE = {
       "captainId": "zmat"
     },
     {
+      "id": "clt",
+      "name": "CLT",
+      "aliases": [
+        "CLT"
+      ],
+      "titles": [
+        {
+          "id": "2023:gtrnationalleague",
+          "title": "GTR | NATIONAL LEAGUE",
+          "year": 2023,
+          "source": "owner-confirmed",
+          "sourceNote": "Campeã e escalação confirmadas pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": [
+            "ShelzZ",
+            "Tabsenn",
+            "Scuba",
+            "c0njure",
+            "ScreaM",
+            "4i20",
+            "Hardzera"
+          ],
+          "tier": "1"
+        }
+      ],
+      "members": [
+        {
+          "id": "4i2o",
+          "name": "4i20",
+          "years": [
+            2023
+          ],
+          "sources": [
+            "Campeã e escalação confirmadas pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "conjure",
+          "name": "c0njure",
+          "years": [
+            2023
+          ],
+          "sources": [
+            "Campeã e escalação confirmadas pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "hardzera",
+          "name": "Hardzera",
+          "years": [
+            2023
+          ],
+          "sources": [
+            "Campeã e escalação confirmadas pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "scream",
+          "name": "ScreaM",
+          "years": [
+            2023
+          ],
+          "sources": [
+            "Campeã e escalação confirmadas pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "scuba",
+          "name": "Scuba",
+          "years": [
+            2023
+          ],
+          "sources": [
+            "Campeã e escalação confirmadas pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "shelzz",
+          "name": "ShelzZ",
+          "years": [
+            2023
+          ],
+          "sources": [
+            "Campeã e escalação confirmadas pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "tabsenn",
+          "name": "Tabsenn",
+          "years": [
+            2023
+          ],
+          "sources": [
+            "Campeã e escalação confirmadas pelo responsável pelo site."
+          ]
+        }
+      ],
+      "rankings": [],
+      "searchAliases": [],
+      "logo": {
+        "src": "assets/clt-logo.png",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        }
+      }
+    },
+    {
       "id": "crz",
       "name": "CRZ",
       "aliases": [
@@ -44753,7 +45038,9 @@ window.HBSTV_DATABASE = {
           "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
           "manual": true,
           "major": false,
-          "roster": [],
+          "roster": [
+            "Whartog"
+          ],
           "tier": "S"
         }
       ],
@@ -45086,7 +45373,7 @@ window.HBSTV_DATABASE = {
       "rankings": [],
       "searchAliases": [],
       "logo": {
-        "src": "assets/ence-logo.png",
+        "src": "assets/ence-logo-transparent.png",
         "crop": {
           "x": 0,
           "y": 0,
@@ -46063,6 +46350,138 @@ window.HBSTV_DATABASE = {
       "captainId": "4kkp"
     },
     {
+      "id": "pure",
+      "name": "PURE",
+      "aliases": [
+        "PURE"
+      ],
+      "titles": [
+        {
+          "id": "2023:xmsmasters",
+          "title": "XMS | Masters 2023",
+          "year": 2023,
+          "source": "owner-confirmed",
+          "sourceNote": "Campeã e escalação confirmadas pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": [
+            "ShelzZ",
+            "c0njure",
+            "Tabsenn",
+            "Scuba",
+            "ScreaM",
+            "Hardzera"
+          ],
+          "tier": "1"
+        }
+      ],
+      "members": [
+        {
+          "id": "conjure",
+          "name": "c0njure",
+          "years": [
+            2024,
+            2023
+          ],
+          "sources": [
+            "Passagem registrada no Hall of Fame. Temporada de 2024 corrigida pelo responsável pelo site.",
+            "Campeã e escalação confirmadas pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "hardzera",
+          "name": "Hardzera",
+          "years": [
+            2024,
+            2023
+          ],
+          "sources": [
+            "Passagem registrada no Hall of Fame. Temporada de 2024 corrigida pelo responsável pelo site.",
+            "Campeã e escalação confirmadas pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "insani",
+          "name": "Insani",
+          "years": [
+            2024
+          ],
+          "sources": [
+            "Passagem registrada no Hall of Fame. Temporada de 2024 corrigida pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "scream",
+          "name": "ScreaM",
+          "years": [
+            2024,
+            2023
+          ],
+          "sources": [
+            "Passagem registrada no Hall of Fame. Temporada de 2024 corrigida pelo responsável pelo site.",
+            "Campeã e escalação confirmadas pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "shelzz",
+          "name": "ShelzZ",
+          "years": [
+            2024,
+            2023
+          ],
+          "sources": [
+            "Passagem registrada no Hall of Fame. Temporada de 2024 corrigida pelo responsável pelo site.",
+            "Campeã e escalação confirmadas pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "tabsenn",
+          "name": "tabsenn",
+          "years": [
+            2024,
+            2023
+          ],
+          "sources": [
+            "Passagem registrada no Hall of Fame. Temporada de 2024 corrigida pelo responsável pelo site.",
+            "Campeã e escalação confirmadas pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "scuba",
+          "name": "Scuba",
+          "years": [
+            2023
+          ],
+          "sources": [
+            "Campeã e escalação confirmadas pelo responsável pelo site."
+          ]
+        }
+      ],
+      "rankings": [],
+      "seasonLineup": {
+        "year": 2023,
+        "players": [
+          "ShelzZ",
+          "c0njure",
+          "Tabsenn",
+          "Scuba",
+          "ScreaM",
+          "Hardzera"
+        ]
+      },
+      "searchAliases": [],
+      "logo": {
+        "src": "assets/pure-logo.png",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        }
+      },
+      "iglId": "shelzz"
+    },
+    {
       "id": "rs4",
       "name": "RS4",
       "aliases": [
@@ -46328,6 +46747,295 @@ window.HBSTV_DATABASE = {
       ],
       "rankings": [],
       "searchAliases": []
+    },
+    {
+      "id": "sdpinterlude",
+      "name": "SDP 2025",
+      "aliases": [
+        "SDP INTERLUDE",
+        "SDP",
+        "SDP 2025",
+        "sdp",
+        "sdpinterlude",
+        "sdp2025"
+      ],
+      "titles": [
+        {
+          "id": "2025:bcnchallengerschampionship",
+          "title": "BCN | CHALLENGERS CHAMPIONSHIP",
+          "year": 2025,
+          "source": "events-2025",
+          "major": false,
+          "roster": [
+            "Jhou",
+            "Gah",
+            "Misuuta",
+            "Raul Bigode",
+            "RN",
+            "c0njure",
+            "Lucky",
+            "CheapRain",
+            "Ghost"
+          ],
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "BCN | CHALLENGERS 2025 [TIER S]",
+              "level": 2
+            },
+            {
+              "type": "heading",
+              "text": "BCN | CHALLENGERS CHAMPIONSHIP",
+              "level": 4
+            },
+            {
+              "type": "text",
+              "text": "🏅 MVP  Kaua´´c0njure´´"
+            },
+            {
+              "type": "text",
+              "text": "🎖️ EVP´S"
+            },
+            {
+              "type": "text",
+              "text": "´´Helix´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Tabsenn´´"
+            },
+            {
+              "type": "text",
+              "text": "´´H10´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Bigode´´"
+            },
+            {
+              "type": "text",
+              "text": "´´CovisK´´"
+            },
+            {
+              "type": "text",
+              "text": "´´RN´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Insani´´"
+            },
+            {
+              "type": "text",
+              "text": "🏆 CAMPEÃO [ SDP ]"
+            },
+            {
+              "type": "text",
+              "text": "PLAYERS"
+            },
+            {
+              "type": "text",
+              "text": "´´insani´´"
+            },
+            {
+              "type": "text",
+              "text": "´´NIKO´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Jean´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Bigode´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Misuuta´´"
+            },
+            {
+              "type": "text",
+              "text": "´´c0njure´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Lucky´´"
+            },
+            {
+              "type": "text",
+              "text": "´´RN´´"
+            },
+            {
+              "type": "text",
+              "text": "´´jh0u´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Gah´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Ghost´´"
+            },
+            {
+              "type": "image",
+              "src": "assets/archive/140360d71af2ad14ce2e.png",
+              "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp_Image_2025-01-06_at_09.39.22-removebg.png/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,cg:true",
+              "alt": ""
+            }
+          ],
+          "manual": true,
+          "tier": "S"
+        }
+      ],
+      "members": [
+        {
+          "id": "jhou",
+          "name": "Jhou",
+          "years": [
+            2025
+          ],
+          "sources": [
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "gah",
+          "name": "Gah",
+          "years": [
+            2025
+          ],
+          "sources": [
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "misuuta",
+          "name": "Misuuta",
+          "years": [
+            2025
+          ],
+          "sources": [
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "raulbigode",
+          "name": "Raul Bigode",
+          "years": [
+            2025
+          ],
+          "sources": [
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "rn",
+          "name": "RN",
+          "years": [
+            2025
+          ],
+          "sources": [
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "conjure",
+          "name": "c0njure",
+          "years": [
+            2025
+          ],
+          "sources": [
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "lucky",
+          "name": "Lucky",
+          "years": [
+            2025
+          ],
+          "sources": [
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "cheaprain",
+          "name": "CheapRain",
+          "years": [
+            2025
+          ],
+          "sources": [
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "seven",
+          "name": "Seven",
+          "years": [
+            2025
+          ],
+          "sources": [
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "almeida",
+          "name": "Almeida",
+          "years": [
+            2025
+          ],
+          "sources": [
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "ghost",
+          "name": "Ghost",
+          "years": [
+            2025
+          ],
+          "sources": [
+            "owner-confirmed"
+          ]
+        }
+      ],
+      "rankings": [
+        {
+          "year": 2025,
+          "rank": 3
+        }
+      ],
+      "logo": {
+        "src": "assets/archive/2d55e6aeb97cfc25120f.jpeg",
+        "crop": {
+          "x": 0.16268788682581786,
+          "y": 0.415625,
+          "w": 0.16357206012378425,
+          "h": 0.115625
+        }
+      },
+      "searchAliases": [
+        "sdp",
+        "sdpinterlude",
+        "sdp2025"
+      ],
+      "captainId": "jhou",
+      "seasonLineup": {
+        "year": 2025,
+        "players": [
+          "Jhou",
+          "Gah",
+          "Misuuta",
+          "Raul Bigode",
+          "RN",
+          "c0njure",
+          "Lucky",
+          "CheapRain",
+          "Seven",
+          "Almeida"
+        ]
+      },
+      "iglId": "jhou"
     },
     {
       "id": "selecaobr2018",
@@ -47819,7 +48527,7 @@ window.HBSTV_DATABASE = {
       "rankings": [],
       "searchAliases": [],
       "logo": {
-        "src": "assets/fanatic-logo.png",
+        "src": "assets/fanatic-logo-2026.png",
         "crop": {
           "x": 0,
           "y": 0,
@@ -47873,7 +48581,7 @@ window.HBSTV_DATABASE = {
       "rankings": [],
       "searchAliases": [],
       "logo": {
-        "src": "assets/g2-logo.png",
+        "src": "assets/g2-logo-2026.png",
         "crop": {
           "x": 0,
           "y": 0,
