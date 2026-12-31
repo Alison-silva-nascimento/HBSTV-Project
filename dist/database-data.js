@@ -2670,29 +2670,6 @@ window.HBSTV_DATABASE = {
       "topFiveTeams": []
     },
     {
-      "id": "another",
-      "name": "AnotheR",
-      "aliases": [
-        "AnotheR"
-      ],
-      "realNames": [],
-      "teams": [],
-      "titles": [],
-      "mvps": [],
-      "evps": [
-        {
-          "id": "2021:suvohloftuscups3",
-          "title": "SuvoH | Loftus Cup Season 2",
-          "year": 2021,
-          "major": false,
-          "source": "owner-confirmed"
-        }
-      ],
-      "rankings": [],
-      "awards": [],
-      "topFiveTeams": []
-    },
-    {
       "id": "arrow",
       "name": "ArroW",
       "aliases": [
@@ -7132,7 +7109,8 @@ window.HBSTV_DATABASE = {
         "Ezeq",
         "EZEQUIEL",
         "NIFTY",
-        "Ezequiel"
+        "Ezequiel",
+        "AnotheR"
       ],
       "realNames": [
         "Ezequiel"
@@ -7262,6 +7240,13 @@ window.HBSTV_DATABASE = {
       ],
       "mvps": [],
       "evps": [
+        {
+          "id": "2021:suvohloftuscups3",
+          "title": "SuvoH | Loftus Cup Season 2",
+          "year": 2021,
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "major:007759b02a7d7543b0a1",
           "title": "SUVOH | MAJOR",
@@ -29405,7 +29390,8 @@ window.HBSTV_DATABASE = {
     "hazz": "Insani",
     "marvywnm": "Marvywn",
     "nxs": "Noxis",
-    "arthurr14o": "Arthur14o"
+    "arthurr14o": "Arthur14o",
+    "another": "Ezeq"
   },
   "events": [
     {
@@ -32515,7 +32501,7 @@ window.HBSTV_DATABASE = {
         "valknut"
       ],
       "evps": [
-        "another",
+        "ezeq",
         "bronkz",
         "conjure",
         "4i2o",

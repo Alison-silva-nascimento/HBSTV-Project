@@ -101,7 +101,8 @@ window.HBSTV_PLAYER_INDEX = {
     "hazz": "Insani",
     "marvywnm": "Marvywn",
     "nxs": "Noxis",
-    "arthurr14o": "Arthur14o"
+    "arthurr14o": "Arthur14o",
+    "another": "Ezeq"
   },
   "players": [
     {
@@ -1877,20 +1878,6 @@ window.HBSTV_PLAYER_INDEX = {
       "rankings": [],
       "awards": [],
       "nationality": "BR"
-    },
-    {
-      "id": "another",
-      "name": "AnotheR",
-      "aliases": [
-        "AnotheR"
-      ],
-      "realNames": [],
-      "teams": [],
-      "titles": [],
-      "mvps": [],
-      "evps": [],
-      "rankings": [],
-      "awards": []
     },
     {
       "id": "arrow",
@@ -5348,7 +5335,8 @@ window.HBSTV_PLAYER_INDEX = {
         "Ezeq",
         "EZEQUIEL",
         "NIFTY",
-        "Ezequiel"
+        "Ezequiel",
+        "AnotheR"
       ],
       "realNames": [
         "Ezequiel"
