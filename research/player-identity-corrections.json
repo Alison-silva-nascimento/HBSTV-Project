@@ -625,7 +625,9 @@
   "zmat": {
     "name": "zMAT",
     "nationality": "BR",
-    "realName": "Matheus"
+    "realName": "Matheus",
+    "retired": true,
+    "active": false
   },
   "zori": {
     "name": "Zori",
@@ -760,5 +762,11 @@
   },
   "sevenwsl": {
     "name": "Seven"
+  },
+  "bezia": {
+    "retired": true,
+    "active": false,
+    "nationality": "CL",
+    "name": "Bezia"
   }
 }

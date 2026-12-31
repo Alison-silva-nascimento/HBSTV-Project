@@ -1871,6 +1871,503 @@ window.HBSTV_TEAMS = [
     "captainId": "insani"
   },
   {
+    "id": "controlz",
+    "name": "CONTROL Z",
+    "aliases": [
+      "CONTROL Z",
+      "RZ"
+    ],
+    "titles": [
+      {
+        "id": "2024:gzproseriesleagues2",
+        "title": "GAMEZONE | PRO SERIES LEAGUE SEASON 2 [TIER S]",
+        "year": 2024,
+        "source": "events-2024",
+        "major": false,
+        "roster": [
+          "pokpi",
+          "tamashi",
+          "kento",
+          "niko",
+          "nekiz",
+          "INSANI",
+          "mistery",
+          "MTS"
+        ],
+        "blocks": [
+          {
+            "type": "heading",
+            "text": "PSL SEASON 2",
+            "level": 2
+          },
+          {
+            "type": "heading",
+            "text": "GAMEZONE | PRO SERIES LEAGUE SEASON 2 [TIER S]",
+            "level": 4
+          },
+          {
+            "type": "text",
+            "text": "🏅MVP | Roberto ´´INSANI´´"
+          },
+          {
+            "type": "text",
+            "text": "🎖️EVP´S"
+          },
+          {
+            "type": "text",
+            "text": "´´Tamashi´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Altair´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Oskar´´"
+          },
+          {
+            "type": "text",
+            "text": "´´4i20´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Invoke´´"
+          },
+          {
+            "type": "text",
+            "text": "🏆CAMPEÃO [RZ]"
+          },
+          {
+            "type": "text",
+            "text": "PLAYERS"
+          },
+          {
+            "type": "text",
+            "text": "´´pokpi´´"
+          },
+          {
+            "type": "text",
+            "text": "´´tamashi´´"
+          },
+          {
+            "type": "text",
+            "text": "´´kento´´"
+          },
+          {
+            "type": "text",
+            "text": "´´niko´´"
+          },
+          {
+            "type": "text",
+            "text": "´´nekiz´´"
+          },
+          {
+            "type": "text",
+            "text": "´´INSANI´´"
+          },
+          {
+            "type": "text",
+            "text": "´´mistery´´"
+          },
+          {
+            "type": "text",
+            "text": "´´MTS´´"
+          },
+          {
+            "type": "image",
+            "src": "assets/archive/70a5490ae8d7368d8117.png",
+            "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/20240807_174042.png/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
+            "alt": ""
+          }
+        ]
+      },
+      {
+        "id": "2024:xmsextrememasters",
+        "title": "XMS | EXTREME MASTERS [TIER S]",
+        "year": 2024,
+        "source": "events-2024",
+        "major": false,
+        "roster": [
+          "Tamashi",
+          "NIKO",
+          "Hazz",
+          "Mistery",
+          "KZL",
+          "Money",
+          "MTS"
+        ],
+        "blocks": [
+          {
+            "type": "heading",
+            "text": "EXTREME MASTERS",
+            "level": 2
+          },
+          {
+            "type": "heading",
+            "text": "XMS | EXTREME MASTERS [TIER S]",
+            "level": 4
+          },
+          {
+            "type": "text",
+            "text": "🏅MVP | Maxim´´Ralzee´´"
+          },
+          {
+            "type": "text",
+            "text": "🎖️EVP´S"
+          },
+          {
+            "type": "text",
+            "text": "´´Tamashi´´"
+          },
+          {
+            "type": "text",
+            "text": "´´London´´"
+          },
+          {
+            "type": "text",
+            "text": "´´NIKO´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Trapazoid´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Akashi´´"
+          },
+          {
+            "type": "text",
+            "text": "´´4i20´´"
+          },
+          {
+            "type": "text",
+            "text": "🏆CAMPEÃO [RZ]"
+          },
+          {
+            "type": "text",
+            "text": "PLAYERS"
+          },
+          {
+            "type": "text",
+            "text": "´´Tamashi´´"
+          },
+          {
+            "type": "text",
+            "text": "´´NIKO´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Hazz´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Mistery´´"
+          },
+          {
+            "type": "text",
+            "text": "´´KZL´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Money´´"
+          },
+          {
+            "type": "text",
+            "text": "´´MTS´´"
+          },
+          {
+            "type": "image",
+            "src": "assets/archive/16c2f2d359b69839e7ef.jpg",
+            "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/Imagem%20do%20WhatsApp%20de%202024-06-29%20%C3%A0(s)%2002.08.57.jpg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
+            "alt": ""
+          }
+        ]
+      },
+      {
+        "id": "2023:fxcopafx",
+        "title": "FX | Copa FX",
+        "year": 2023,
+        "source": "owner-confirmed",
+        "sourceNote": "Campeã e elenco confirmados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "4i20",
+          "Dollyn",
+          "Tamashi",
+          "NIKO",
+          "Salem",
+          "T10",
+          "Vncx"
+        ]
+      },
+      {
+        "id": "2023:g3xcups2",
+        "title": "G3X | CUP SEASON 2 2023",
+        "year": 2023,
+        "source": "owner-confirmed",
+        "sourceNote": "Título e jogadores confirmados pelo proprietário do site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "Tamashi",
+          "SALEM",
+          "NIKO",
+          "4i20",
+          "T10",
+          "Bonjour",
+          "VNCX",
+          "Ex0tic",
+          "Altair"
+        ]
+      },
+      {
+        "id": "2021:tslsuzuka",
+        "title": "TSL | SUZUKA",
+        "year": 2021,
+        "source": "owner-confirmed",
+        "sourceNote": "Campeã, elenco e MVP confirmados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "4i20",
+          "4kkp",
+          "Passarin",
+          "Salem",
+          "VNCX",
+          "Money",
+          "NIKO"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "id": "4i2o",
+        "name": "4i20",
+        "years": [
+          2024,
+          2023,
+          2021
+        ],
+        "sources": [
+          "Passagem pela RZ em 2024 confirmada pelo responsável pelo site.",
+          "Campeã e elenco confirmados pelo responsável pelo site.",
+          "Título e jogadores confirmados pelo proprietário do site.",
+          "Campeã, elenco e MVP confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "insani",
+        "name": "INSANI",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "events-2024"
+        ]
+      },
+      {
+        "id": "kento",
+        "name": "kento",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "events-2024"
+        ]
+      },
+      {
+        "id": "kzl",
+        "name": "KZL",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "events-2024"
+        ]
+      },
+      {
+        "id": "money",
+        "name": "Money",
+        "years": [
+          2024,
+          2021
+        ],
+        "sources": [
+          "events-2024",
+          "Campeã, elenco e MVP confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "mts",
+        "name": "MTS",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "events-2024"
+        ]
+      },
+      {
+        "id": "niko",
+        "name": "niko",
+        "years": [
+          2024,
+          2023,
+          2021
+        ],
+        "sources": [
+          "events-2024",
+          "Campeã e elenco confirmados pelo responsável pelo site.",
+          "Título e jogadores confirmados pelo proprietário do site.",
+          "Campeã, elenco e MVP confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "pokpi",
+        "name": "pokpi",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "events-2024"
+        ]
+      },
+      {
+        "id": "salem",
+        "name": "Salem",
+        "years": [
+          2024,
+          2023,
+          2021
+        ],
+        "sources": [
+          "events-2024",
+          "Campeã e elenco confirmados pelo responsável pelo site.",
+          "Título e jogadores confirmados pelo proprietário do site.",
+          "Campeã, elenco e MVP confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "tamashi",
+        "name": "tamashi",
+        "years": [
+          2024,
+          2023
+        ],
+        "sources": [
+          "events-2024",
+          "Campeã e elenco confirmados pelo responsável pelo site.",
+          "Título e jogadores confirmados pelo proprietário do site."
+        ]
+      },
+      {
+        "id": "altair",
+        "name": "Altair",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Título e jogadores confirmados pelo proprietário do site."
+        ]
+      },
+      {
+        "id": "bonjour",
+        "name": "Bonjour",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Título e jogadores confirmados pelo proprietário do site."
+        ]
+      },
+      {
+        "id": "dollyn",
+        "name": "Dollyn",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Campeã e elenco confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "exotic",
+        "name": "Ex0tic",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Título e jogadores confirmados pelo proprietário do site."
+        ]
+      },
+      {
+        "id": "t1o",
+        "name": "T10",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Campeã e elenco confirmados pelo responsável pelo site.",
+          "Título e jogadores confirmados pelo proprietário do site."
+        ]
+      },
+      {
+        "id": "vncx",
+        "name": "Vncx",
+        "years": [
+          2023,
+          2021
+        ],
+        "sources": [
+          "Campeã e elenco confirmados pelo responsável pelo site.",
+          "Título e jogadores confirmados pelo proprietário do site.",
+          "Campeã, elenco e MVP confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "4kkp",
+        "name": "4kkp",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "Campeã, elenco e MVP confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "passarin",
+        "name": "Passarin",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "Campeã, elenco e MVP confirmados pelo responsável pelo site."
+        ]
+      }
+    ],
+    "rankings": [
+      {
+        "year": 2023,
+        "rank": 4
+      }
+    ],
+    "logo": {
+      "src": "assets/archive/1820aa6462d811fec48e.jpg",
+      "crop": {
+        "x": 0.17475728155339806,
+        "y": 0.6225108225108225,
+        "w": 0.1796116504854369,
+        "h": 0.16017316017316016
+      }
+    },
+    "searchAliases": [
+      "rz",
+      "controlz"
+    ],
+    "captainId": "salem"
+  },
+  {
     "id": "d2w",
     "name": "D2W",
     "aliases": [
@@ -3354,455 +3851,6 @@ window.HBSTV_TEAMS = [
       }
     },
     "captainId": "amz"
-  },
-  {
-    "id": "controlz",
-    "name": "CONTROL Z",
-    "aliases": [
-      "CONTROL Z",
-      "RZ"
-    ],
-    "titles": [
-      {
-        "id": "2024:gzproseriesleagues2",
-        "title": "GAMEZONE | PRO SERIES LEAGUE SEASON 2 [TIER S]",
-        "year": 2024,
-        "source": "events-2024",
-        "major": false,
-        "roster": [
-          "pokpi",
-          "tamashi",
-          "kento",
-          "niko",
-          "nekiz",
-          "INSANI",
-          "mistery",
-          "MTS"
-        ],
-        "blocks": [
-          {
-            "type": "heading",
-            "text": "PSL SEASON 2",
-            "level": 2
-          },
-          {
-            "type": "heading",
-            "text": "GAMEZONE | PRO SERIES LEAGUE SEASON 2 [TIER S]",
-            "level": 4
-          },
-          {
-            "type": "text",
-            "text": "🏅MVP | Roberto ´´INSANI´´"
-          },
-          {
-            "type": "text",
-            "text": "🎖️EVP´S"
-          },
-          {
-            "type": "text",
-            "text": "´´Tamashi´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Altair´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Oskar´´"
-          },
-          {
-            "type": "text",
-            "text": "´´4i20´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Invoke´´"
-          },
-          {
-            "type": "text",
-            "text": "🏆CAMPEÃO [RZ]"
-          },
-          {
-            "type": "text",
-            "text": "PLAYERS"
-          },
-          {
-            "type": "text",
-            "text": "´´pokpi´´"
-          },
-          {
-            "type": "text",
-            "text": "´´tamashi´´"
-          },
-          {
-            "type": "text",
-            "text": "´´kento´´"
-          },
-          {
-            "type": "text",
-            "text": "´´niko´´"
-          },
-          {
-            "type": "text",
-            "text": "´´nekiz´´"
-          },
-          {
-            "type": "text",
-            "text": "´´INSANI´´"
-          },
-          {
-            "type": "text",
-            "text": "´´mistery´´"
-          },
-          {
-            "type": "text",
-            "text": "´´MTS´´"
-          },
-          {
-            "type": "image",
-            "src": "assets/archive/70a5490ae8d7368d8117.png",
-            "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/20240807_174042.png/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
-            "alt": ""
-          }
-        ]
-      },
-      {
-        "id": "2024:xmsextrememasters",
-        "title": "XMS | EXTREME MASTERS [TIER S]",
-        "year": 2024,
-        "source": "events-2024",
-        "major": false,
-        "roster": [
-          "Tamashi",
-          "NIKO",
-          "Hazz",
-          "Mistery",
-          "KZL",
-          "Money",
-          "MTS"
-        ],
-        "blocks": [
-          {
-            "type": "heading",
-            "text": "EXTREME MASTERS",
-            "level": 2
-          },
-          {
-            "type": "heading",
-            "text": "XMS | EXTREME MASTERS [TIER S]",
-            "level": 4
-          },
-          {
-            "type": "text",
-            "text": "🏅MVP | Maxim´´Ralzee´´"
-          },
-          {
-            "type": "text",
-            "text": "🎖️EVP´S"
-          },
-          {
-            "type": "text",
-            "text": "´´Tamashi´´"
-          },
-          {
-            "type": "text",
-            "text": "´´London´´"
-          },
-          {
-            "type": "text",
-            "text": "´´NIKO´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Trapazoid´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Akashi´´"
-          },
-          {
-            "type": "text",
-            "text": "´´4i20´´"
-          },
-          {
-            "type": "text",
-            "text": "🏆CAMPEÃO [RZ]"
-          },
-          {
-            "type": "text",
-            "text": "PLAYERS"
-          },
-          {
-            "type": "text",
-            "text": "´´Tamashi´´"
-          },
-          {
-            "type": "text",
-            "text": "´´NIKO´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Hazz´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Mistery´´"
-          },
-          {
-            "type": "text",
-            "text": "´´KZL´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Money´´"
-          },
-          {
-            "type": "text",
-            "text": "´´MTS´´"
-          },
-          {
-            "type": "image",
-            "src": "assets/archive/16c2f2d359b69839e7ef.jpg",
-            "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/Imagem%20do%20WhatsApp%20de%202024-06-29%20%C3%A0(s)%2002.08.57.jpg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
-            "alt": ""
-          }
-        ]
-      },
-      {
-        "id": "2023:fxcopafx",
-        "title": "FX | Copa FX",
-        "year": 2023,
-        "source": "owner-confirmed",
-        "sourceNote": "Campeã e elenco confirmados pelo responsável pelo site.",
-        "manual": true,
-        "major": false,
-        "roster": [
-          "4i20",
-          "Dollyn",
-          "Tamashi",
-          "NIKO",
-          "Salem",
-          "T10",
-          "Vncx"
-        ]
-      },
-      {
-        "id": "2023:g3xcups2",
-        "title": "G3X | CUP SEASON 2 2023",
-        "year": 2023,
-        "source": "owner-confirmed",
-        "sourceNote": "Título e jogadores confirmados pelo proprietário do site.",
-        "manual": true,
-        "major": false,
-        "roster": [
-          "Tamashi",
-          "SALEM",
-          "NIKO",
-          "4i20",
-          "T10",
-          "Bonjour",
-          "VNCX",
-          "Ex0tic",
-          "Altair"
-        ]
-      }
-    ],
-    "members": [
-      {
-        "id": "4i2o",
-        "name": "4i20",
-        "years": [
-          2024,
-          2023
-        ],
-        "sources": [
-          "Passagem pela RZ em 2024 confirmada pelo responsável pelo site.",
-          "Campeã e elenco confirmados pelo responsável pelo site.",
-          "Título e jogadores confirmados pelo proprietário do site."
-        ]
-      },
-      {
-        "id": "insani",
-        "name": "INSANI",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "events-2024"
-        ]
-      },
-      {
-        "id": "kento",
-        "name": "kento",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "events-2024"
-        ]
-      },
-      {
-        "id": "kzl",
-        "name": "KZL",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "events-2024"
-        ]
-      },
-      {
-        "id": "money",
-        "name": "Money",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "events-2024"
-        ]
-      },
-      {
-        "id": "mts",
-        "name": "MTS",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "events-2024"
-        ]
-      },
-      {
-        "id": "niko",
-        "name": "niko",
-        "years": [
-          2024,
-          2023
-        ],
-        "sources": [
-          "events-2024",
-          "Campeã e elenco confirmados pelo responsável pelo site.",
-          "Título e jogadores confirmados pelo proprietário do site."
-        ]
-      },
-      {
-        "id": "pokpi",
-        "name": "pokpi",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "events-2024"
-        ]
-      },
-      {
-        "id": "salem",
-        "name": "Salem",
-        "years": [
-          2024,
-          2023
-        ],
-        "sources": [
-          "events-2024",
-          "Campeã e elenco confirmados pelo responsável pelo site.",
-          "Título e jogadores confirmados pelo proprietário do site."
-        ]
-      },
-      {
-        "id": "tamashi",
-        "name": "tamashi",
-        "years": [
-          2024,
-          2023
-        ],
-        "sources": [
-          "events-2024",
-          "Campeã e elenco confirmados pelo responsável pelo site.",
-          "Título e jogadores confirmados pelo proprietário do site."
-        ]
-      },
-      {
-        "id": "altair",
-        "name": "Altair",
-        "years": [
-          2023
-        ],
-        "sources": [
-          "Título e jogadores confirmados pelo proprietário do site."
-        ]
-      },
-      {
-        "id": "bonjour",
-        "name": "Bonjour",
-        "years": [
-          2023
-        ],
-        "sources": [
-          "Título e jogadores confirmados pelo proprietário do site."
-        ]
-      },
-      {
-        "id": "dollyn",
-        "name": "Dollyn",
-        "years": [
-          2023
-        ],
-        "sources": [
-          "Campeã e elenco confirmados pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "exotic",
-        "name": "Ex0tic",
-        "years": [
-          2023
-        ],
-        "sources": [
-          "Título e jogadores confirmados pelo proprietário do site."
-        ]
-      },
-      {
-        "id": "t1o",
-        "name": "T10",
-        "years": [
-          2023
-        ],
-        "sources": [
-          "Campeã e elenco confirmados pelo responsável pelo site.",
-          "Título e jogadores confirmados pelo proprietário do site."
-        ]
-      },
-      {
-        "id": "vncx",
-        "name": "Vncx",
-        "years": [
-          2023
-        ],
-        "sources": [
-          "Campeã e elenco confirmados pelo responsável pelo site.",
-          "Título e jogadores confirmados pelo proprietário do site."
-        ]
-      }
-    ],
-    "rankings": [
-      {
-        "year": 2023,
-        "rank": 4
-      }
-    ],
-    "logo": {
-      "src": "assets/archive/1820aa6462d811fec48e.jpg",
-      "crop": {
-        "x": 0.17475728155339806,
-        "y": 0.6225108225108225,
-        "w": 0.1796116504854369,
-        "h": 0.16017316017316016
-      }
-    },
-    "searchAliases": [
-      "rz",
-      "controlz"
-    ],
-    "captainId": "salem"
   },
   {
     "id": "sdp2024",
@@ -10885,7 +10933,7 @@ window.HBSTV_TEAMS = [
           "Force",
           "Mineiro",
           "Scuba",
-          "Seven",
+          "Seven WSL",
           "Tabsenn"
         ]
       }
@@ -10922,8 +10970,8 @@ window.HBSTV_TEAMS = [
         ]
       },
       {
-        "id": "seven",
-        "name": "Seven",
+        "id": "sevenwsl",
+        "name": "Seven WSL",
         "years": [
           2020
         ],
@@ -14272,7 +14320,8 @@ window.HBSTV_TEAMS = [
         "w": 1,
         "h": 1
       }
-    }
+    },
+    "captainId": "hardzera"
   },
   {
     "id": "tecz",

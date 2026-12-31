@@ -751,7 +751,7 @@
       "Force",
       "Mineiro",
       "Scuba",
-      "Seven",
+      "Seven WSL",
       "Tabsenn"
     ],
     "rosterConfirmed": true,
@@ -1197,5 +1197,23 @@
     ],
     "rosterConfirmed": true,
     "source": "Campeã e elenco confirmados pelo responsável pelo site. Sem MVP e EVPs registrados pela organização."
+  },
+  {
+    "team": "RZ",
+    "year": 2021,
+    "titles": [
+      "TSL | SUZUKA"
+    ],
+    "players": [
+      "4i20",
+      "4kkp",
+      "Passarin",
+      "Salem",
+      "VNCX",
+      "Money",
+      "NIKO"
+    ],
+    "rosterConfirmed": true,
+    "source": "Campeã, elenco e MVP confirmados pelo responsável pelo site."
   }
 ]

@@ -828,7 +828,7 @@
       "Force",
       "Scuba",
       "DekoH",
-      "Seven",
+      "Seven WSL",
       "ry0ta"
     ]
   },
@@ -1191,5 +1191,14 @@
     "evps": [],
     "awardsUnreported": true,
     "tier": "S"
+  },
+  {
+    "id": "2021:tslsuzuka",
+    "title": "TSL | SUZUKA",
+    "year": 2021,
+    "mvp": [
+      "4i20"
+    ],
+    "tier": "1"
   }
 ]

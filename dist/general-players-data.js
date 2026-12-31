@@ -170,7 +170,8 @@ window.HBSTV_PLAYER_INDEX = {
           "name": "CONTROL Z",
           "years": [
             2024,
-            2023
+            2023,
+            2021
           ]
         },
         {
@@ -377,6 +378,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2023,
           "teamId": "sqd",
           "team": "SQD",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2021:tslsuzuka",
+          "title": "TSL | SUZUKA",
+          "year": 2021,
+          "teamId": "controlz",
+          "team": "CONTROL Z",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -676,6 +686,13 @@ window.HBSTV_PLAYER_INDEX = {
       "realNames": [],
       "teams": [
         {
+          "id": "controlz",
+          "name": "CONTROL Z",
+          "years": [
+            2021
+          ]
+        },
+        {
           "id": "gt2021",
           "name": "GT 2021",
           "years": [
@@ -726,6 +743,15 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "titles": [
+        {
+          "id": "2021:tslsuzuka",
+          "title": "TSL | SUZUKA",
+          "year": 2021,
+          "teamId": "controlz",
+          "team": "CONTROL Z",
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2020:tslworldproleague",
           "title": "TSL | WORLD PRO LEAGUE 2020",
@@ -1314,8 +1340,8 @@ window.HBSTV_PLAYER_INDEX = {
       "id": "altair",
       "name": "Altair",
       "aliases": [
-        "Atlair",
         "Altair",
+        "Atlair",
         "Wentyl"
       ],
       "realNames": [],
@@ -2583,7 +2609,10 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "CL",
+      "retired": true,
+      "active": false
     },
     {
       "id": "biceps",
@@ -8250,8 +8279,8 @@ window.HBSTV_PLAYER_INDEX = {
       "name": "Insani",
       "aliases": [
         "INSANI",
-        "Insani",
         "Hazz",
+        "Insani",
         "insani",
         "BETÃO",
         "BETAO"
@@ -9989,13 +10018,6 @@ window.HBSTV_PLAYER_INDEX = {
             2021,
             2020
           ]
-        },
-        {
-          "id": "crz",
-          "name": "CRZ",
-          "years": [
-            2020
-          ]
         }
       ],
       "titles": [
@@ -10068,15 +10090,6 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2020,
           "teamId": "trs",
           "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2020:gsemastersinverno",
-          "title": "GSE | Masters Inverno",
-          "year": 2020,
-          "teamId": "crz",
-          "team": "CRZ",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -11367,7 +11380,8 @@ window.HBSTV_PLAYER_INDEX = {
           "id": "controlz",
           "name": "CONTROL Z",
           "years": [
-            2024
+            2024,
+            2021
           ]
         },
         {
@@ -11410,6 +11424,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2023,
           "teamId": "sqd",
           "team": "SQD",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2021:tslsuzuka",
+          "title": "TSL | SUZUKA",
+          "year": 2021,
+          "teamId": "controlz",
+          "team": "CONTROL Z",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -11989,8 +12012,8 @@ window.HBSTV_PLAYER_INDEX = {
       "name": "NIKO",
       "aliases": [
         "Niko",
-        "NIKO",
         "niko",
+        "NIKO",
         "NiKo"
       ],
       "realNames": [
@@ -12024,7 +12047,8 @@ window.HBSTV_PLAYER_INDEX = {
           "name": "CONTROL Z",
           "years": [
             2024,
-            2023
+            2023,
+            2021
           ]
         },
         {
@@ -12116,24 +12140,6 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "events-2025"
         },
         {
-          "id": "2024:gzgamingelite",
-          "title": "GAMEZONE | BRASIL GAMING ELITE [TIER S]",
-          "year": 2024,
-          "teamId": "d2w",
-          "team": "D2W",
-          "major": false,
-          "source": "events-2024"
-        },
-        {
-          "id": "2024:whlworldrankings2",
-          "title": "WHL | WORLD RANKING S2 [TIER S]",
-          "year": 2024,
-          "teamId": "d2w",
-          "team": "D2W",
-          "major": false,
-          "source": "events-2024"
-        },
-        {
           "id": "2024:gzproseriesleagues2",
           "title": "GAMEZONE | PRO SERIES LEAGUE SEASON 2 [TIER S]",
           "year": 2024,
@@ -12148,6 +12154,24 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2024,
           "teamId": "controlz",
           "team": "CONTROL Z",
+          "major": false,
+          "source": "events-2024"
+        },
+        {
+          "id": "2024:gzgamingelite",
+          "title": "GAMEZONE | BRASIL GAMING ELITE [TIER S]",
+          "year": 2024,
+          "teamId": "d2w",
+          "team": "D2W",
+          "major": false,
+          "source": "events-2024"
+        },
+        {
+          "id": "2024:whlworldrankings2",
+          "title": "WHL | WORLD RANKING S2 [TIER S]",
+          "year": 2024,
+          "teamId": "d2w",
+          "team": "D2W",
           "major": false,
           "source": "events-2024"
         },
@@ -12220,6 +12244,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2023,
           "teamId": "sqd",
           "team": "SQD",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2021:tslsuzuka",
+          "title": "TSL | SUZUKA",
+          "year": 2021,
+          "teamId": "controlz",
+          "team": "CONTROL Z",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -13392,6 +13425,13 @@ window.HBSTV_PLAYER_INDEX = {
       "realNames": [],
       "teams": [
         {
+          "id": "controlz",
+          "name": "CONTROL Z",
+          "years": [
+            2021
+          ]
+        },
+        {
           "id": "trs",
           "name": "TRS",
           "years": [
@@ -13414,6 +13454,15 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "titles": [
+        {
+          "id": "2021:tslsuzuka",
+          "title": "TSL | SUZUKA",
+          "year": 2021,
+          "teamId": "controlz",
+          "team": "CONTROL Z",
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2020:tslmundialclubs",
           "title": "TSL | MUNDIAL CLUBS 2020",
@@ -15389,7 +15438,8 @@ window.HBSTV_PLAYER_INDEX = {
           "name": "CONTROL Z",
           "years": [
             2024,
-            2023
+            2023,
+            2021
           ]
         },
         {
@@ -15459,6 +15509,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2023,
           "teamId": "sqd",
           "team": "SQD",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2021:tslsuzuka",
+          "title": "TSL | SUZUKA",
+          "year": 2021,
+          "teamId": "controlz",
+          "team": "CONTROL Z",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -16451,6 +16510,13 @@ window.HBSTV_PLAYER_INDEX = {
           "years": [
             2020
           ]
+        },
+        {
+          "id": "crz",
+          "name": "CRZ",
+          "years": [
+            2020
+          ]
         }
       ],
       "titles": [
@@ -16460,6 +16526,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2020,
           "teamId": "astralis",
           "team": "AST 2020",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:gsemastersinverno",
+          "title": "GSE | Masters Inverno",
+          "year": 2020,
+          "teamId": "crz",
+          "team": "CRZ",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -18624,15 +18699,6 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "events-2025"
         },
         {
-          "id": "2024:whlworldrankings2",
-          "title": "WHL | WORLD RANKING S2 [TIER S]",
-          "year": 2024,
-          "teamId": "d2w",
-          "team": "D2W",
-          "major": false,
-          "source": "events-2024"
-        },
-        {
           "id": "2024:gzproseriesleagues2",
           "title": "GAMEZONE | PRO SERIES LEAGUE SEASON 2 [TIER S]",
           "year": 2024,
@@ -18647,6 +18713,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2024,
           "teamId": "controlz",
           "team": "CONTROL Z",
+          "major": false,
+          "source": "events-2024"
+        },
+        {
+          "id": "2024:whlworldrankings2",
+          "title": "WHL | WORLD RANKING S2 [TIER S]",
+          "year": 2024,
+          "teamId": "d2w",
+          "team": "D2W",
           "major": false,
           "source": "events-2024"
         },
@@ -18669,24 +18744,6 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "events-2024"
         },
         {
-          "id": "2023:whlworldrankings1",
-          "title": "WHL | WORLD RANKING SEASON 1 [TIER S]",
-          "year": 2023,
-          "teamId": "d2w",
-          "team": "D2W",
-          "major": false,
-          "source": "events-2023"
-        },
-        {
-          "id": "2023:whlztournoment",
-          "title": "WHL | Z TOURNOMENT [ TIER S]",
-          "year": 2023,
-          "teamId": "d2w",
-          "team": "D2W",
-          "major": false,
-          "source": "events-2023"
-        },
-        {
           "id": "2023:fxcopafx",
           "title": "FX | Copa FX",
           "year": 2023,
@@ -18703,6 +18760,24 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "CONTROL Z",
           "major": false,
           "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:whlworldrankings1",
+          "title": "WHL | WORLD RANKING SEASON 1 [TIER S]",
+          "year": 2023,
+          "teamId": "d2w",
+          "team": "D2W",
+          "major": false,
+          "source": "events-2023"
+        },
+        {
+          "id": "2023:whlztournoment",
+          "title": "WHL | Z TOURNOMENT [ TIER S]",
+          "year": 2023,
+          "teamId": "d2w",
+          "team": "D2W",
+          "major": false,
+          "source": "events-2023"
         },
         {
           "id": "2023:seltournoments3",
@@ -19913,7 +19988,8 @@ window.HBSTV_PLAYER_INDEX = {
           "id": "controlz",
           "name": "CONTROL Z",
           "years": [
-            2023
+            2023,
+            2021
           ]
         },
         {
@@ -19983,6 +20059,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2023,
           "teamId": "sqd",
           "team": "SQD",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2021:tslsuzuka",
+          "title": "TSL | SUZUKA",
+          "year": 2021,
+          "teamId": "controlz",
+          "team": "CONTROL Z",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -21391,7 +21476,9 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "rankings": [],
       "awards": [],
-      "nationality": "BR"
+      "nationality": "BR",
+      "retired": true,
+      "active": false
     },
     {
       "id": "zori",
