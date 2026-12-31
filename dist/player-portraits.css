@@ -127,3 +127,6 @@
  .hub-full-profile .hof-metrics b,.hub-full-profile .gp-metrics b{font-size:21px}
  .hub-full-profile .hof-metrics span,.hub-full-profile .gp-metrics span{font-size:7px}
 }
+
+/* Keep close-cropped portraits proportional in both normal and HoF profiles. */
+.hof-portrait.has-player-photo img.player-portrait-photo:is([src$="/fway.png"],[src$="/zdr.png"]){object-fit:contain;object-position:center center;transform:scale(.82);transform-origin:50% 50%}

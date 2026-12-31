@@ -20,6 +20,7 @@ function normalizeTitle(title, year, reviewed = true) {
   if (year === 2021 && organizer === 'LHA' && name === 'mundial') organizer = 'MUNDIAL';
   if (year === 2022 && organizer === 'LLP' && name === 'strikeone') name = 'strikeoneseason3';
   const variants = {
+    '2023:GSC': {proleague:'proleagueseason1'},
     '2023:LCB': {championship:'summerchampionship', summerchampioship:'summerchampionship'},
     '2023:BSC': {brazilianstormcup:'brazilstormcup',bsccupseason2tier2:'brazilstormcup'},
     '2023:XMS': {leaguecup:'masters'},

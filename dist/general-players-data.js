@@ -191,6 +191,13 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "sqd",
+          "name": "SQD",
+          "years": [
+            2023
+          ]
+        },
+        {
           "id": "gt2021",
           "name": "GT 2021",
           "years": [
@@ -357,6 +364,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2023,
           "teamId": "clt",
           "team": "CLT",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:seltournoments3",
+          "title": "SEL | Tournoment Season 3",
+          "year": 2023,
+          "teamId": "sqd",
+          "team": "SQD",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -3118,6 +3134,15 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "events-2024"
         },
         {
+          "id": "2024:gblgblcup",
+          "title": "GBL | GBL Cup",
+          "year": 2024,
+          "teamId": "aura",
+          "team": "AURA",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2023:esclibertadores",
           "title": "ESC Libertadores",
           "year": 2023,
@@ -3198,15 +3223,15 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
-          "id": "clt",
-          "name": "CLT",
+          "id": "fnx",
+          "name": "FNX",
           "years": [
             2023
           ]
         },
         {
-          "id": "fnx",
-          "name": "FNX",
+          "id": "clt",
+          "name": "CLT",
           "years": [
             2023
           ]
@@ -3347,6 +3372,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "SDP 2024",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2023:lcbchampionship",
+          "title": "LCB | CHAMPIONSHIP 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2023:gtrnationalleague",
@@ -4297,6 +4331,13 @@ window.HBSTV_PLAYER_INDEX = {
       "realNames": [],
       "teams": [
         {
+          "id": "fnx",
+          "name": "FNX",
+          "years": [
+            2023
+          ]
+        },
+        {
           "id": "trs",
           "name": "TRS",
           "years": [
@@ -4305,6 +4346,15 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "titles": [
+        {
+          "id": "2023:lcbchampionship",
+          "title": "LCB | CHAMPIONSHIP 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2021:brbrasileirotier2",
           "title": "BR | Brasileiro - Tier 2",
@@ -5469,6 +5519,38 @@ window.HBSTV_PLAYER_INDEX = {
       "awards": []
     },
     {
+      "id": "fearly",
+      "name": "Fearly",
+      "aliases": [
+        "Fearly"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "sqd",
+          "name": "SQD",
+          "years": [
+            2023
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2023:seltournoments3",
+          "title": "SEL | Tournoment Season 3",
+          "year": 2023,
+          "teamId": "sqd",
+          "team": "SQD",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
       "id": "feeh",
       "name": "FeeH",
       "aliases": [
@@ -5847,6 +5929,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "AURA",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2024:gblgblcup",
+          "title": "GBL | GBL Cup",
+          "year": 2024,
+          "teamId": "aura",
+          "team": "AURA",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2023:esclibertadores",
@@ -6331,6 +6422,15 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "titles": [
+        {
+          "id": "2023:lcbchampionship",
+          "title": "LCB | CHAMPIONSHIP 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "major:007759b02a7d7543b0a1",
           "title": "SUVOH | MAJOR",
@@ -6889,15 +6989,6 @@ window.HBSTV_PLAYER_INDEX = {
         {
           "id": "2023:gtrsuperleague",
           "title": "GTR | SUPER LEAGUE 2023",
-          "year": 2023,
-          "teamId": "fnx",
-          "team": "FNX",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2023:lcbchampionship",
-          "title": "LCB | CHAMPIONSHIP 2023",
           "year": 2023,
           "teamId": "fnx",
           "team": "FNX",
@@ -8736,15 +8827,6 @@ window.HBSTV_PLAYER_INDEX = {
         {
           "id": "2023:gtrsuperleague",
           "title": "GTR | SUPER LEAGUE 2023",
-          "year": 2023,
-          "teamId": "fnx",
-          "team": "FNX",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2023:lcbchampionship",
-          "title": "LCB | CHAMPIONSHIP 2023",
           "year": 2023,
           "teamId": "fnx",
           "team": "FNX",
@@ -10601,8 +10683,8 @@ window.HBSTV_PLAYER_INDEX = {
         "Misuta",
         "Misuuta",
         "Misuutaa",
-        "Misutaaa",
         "misuuta",
+        "Misutaaa",
         "Misutaa",
         "MISUUTA"
       ],
@@ -10869,6 +10951,13 @@ window.HBSTV_PLAYER_INDEX = {
           "years": [
             2024
           ]
+        },
+        {
+          "id": "sqd",
+          "name": "SQD",
+          "years": [
+            2023
+          ]
         }
       ],
       "titles": [
@@ -10889,6 +10978,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "CONTROL Z",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2023:seltournoments3",
+          "title": "SEL | Tournoment Season 3",
+          "year": 2023,
+          "teamId": "sqd",
+          "team": "SQD",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -11517,6 +11615,13 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "sqd",
+          "name": "SQD",
+          "years": [
+            2023
+          ]
+        },
+        {
           "id": "fnx",
           "name": "FNX",
           "years": [
@@ -11674,6 +11779,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "GT 2023",
           "major": true,
           "source": "events-2023"
+        },
+        {
+          "id": "2023:seltournoments3",
+          "title": "SEL | Tournoment Season 3",
+          "year": 2023,
+          "teamId": "sqd",
+          "team": "SQD",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2021:brbrasileirotier2",
@@ -12183,6 +12297,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "AURA",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2024:gblgblcup",
+          "title": "GBL | GBL Cup",
+          "year": 2024,
+          "teamId": "aura",
+          "team": "AURA",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2023:esclibertadores",
@@ -13412,15 +13535,6 @@ window.HBSTV_PLAYER_INDEX = {
         {
           "id": "2023:gtrsuperleague",
           "title": "GTR | SUPER LEAGUE 2023",
-          "year": 2023,
-          "teamId": "fnx",
-          "team": "FNX",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2023:lcbchampionship",
-          "title": "LCB | CHAMPIONSHIP 2023",
           "year": 2023,
           "teamId": "fnx",
           "team": "FNX",
@@ -14831,6 +14945,13 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "sqd",
+          "name": "SQD",
+          "years": [
+            2023
+          ]
+        },
+        {
           "id": "trs",
           "name": "TRS",
           "years": [
@@ -14881,6 +15002,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2023,
           "teamId": "controlz",
           "team": "CONTROL Z",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:seltournoments3",
+          "title": "SEL | Tournoment Season 3",
+          "year": 2023,
+          "teamId": "sqd",
+          "team": "SQD",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -15333,6 +15463,15 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "events-2024"
         },
         {
+          "id": "2024:gblgblcup",
+          "title": "GBL | GBL Cup",
+          "year": 2024,
+          "teamId": "aura",
+          "team": "AURA",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2023:esclibertadores",
           "title": "ESC Libertadores",
           "year": 2023,
@@ -15466,6 +15605,13 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "fnx",
+          "name": "FNX",
+          "years": [
+            2023
+          ]
+        },
+        {
           "id": "clt",
           "name": "CLT",
           "years": [
@@ -15551,6 +15697,15 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "titles": [
+        {
+          "id": "2023:lcbchampionship",
+          "title": "LCB | CHAMPIONSHIP 2023",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2023:gtrnationalleague",
           "title": "GTR | NATIONAL LEAGUE",
@@ -18056,6 +18211,13 @@ window.HBSTV_PLAYER_INDEX = {
           "years": [
             2024
           ]
+        },
+        {
+          "id": "sqd",
+          "name": "SQD",
+          "years": [
+            2023
+          ]
         }
       ],
       "titles": [
@@ -18173,6 +18335,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2023,
           "teamId": "controlz",
           "team": "CONTROL Z",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:seltournoments3",
+          "title": "SEL | Tournoment Season 3",
+          "year": 2023,
+          "teamId": "sqd",
+          "team": "SQD",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -19369,6 +19540,13 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "sqd",
+          "name": "SQD",
+          "years": [
+            2023
+          ]
+        },
+        {
           "id": "gt2021",
           "name": "GT 2021",
           "years": [
@@ -19419,6 +19597,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2023,
           "teamId": "controlz",
           "team": "CONTROL Z",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:seltournoments3",
+          "title": "SEL | Tournoment Season 3",
+          "year": 2023,
+          "teamId": "sqd",
+          "team": "SQD",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -20438,6 +20625,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "AURA",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2024:gblgblcup",
+          "title": "GBL | GBL Cup",
+          "year": 2024,
+          "teamId": "aura",
+          "team": "AURA",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2023:esclibertadores",

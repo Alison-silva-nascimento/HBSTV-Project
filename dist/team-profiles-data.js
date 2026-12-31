@@ -34,12 +34,13 @@ window.HBSTV_TEAMS = [
       },
       {
         "id": "2023:gscproleague",
-        "title": "GSC Pro League",
+        "title": "GSC | Pro League Season 1",
         "year": 2023,
-        "source": "top-1-teams-of-years",
+        "source": "owner-confirmed",
+        "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+        "manual": true,
         "major": false,
-        "roster": [],
-        "summary": true
+        "roster": []
       },
       {
         "id": "2023:gscproseries",
@@ -4704,6 +4705,394 @@ window.HBSTV_TEAMS = [
     "captainId": "amz"
   },
   {
+    "id": "aura",
+    "name": "AURA",
+    "aliases": [
+      "AURA"
+    ],
+    "titles": [
+      {
+        "id": "2024:bcnyallacompass",
+        "title": "BCN | YALLA COMPASS 2024 [TIER S]",
+        "year": 2024,
+        "source": "events-2024",
+        "major": false,
+        "roster": [
+          "zeldris",
+          "Perfect",
+          "Scr1mx",
+          "Fnx",
+          "Oskar",
+          "UCH",
+          "Kmx",
+          "Valknut"
+        ],
+        "blocks": [
+          {
+            "type": "heading",
+            "text": "YALLA",
+            "level": 2
+          },
+          {
+            "type": "heading",
+            "text": "BCN | YALLA COMPASS 2024 [TIER S]",
+            "level": 4
+          },
+          {
+            "type": "text",
+            "text": "🏅 MVP | Allysson´´zeldris´´"
+          },
+          {
+            "type": "text",
+            "text": "🏅MVS | Leonardo´´4i20´´"
+          },
+          {
+            "type": "text",
+            "text": "🎖️EVP´S"
+          },
+          {
+            "type": "text",
+            "text": "´´Paqueta´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Bonjour´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Tamashi´´"
+          },
+          {
+            "type": "text",
+            "text": "´´FNX´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Valknut´´"
+          },
+          {
+            "type": "text",
+            "text": "´´c0njure´´"
+          },
+          {
+            "type": "text",
+            "text": "´´4i20´´"
+          },
+          {
+            "type": "text",
+            "text": "´´h0pe´´"
+          },
+          {
+            "type": "text",
+            "text": "🏆CAMPEÃO [AURA]"
+          },
+          {
+            "type": "text",
+            "text": "PLAYERS"
+          },
+          {
+            "type": "text",
+            "text": "´´zeldris´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Perfect´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Scr1mx´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Fnx´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Oskar´´"
+          },
+          {
+            "type": "text",
+            "text": "´´UCH´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Kmx´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Valknut´´"
+          },
+          {
+            "type": "image",
+            "src": "assets/archive/e479b4ffe4e255c4c66a.jpg",
+            "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/Imagem%20do%20WhatsApp%20de%202024-05-05%20%C3%A0(s)%2002.30.36.jpg/:/cr=t:0%25,l:0.23%25,w:99.54%25,h:100%25/rs=w:400,h:400,cg:true",
+            "alt": ""
+          }
+        ]
+      },
+      {
+        "id": "2024:gznewage",
+        "title": "GAMEZONE | NEW AGE [TIER S]",
+        "year": 2024,
+        "source": "events-2024",
+        "major": false,
+        "roster": [
+          "OSKAR",
+          "Scr1mx",
+          "FNX",
+          "ZDR",
+          "Valknut",
+          "Bronkz",
+          "UCH",
+          "Perfect",
+          "KMX"
+        ],
+        "blocks": [
+          {
+            "type": "heading",
+            "text": "NEW AGE (BOMB 2)",
+            "level": 2
+          },
+          {
+            "type": "heading",
+            "text": "GAMEZONE | NEW AGE [TIER S]",
+            "level": 4
+          },
+          {
+            "type": "text",
+            "text": "🏅MVP |  Eduardo ´´OSKAR´´"
+          },
+          {
+            "type": "text",
+            "text": "🎖️EVP´S"
+          },
+          {
+            "type": "text",
+            "text": "´´4I20´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Tamashi´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Helix´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Hard´´"
+          },
+          {
+            "type": "text",
+            "text": "´´ZDR´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Scr1mx´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Conjure´´"
+          },
+          {
+            "type": "text",
+            "text": "´´FNX´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Vncx´´"
+          },
+          {
+            "type": "text",
+            "text": "🏆CAMPEÃO [AURA]"
+          },
+          {
+            "type": "text",
+            "text": "PLAYERS"
+          },
+          {
+            "type": "text",
+            "text": "´´OSKAR´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Scr1mx´´"
+          },
+          {
+            "type": "text",
+            "text": "´´FNX´´"
+          },
+          {
+            "type": "text",
+            "text": "´´ZDR´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Valknut´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Bronkz´´"
+          },
+          {
+            "type": "text",
+            "text": "´´UCH´´"
+          },
+          {
+            "type": "image",
+            "src": "assets/archive/db37c192f108a6659dbc.jpeg",
+            "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-02-17%20at%2009.46.54.jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
+            "alt": ""
+          }
+        ],
+        "sourceNote": "Perfect e KMX incluídos na escalação campeã por confirmação do responsável pelo site.",
+        "manual": true
+      },
+      {
+        "id": "2024:gblgblcup",
+        "title": "GBL | GBL Cup",
+        "year": 2024,
+        "source": "owner-confirmed",
+        "sourceNote": "Campeã e elenco confirmados pelo responsável pelo site. Sem MVP e EVPs registrados pela organização.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "Oskar",
+          "Scr1mx",
+          "FNX",
+          "ZDR",
+          "Bronkz"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "id": "bronkz",
+        "name": "Bronkz",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "events-2024",
+          "Campeã e elenco confirmados pelo responsável pelo site. Sem MVP e EVPs registrados pela organização."
+        ]
+      },
+      {
+        "id": "fnx",
+        "name": "Fnx",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "events-2024",
+          "Campeã e elenco confirmados pelo responsável pelo site. Sem MVP e EVPs registrados pela organização."
+        ]
+      },
+      {
+        "id": "fway",
+        "name": "Fway",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "Informação confirmada pelo proprietário do site."
+        ]
+      },
+      {
+        "id": "kmx",
+        "name": "Kmx",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "events-2024",
+          "Perfect e KMX incluídos na escalação campeã por confirmação do responsável pelo site."
+        ]
+      },
+      {
+        "id": "oskar",
+        "name": "Oskar",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "events-2024",
+          "Campeã e elenco confirmados pelo responsável pelo site. Sem MVP e EVPs registrados pela organização."
+        ]
+      },
+      {
+        "id": "perfect",
+        "name": "Perfect",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "events-2024",
+          "Perfect e KMX incluídos na escalação campeã por confirmação do responsável pelo site."
+        ]
+      },
+      {
+        "id": "scr1mx",
+        "name": "Scr1mx",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "events-2024",
+          "Campeã e elenco confirmados pelo responsável pelo site. Sem MVP e EVPs registrados pela organização."
+        ]
+      },
+      {
+        "id": "uch",
+        "name": "UCH",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "events-2024"
+        ]
+      },
+      {
+        "id": "valknut",
+        "name": "Valknut",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "events-2024"
+        ]
+      },
+      {
+        "id": "zdr",
+        "name": "ZDR",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "events-2024",
+          "Campeã e elenco confirmados pelo responsável pelo site. Sem MVP e EVPs registrados pela organização."
+        ]
+      }
+    ],
+    "rankings": [
+      {
+        "year": 2024,
+        "rank": 3
+      }
+    ],
+    "logo": {
+      "src": "assets/archive/5a9d7d25ca18d5bcdb7a.jpg",
+      "crop": {
+        "x": 0.17475728155339806,
+        "y": 0.42337662337662335,
+        "w": 0.1796116504854369,
+        "h": 0.16017316017316016
+      }
+    },
+    "searchAliases": [],
+    "captainId": "oskar"
+  },
+  {
     "id": "fnx",
     "name": "FNX",
     "aliases": [
@@ -4734,18 +5123,19 @@ window.HBSTV_TEAMS = [
         "title": "LCB | CHAMPIONSHIP 2023",
         "year": 2023,
         "source": "owner-confirmed",
-        "sourceNote": "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site.",
+        "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
         "manual": true,
         "major": false,
         "roster": [
-          "Almeida",
-          "Jhou",
-          "Gah",
-          "Misuutaa",
-          "Seven",
-          "Ghost",
+          "FugLY",
+          "ScreaM",
+          "Doge",
+          "c0njure",
           "Doria",
-          "Raku"
+          "misuuta",
+          "Almeida",
+          "Seven",
+          "Gah"
         ]
       },
       {
@@ -4777,7 +5167,8 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site.",
-          "Elenco principal da FNX em 2023 corrigido pelo responsável pelo site."
+          "Elenco principal da FNX em 2023 corrigido pelo responsável pelo site.",
+          "owner-confirmed"
         ]
       },
       {
@@ -4787,7 +5178,8 @@ window.HBSTV_TEAMS = [
           2023
         ],
         "sources": [
-          "Elenco principal da FNX em 2023 corrigido pelo responsável pelo site."
+          "Elenco principal da FNX em 2023 corrigido pelo responsável pelo site.",
+          "owner-confirmed"
         ]
       },
       {
@@ -4798,7 +5190,8 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site.",
-          "Elenco principal da FNX em 2023 corrigido pelo responsável pelo site."
+          "Elenco principal da FNX em 2023 corrigido pelo responsável pelo site.",
+          "owner-confirmed"
         ]
       },
       {
@@ -4818,7 +5211,8 @@ window.HBSTV_TEAMS = [
           2023
         ],
         "sources": [
-          "Elenco principal da FNX em 2023 corrigido pelo responsável pelo site."
+          "Elenco principal da FNX em 2023 corrigido pelo responsável pelo site.",
+          "owner-confirmed"
         ]
       },
       {
@@ -4829,7 +5223,8 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site.",
-          "Elenco principal da FNX em 2023 corrigido pelo responsável pelo site."
+          "Elenco principal da FNX em 2023 corrigido pelo responsável pelo site.",
+          "owner-confirmed"
         ]
       },
       {
@@ -4861,7 +5256,8 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site.",
-          "Elenco principal da FNX em 2023 corrigido pelo responsável pelo site."
+          "Elenco principal da FNX em 2023 corrigido pelo responsável pelo site.",
+          "owner-confirmed"
         ]
       },
       {
@@ -4903,7 +5299,28 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site.",
-          "Elenco principal da FNX em 2023 corrigido pelo responsável pelo site."
+          "Elenco principal da FNX em 2023 corrigido pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "scream",
+        "name": "ScreaM",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "doge",
+        "name": "Doge",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "owner-confirmed"
         ]
       }
     ],
@@ -6432,373 +6849,6 @@ window.HBSTV_TEAMS = [
       "visionary",
       "vissionary"
     ]
-  },
-  {
-    "id": "aura",
-    "name": "AURA",
-    "aliases": [
-      "AURA"
-    ],
-    "titles": [
-      {
-        "id": "2024:bcnyallacompass",
-        "title": "BCN | YALLA COMPASS 2024 [TIER S]",
-        "year": 2024,
-        "source": "events-2024",
-        "major": false,
-        "roster": [
-          "zeldris",
-          "Perfect",
-          "Scr1mx",
-          "Fnx",
-          "Oskar",
-          "UCH",
-          "Kmx",
-          "Valknut"
-        ],
-        "blocks": [
-          {
-            "type": "heading",
-            "text": "YALLA",
-            "level": 2
-          },
-          {
-            "type": "heading",
-            "text": "BCN | YALLA COMPASS 2024 [TIER S]",
-            "level": 4
-          },
-          {
-            "type": "text",
-            "text": "🏅 MVP | Allysson´´zeldris´´"
-          },
-          {
-            "type": "text",
-            "text": "🏅MVS | Leonardo´´4i20´´"
-          },
-          {
-            "type": "text",
-            "text": "🎖️EVP´S"
-          },
-          {
-            "type": "text",
-            "text": "´´Paqueta´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Bonjour´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Tamashi´´"
-          },
-          {
-            "type": "text",
-            "text": "´´FNX´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Valknut´´"
-          },
-          {
-            "type": "text",
-            "text": "´´c0njure´´"
-          },
-          {
-            "type": "text",
-            "text": "´´4i20´´"
-          },
-          {
-            "type": "text",
-            "text": "´´h0pe´´"
-          },
-          {
-            "type": "text",
-            "text": "🏆CAMPEÃO [AURA]"
-          },
-          {
-            "type": "text",
-            "text": "PLAYERS"
-          },
-          {
-            "type": "text",
-            "text": "´´zeldris´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Perfect´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Scr1mx´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Fnx´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Oskar´´"
-          },
-          {
-            "type": "text",
-            "text": "´´UCH´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Kmx´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Valknut´´"
-          },
-          {
-            "type": "image",
-            "src": "assets/archive/e479b4ffe4e255c4c66a.jpg",
-            "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/Imagem%20do%20WhatsApp%20de%202024-05-05%20%C3%A0(s)%2002.30.36.jpg/:/cr=t:0%25,l:0.23%25,w:99.54%25,h:100%25/rs=w:400,h:400,cg:true",
-            "alt": ""
-          }
-        ]
-      },
-      {
-        "id": "2024:gznewage",
-        "title": "GAMEZONE | NEW AGE [TIER S]",
-        "year": 2024,
-        "source": "events-2024",
-        "major": false,
-        "roster": [
-          "OSKAR",
-          "Scr1mx",
-          "FNX",
-          "ZDR",
-          "Valknut",
-          "Bronkz",
-          "UCH",
-          "Perfect",
-          "KMX"
-        ],
-        "blocks": [
-          {
-            "type": "heading",
-            "text": "NEW AGE (BOMB 2)",
-            "level": 2
-          },
-          {
-            "type": "heading",
-            "text": "GAMEZONE | NEW AGE [TIER S]",
-            "level": 4
-          },
-          {
-            "type": "text",
-            "text": "🏅MVP |  Eduardo ´´OSKAR´´"
-          },
-          {
-            "type": "text",
-            "text": "🎖️EVP´S"
-          },
-          {
-            "type": "text",
-            "text": "´´4I20´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Tamashi´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Helix´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Hard´´"
-          },
-          {
-            "type": "text",
-            "text": "´´ZDR´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Scr1mx´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Conjure´´"
-          },
-          {
-            "type": "text",
-            "text": "´´FNX´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Vncx´´"
-          },
-          {
-            "type": "text",
-            "text": "🏆CAMPEÃO [AURA]"
-          },
-          {
-            "type": "text",
-            "text": "PLAYERS"
-          },
-          {
-            "type": "text",
-            "text": "´´OSKAR´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Scr1mx´´"
-          },
-          {
-            "type": "text",
-            "text": "´´FNX´´"
-          },
-          {
-            "type": "text",
-            "text": "´´ZDR´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Valknut´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Bronkz´´"
-          },
-          {
-            "type": "text",
-            "text": "´´UCH´´"
-          },
-          {
-            "type": "image",
-            "src": "assets/archive/db37c192f108a6659dbc.jpeg",
-            "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-02-17%20at%2009.46.54.jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
-            "alt": ""
-          }
-        ],
-        "sourceNote": "Perfect e KMX incluídos na escalação campeã por confirmação do responsável pelo site.",
-        "manual": true
-      }
-    ],
-    "members": [
-      {
-        "id": "bronkz",
-        "name": "Bronkz",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "events-2024"
-        ]
-      },
-      {
-        "id": "fnx",
-        "name": "Fnx",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "events-2024"
-        ]
-      },
-      {
-        "id": "fway",
-        "name": "Fway",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "Informação confirmada pelo proprietário do site."
-        ]
-      },
-      {
-        "id": "kmx",
-        "name": "Kmx",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "events-2024",
-          "Perfect e KMX incluídos na escalação campeã por confirmação do responsável pelo site."
-        ]
-      },
-      {
-        "id": "oskar",
-        "name": "Oskar",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "events-2024"
-        ]
-      },
-      {
-        "id": "perfect",
-        "name": "Perfect",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "events-2024",
-          "Perfect e KMX incluídos na escalação campeã por confirmação do responsável pelo site."
-        ]
-      },
-      {
-        "id": "scr1mx",
-        "name": "Scr1mx",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "events-2024"
-        ]
-      },
-      {
-        "id": "uch",
-        "name": "UCH",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "events-2024"
-        ]
-      },
-      {
-        "id": "valknut",
-        "name": "Valknut",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "events-2024"
-        ]
-      },
-      {
-        "id": "zdr",
-        "name": "ZDR",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "events-2024"
-        ]
-      }
-    ],
-    "rankings": [
-      {
-        "year": 2024,
-        "rank": 3
-      }
-    ],
-    "logo": {
-      "src": "assets/archive/5a9d7d25ca18d5bcdb7a.jpg",
-      "crop": {
-        "x": 0.17475728155339806,
-        "y": 0.42337662337662335,
-        "w": 0.1796116504854369,
-        "h": 0.16017316017316016
-      }
-    },
-    "searchAliases": [],
-    "captainId": "oskar"
   },
   {
     "id": "csl",
@@ -13287,6 +13337,107 @@ window.HBSTV_TEAMS = [
     },
     "searchAliases": [],
     "captainId": "4kkp"
+  },
+  {
+    "id": "sqd",
+    "name": "SQD",
+    "aliases": [
+      "SQD"
+    ],
+    "titles": [
+      {
+        "id": "2023:seltournoments3",
+        "title": "SEL | Tournoment Season 3",
+        "year": 2023,
+        "source": "owner-confirmed",
+        "sourceNote": "Campeã e elenco da SEL Tournoment Season 3 2023 confirmados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "4i20",
+          "NIKO",
+          "Tamashi",
+          "Fearly",
+          "Salem",
+          "VNCX",
+          "Money"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "id": "4i2o",
+        "name": "4i20",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Campeã e elenco da SEL Tournoment Season 3 2023 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "fearly",
+        "name": "Fearly",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Campeã e elenco da SEL Tournoment Season 3 2023 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "money",
+        "name": "Money",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Campeã e elenco da SEL Tournoment Season 3 2023 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "niko",
+        "name": "NIKO",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Campeã e elenco da SEL Tournoment Season 3 2023 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "salem",
+        "name": "Salem",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Campeã e elenco da SEL Tournoment Season 3 2023 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "tamashi",
+        "name": "Tamashi",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Campeã e elenco da SEL Tournoment Season 3 2023 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "vncx",
+        "name": "VNCX",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Campeã e elenco da SEL Tournoment Season 3 2023 confirmados pelo responsável pelo site."
+        ]
+      }
+    ],
+    "rankings": [],
+    "searchAliases": []
   },
   {
     "id": "stompatopteam",

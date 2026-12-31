@@ -2,13 +2,23 @@
   {
     "id": "2024:xmsxbstvewcproleague",
     "year": 2024,
-    "excludedRoster": ["Amber"]
+    "excludedRoster": [
+      "Amber"
+    ]
   },
   {
     "id": "2023:gtrnationalleague",
     "year": 2023,
-    "mvp": ["Scr1mx"],
-    "evps": ["4i20", "Tabsenn", "KMX", "Oskar", "FNX"]
+    "mvp": [
+      "Scr1mx"
+    ],
+    "evps": [
+      "4i20",
+      "Tabsenn",
+      "KMX",
+      "Oskar",
+      "FNX"
+    ]
   },
   {
     "id": "2021:tslsone",
@@ -188,7 +198,10 @@
     "year": 2018,
     "title": "TSL | ONE Cup Brasil",
     "final": "PENTA vs WINX",
-    "images": ["assets/archive/tsl-one-cup-2018-final.png", "assets/archive/tsl-one-cup-2018-nauts.png"],
+    "images": [
+      "assets/archive/tsl-one-cup-2018-final.png",
+      "assets/archive/tsl-one-cup-2018-nauts.png"
+    ],
     "mvp": [
       "ShelzZ"
     ],
@@ -326,7 +339,9 @@
     "year": 2020,
     "mvp": [],
     "evps": [],
-    "excludedRoster": ["SharP"],
+    "excludedRoster": [
+      "SharP"
+    ],
     "awardsUnreported": true
   },
   {
@@ -951,7 +966,12 @@
   },
   {
     "id": "2023:bscbsccups2tier2",
-    "evps": ["Emize", "Brizado", "Yuna", "RN"],
+    "evps": [
+      "Emize",
+      "Brizado",
+      "Yuna",
+      "RN"
+    ],
     "year": 2023,
     "title": "BSC | BSC CUP Season 2 - Tier 2",
     "mvp": [
@@ -1020,5 +1040,109 @@
       "Helix",
       "inovate"
     ]
+  },
+  {
+    "id": "2023:seltournoments3",
+    "title": "SEL | Tournoment Season 3",
+    "year": 2023,
+    "tier": "S",
+    "mvp": [
+      "Scr1mx"
+    ],
+    "evps": [
+      "Oskar",
+      "Tamashi",
+      "NIKO",
+      "Valknut",
+      "Noway"
+    ]
+  },
+  {
+    "id": "2023:gscproleague",
+    "title": "GSC | Pro League Season 1",
+    "year": 2023,
+    "mvp": [
+      "Oskar"
+    ],
+    "evps": [
+      "Valknut",
+      "Scr1mx",
+      "Alfa",
+      "Gah"
+    ],
+    "excludedRoster": [
+      "FNX"
+    ]
+  },
+  {
+    "id": "2023:gscproseries",
+    "title": "GSC | Pro Series",
+    "year": 2023,
+    "mvp": [
+      "Scr1mx"
+    ],
+    "evps": [
+      "Oskar",
+      "Alfa"
+    ],
+    "excludedRoster": [
+      "FNX"
+    ]
+  },
+  {
+    "id": "2023:esclibertadores",
+    "title": "ESC | Libertadores",
+    "year": 2023,
+    "confirmedRoster": [
+      "FNX"
+    ]
+  },
+  {
+    "id": "2023:gzsanitycup",
+    "title": "GZ | Sanity Cup",
+    "year": 2023,
+    "confirmedRoster": [
+      "FNX"
+    ]
+  },
+  {
+    "id": "2023:ranksdreamhack",
+    "title": "RANK S | DREAM HACK BRAZIL",
+    "year": 2023,
+    "confirmedRoster": [
+      "FNX"
+    ]
+  },
+  {
+    "id": "2023:ranksinvitational",
+    "title": "RANK S | INVITATIONAL LEAGUE 2023",
+    "year": 2023,
+    "confirmedRoster": [
+      "FNX"
+    ]
+  },
+  {
+    "id": "major:67b535053e8ba3d242da",
+    "title": "RANK S | Major",
+    "year": 2023,
+    "confirmedRoster": [
+      "FNX"
+    ]
+  },
+  {
+    "id": "2023:whlesls2",
+    "title": "WHL | ELETRONIC SPORTS LEAGUE SEASON 2",
+    "year": 2023,
+    "excludedRoster": [
+      "FNX"
+    ]
+  },
+  {
+    "id": "2024:gblgblcup",
+    "title": "GBL | GBL Cup",
+    "year": 2024,
+    "tier": "1",
+    "mvp": [],
+    "evps": []
   }
 ]

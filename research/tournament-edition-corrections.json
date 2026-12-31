@@ -4,7 +4,15 @@
     "title": "GSE | Brasil Extreme Masters Legends Stage",
     "year": 2019,
     "teamId": "gc2019",
-    "roster": ["RN", "SanSey", "WhezZ", "Amz", "FeeH", "DrakeN", "SicK"]
+    "roster": [
+      "RN",
+      "SanSey",
+      "WhezZ",
+      "Amz",
+      "FeeH",
+      "DrakeN",
+      "SicK"
+    ]
   },
   {
     "previousId": "2019:gsehardnessproleagues2",
@@ -146,5 +154,31 @@
       "Surf",
       "Ezeq"
     ]
+  },
+  {
+    "previousId": "2023:lcbchampionship",
+    "id": "2023:lcbchampionship",
+    "title": "LCB | CHAMPIONSHIP 2023",
+    "year": 2023,
+    "teamId": "fnx",
+    "roster": [
+      "FugLY",
+      "ScreaM",
+      "Doge",
+      "c0njure",
+      "Doria",
+      "misuuta",
+      "Almeida",
+      "Seven",
+      "Gah"
+    ]
+  },
+  {
+    "previousId": "2023:gscproleague",
+    "id": "2023:gscproleague",
+    "title": "GSC | Pro League Season 1",
+    "year": 2023,
+    "teamId": "chaos",
+    "roster": []
   }
 ]

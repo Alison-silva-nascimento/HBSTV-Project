@@ -90,6 +90,13 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
+          "id": "sqd",
+          "name": "SQD",
+          "years": [
+            2023
+          ]
+        },
+        {
           "id": "gt2021",
           "name": "GT 2021",
           "years": [
@@ -256,6 +263,15 @@ window.HBSTV_DATABASE = {
           "year": 2023,
           "teamId": "clt",
           "team": "CLT",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:seltournoments3",
+          "title": "SEL | Tournoment Season 3",
+          "year": 2023,
+          "teamId": "sqd",
+          "team": "SQD",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -1680,6 +1696,20 @@ window.HBSTV_DATABASE = {
       ],
       "mvps": [],
       "evps": [
+        {
+          "id": "2023:gscproleague",
+          "title": "GSC | Pro League Season 1",
+          "year": 2023,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:gscproseries",
+          "title": "GSC | Pro Series",
+          "year": 2023,
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2023:ranksinvitational",
           "title": "RANK S | INVITATIONAL LEAGUE 2023",
@@ -4237,6 +4267,15 @@ window.HBSTV_DATABASE = {
           "source": "events-2024"
         },
         {
+          "id": "2024:gblgblcup",
+          "title": "GBL | GBL Cup",
+          "year": 2024,
+          "teamId": "aura",
+          "team": "AURA",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2023:esclibertadores",
           "title": "ESC | Libertadores",
           "year": 2023,
@@ -4339,15 +4378,15 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
-          "id": "clt",
-          "name": "CLT",
+          "id": "fnx",
+          "name": "FNX",
           "years": [
             2023
           ]
         },
         {
-          "id": "fnx",
-          "name": "FNX",
+          "id": "clt",
+          "name": "CLT",
           "years": [
             2023
           ]
@@ -4495,6 +4534,15 @@ window.HBSTV_DATABASE = {
           "year": 2023,
           "teamId": "clt",
           "team": "CLT",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:lcbchampionship",
+          "title": "LCB | Summer Championship",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -5906,6 +5954,13 @@ window.HBSTV_DATABASE = {
       "realNames": [],
       "teams": [
         {
+          "id": "fnx",
+          "name": "FNX",
+          "years": [
+            2023
+          ]
+        },
+        {
           "id": "trs",
           "name": "TRS",
           "years": [
@@ -5914,6 +5969,15 @@ window.HBSTV_DATABASE = {
         }
       ],
       "titles": [
+        {
+          "id": "2023:lcbchampionship",
+          "title": "LCB | Summer Championship",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2021:brbrasileirotier2",
           "title": "BR | Brasileiro - Tier 2",
@@ -7406,6 +7470,39 @@ window.HBSTV_DATABASE = {
       "topFiveTeams": []
     },
     {
+      "id": "fearly",
+      "name": "Fearly",
+      "aliases": [
+        "Fearly"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "sqd",
+          "name": "SQD",
+          "years": [
+            2023
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2023:seltournoments3",
+          "title": "SEL | Tournoment Season 3",
+          "year": 2023,
+          "teamId": "sqd",
+          "team": "SQD",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
       "id": "feeh",
       "name": "FeeH",
       "aliases": [
@@ -7874,6 +7971,15 @@ window.HBSTV_DATABASE = {
           "source": "events-2024"
         },
         {
+          "id": "2024:gblgblcup",
+          "title": "GBL | GBL Cup",
+          "year": 2024,
+          "teamId": "aura",
+          "team": "AURA",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2023:esclibertadores",
           "title": "ESC | Libertadores",
           "year": 2023,
@@ -7881,6 +7987,15 @@ window.HBSTV_DATABASE = {
           "team": "Chaos",
           "major": false,
           "source": "top-1-teams-of-years"
+        },
+        {
+          "id": "2023:gzsanitycup",
+          "title": "GZ | Sanity Cup",
+          "year": 2023,
+          "teamId": "chaos",
+          "team": "Chaos",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2023:ranksdreamhack",
@@ -8570,6 +8685,15 @@ window.HBSTV_DATABASE = {
       ],
       "titles": [
         {
+          "id": "2023:lcbchampionship",
+          "title": "LCB | Summer Championship",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2021:gsemasters",
           "title": "GSE | Masters Inverno",
           "year": 2021,
@@ -9181,6 +9305,13 @@ window.HBSTV_DATABASE = {
           "source": "events-2024"
         },
         {
+          "id": "2023:gscproleague",
+          "title": "GSC | Pro League Season 1",
+          "year": 2023,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "major:67b535053e8ba3d242da",
           "title": "RANK S | Major",
           "year": 2023,
@@ -9437,15 +9568,6 @@ window.HBSTV_DATABASE = {
         {
           "id": "2023:gtrsuperleague",
           "title": "GTR | SUPER LEAGUE 2023",
-          "year": 2023,
-          "teamId": "fnx",
-          "team": "FNX",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2023:lcbchampionship",
-          "title": "LCB | Summer Championship",
           "year": 2023,
           "teamId": "fnx",
           "team": "FNX",
@@ -11860,15 +11982,6 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2023:lcbchampionship",
-          "title": "LCB | Summer Championship",
-          "year": 2023,
-          "teamId": "fnx",
-          "team": "FNX",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "2023:lnelancup",
           "title": "LNE | LAN CUP 2023",
           "year": 2023,
@@ -14115,8 +14228,8 @@ window.HBSTV_DATABASE = {
         "Misuta",
         "Misuuta",
         "Misuutaa",
-        "Misutaaa",
         "misuuta",
+        "Misutaaa",
         "Misutaa",
         "MISUUTA"
       ],
@@ -14515,6 +14628,13 @@ window.HBSTV_DATABASE = {
           "years": [
             2024
           ]
+        },
+        {
+          "id": "sqd",
+          "name": "SQD",
+          "years": [
+            2023
+          ]
         }
       ],
       "titles": [
@@ -14535,6 +14655,15 @@ window.HBSTV_DATABASE = {
           "team": "CONTROL Z",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2023:seltournoments3",
+          "title": "SEL | Tournoment Season 3",
+          "year": 2023,
+          "teamId": "sqd",
+          "team": "SQD",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -15348,6 +15477,13 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
+          "id": "sqd",
+          "name": "SQD",
+          "years": [
+            2023
+          ]
+        },
+        {
           "id": "fnx",
           "name": "FNX",
           "years": [
@@ -15489,6 +15625,15 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         },
         {
+          "id": "2023:seltournoments3",
+          "title": "SEL | Tournoment Season 3",
+          "year": 2023,
+          "teamId": "sqd",
+          "team": "SQD",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2023:tslblaststrikeleague",
           "title": "TSL | BLAST STRIKE LEAGUE",
           "year": 2023,
@@ -15617,6 +15762,13 @@ window.HBSTV_DATABASE = {
           "title": "RANK S | WORLDS 2023",
           "year": 2023,
           "source": "events-2023"
+        },
+        {
+          "id": "2023:seltournoments3",
+          "title": "SEL | Tournoment Season 3",
+          "year": 2023,
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2023:tslblaststrikeleague",
@@ -16058,6 +16210,13 @@ window.HBSTV_DATABASE = {
           "source": "events-2023"
         },
         {
+          "id": "2023:seltournoments3",
+          "title": "SEL | Tournoment Season 3",
+          "year": 2023,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2023:whlesls2",
           "title": "WHL | ELETRONIC SPORTS LEAGUE SEASON 2",
           "year": 2023,
@@ -16245,6 +16404,15 @@ window.HBSTV_DATABASE = {
           "source": "events-2024"
         },
         {
+          "id": "2024:gblgblcup",
+          "title": "GBL | GBL Cup",
+          "year": 2024,
+          "teamId": "aura",
+          "team": "AURA",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2023:esclibertadores",
           "title": "ESC | Libertadores",
           "year": 2023,
@@ -16352,6 +16520,13 @@ window.HBSTV_DATABASE = {
           "source": "events-2024"
         },
         {
+          "id": "2023:gscproleague",
+          "title": "GSC | Pro League Season 1",
+          "year": 2023,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "major:67b535053e8ba3d242da",
           "title": "RANK S | Major",
           "year": 2023,
@@ -16432,6 +16607,13 @@ window.HBSTV_DATABASE = {
           "source": "events-2024"
         },
         {
+          "id": "2023:gscproseries",
+          "title": "GSC | Pro Series",
+          "year": 2023,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2023:gtrnationalleague",
           "title": "GTR | NATIONAL LEAGUE",
           "year": 2023,
@@ -16449,6 +16631,13 @@ window.HBSTV_DATABASE = {
           "title": "RANK S | INVITATIONAL LEAGUE 2023",
           "year": 2023,
           "source": "events-2023"
+        },
+        {
+          "id": "2023:seltournoments3",
+          "title": "SEL | Tournoment Season 3",
+          "year": 2023,
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2023:whlleague",
@@ -16591,7 +16780,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2023:gscproleague",
-          "title": "GSC | Pro League",
+          "title": "GSC | Pro League Season 1",
           "year": 2023,
           "organizer": "GSC",
           "major": false,
@@ -17866,15 +18055,6 @@ window.HBSTV_DATABASE = {
         {
           "id": "2023:gtrsuperleague",
           "title": "GTR | SUPER LEAGUE 2023",
-          "year": 2023,
-          "teamId": "fnx",
-          "team": "FNX",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2023:lcbchampionship",
-          "title": "LCB | Summer Championship",
           "year": 2023,
           "teamId": "fnx",
           "team": "FNX",
@@ -20035,6 +20215,13 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
+          "id": "sqd",
+          "name": "SQD",
+          "years": [
+            2023
+          ]
+        },
+        {
           "id": "trs",
           "name": "TRS",
           "years": [
@@ -20085,6 +20272,15 @@ window.HBSTV_DATABASE = {
           "year": 2023,
           "teamId": "controlz",
           "team": "CONTROL Z",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:seltournoments3",
+          "title": "SEL | Tournoment Season 3",
+          "year": 2023,
+          "teamId": "sqd",
+          "team": "SQD",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -20621,6 +20817,15 @@ window.HBSTV_DATABASE = {
           "source": "events-2024"
         },
         {
+          "id": "2024:gblgblcup",
+          "title": "GBL | GBL Cup",
+          "year": 2024,
+          "teamId": "aura",
+          "team": "AURA",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2023:esclibertadores",
           "title": "ESC | Libertadores",
           "year": 2023,
@@ -20668,8 +20873,22 @@ window.HBSTV_DATABASE = {
       ],
       "mvps": [
         {
+          "id": "2023:gscproseries",
+          "title": "GSC | Pro Series",
+          "year": 2023,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2023:gtrnationalleague",
           "title": "GTR | NATIONAL LEAGUE",
+          "year": 2023,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:seltournoments3",
+          "title": "SEL | Tournoment Season 3",
           "year": 2023,
           "major": false,
           "source": "owner-confirmed"
@@ -20699,6 +20918,13 @@ window.HBSTV_DATABASE = {
           "title": "PREMIER | PREMIER LEAGUE A",
           "year": 2024,
           "source": "events-2024"
+        },
+        {
+          "id": "2023:gscproleague",
+          "title": "GSC | Pro League Season 1",
+          "year": 2023,
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2023:ranksinvitational",
@@ -20773,6 +20999,13 @@ window.HBSTV_DATABASE = {
           "name": "00",
           "years": [
             2024
+          ]
+        },
+        {
+          "id": "fnx",
+          "name": "FNX",
+          "years": [
+            2023
           ]
         },
         {
@@ -20867,6 +21100,15 @@ window.HBSTV_DATABASE = {
           "year": 2023,
           "teamId": "clt",
           "team": "CLT",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:lcbchampionship",
+          "title": "LCB | Summer Championship",
+          "year": 2023,
+          "teamId": "fnx",
+          "team": "FNX",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -24603,6 +24845,13 @@ window.HBSTV_DATABASE = {
           "years": [
             2024
           ]
+        },
+        {
+          "id": "sqd",
+          "name": "SQD",
+          "years": [
+            2023
+          ]
         }
       ],
       "titles": [
@@ -24702,6 +24951,15 @@ window.HBSTV_DATABASE = {
           "year": 2023,
           "teamId": "controlz",
           "team": "CONTROL Z",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:seltournoments3",
+          "title": "SEL | Tournoment Season 3",
+          "year": 2023,
+          "teamId": "sqd",
+          "team": "SQD",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -24828,6 +25086,13 @@ window.HBSTV_DATABASE = {
           "title": "RANK S | WORLDS 2023",
           "year": 2023,
           "source": "events-2023"
+        },
+        {
+          "id": "2023:seltournoments3",
+          "title": "SEL | Tournoment Season 3",
+          "year": 2023,
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2023:whlesls2",
@@ -26035,6 +26300,13 @@ window.HBSTV_DATABASE = {
           "source": "events-2024"
         },
         {
+          "id": "2023:gscproleague",
+          "title": "GSC | Pro League Season 1",
+          "year": 2023,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2023:ranksdreamhack",
           "title": "RANK S | DREAM HACK BRAZIL",
           "year": 2023,
@@ -26045,6 +26317,13 @@ window.HBSTV_DATABASE = {
           "title": "RANK S | Major",
           "year": 2023,
           "source": "events-2023"
+        },
+        {
+          "id": "2023:seltournoments3",
+          "title": "SEL | Tournoment Season 3",
+          "year": 2023,
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2023:whlesls2",
@@ -26378,6 +26657,13 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
+          "id": "sqd",
+          "name": "SQD",
+          "years": [
+            2023
+          ]
+        },
+        {
           "id": "gt2021",
           "name": "GT 2021",
           "years": [
@@ -26428,6 +26714,15 @@ window.HBSTV_DATABASE = {
           "year": 2023,
           "teamId": "controlz",
           "team": "CONTROL Z",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:seltournoments3",
+          "title": "SEL | Tournoment Season 3",
+          "year": 2023,
+          "teamId": "sqd",
+          "team": "SQD",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -27729,6 +28024,15 @@ window.HBSTV_DATABASE = {
           "team": "AURA",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2024:gblgblcup",
+          "title": "GBL | GBL Cup",
+          "year": 2024,
+          "teamId": "aura",
+          "team": "AURA",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2023:esclibertadores",
@@ -29703,6 +30007,35 @@ window.HBSTV_DATABASE = {
       "tier": "S+"
     },
     {
+      "id": "2024:gblgblcup",
+      "title": "GBL | GBL Cup",
+      "year": 2024,
+      "organizer": "GBL",
+      "major": false,
+      "winners": [
+        "aura"
+      ],
+      "roster": [
+        "oskar",
+        "scr1mx",
+        "fnx",
+        "zdr",
+        "bronkz"
+      ],
+      "mvps": [],
+      "evps": [],
+      "sources": [
+        "owner-confirmed"
+      ],
+      "notes": [
+        "Campeã e elenco confirmados pelo responsável pelo site. Sem MVP e EVPs registrados pela organização.",
+        "Premiações individuais confirmadas pelo responsável pelo site."
+      ],
+      "images": [],
+      "tier": "1",
+      "mvs": []
+    },
+    {
       "id": "2024:gblstarscups2",
       "title": "GBL | STARS CUP SEASON 2",
       "year": 2024,
@@ -30230,12 +30563,14 @@ window.HBSTV_DATABASE = {
       "mvps": [],
       "evps": [],
       "sources": [
-        "top-1-teams-of-years"
+        "top-1-teams-of-years",
+        "owner-confirmed"
       ],
       "notes": [
         "Escalação campeã confirmada pelo responsável pelo site."
       ],
       "images": [],
+      "mvs": [],
       "tier": "1"
     },
     {
@@ -30343,7 +30678,7 @@ window.HBSTV_DATABASE = {
     },
     {
       "id": "2023:gscproleague",
-      "title": "GSC | Pro League",
+      "title": "GSC | Pro League Season 1",
       "year": 2023,
       "organizer": "GSC",
       "major": false,
@@ -30351,19 +30686,29 @@ window.HBSTV_DATABASE = {
         "chaos"
       ],
       "roster": [],
-      "mvps": [],
-      "evps": [],
-      "sources": [
-        "top-1-teams-of-years"
+      "mvps": [
+        "oskar"
       ],
-      "notes": [],
+      "evps": [
+        "valknut",
+        "scr1mx",
+        "alfa",
+        "gah"
+      ],
+      "sources": [
+        "owner-confirmed"
+      ],
+      "notes": [
+        "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+        "Premiações individuais confirmadas pelo responsável pelo site."
+      ],
       "images": [],
+      "mvs": [],
       "rosterReference": {
         "players": [
           "oskar",
           "scr1mx",
           "valknut",
-          "fnx",
           "noway",
           "kmx",
           "zdr",
@@ -30390,19 +30735,27 @@ window.HBSTV_DATABASE = {
         "chaos"
       ],
       "roster": [],
-      "mvps": [],
-      "evps": [],
-      "sources": [
-        "top-1-teams-of-years"
+      "mvps": [
+        "scr1mx"
       ],
-      "notes": [],
+      "evps": [
+        "oskar",
+        "alfa"
+      ],
+      "sources": [
+        "top-1-teams-of-years",
+        "owner-confirmed"
+      ],
+      "notes": [
+        "Premiações individuais confirmadas pelo responsável pelo site."
+      ],
       "images": [],
+      "mvs": [],
       "rosterReference": {
         "players": [
           "oskar",
           "scr1mx",
           "valknut",
-          "fnx",
           "noway",
           "kmx",
           "zdr",
@@ -30501,10 +30854,12 @@ window.HBSTV_DATABASE = {
       "mvps": [],
       "evps": [],
       "sources": [
-        "top-1-teams-of-years"
+        "top-1-teams-of-years",
+        "owner-confirmed"
       ],
       "notes": [],
       "images": [],
+      "mvs": [],
       "rosterReference": {
         "players": [
           "oskar",
@@ -30537,14 +30892,15 @@ window.HBSTV_DATABASE = {
         "fnx"
       ],
       "roster": [
-        "almeida",
-        "jhou",
-        "gah",
-        "misuuta",
-        "seven",
-        "ghost",
+        "fugly",
+        "scream",
+        "doge",
+        "conjure",
         "doria",
-        "raku"
+        "misuuta",
+        "almeida",
+        "seven",
+        "gah"
       ],
       "mvps": [],
       "evps": [],
@@ -30552,7 +30908,7 @@ window.HBSTV_DATABASE = {
         "owner-confirmed"
       ],
       "notes": [
-        "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site."
+        "Edição, campeão e elenco corrigidos pelo responsável pelo site."
       ],
       "images": [],
       "tier": "S"
@@ -30662,12 +31018,14 @@ window.HBSTV_DATABASE = {
         "valknut"
       ],
       "sources": [
-        "events-2023"
+        "events-2023",
+        "owner-confirmed"
       ],
       "notes": [],
       "images": [
         "assets/archive/ff729e68d2fc924cd736.png"
       ],
+      "mvs": [],
       "tier": "S"
     },
     {
@@ -30704,12 +31062,14 @@ window.HBSTV_DATABASE = {
         "scr1mx"
       ],
       "sources": [
-        "events-2023"
+        "events-2023",
+        "owner-confirmed"
       ],
       "notes": [],
       "images": [
         "assets/archive/a313da453b4194abd528.jpeg"
       ],
+      "mvs": [],
       "tier": "S"
     },
     {
@@ -30745,13 +31105,15 @@ window.HBSTV_DATABASE = {
         "valknut"
       ],
       "sources": [
-        "events-2023"
+        "events-2023",
+        "owner-confirmed"
       ],
       "notes": [],
       "images": [
         "assets/archive/0b9354ec81d126366ad7.jpeg",
         "assets/archive/67b535053e8ba3d242da.jpeg"
       ],
+      "mvs": [],
       "tier": "S+"
     },
     {
@@ -30793,6 +31155,45 @@ window.HBSTV_DATABASE = {
         "assets/archive/9ec5c170975e2b57a712.jpeg"
       ],
       "tier": "S"
+    },
+    {
+      "id": "2023:seltournoments3",
+      "title": "SEL | Tournoment Season 3",
+      "year": 2023,
+      "organizer": "SEL",
+      "major": false,
+      "winners": [
+        "sqd"
+      ],
+      "roster": [
+        "4i2o",
+        "niko",
+        "tamashi",
+        "fearly",
+        "salem",
+        "vncx",
+        "money"
+      ],
+      "mvps": [
+        "scr1mx"
+      ],
+      "evps": [
+        "oskar",
+        "tamashi",
+        "niko",
+        "valknut",
+        "noway"
+      ],
+      "sources": [
+        "owner-confirmed"
+      ],
+      "notes": [
+        "Campeã e elenco da SEL Tournoment Season 3 2023 confirmados pelo responsável pelo site.",
+        "Premiações individuais confirmadas pelo responsável pelo site."
+      ],
+      "images": [],
+      "tier": "S",
+      "mvs": []
     },
     {
       "id": "2023:tslblaststrikeleague",
@@ -30893,12 +31294,14 @@ window.HBSTV_DATABASE = {
         "vueko"
       ],
       "sources": [
-        "events-2023"
+        "events-2023",
+        "owner-confirmed"
       ],
       "notes": [],
       "images": [
         "assets/archive/de0c8a147813418538d4.jpeg"
       ],
+      "mvs": [],
       "tier": "S"
     },
     {
@@ -34120,12 +34523,13 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2023:gscproleague",
-          "title": "GSC | Pro League",
+          "title": "GSC | Pro League Season 1",
           "year": 2023,
-          "source": "top-1-teams-of-years",
+          "source": "owner-confirmed",
+          "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+          "manual": true,
           "major": false,
           "roster": [],
-          "summary": true,
           "tier": "S"
         },
         {
@@ -34673,7 +35077,8 @@ window.HBSTV_DATABASE = {
             "top-1-teams-of-years",
             "events-2023",
             "major-history",
-            "Escalação campeã confirmada pelo responsável pelo site."
+            "Escalação campeã confirmada pelo responsável pelo site.",
+            "owner-confirmed"
           ]
         },
         {
@@ -38887,6 +39292,397 @@ window.HBSTV_DATABASE = {
       "captainId": "amz"
     },
     {
+      "id": "aura",
+      "name": "AURA",
+      "aliases": [
+        "AURA"
+      ],
+      "titles": [
+        {
+          "id": "2024:bcnyallacompass",
+          "title": "BCN | YALLA COMPASS 2024",
+          "year": 2024,
+          "source": "events-2024",
+          "major": false,
+          "roster": [
+            "zeldris",
+            "Perfect",
+            "Scr1mx",
+            "Fnx",
+            "Oskar",
+            "UCH",
+            "Kmx",
+            "Valknut"
+          ],
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "YALLA",
+              "level": 2
+            },
+            {
+              "type": "heading",
+              "text": "BCN | YALLA COMPASS 2024 [TIER S]",
+              "level": 4
+            },
+            {
+              "type": "text",
+              "text": "🏅 MVP | Allysson´´zeldris´´"
+            },
+            {
+              "type": "text",
+              "text": "🏅MVS | Leonardo´´4i20´´"
+            },
+            {
+              "type": "text",
+              "text": "🎖️EVP´S"
+            },
+            {
+              "type": "text",
+              "text": "´´Paqueta´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Bonjour´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Tamashi´´"
+            },
+            {
+              "type": "text",
+              "text": "´´FNX´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Valknut´´"
+            },
+            {
+              "type": "text",
+              "text": "´´c0njure´´"
+            },
+            {
+              "type": "text",
+              "text": "´´4i20´´"
+            },
+            {
+              "type": "text",
+              "text": "´´h0pe´´"
+            },
+            {
+              "type": "text",
+              "text": "🏆CAMPEÃO [AURA]"
+            },
+            {
+              "type": "text",
+              "text": "PLAYERS"
+            },
+            {
+              "type": "text",
+              "text": "´´zeldris´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Perfect´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Scr1mx´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Fnx´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Oskar´´"
+            },
+            {
+              "type": "text",
+              "text": "´´UCH´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Kmx´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Valknut´´"
+            },
+            {
+              "type": "image",
+              "src": "assets/archive/e479b4ffe4e255c4c66a.jpg",
+              "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/Imagem%20do%20WhatsApp%20de%202024-05-05%20%C3%A0(s)%2002.30.36.jpg/:/cr=t:0%25,l:0.23%25,w:99.54%25,h:100%25/rs=w:400,h:400,cg:true",
+              "alt": ""
+            }
+          ],
+          "tier": "S"
+        },
+        {
+          "id": "2024:gznewage",
+          "title": "GAMEZONE | NEW AGE",
+          "year": 2024,
+          "source": "events-2024",
+          "major": false,
+          "roster": [
+            "OSKAR",
+            "Scr1mx",
+            "FNX",
+            "ZDR",
+            "Valknut",
+            "Bronkz",
+            "UCH",
+            "Perfect",
+            "KMX"
+          ],
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "NEW AGE (BOMB 2)",
+              "level": 2
+            },
+            {
+              "type": "heading",
+              "text": "GAMEZONE | NEW AGE [TIER S]",
+              "level": 4
+            },
+            {
+              "type": "text",
+              "text": "🏅MVP |  Eduardo ´´OSKAR´´"
+            },
+            {
+              "type": "text",
+              "text": "🎖️EVP´S"
+            },
+            {
+              "type": "text",
+              "text": "´´4I20´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Tamashi´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Helix´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Hard´´"
+            },
+            {
+              "type": "text",
+              "text": "´´ZDR´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Scr1mx´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Conjure´´"
+            },
+            {
+              "type": "text",
+              "text": "´´FNX´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Vncx´´"
+            },
+            {
+              "type": "text",
+              "text": "🏆CAMPEÃO [AURA]"
+            },
+            {
+              "type": "text",
+              "text": "PLAYERS"
+            },
+            {
+              "type": "text",
+              "text": "´´OSKAR´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Scr1mx´´"
+            },
+            {
+              "type": "text",
+              "text": "´´FNX´´"
+            },
+            {
+              "type": "text",
+              "text": "´´ZDR´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Valknut´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Bronkz´´"
+            },
+            {
+              "type": "text",
+              "text": "´´UCH´´"
+            },
+            {
+              "type": "image",
+              "src": "assets/archive/db37c192f108a6659dbc.jpeg",
+              "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-02-17%20at%2009.46.54.jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
+              "alt": ""
+            }
+          ],
+          "sourceNote": "Perfect e KMX incluídos na escalação campeã por confirmação do responsável pelo site.",
+          "manual": true,
+          "tier": "S"
+        },
+        {
+          "id": "2024:gblgblcup",
+          "title": "GBL | GBL Cup",
+          "year": 2024,
+          "source": "owner-confirmed",
+          "sourceNote": "Campeã e elenco confirmados pelo responsável pelo site. Sem MVP e EVPs registrados pela organização.",
+          "manual": true,
+          "major": false,
+          "roster": [
+            "Oskar",
+            "Scr1mx",
+            "FNX",
+            "ZDR",
+            "Bronkz"
+          ],
+          "tier": "1"
+        }
+      ],
+      "members": [
+        {
+          "id": "bronkz",
+          "name": "Bronkz",
+          "years": [
+            2024
+          ],
+          "sources": [
+            "events-2024",
+            "Campeã e elenco confirmados pelo responsável pelo site. Sem MVP e EVPs registrados pela organização."
+          ]
+        },
+        {
+          "id": "fnx",
+          "name": "Fnx",
+          "years": [
+            2024
+          ],
+          "sources": [
+            "events-2024",
+            "Campeã e elenco confirmados pelo responsável pelo site. Sem MVP e EVPs registrados pela organização."
+          ]
+        },
+        {
+          "id": "fway",
+          "name": "Fway",
+          "years": [
+            2024
+          ],
+          "sources": [
+            "Informação confirmada pelo proprietário do site."
+          ]
+        },
+        {
+          "id": "kmx",
+          "name": "Kmx",
+          "years": [
+            2024
+          ],
+          "sources": [
+            "events-2024",
+            "Perfect e KMX incluídos na escalação campeã por confirmação do responsável pelo site."
+          ]
+        },
+        {
+          "id": "oskar",
+          "name": "Oskar",
+          "years": [
+            2024
+          ],
+          "sources": [
+            "events-2024",
+            "Campeã e elenco confirmados pelo responsável pelo site. Sem MVP e EVPs registrados pela organização."
+          ]
+        },
+        {
+          "id": "perfect",
+          "name": "Perfect",
+          "years": [
+            2024
+          ],
+          "sources": [
+            "events-2024",
+            "Perfect e KMX incluídos na escalação campeã por confirmação do responsável pelo site."
+          ]
+        },
+        {
+          "id": "scr1mx",
+          "name": "Scr1mx",
+          "years": [
+            2024
+          ],
+          "sources": [
+            "events-2024",
+            "Campeã e elenco confirmados pelo responsável pelo site. Sem MVP e EVPs registrados pela organização."
+          ]
+        },
+        {
+          "id": "uch",
+          "name": "UCH",
+          "years": [
+            2024
+          ],
+          "sources": [
+            "events-2024"
+          ]
+        },
+        {
+          "id": "valknut",
+          "name": "Valknut",
+          "years": [
+            2024
+          ],
+          "sources": [
+            "events-2024"
+          ]
+        },
+        {
+          "id": "zdr",
+          "name": "ZDR",
+          "years": [
+            2024
+          ],
+          "sources": [
+            "events-2024",
+            "Campeã e elenco confirmados pelo responsável pelo site. Sem MVP e EVPs registrados pela organização."
+          ]
+        }
+      ],
+      "rankings": [
+        {
+          "year": 2024,
+          "rank": 3
+        }
+      ],
+      "logo": {
+        "src": "assets/archive/5a9d7d25ca18d5bcdb7a.jpg",
+        "crop": {
+          "x": 0.17475728155339806,
+          "y": 0.42337662337662335,
+          "w": 0.1796116504854369,
+          "h": 0.16017316017316016
+        }
+      },
+      "searchAliases": [],
+      "captainId": "oskar"
+    },
+    {
       "id": "fnx",
       "name": "FNX",
       "aliases": [
@@ -38918,18 +39714,19 @@ window.HBSTV_DATABASE = {
           "title": "LCB | Summer Championship",
           "year": 2023,
           "source": "owner-confirmed",
-          "sourceNote": "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site.",
+          "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
           "manual": true,
           "major": false,
           "roster": [
-            "Almeida",
-            "Jhou",
-            "Gah",
-            "Misuutaa",
-            "Seven",
-            "Ghost",
+            "FugLY",
+            "ScreaM",
+            "Doge",
+            "c0njure",
             "Doria",
-            "Raku"
+            "misuuta",
+            "Almeida",
+            "Seven",
+            "Gah"
           ],
           "tier": "S"
         },
@@ -38963,7 +39760,8 @@ window.HBSTV_DATABASE = {
           ],
           "sources": [
             "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site.",
-            "Elenco principal da FNX em 2023 corrigido pelo responsável pelo site."
+            "Elenco principal da FNX em 2023 corrigido pelo responsável pelo site.",
+            "owner-confirmed"
           ]
         },
         {
@@ -38973,7 +39771,8 @@ window.HBSTV_DATABASE = {
             2023
           ],
           "sources": [
-            "Elenco principal da FNX em 2023 corrigido pelo responsável pelo site."
+            "Elenco principal da FNX em 2023 corrigido pelo responsável pelo site.",
+            "owner-confirmed"
           ]
         },
         {
@@ -38984,7 +39783,8 @@ window.HBSTV_DATABASE = {
           ],
           "sources": [
             "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site.",
-            "Elenco principal da FNX em 2023 corrigido pelo responsável pelo site."
+            "Elenco principal da FNX em 2023 corrigido pelo responsável pelo site.",
+            "owner-confirmed"
           ]
         },
         {
@@ -39004,7 +39804,8 @@ window.HBSTV_DATABASE = {
             2023
           ],
           "sources": [
-            "Elenco principal da FNX em 2023 corrigido pelo responsável pelo site."
+            "Elenco principal da FNX em 2023 corrigido pelo responsável pelo site.",
+            "owner-confirmed"
           ]
         },
         {
@@ -39015,7 +39816,8 @@ window.HBSTV_DATABASE = {
           ],
           "sources": [
             "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site.",
-            "Elenco principal da FNX em 2023 corrigido pelo responsável pelo site."
+            "Elenco principal da FNX em 2023 corrigido pelo responsável pelo site.",
+            "owner-confirmed"
           ]
         },
         {
@@ -39047,7 +39849,8 @@ window.HBSTV_DATABASE = {
           ],
           "sources": [
             "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site.",
-            "Elenco principal da FNX em 2023 corrigido pelo responsável pelo site."
+            "Elenco principal da FNX em 2023 corrigido pelo responsável pelo site.",
+            "owner-confirmed"
           ]
         },
         {
@@ -39089,7 +39892,28 @@ window.HBSTV_DATABASE = {
           ],
           "sources": [
             "Títulos e elenco da FNX em 2023 confirmados pelo responsável pelo site.",
-            "Elenco principal da FNX em 2023 corrigido pelo responsável pelo site."
+            "Elenco principal da FNX em 2023 corrigido pelo responsável pelo site.",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "scream",
+          "name": "ScreaM",
+          "years": [
+            2023
+          ],
+          "sources": [
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "doge",
+          "name": "Doge",
+          "years": [
+            2023
+          ],
+          "sources": [
+            "owner-confirmed"
           ]
         }
       ],
@@ -40657,375 +41481,6 @@ window.HBSTV_DATABASE = {
         "visionary",
         "vissionary"
       ]
-    },
-    {
-      "id": "aura",
-      "name": "AURA",
-      "aliases": [
-        "AURA"
-      ],
-      "titles": [
-        {
-          "id": "2024:bcnyallacompass",
-          "title": "BCN | YALLA COMPASS 2024",
-          "year": 2024,
-          "source": "events-2024",
-          "major": false,
-          "roster": [
-            "zeldris",
-            "Perfect",
-            "Scr1mx",
-            "Fnx",
-            "Oskar",
-            "UCH",
-            "Kmx",
-            "Valknut"
-          ],
-          "blocks": [
-            {
-              "type": "heading",
-              "text": "YALLA",
-              "level": 2
-            },
-            {
-              "type": "heading",
-              "text": "BCN | YALLA COMPASS 2024 [TIER S]",
-              "level": 4
-            },
-            {
-              "type": "text",
-              "text": "🏅 MVP | Allysson´´zeldris´´"
-            },
-            {
-              "type": "text",
-              "text": "🏅MVS | Leonardo´´4i20´´"
-            },
-            {
-              "type": "text",
-              "text": "🎖️EVP´S"
-            },
-            {
-              "type": "text",
-              "text": "´´Paqueta´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Bonjour´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Tamashi´´"
-            },
-            {
-              "type": "text",
-              "text": "´´FNX´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Valknut´´"
-            },
-            {
-              "type": "text",
-              "text": "´´c0njure´´"
-            },
-            {
-              "type": "text",
-              "text": "´´4i20´´"
-            },
-            {
-              "type": "text",
-              "text": "´´h0pe´´"
-            },
-            {
-              "type": "text",
-              "text": "🏆CAMPEÃO [AURA]"
-            },
-            {
-              "type": "text",
-              "text": "PLAYERS"
-            },
-            {
-              "type": "text",
-              "text": "´´zeldris´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Perfect´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Scr1mx´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Fnx´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Oskar´´"
-            },
-            {
-              "type": "text",
-              "text": "´´UCH´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Kmx´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Valknut´´"
-            },
-            {
-              "type": "image",
-              "src": "assets/archive/e479b4ffe4e255c4c66a.jpg",
-              "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/Imagem%20do%20WhatsApp%20de%202024-05-05%20%C3%A0(s)%2002.30.36.jpg/:/cr=t:0%25,l:0.23%25,w:99.54%25,h:100%25/rs=w:400,h:400,cg:true",
-              "alt": ""
-            }
-          ],
-          "tier": "S"
-        },
-        {
-          "id": "2024:gznewage",
-          "title": "GAMEZONE | NEW AGE",
-          "year": 2024,
-          "source": "events-2024",
-          "major": false,
-          "roster": [
-            "OSKAR",
-            "Scr1mx",
-            "FNX",
-            "ZDR",
-            "Valknut",
-            "Bronkz",
-            "UCH",
-            "Perfect",
-            "KMX"
-          ],
-          "blocks": [
-            {
-              "type": "heading",
-              "text": "NEW AGE (BOMB 2)",
-              "level": 2
-            },
-            {
-              "type": "heading",
-              "text": "GAMEZONE | NEW AGE [TIER S]",
-              "level": 4
-            },
-            {
-              "type": "text",
-              "text": "🏅MVP |  Eduardo ´´OSKAR´´"
-            },
-            {
-              "type": "text",
-              "text": "🎖️EVP´S"
-            },
-            {
-              "type": "text",
-              "text": "´´4I20´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Tamashi´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Helix´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Hard´´"
-            },
-            {
-              "type": "text",
-              "text": "´´ZDR´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Scr1mx´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Conjure´´"
-            },
-            {
-              "type": "text",
-              "text": "´´FNX´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Vncx´´"
-            },
-            {
-              "type": "text",
-              "text": "🏆CAMPEÃO [AURA]"
-            },
-            {
-              "type": "text",
-              "text": "PLAYERS"
-            },
-            {
-              "type": "text",
-              "text": "´´OSKAR´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Scr1mx´´"
-            },
-            {
-              "type": "text",
-              "text": "´´FNX´´"
-            },
-            {
-              "type": "text",
-              "text": "´´ZDR´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Valknut´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Bronkz´´"
-            },
-            {
-              "type": "text",
-              "text": "´´UCH´´"
-            },
-            {
-              "type": "image",
-              "src": "assets/archive/db37c192f108a6659dbc.jpeg",
-              "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-02-17%20at%2009.46.54.jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
-              "alt": ""
-            }
-          ],
-          "sourceNote": "Perfect e KMX incluídos na escalação campeã por confirmação do responsável pelo site.",
-          "manual": true,
-          "tier": "S"
-        }
-      ],
-      "members": [
-        {
-          "id": "bronkz",
-          "name": "Bronkz",
-          "years": [
-            2024
-          ],
-          "sources": [
-            "events-2024"
-          ]
-        },
-        {
-          "id": "fnx",
-          "name": "Fnx",
-          "years": [
-            2024
-          ],
-          "sources": [
-            "events-2024"
-          ]
-        },
-        {
-          "id": "fway",
-          "name": "Fway",
-          "years": [
-            2024
-          ],
-          "sources": [
-            "Informação confirmada pelo proprietário do site."
-          ]
-        },
-        {
-          "id": "kmx",
-          "name": "Kmx",
-          "years": [
-            2024
-          ],
-          "sources": [
-            "events-2024",
-            "Perfect e KMX incluídos na escalação campeã por confirmação do responsável pelo site."
-          ]
-        },
-        {
-          "id": "oskar",
-          "name": "Oskar",
-          "years": [
-            2024
-          ],
-          "sources": [
-            "events-2024"
-          ]
-        },
-        {
-          "id": "perfect",
-          "name": "Perfect",
-          "years": [
-            2024
-          ],
-          "sources": [
-            "events-2024",
-            "Perfect e KMX incluídos na escalação campeã por confirmação do responsável pelo site."
-          ]
-        },
-        {
-          "id": "scr1mx",
-          "name": "Scr1mx",
-          "years": [
-            2024
-          ],
-          "sources": [
-            "events-2024"
-          ]
-        },
-        {
-          "id": "uch",
-          "name": "UCH",
-          "years": [
-            2024
-          ],
-          "sources": [
-            "events-2024"
-          ]
-        },
-        {
-          "id": "valknut",
-          "name": "Valknut",
-          "years": [
-            2024
-          ],
-          "sources": [
-            "events-2024"
-          ]
-        },
-        {
-          "id": "zdr",
-          "name": "ZDR",
-          "years": [
-            2024
-          ],
-          "sources": [
-            "events-2024"
-          ]
-        }
-      ],
-      "rankings": [
-        {
-          "year": 2024,
-          "rank": 3
-        }
-      ],
-      "logo": {
-        "src": "assets/archive/5a9d7d25ca18d5bcdb7a.jpg",
-        "crop": {
-          "x": 0.17475728155339806,
-          "y": 0.42337662337662335,
-          "w": 0.1796116504854369,
-          "h": 0.16017316017316016
-        }
-      },
-      "searchAliases": [],
-      "captainId": "oskar"
     },
     {
       "id": "csl",
@@ -47628,6 +48083,108 @@ window.HBSTV_DATABASE = {
       },
       "searchAliases": [],
       "captainId": "4kkp"
+    },
+    {
+      "id": "sqd",
+      "name": "SQD",
+      "aliases": [
+        "SQD"
+      ],
+      "titles": [
+        {
+          "id": "2023:seltournoments3",
+          "title": "SEL | Tournoment Season 3",
+          "year": 2023,
+          "source": "owner-confirmed",
+          "sourceNote": "Campeã e elenco da SEL Tournoment Season 3 2023 confirmados pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": [
+            "4i20",
+            "NIKO",
+            "Tamashi",
+            "Fearly",
+            "Salem",
+            "VNCX",
+            "Money"
+          ],
+          "tier": "S"
+        }
+      ],
+      "members": [
+        {
+          "id": "4i2o",
+          "name": "4i20",
+          "years": [
+            2023
+          ],
+          "sources": [
+            "Campeã e elenco da SEL Tournoment Season 3 2023 confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "fearly",
+          "name": "Fearly",
+          "years": [
+            2023
+          ],
+          "sources": [
+            "Campeã e elenco da SEL Tournoment Season 3 2023 confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "money",
+          "name": "Money",
+          "years": [
+            2023
+          ],
+          "sources": [
+            "Campeã e elenco da SEL Tournoment Season 3 2023 confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "niko",
+          "name": "NIKO",
+          "years": [
+            2023
+          ],
+          "sources": [
+            "Campeã e elenco da SEL Tournoment Season 3 2023 confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "salem",
+          "name": "Salem",
+          "years": [
+            2023
+          ],
+          "sources": [
+            "Campeã e elenco da SEL Tournoment Season 3 2023 confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "tamashi",
+          "name": "Tamashi",
+          "years": [
+            2023
+          ],
+          "sources": [
+            "Campeã e elenco da SEL Tournoment Season 3 2023 confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "vncx",
+          "name": "VNCX",
+          "years": [
+            2023
+          ],
+          "sources": [
+            "Campeã e elenco da SEL Tournoment Season 3 2023 confirmados pelo responsável pelo site."
+          ]
+        }
+      ],
+      "rankings": [],
+      "searchAliases": []
     },
     {
       "id": "stompatopteam",
