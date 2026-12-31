@@ -170,4 +170,15 @@ for (const id of ['crazyshadows', 'crazyshadows2019']) {
     member(csr, 'Whartog', title.year, 'owner-confirmed');
   }
 }
+
+const cslBase=teams.get('csl');
+for(const config of [
+ {id:'csl',year:2021,captain:'Guh',roster:['Guh','Gah','c0njure','ScreaM','SharP','ry0ta','Fugly','Ezeq','Felpera','Jigsaw']},
+ {id:'csl2024',year:2024,captain:'4i20',roster:['4i20','Aspen','Amber','h0pe','Neguin','Shiver']}
+]){
+ const t={...cslBase,id:config.id,name:'CSL '+config.year,aliases:['CSL','CSL '+config.year],searchAliases:['csl','csl'+config.year],titles:cslBase.titles.filter(r=>r.year===config.year),rankings:cslBase.rankings.filter(r=>r.year===config.year),members:[],seasonLineup:{year:config.year,players:config.roster},captainId:nickKey(config.captain),iglId:nickKey(config.captain)};
+ for(const name of config.roster)member(t,name,config.year,'owner-confirmed');
+ teams.set(t.id,t);
+}
+
 const list=[...teams.values()].sort((a,b)=>b.titles.length-a.titles.length||a.name.localeCompare(b.name));fs.writeFileSync('dist/team-profiles-data.js','window.HBSTV_TEAMS = '+JSON.stringify(list,null,2)+';\n');console.log(JSON.stringify({teams:list.length,titles:list.reduce((s,t)=>s+t.titles.length,0),memberships:list.reduce((s,t)=>s+t.members.length,0),championshipsWithRoster:list.flatMap(t=>t.titles).filter(r=>r.roster.length).length}));

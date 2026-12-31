@@ -178,8 +178,8 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
-          "id": "csl",
-          "name": "CSL",
+          "id": "csl2024",
+          "name": "CSL 2024",
           "years": [
             2024
           ]
@@ -336,8 +336,8 @@ window.HBSTV_PLAYER_INDEX = {
           "id": "2024:bsgchallengersprotour",
           "title": "BS:G | CHALLENGERS PRO TOUR [TIER S]",
           "year": 2024,
-          "teamId": "csl",
-          "team": "CSL",
+          "teamId": "csl2024",
+          "team": "CSL 2024",
           "major": false,
           "source": "events-2024"
         },
@@ -1486,15 +1486,15 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
-          "id": "csl",
-          "name": "CSL",
+          "id": "fenix",
+          "name": "FENIX",
           "years": [
             2024
           ]
         },
         {
-          "id": "fenix",
-          "name": "FENIX",
+          "id": "csl2024",
+          "name": "CSL 2024",
           "years": [
             2024
           ]
@@ -1527,15 +1527,6 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "events-2024"
         },
         {
-          "id": "2024:bsgchallengersprotour",
-          "title": "BS:G | CHALLENGERS PRO TOUR [TIER S]",
-          "year": 2024,
-          "teamId": "csl",
-          "team": "CSL",
-          "major": false,
-          "source": "events-2024"
-        },
-        {
           "id": "2024:gblstarscups2",
           "title": "GBL | STARS CUP SEASON 2 [TIER S]",
           "year": 2024,
@@ -1550,6 +1541,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2024,
           "teamId": "fenix",
           "team": "FENIX",
+          "major": false,
+          "source": "events-2024"
+        },
+        {
+          "id": "2024:bsgchallengersprotour",
+          "title": "BS:G | CHALLENGERS PRO TOUR [TIER S]",
+          "year": 2024,
+          "teamId": "csl2024",
+          "team": "CSL 2024",
           "major": false,
           "source": "events-2024"
         },
@@ -1994,8 +1994,8 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "teams": [
         {
-          "id": "csl",
-          "name": "CSL",
+          "id": "csl2024",
+          "name": "CSL 2024",
           "years": [
             2024
           ]
@@ -2006,8 +2006,8 @@ window.HBSTV_PLAYER_INDEX = {
           "id": "2024:bsgchallengersprotour",
           "title": "BS:G | CHALLENGERS PRO TOUR [TIER S]",
           "year": 2024,
-          "teamId": "csl",
-          "team": "CSL",
+          "teamId": "csl2024",
+          "team": "CSL 2024",
           "major": false,
           "source": "events-2024"
         }
@@ -3241,15 +3241,15 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
-          "id": "csl",
-          "name": "CSL",
+          "id": "teaminfinity",
+          "name": "Team Infinity",
           "years": [
             2021
           ]
         },
         {
-          "id": "teaminfinity",
-          "name": "Team Infinity",
+          "id": "csl",
+          "name": "CSL 2021",
           "years": [
             2021
           ]
@@ -3449,15 +3449,6 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2021:suvohloftuscups3",
-          "title": "SuvoH | Loftus Cup Season 2",
-          "year": 2021,
-          "teamId": "csl",
-          "team": "CSL",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "major:007759b02a7d7543b0a1",
           "title": "SUVOH | MAJOR",
           "year": 2021,
@@ -3465,6 +3456,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "Team Infinity",
           "major": true,
           "source": "major-history"
+        },
+        {
+          "id": "2021:suvohloftuscups3",
+          "title": "SuvoH | Loftus Cup Season 2",
+          "year": 2021,
+          "teamId": "csl",
+          "team": "CSL 2021",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2020:tslmundial",
@@ -5335,8 +5335,7 @@ window.HBSTV_PLAYER_INDEX = {
         "Ezeq",
         "EZEQUIEL",
         "NIFTY",
-        "Ezequiel",
-        "AnotheR"
+        "Ezequiel"
       ],
       "realNames": [
         "Ezequiel"
@@ -5367,6 +5366,13 @@ window.HBSTV_PLAYER_INDEX = {
         {
           "id": "gt2021",
           "name": "GT 2021",
+          "years": [
+            2021
+          ]
+        },
+        {
+          "id": "csl",
+          "name": "CSL 2021",
           "years": [
             2021
           ]
@@ -5442,6 +5448,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2021,
           "teamId": "luvv",
           "team": "LUVV",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2021:suvohloftuscups3",
+          "title": "SuvoH | Loftus Cup Season 2",
+          "year": 2021,
+          "teamId": "csl",
+          "team": "CSL 2021",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -5742,7 +5757,7 @@ window.HBSTV_PLAYER_INDEX = {
         },
         {
           "id": "csl",
-          "name": "CSL",
+          "name": "CSL 2021",
           "years": [
             2021
           ]
@@ -5799,7 +5814,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "SuvoH | Loftus Cup Season 2",
           "year": 2021,
           "teamId": "csl",
-          "team": "CSL",
+          "team": "CSL 2021",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -6495,6 +6510,13 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "csl",
+          "name": "CSL 2021",
+          "years": [
+            2021
+          ]
+        },
+        {
           "id": "pentaesports",
           "name": "PENTA eSports",
           "years": [
@@ -6790,7 +6812,7 @@ window.HBSTV_PLAYER_INDEX = {
         },
         {
           "id": "csl",
-          "name": "CSL",
+          "name": "CSL 2021",
           "years": [
             2021
           ]
@@ -6953,7 +6975,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "SuvoH | Loftus Cup Season 2",
           "year": 2021,
           "teamId": "csl",
-          "team": "CSL",
+          "team": "CSL 2021",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -7161,6 +7183,28 @@ window.HBSTV_PLAYER_INDEX = {
       "awards": []
     },
     {
+      "id": "guh",
+      "name": "Guh",
+      "aliases": [
+        "Guh"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "csl",
+          "name": "CSL 2021",
+          "years": [
+            2021
+          ]
+        }
+      ],
+      "titles": [],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
       "id": "guiofc",
       "name": "GuiOFC",
       "aliases": [
@@ -7226,8 +7270,8 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
-          "id": "csl",
-          "name": "CSL",
+          "id": "csl2024",
+          "name": "CSL 2024",
           "years": [
             2024
           ]
@@ -7265,8 +7309,8 @@ window.HBSTV_PLAYER_INDEX = {
           "id": "2024:bsgchallengersprotour",
           "title": "BS:G | CHALLENGERS PRO TOUR [TIER S]",
           "year": 2024,
-          "teamId": "csl",
-          "team": "CSL",
+          "teamId": "csl2024",
+          "team": "CSL 2024",
           "major": false,
           "source": "events-2024"
         }
@@ -9061,7 +9105,7 @@ window.HBSTV_PLAYER_INDEX = {
         },
         {
           "id": "csl",
-          "name": "CSL",
+          "name": "CSL 2021",
           "years": [
             2021
           ]
@@ -9107,7 +9151,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "SuvoH | Loftus Cup Season 2",
           "year": 2021,
           "teamId": "csl",
-          "team": "CSL",
+          "team": "CSL 2021",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -11533,8 +11577,8 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
-          "id": "csl",
-          "name": "CSL",
+          "id": "csl2024",
+          "name": "CSL 2024",
           "years": [
             2024
           ]
@@ -11572,8 +11616,8 @@ window.HBSTV_PLAYER_INDEX = {
           "id": "2024:bsgchallengersprotour",
           "title": "BS:G | CHALLENGERS PRO TOUR [TIER S]",
           "year": 2024,
-          "teamId": "csl",
-          "team": "CSL",
+          "teamId": "csl2024",
+          "team": "CSL 2024",
           "major": false,
           "source": "events-2024"
         }
@@ -14707,8 +14751,8 @@ window.HBSTV_PLAYER_INDEX = {
       "name": "ry0ta",
       "aliases": [
         "ry0ta",
-        "ryota",
         "RyOta",
+        "ryota",
         "Ryota",
         "RYOTA",
         "Ry0ta"
@@ -14731,15 +14775,15 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
-          "id": "csl",
-          "name": "CSL",
+          "id": "teaminfinity",
+          "name": "Team Infinity",
           "years": [
             2021
           ]
         },
         {
-          "id": "teaminfinity",
-          "name": "Team Infinity",
+          "id": "csl",
+          "name": "CSL 2021",
           "years": [
             2021
           ]
@@ -14841,15 +14885,6 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2021:suvohloftuscups3",
-          "title": "SuvoH | Loftus Cup Season 2",
-          "year": 2021,
-          "teamId": "csl",
-          "team": "CSL",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "major:007759b02a7d7543b0a1",
           "title": "SUVOH | MAJOR",
           "year": 2021,
@@ -14857,6 +14892,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "Team Infinity",
           "major": true,
           "source": "major-history"
+        },
+        {
+          "id": "2021:suvohloftuscups3",
+          "title": "SuvoH | Loftus Cup Season 2",
+          "year": 2021,
+          "teamId": "csl",
+          "team": "CSL 2021",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2021:mundial",
@@ -15896,6 +15940,13 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "csl",
+          "name": "CSL 2021",
+          "years": [
+            2021
+          ]
+        },
+        {
           "id": "selecaobr2020",
           "name": "SELEÇÃO BR 2020",
           "years": [
@@ -16429,7 +16480,7 @@ window.HBSTV_PLAYER_INDEX = {
         },
         {
           "id": "csl",
-          "name": "CSL",
+          "name": "CSL 2021",
           "years": [
             2021
           ]
@@ -16507,7 +16558,7 @@ window.HBSTV_PLAYER_INDEX = {
           "title": "SuvoH | Loftus Cup Season 2",
           "year": 2021,
           "teamId": "csl",
-          "team": "CSL",
+          "team": "CSL 2021",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -16877,8 +16928,8 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
-          "id": "csl",
-          "name": "CSL",
+          "id": "csl2024",
+          "name": "CSL 2024",
           "years": [
             2024
           ]
@@ -16898,8 +16949,8 @@ window.HBSTV_PLAYER_INDEX = {
           "id": "2024:bsgchallengersprotour",
           "title": "BS:G | CHALLENGERS PRO TOUR [TIER S]",
           "year": 2024,
-          "teamId": "csl",
-          "team": "CSL",
+          "teamId": "csl2024",
+          "team": "CSL 2024",
           "major": false,
           "source": "events-2024"
         }

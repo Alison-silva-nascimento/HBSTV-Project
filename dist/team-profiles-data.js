@@ -6996,254 +6996,6 @@ window.HBSTV_TEAMS = [
     ]
   },
   {
-    "id": "csl",
-    "name": "CSL",
-    "aliases": [
-      "CSL"
-    ],
-    "titles": [
-      {
-        "id": "2024:bsgchallengersprotour",
-        "title": "BS:G | CHALLENGERS PRO TOUR [TIER S]",
-        "year": 2024,
-        "source": "events-2024",
-        "major": false,
-        "roster": [
-          "Amber",
-          "Shiver",
-          "Aspen",
-          "4i20",
-          "h0pe",
-          "Neguin"
-        ],
-        "blocks": [
-          {
-            "type": "heading",
-            "text": "CHALLENGERS PRO TOUR",
-            "level": 2
-          },
-          {
-            "type": "heading",
-            "text": "BS:G | CHALLENGERS PRO TOUR [TIER S]",
-            "level": 4
-          },
-          {
-            "type": "text",
-            "text": "🏅MVP | Leonardo´´4i20´´"
-          },
-          {
-            "type": "text",
-            "text": "🎖️ EVP´S"
-          },
-          {
-            "type": "text",
-            "text": "´´Invoke´´"
-          },
-          {
-            "type": "text",
-            "text": "´´h0pe´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Amber´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Mistery´´"
-          },
-          {
-            "type": "text",
-            "text": "🏆CAMPEÃO [CSL]"
-          },
-          {
-            "type": "text",
-            "text": "PLAYERS"
-          },
-          {
-            "type": "text",
-            "text": "´´Amber´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Shiver´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Aspen´´"
-          },
-          {
-            "type": "text",
-            "text": "´´4i20´´"
-          },
-          {
-            "type": "text",
-            "text": "´´h0pe´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Neguin´´"
-          },
-          {
-            "type": "image",
-            "src": "assets/archive/a460df15824f347cf65c.jpeg",
-            "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-10-14%20at%2011.17.48.jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
-            "alt": ""
-          }
-        ]
-      },
-      {
-        "id": "2021:suvohloftuscups3",
-        "title": "SuvoH | Loftus Cup Season 2",
-        "year": 2021,
-        "source": "owner-confirmed",
-        "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
-        "manual": true,
-        "major": false,
-        "roster": [
-          "c0njure",
-          "ryota",
-          "Jigsaw",
-          "Felpera",
-          "SharP",
-          "Gah"
-        ]
-      }
-    ],
-    "members": [
-      {
-        "id": "4i2o",
-        "name": "4i20",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "events-2024"
-        ]
-      },
-      {
-        "id": "amber",
-        "name": "Amber",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "events-2024"
-        ]
-      },
-      {
-        "id": "aspen",
-        "name": "Aspen",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "events-2024"
-        ]
-      },
-      {
-        "id": "hope",
-        "name": "h0pe",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "events-2024"
-        ]
-      },
-      {
-        "id": "neguin",
-        "name": "Neguin",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "events-2024"
-        ]
-      },
-      {
-        "id": "shiver",
-        "name": "Shiver",
-        "years": [
-          2024
-        ],
-        "sources": [
-          "events-2024"
-        ]
-      },
-      {
-        "id": "conjure",
-        "name": "c0njure",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "ryota",
-        "name": "ry0ta",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "jigsaw",
-        "name": "Jigsaw",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "felpera",
-        "name": "Felpera",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "sharp",
-        "name": "SharP",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "gah",
-        "name": "Gah",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "owner-confirmed"
-        ]
-      }
-    ],
-    "rankings": [],
-    "searchAliases": [],
-    "logo": {
-      "src": "assets/csl-logo.png",
-      "crop": {
-        "x": 0,
-        "y": 0,
-        "w": 1,
-        "h": 1
-      }
-    }
-  },
-  {
     "id": "crazyshadows",
     "name": "CSR 2018",
     "aliases": [
@@ -11077,6 +10829,355 @@ window.HBSTV_TEAMS = [
     ],
     "rankings": [],
     "searchAliases": []
+  },
+  {
+    "id": "csl",
+    "name": "CSL 2021",
+    "aliases": [
+      "CSL",
+      "CSL 2021"
+    ],
+    "titles": [
+      {
+        "id": "2021:suvohloftuscups3",
+        "title": "SuvoH | Loftus Cup Season 2",
+        "year": 2021,
+        "source": "owner-confirmed",
+        "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "c0njure",
+          "ryota",
+          "Jigsaw",
+          "Felpera",
+          "SharP",
+          "Gah",
+          "Ezeq"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "id": "guh",
+        "name": "Guh",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "gah",
+        "name": "Gah",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "conjure",
+        "name": "c0njure",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "scream",
+        "name": "ScreaM",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "sharp",
+        "name": "SharP",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "ryota",
+        "name": "ry0ta",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "fugly",
+        "name": "Fugly",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "ezeq",
+        "name": "Ezeq",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "felpera",
+        "name": "Felpera",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "jigsaw",
+        "name": "Jigsaw",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      }
+    ],
+    "rankings": [],
+    "searchAliases": [
+      "csl",
+      "csl2021"
+    ],
+    "logo": {
+      "src": "assets/csl-logo.png",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      }
+    },
+    "seasonLineup": {
+      "year": 2021,
+      "players": [
+        "Guh",
+        "Gah",
+        "c0njure",
+        "ScreaM",
+        "SharP",
+        "ry0ta",
+        "Fugly",
+        "Ezeq",
+        "Felpera",
+        "Jigsaw"
+      ]
+    },
+    "captainId": "guh",
+    "iglId": "guh"
+  },
+  {
+    "id": "csl2024",
+    "name": "CSL 2024",
+    "aliases": [
+      "CSL",
+      "CSL 2024"
+    ],
+    "titles": [
+      {
+        "id": "2024:bsgchallengersprotour",
+        "title": "BS:G | CHALLENGERS PRO TOUR [TIER S]",
+        "year": 2024,
+        "source": "events-2024",
+        "major": false,
+        "roster": [
+          "Amber",
+          "Shiver",
+          "Aspen",
+          "4i20",
+          "h0pe",
+          "Neguin"
+        ],
+        "blocks": [
+          {
+            "type": "heading",
+            "text": "CHALLENGERS PRO TOUR",
+            "level": 2
+          },
+          {
+            "type": "heading",
+            "text": "BS:G | CHALLENGERS PRO TOUR [TIER S]",
+            "level": 4
+          },
+          {
+            "type": "text",
+            "text": "🏅MVP | Leonardo´´4i20´´"
+          },
+          {
+            "type": "text",
+            "text": "🎖️ EVP´S"
+          },
+          {
+            "type": "text",
+            "text": "´´Invoke´´"
+          },
+          {
+            "type": "text",
+            "text": "´´h0pe´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Amber´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Mistery´´"
+          },
+          {
+            "type": "text",
+            "text": "🏆CAMPEÃO [CSL]"
+          },
+          {
+            "type": "text",
+            "text": "PLAYERS"
+          },
+          {
+            "type": "text",
+            "text": "´´Amber´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Shiver´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Aspen´´"
+          },
+          {
+            "type": "text",
+            "text": "´´4i20´´"
+          },
+          {
+            "type": "text",
+            "text": "´´h0pe´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Neguin´´"
+          },
+          {
+            "type": "image",
+            "src": "assets/archive/a460df15824f347cf65c.jpeg",
+            "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-10-14%20at%2011.17.48.jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
+            "alt": ""
+          }
+        ]
+      }
+    ],
+    "members": [
+      {
+        "id": "4i2o",
+        "name": "4i20",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "aspen",
+        "name": "Aspen",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "amber",
+        "name": "Amber",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "hope",
+        "name": "h0pe",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "neguin",
+        "name": "Neguin",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "shiver",
+        "name": "Shiver",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      }
+    ],
+    "rankings": [],
+    "searchAliases": [
+      "csl",
+      "csl2024"
+    ],
+    "logo": {
+      "src": "assets/csl-logo.png",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      }
+    },
+    "seasonLineup": {
+      "year": 2024,
+      "players": [
+        "4i20",
+        "Aspen",
+        "Amber",
+        "h0pe",
+        "Neguin",
+        "Shiver"
+      ]
+    },
+    "captainId": "4i2o",
+    "iglId": "4i2o"
   },
   {
     "id": "crazyshadows2019",
