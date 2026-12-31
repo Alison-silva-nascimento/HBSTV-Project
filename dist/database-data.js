@@ -6650,6 +6650,13 @@ window.HBSTV_DATABASE = {
           "years": [
             2020
           ]
+        },
+        {
+          "id": "vanguardelite",
+          "name": "VANGUARD ELITE",
+          "years": [
+            2020
+          ]
         }
       ],
       "titles": [
@@ -6661,6 +6668,15 @@ window.HBSTV_DATABASE = {
           "team": "AST 2020",
           "major": true,
           "source": "major-history"
+        },
+        {
+          "id": "2020:gsetuescup",
+          "title": "GSE | TUES Season 3",
+          "year": 2020,
+          "teamId": "vanguardelite",
+          "team": "VANGUARD ELITE",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -7037,7 +7053,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2021:suvohloftuscups2",
-          "title": "SUVOH | LOFTUS CUP S2",
+          "title": "SuvoH | Lotus Cup",
           "year": 2021,
           "teamId": "luvv",
           "team": "LUVV",
@@ -7096,7 +7112,7 @@ window.HBSTV_DATABASE = {
       "historicalTitles": [
         {
           "id": "2021:suvohloftuscups2",
-          "title": "SUVOH | LOFTUS CUP S2",
+          "title": "SuvoH | Lotus Cup",
           "year": 2021,
           "organizer": "SUVOH",
           "major": false,
@@ -7569,7 +7585,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2021:suvohloftuscups2",
-          "title": "SUVOH | LOFTUS CUP S2",
+          "title": "SuvoH | Lotus Cup",
           "year": 2021,
           "teamId": "luvv",
           "team": "LUVV",
@@ -8156,8 +8172,8 @@ window.HBSTV_DATABASE = {
       "name": "FooXy",
       "aliases": [
         "FooXy",
-        "FOOXY",
-        "Fooxy"
+        "Fooxy",
+        "FOOXY"
       ],
       "realNames": [],
       "teams": [
@@ -8166,6 +8182,13 @@ window.HBSTV_DATABASE = {
           "name": "G3X",
           "years": [
             2023
+          ]
+        },
+        {
+          "id": "vanguardelite",
+          "name": "VANGUARD ELITE",
+          "years": [
+            2020
           ]
         },
         {
@@ -8190,6 +8213,15 @@ window.HBSTV_DATABASE = {
           "year": 2023,
           "teamId": "g3x",
           "team": "G3X",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:gsetuescup",
+          "title": "GSE | TUES Season 3",
+          "year": 2020,
+          "teamId": "vanguardelite",
+          "team": "VANGUARD ELITE",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -8423,13 +8455,6 @@ window.HBSTV_DATABASE = {
         {
           "id": "2020:gseproleague",
           "title": "GSE | Pro League Season 3",
-          "year": 2020,
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2020:gsetuescup",
-          "title": "GSE | TUES Season 3",
           "year": 2020,
           "major": false,
           "source": "owner-confirmed"
@@ -10391,7 +10416,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2021:suvohloftuscups2",
-          "title": "SUVOH | LOFTUS CUP S2",
+          "title": "SuvoH | Lotus Cup",
           "year": 2021,
           "teamId": "luvv",
           "team": "LUVV",
@@ -13876,7 +13901,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2021:suvohloftuscups2",
-          "title": "SUVOH | LOFTUS CUP S2",
+          "title": "SuvoH | Lotus Cup",
           "year": 2021,
           "teamId": "luvv",
           "team": "LUVV",
@@ -15084,13 +15109,6 @@ window.HBSTV_DATABASE = {
       ],
       "mvps": [],
       "evps": [
-        {
-          "id": "2020:gsetuescup",
-          "title": "GSE | TUES Season 3",
-          "year": 2020,
-          "major": false,
-          "source": "owner-confirmed"
-        },
         {
           "id": "2020:mawares",
           "title": "MAWARE | Season ONE",
@@ -16471,13 +16489,6 @@ window.HBSTV_DATABASE = {
         {
           "id": "2020:gsetour",
           "title": "GSE | Tour III",
-          "year": 2020,
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2020:gsetuescup",
-          "title": "GSE | TUES Season 3",
           "year": 2020,
           "major": false,
           "source": "owner-confirmed"
@@ -18560,7 +18571,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2021:suvohloftuscups2",
-          "title": "SUVOH | LOFTUS CUP S2",
+          "title": "SuvoH | Lotus Cup",
           "year": 2021,
           "teamId": "luvv",
           "team": "LUVV",
@@ -19231,7 +19242,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2021:suvohloftuscups2",
-          "title": "SUVOH | LOFTUS CUP S2",
+          "title": "SuvoH | Lotus Cup",
           "year": 2021,
           "teamId": "luvv",
           "team": "LUVV",
@@ -19523,13 +19534,6 @@ window.HBSTV_DATABASE = {
         {
           "id": "2020:gsetour",
           "title": "GSE | Tour III",
-          "year": 2020,
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2020:gsetuescup",
-          "title": "GSE | TUES Season 3",
           "year": 2020,
           "major": false,
           "source": "owner-confirmed"
@@ -21042,13 +21046,6 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2020:gsetuescup",
-          "title": "GSE | TUES Season 3",
-          "year": 2020,
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "2020:mawares",
           "title": "MAWARE | Season ONE",
           "year": 2020,
@@ -21686,13 +21683,6 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
-          "id": "vanguardelite",
-          "name": "VANGUARD ELITE",
-          "years": [
-            2020
-          ]
-        },
-        {
           "id": "pentaesports",
           "name": "PENTA eSports",
           "years": [
@@ -21739,7 +21729,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2021:suvohloftuscups2",
-          "title": "SUVOH | LOFTUS CUP S2",
+          "title": "SuvoH | Lotus Cup",
           "year": 2021,
           "teamId": "luvv",
           "team": "LUVV",
@@ -21752,15 +21742,6 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "teamId": "pentaesports",
           "team": "PENTA eSports",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2020:gsetuescup",
-          "title": "GSE | TUES Season 3",
-          "year": 2020,
-          "teamId": "vanguardelite",
-          "team": "VANGUARD ELITE",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -21831,13 +21812,6 @@ window.HBSTV_DATABASE = {
         {
           "id": "2020:gsetour",
           "title": "GSE | Tour III",
-          "year": 2020,
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2020:gsetuescup",
-          "title": "GSE | TUES Season 3",
           "year": 2020,
           "major": false,
           "source": "owner-confirmed"
@@ -23586,7 +23560,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2021:suvohloftuscups2",
-          "title": "SUVOH | LOFTUS CUP S2",
+          "title": "SuvoH | Lotus Cup",
           "year": 2021,
           "teamId": "luvv",
           "team": "LUVV",
@@ -26903,7 +26877,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2021:suvohloftuscups2",
-          "title": "SUVOH | LOFTUS CUP S2",
+          "title": "SuvoH | Lotus Cup",
           "year": 2021,
           "teamId": "luvv",
           "team": "LUVV",
@@ -31744,37 +31718,6 @@ window.HBSTV_DATABASE = {
       "tier": "1"
     },
     {
-      "id": "2021:suvohloftuscups2",
-      "title": "SUVOH | LOFTUS CUP S2",
-      "year": 2021,
-      "organizer": "SUVOH",
-      "major": false,
-      "winners": [
-        "luvv"
-      ],
-      "roster": [
-        "rn",
-        "mary",
-        "felpera",
-        "roggers",
-        "whezz",
-        "sharp",
-        "helix",
-        "surf",
-        "ezeq"
-      ],
-      "mvps": [],
-      "evps": [],
-      "sources": [
-        "owner-confirmed"
-      ],
-      "notes": [
-        "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site."
-      ],
-      "images": [],
-      "tier": "S"
-    },
-    {
       "id": "2021:suvohloftuscups3",
       "title": "SUVOH | LOFTUS CUP S3",
       "year": 2021,
@@ -31804,6 +31747,37 @@ window.HBSTV_DATABASE = {
       "images": [],
       "mvs": [],
       "tier": "S"
+    },
+    {
+      "id": "2021:suvohloftuscups2",
+      "title": "SuvoH | Lotus Cup",
+      "year": 2021,
+      "organizer": "SUVOH",
+      "major": false,
+      "winners": [
+        "luvv"
+      ],
+      "roster": [
+        "rn",
+        "mary",
+        "felpera",
+        "roggers",
+        "whezz",
+        "sharp",
+        "helix",
+        "surf",
+        "ezeq"
+      ],
+      "mvps": [],
+      "evps": [],
+      "sources": [
+        "owner-confirmed"
+      ],
+      "notes": [
+        "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site."
+      ],
+      "images": [],
+      "tier": "1"
     },
     {
       "id": "major:007759b02a7d7543b0a1",
@@ -32390,21 +32364,14 @@ window.HBSTV_DATABASE = {
       ],
       "roster": [
         "ryota",
-        "sharp",
         "oskar",
+        "force",
+        "enfer",
         "zenk",
-        "force"
+        "fooxy"
       ],
-      "mvps": [
-        "ryota"
-      ],
-      "evps": [
-        "sharp",
-        "oskar",
-        "scream",
-        "nescau",
-        "force"
-      ],
+      "mvps": [],
+      "evps": [],
       "sources": [
         "owner-confirmed"
       ],
@@ -32413,6 +32380,7 @@ window.HBSTV_DATABASE = {
         "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
+      "awardsUnreported": true,
       "mvs": [],
       "tier": "S"
     },
@@ -37478,7 +37446,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2021:suvohloftuscups2",
-          "title": "SUVOH | LOFTUS CUP S2",
+          "title": "SuvoH | Lotus Cup",
           "year": 2021,
           "source": "owner-confirmed",
           "sourceNote": "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site.",
@@ -37495,7 +37463,7 @@ window.HBSTV_DATABASE = {
             "Surf",
             "Ezeq"
           ],
-          "tier": "S"
+          "tier": "1"
         }
       ],
       "members": [
@@ -48453,15 +48421,36 @@ window.HBSTV_DATABASE = {
           "major": false,
           "roster": [
             "Ryota",
-            "SharP",
             "Oskar",
+            "Force",
+            "Enfer",
             "ZenK",
-            "Force"
+            "Fooxy"
           ],
           "tier": "S"
         }
       ],
       "members": [
+        {
+          "id": "enfer",
+          "name": "Enfer",
+          "years": [
+            2020
+          ],
+          "sources": [
+            "Campeã e elenco confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "fooxy",
+          "name": "Fooxy",
+          "years": [
+            2020
+          ],
+          "sources": [
+            "Campeã e elenco confirmados pelo responsável pelo site."
+          ]
+        },
         {
           "id": "force",
           "name": "Force",
@@ -48485,16 +48474,6 @@ window.HBSTV_DATABASE = {
         {
           "id": "ryota",
           "name": "ry0ta",
-          "years": [
-            2020
-          ],
-          "sources": [
-            "Campeã e elenco confirmados pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "sharp",
-          "name": "SharP",
           "years": [
             2020
           ],

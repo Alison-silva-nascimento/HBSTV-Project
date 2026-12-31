@@ -7,8 +7,8 @@ Os elencos de XMS Masters 2023 e LCB Masters Season 2 2021 foram confirmados.
 | Tier | Fichas |
 | --- | ---: |
 | S+ | 16 |
-| S | 96 |
-| 1 | 21 |
+| S | 95 |
+| 1 | 22 |
 | 2 | 8 |
 
 ## 2017
@@ -101,7 +101,7 @@ Os elencos de XMS Masters 2023 e LCB Masters Season 2 2021 foram confirmados.
 | LHA \| Mundial 2021 | SELEÇÃO BR 2021 | Tier S | `2021:mundial` |
 | PNL \| Peninsula Cup | NTC | Tier 1 | `2021:pnlpeninsulacup` |
 | RISE LEADERS \| SEASON ONE | LUVV | Tier 1 | `2021:riseleaderssone` |
-| SUVOH \| LOFTUS CUP S2 | LUVV | Tier S | `2021:suvohloftuscups2` |
+| SuvoH \| Lotus Cup | LUVV | Tier 1 | `2021:suvohloftuscups2` |
 | SUVOH \| LOFTUS CUP S3 | CSL | Tier S | `2021:suvohloftuscups3` |
 | SUVOH \| MAJOR | Team Infinity | Tier S+ | `major:007759b02a7d7543b0a1` |
 | TSL \| MAJOR | GT 2021 | Tier S+ | `major:86ed67893904be137a59` |

@@ -17,6 +17,7 @@ for (const row of confirmedTournaments) {
   const e = existing || event({ id: row.id, title: row.title, year: row.year });
   if (row.title) e.title = row.title;
   if (row.final) e.notes.push('Final: ' + row.final);
+  if (row.awardsUnreported) e.awardsUnreported = true;
   if (row.images) e.images = [...new Set([...e.images, ...row.images])];
   if (row.tier) e.tier = row.tier;
   if (!e.sources.includes('owner-confirmed')) e.sources.push('owner-confirmed');
@@ -82,6 +83,7 @@ for (const row of confirmedTournaments.filter(row => row.confirmedRoster || row.
 }
 const reviewedTiers = JSON.parse(fs.readFileSync('research/reviewed-tournament-tiers.json','utf8'));
 const reviewedNames = {
+  '2021:suvohloftuscups2':'SuvoH | Lotus Cup',
   '2020:elitestrike':'ES | Elite Strike One',
   '2020:gsetuescup':'GSE | TUES Season 3',
   '2020:mawares':'MAWARE | Season ONE',

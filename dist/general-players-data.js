@@ -4934,6 +4934,13 @@ window.HBSTV_PLAYER_INDEX = {
           "years": [
             2020
           ]
+        },
+        {
+          "id": "vanguardelite",
+          "name": "VANGUARD ELITE",
+          "years": [
+            2020
+          ]
         }
       ],
       "titles": [
@@ -4945,6 +4952,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "AST 2020",
           "major": true,
           "source": "major-history"
+        },
+        {
+          "id": "2020:gsetuescup",
+          "title": "GSE | TUES CUP 2020",
+          "year": 2020,
+          "teamId": "vanguardelite",
+          "team": "VANGUARD ELITE",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -5996,8 +6012,8 @@ window.HBSTV_PLAYER_INDEX = {
       "name": "FooXy",
       "aliases": [
         "FooXy",
-        "FOOXY",
-        "Fooxy"
+        "Fooxy",
+        "FOOXY"
       ],
       "realNames": [],
       "teams": [
@@ -6006,6 +6022,13 @@ window.HBSTV_PLAYER_INDEX = {
           "name": "G3X",
           "years": [
             2023
+          ]
+        },
+        {
+          "id": "vanguardelite",
+          "name": "VANGUARD ELITE",
+          "years": [
+            2020
           ]
         },
         {
@@ -6030,6 +6053,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2023,
           "teamId": "g3x",
           "team": "G3X",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:gsetuescup",
+          "title": "GSE | TUES CUP 2020",
+          "year": 2020,
+          "teamId": "vanguardelite",
+          "team": "VANGUARD ELITE",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -16013,13 +16045,6 @@ window.HBSTV_PLAYER_INDEX = {
           "years": [
             2020
           ]
-        },
-        {
-          "id": "vanguardelite",
-          "name": "VANGUARD ELITE",
-          "years": [
-            2020
-          ]
         }
       ],
       "titles": [
@@ -16083,15 +16108,6 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2020,
           "teamId": "selecaobr2020",
           "team": "SELEÇÃO BR 2020",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2020:gsetuescup",
-          "title": "GSE | TUES CUP 2020",
-          "year": 2020,
-          "teamId": "vanguardelite",
-          "team": "VANGUARD ELITE",
           "major": false,
           "source": "owner-confirmed"
         }

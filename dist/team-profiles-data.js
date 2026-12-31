@@ -14071,14 +14071,35 @@ window.HBSTV_TEAMS = [
         "major": false,
         "roster": [
           "Ryota",
-          "SharP",
           "Oskar",
+          "Force",
+          "Enfer",
           "ZenK",
-          "Force"
+          "Fooxy"
         ]
       }
     ],
     "members": [
+      {
+        "id": "enfer",
+        "name": "Enfer",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã e elenco confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "fooxy",
+        "name": "Fooxy",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã e elenco confirmados pelo responsável pelo site."
+        ]
+      },
       {
         "id": "force",
         "name": "Force",
@@ -14102,16 +14123,6 @@ window.HBSTV_TEAMS = [
       {
         "id": "ryota",
         "name": "ry0ta",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Campeã e elenco confirmados pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "sharp",
-        "name": "SharP",
         "years": [
           2020
         ],
