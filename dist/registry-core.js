@@ -51,6 +51,7 @@
       const previous=db.events.find(e=>e.id===id);
       const e={...previous,id,title:r.title,year:r.year,organizer:r.organizer,major:r.major,winners:[t.id],roster,mvps,evps,notes:[r.note],sources:['owner-confirmed'],images:previous?.images||[],logo:r.logo,community:true};
       delete e.rosterReference;
+      if (id === 'community:fc634dec-a0ca-450b-8461-68134aa0d0a9') e.tier = 'S';
       upsert(db.events,e);
       const award={id,title:r.title,year:r.year,major:r.major,source:'owner-confirmed'};
       upsert(t.titles,{...award,roster:roster.map(id=>person(id).name),manual:true,sourceNote:r.note});
