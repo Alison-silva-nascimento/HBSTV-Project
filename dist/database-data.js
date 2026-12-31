@@ -1177,15 +1177,6 @@ window.HBSTV_DATABASE = {
           "team": "TRS",
           "major": false,
           "source": "owner-confirmed"
-        },
-        {
-          "id": "2020:pcpredatorchampionstier2",
-          "title": "PC | Predator Champions - Tier 2",
-          "year": 2020,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -1681,15 +1672,6 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2022:lcleaguecups2tier2",
-          "title": "LC | League Cup Season 2 - Tier 2",
-          "year": 2022,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "2021:lcbmasterss2",
           "title": "LCB | Masters Season 2",
           "year": 2021,
@@ -1905,15 +1887,6 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2022:lcleaguecups2tier2",
-          "title": "LC | League Cup Season 2 - Tier 2",
-          "year": 2022,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "2022:lhatorneiolatino",
           "title": "LHA | Torneio Latino",
           "year": 2022,
@@ -1923,35 +1896,8 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2021:brbrasileirotier2",
-          "title": "BR | Brasileiro - Tier 2",
-          "year": 2021,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2021:cpchampionspremiertier2",
-          "title": "CP | Champions PREMIER - Tier 2",
-          "year": 2021,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "2020:bzblackzonetier2",
           "title": "BZ | Black Zone - Tier 2",
-          "year": 2020,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2020:pcpredatorchampionstier2",
-          "title": "PC | Predator Champions - Tier 2",
           "year": 2020,
           "teamId": "trs",
           "team": "TRS",
@@ -4670,36 +4616,9 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2022:lcleaguecups2tier2",
-          "title": "LC | League Cup Season 2 - Tier 2",
-          "year": 2022,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "2022:lhatorneiolatino",
           "title": "LHA | Torneio Latino",
           "year": 2022,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2021:brbrasileirotier2",
-          "title": "BR | Brasileiro - Tier 2",
-          "year": 2021,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2021:cpchampionspremiertier2",
-          "title": "CP | Champions PREMIER - Tier 2",
-          "year": 2021,
           "teamId": "trs",
           "team": "TRS",
           "major": false,
@@ -6155,15 +6074,6 @@ window.HBSTV_DATABASE = {
           "team": "FNX",
           "major": false,
           "source": "owner-confirmed"
-        },
-        {
-          "id": "2021:brbrasileirotier2",
-          "title": "BR | Brasileiro - Tier 2",
-          "year": 2021,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -6562,15 +6472,6 @@ window.HBSTV_DATABASE = {
           "id": "2022:lhatorneiolatino",
           "title": "LHA | Torneio Latino",
           "year": 2022,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2021:cpchampionspremiertier2",
-          "title": "CP | Champions PREMIER - Tier 2",
-          "year": 2021,
           "teamId": "trs",
           "team": "TRS",
           "major": false,
@@ -8233,15 +8134,6 @@ window.HBSTV_DATABASE = {
           "team": "TRS",
           "major": false,
           "source": "owner-confirmed"
-        },
-        {
-          "id": "2020:pcpredatorchampionstier2",
-          "title": "PC | Predator Champions - Tier 2",
-          "year": 2020,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -9570,15 +9462,6 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2022:lcleaguecups2tier2",
-          "title": "LC | League Cup Season 2 - Tier 2",
-          "year": 2022,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "2022:lhatorneiolatino",
           "title": "LHA | Torneio Latino",
           "year": 2022,
@@ -9593,15 +9476,6 @@ window.HBSTV_DATABASE = {
           "year": 2022,
           "teamId": "ence",
           "team": "ENCE",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2021:cpchampionspremiertier2",
-          "title": "CP | Champions PREMIER - Tier 2",
-          "year": 2021,
-          "teamId": "trs",
-          "team": "TRS",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -12116,15 +11990,6 @@ window.HBSTV_DATABASE = {
           "team": "TRS",
           "major": false,
           "source": "owner-confirmed"
-        },
-        {
-          "id": "2020:pcpredatorchampionstier2",
-          "title": "PC | Predator Champions - Tier 2",
-          "year": 2020,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -13628,27 +13493,9 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2022:lcleaguecups2tier2",
-          "title": "LC | League Cup Season 2 - Tier 2",
-          "year": 2022,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "2022:lhatorneiolatino",
           "title": "LHA | Torneio Latino",
           "year": 2022,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2021:cpchampionspremiertier2",
-          "title": "CP | Champions PREMIER - Tier 2",
-          "year": 2021,
           "teamId": "trs",
           "team": "TRS",
           "major": false,
@@ -13669,15 +13516,6 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "teamId": "crz",
           "team": "CRZ",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2020:pcpredatorchampionstier2",
-          "title": "PC | Predator Champions - Tier 2",
-          "year": 2020,
-          "teamId": "trs",
-          "team": "TRS",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -13762,17 +13600,7 @@ window.HBSTV_DATABASE = {
           ]
         }
       ],
-      "titles": [
-        {
-          "id": "2021:brbrasileirotier2",
-          "title": "BR | Brasileiro - Tier 2",
-          "year": 2021,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        }
-      ],
+      "titles": [],
       "mvps": [],
       "evps": [],
       "rankings": [],
@@ -14287,15 +14115,6 @@ window.HBSTV_DATABASE = {
         {
           "id": "2020:bzblackzonetier2",
           "title": "BZ | Black Zone - Tier 2",
-          "year": 2020,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2020:pcpredatorchampionstier2",
-          "title": "PC | Predator Champions - Tier 2",
           "year": 2020,
           "teamId": "trs",
           "team": "TRS",
@@ -16183,15 +16002,15 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
-          "id": "trs",
-          "name": "TRS",
+          "id": "gt2021",
+          "name": "GT 2021",
           "years": [
             2021
           ]
         },
         {
-          "id": "gt2021",
-          "name": "GT 2021",
+          "id": "trs",
+          "name": "TRS",
           "years": [
             2021
           ]
@@ -16342,15 +16161,6 @@ window.HBSTV_DATABASE = {
           "team": "GT 2023",
           "major": true,
           "source": "events-2023"
-        },
-        {
-          "id": "2021:brbrasileirotier2",
-          "title": "BR | Brasileiro - Tier 2",
-          "year": 2021,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
         },
         {
           "id": "2021:lcbmasterss2",
@@ -18050,9 +17860,9 @@ window.HBSTV_DATABASE = {
       "id": "passarin",
       "name": "Passarin",
       "aliases": [
-        "Pássaro",
         "Passarin",
-        "Passaro"
+        "Passaro",
+        "Pássaro"
       ],
       "realNames": [],
       "teams": [
@@ -18079,15 +17889,6 @@ window.HBSTV_DATABASE = {
         }
       ],
       "titles": [
-        {
-          "id": "2021:brbrasileirotier2",
-          "title": "BR | Brasileiro - Tier 2",
-          "year": 2021,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        },
         {
           "id": "2020:tslmundialclubs",
           "title": "TSL | MUNDIAL CLUBS 2020",
@@ -18476,15 +18277,6 @@ window.HBSTV_DATABASE = {
           "team": "TRS",
           "major": false,
           "source": "owner-confirmed"
-        },
-        {
-          "id": "2020:pcpredatorchampionstier2",
-          "title": "PC | Predator Champions - Tier 2",
-          "year": 2020,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -18791,15 +18583,6 @@ window.HBSTV_DATABASE = {
         {
           "id": "2022:esleslcuptier2",
           "title": "ESL | ESL CUP - Tier 2",
-          "year": 2022,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2022:lcleaguecups2tier2",
-          "title": "LC | League Cup Season 2 - Tier 2",
           "year": 2022,
           "teamId": "trs",
           "team": "TRS",
@@ -20326,36 +20109,9 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2022:lcleaguecups2tier2",
-          "title": "LC | League Cup Season 2 - Tier 2",
-          "year": 2022,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "2022:lhatorneiolatino",
           "title": "LHA | Torneio Latino",
           "year": 2022,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2021:brbrasileirotier2",
-          "title": "BR | Brasileiro - Tier 2",
-          "year": 2021,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2021:cpchampionspremiertier2",
-          "title": "CP | Champions PREMIER - Tier 2",
-          "year": 2021,
           "teamId": "trs",
           "team": "TRS",
           "major": false,
@@ -20975,9 +20731,9 @@ window.HBSTV_DATABASE = {
       "id": "salem",
       "name": "Salem",
       "aliases": [
-        "Salem",
         "mistery",
         "Mistery",
+        "Salem",
         "SALEM"
       ],
       "realNames": [],
@@ -21064,15 +20820,6 @@ window.HBSTV_DATABASE = {
           "year": 2023,
           "teamId": "sqd",
           "team": "SQD",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2021:brbrasileirotier2",
-          "title": "BR | Brasileiro - Tier 2",
-          "year": 2021,
-          "teamId": "trs",
-          "team": "TRS",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -21440,15 +21187,6 @@ window.HBSTV_DATABASE = {
         {
           "id": "2020:bzblackzonetier2",
           "title": "BZ | Black Zone - Tier 2",
-          "year": 2020,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2020:pcpredatorchampionstier2",
-          "title": "PC | Predator Champions - Tier 2",
           "year": 2020,
           "teamId": "trs",
           "team": "TRS",
@@ -27638,15 +27376,6 @@ window.HBSTV_DATABASE = {
       ],
       "titles": [
         {
-          "id": "2022:lcleaguecups2tier2",
-          "title": "LC | League Cup Season 2 - Tier 2",
-          "year": 2022,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "2022:lhatorneiolatino",
           "title": "LHA | Torneio Latino",
           "year": 2022,
@@ -32286,36 +32015,6 @@ window.HBSTV_DATABASE = {
       "tier": "2"
     },
     {
-      "id": "2022:lcleaguecups2tier2",
-      "title": "LC | League Cup Season 2 - Tier 2",
-      "year": 2022,
-      "organizer": "LC",
-      "major": false,
-      "winners": [
-        "trs"
-      ],
-      "roster": [
-        "almeida",
-        "conjure",
-        "ryota",
-        "seven",
-        "gah",
-        "raku",
-        "alfa",
-        "wasted"
-      ],
-      "mvps": [],
-      "evps": [],
-      "sources": [
-        "owner-confirmed"
-      ],
-      "notes": [
-        "Campeã e elenco informados pelo responsável pelo site."
-      ],
-      "images": [],
-      "tier": "2"
-    },
-    {
       "id": "2022:lhatorneiolatino",
       "title": "LHA | Torneio Latino",
       "year": 2022,
@@ -32488,36 +32187,6 @@ window.HBSTV_DATABASE = {
       "mvs": []
     },
     {
-      "id": "2021:brbrasileirotier2",
-      "title": "BR | Brasileiro - Tier 2",
-      "year": 2021,
-      "organizer": "BR",
-      "major": false,
-      "winners": [
-        "trs"
-      ],
-      "roster": [
-        "almeida",
-        "conjure",
-        "ryota",
-        "lethal",
-        "salem",
-        "niko",
-        "passarin",
-        "doge"
-      ],
-      "mvps": [],
-      "evps": [],
-      "sources": [
-        "owner-confirmed"
-      ],
-      "notes": [
-        "Campeã e elenco informados pelo responsável pelo site."
-      ],
-      "images": [],
-      "tier": "2"
-    },
-    {
       "id": "2021:clutcherssone",
       "title": "CLUTCHERS | SEASON ONE",
       "year": 2021,
@@ -32551,34 +32220,6 @@ window.HBSTV_DATABASE = {
       "images": [],
       "mvs": [],
       "tier": "1"
-    },
-    {
-      "id": "2021:cpchampionspremiertier2",
-      "title": "CP | Champions PREMIER - Tier 2",
-      "year": 2021,
-      "organizer": "CP",
-      "major": false,
-      "winners": [
-        "trs"
-      ],
-      "roster": [
-        "almeida",
-        "gah",
-        "conjure",
-        "ryota",
-        "seven",
-        "doria"
-      ],
-      "mvps": [],
-      "evps": [],
-      "sources": [
-        "owner-confirmed"
-      ],
-      "notes": [
-        "Campeã e elenco informados pelo responsável pelo site."
-      ],
-      "images": [],
-      "tier": "2"
     },
     {
       "id": "2021:glbsgameleague",
@@ -33717,36 +33358,6 @@ window.HBSTV_DATABASE = {
         "kind": "annual-team"
       },
       "tier": "S"
-    },
-    {
-      "id": "2020:pcpredatorchampionstier2",
-      "title": "PC | Predator Champions - Tier 2",
-      "year": 2020,
-      "organizer": "PC",
-      "major": false,
-      "winners": [
-        "trs"
-      ],
-      "roster": [
-        "almeida",
-        "seven",
-        "aboven",
-        "jairo",
-        "luigi",
-        "fly",
-        "savio",
-        "polk"
-      ],
-      "mvps": [],
-      "evps": [],
-      "sources": [
-        "owner-confirmed"
-      ],
-      "notes": [
-        "Campeã e elenco informados pelo responsável pelo site."
-      ],
-      "images": [],
-      "tier": "2"
     },
     {
       "id": "2020:suvohloftuscup",
@@ -37335,374 +36946,6 @@ window.HBSTV_DATABASE = {
         "iklegends"
       ],
       "captainId": "insani"
-    },
-    {
-      "id": "trs",
-      "name": "TRS",
-      "aliases": [
-        "TRS"
-      ],
-      "titles": [
-        {
-          "id": "2022:esleslcuptier2",
-          "title": "ESL | ESL CUP - Tier 2",
-          "year": 2022,
-          "source": "owner-confirmed",
-          "sourceNote": "Campeã e elenco informados pelo responsável pelo site.",
-          "manual": true,
-          "major": false,
-          "roster": [
-            "Almeida",
-            "Gah",
-            "c0njure",
-            "ry0ta",
-            "Seven",
-            "Doria",
-            "Raku",
-            "Alfa"
-          ],
-          "tier": "2"
-        },
-        {
-          "id": "2022:lcleaguecups2tier2",
-          "title": "LC | League Cup Season 2 - Tier 2",
-          "year": 2022,
-          "source": "owner-confirmed",
-          "sourceNote": "Campeã e elenco informados pelo responsável pelo site.",
-          "manual": true,
-          "major": false,
-          "roster": [
-            "Almeida",
-            "c0njure",
-            "ry0ta",
-            "Seven",
-            "Gah",
-            "Raku",
-            "Alfa",
-            "Wasted"
-          ],
-          "tier": "2"
-        },
-        {
-          "id": "2022:lhatorneiolatino",
-          "title": "LHA | Torneio Latino",
-          "year": 2022,
-          "source": "owner-confirmed",
-          "sourceNote": "Campeã e elenco informados pelo responsável pelo site.",
-          "manual": true,
-          "major": false,
-          "roster": [
-            "Almeida",
-            "Gah",
-            "c0njure",
-            "ry0ta",
-            "Seven",
-            "Doria",
-            "Raku",
-            "Wasted"
-          ],
-          "tier": "1"
-        },
-        {
-          "id": "2021:brbrasileirotier2",
-          "title": "BR | Brasileiro - Tier 2",
-          "year": 2021,
-          "source": "owner-confirmed",
-          "sourceNote": "Campeã e elenco informados pelo responsável pelo site.",
-          "manual": true,
-          "major": false,
-          "roster": [
-            "Almeida",
-            "c0njure",
-            "ry0ta",
-            "Lethal",
-            "Salem",
-            "Niko",
-            "Pássaro",
-            "Doge"
-          ],
-          "tier": "2"
-        },
-        {
-          "id": "2021:cpchampionspremiertier2",
-          "title": "CP | Champions PREMIER - Tier 2",
-          "year": 2021,
-          "source": "owner-confirmed",
-          "sourceNote": "Campeã e elenco informados pelo responsável pelo site.",
-          "manual": true,
-          "major": false,
-          "roster": [
-            "Almeida",
-            "Gah",
-            "c0njure",
-            "ry0ta",
-            "Seven",
-            "Doria"
-          ],
-          "tier": "2"
-        },
-        {
-          "id": "2020:bzblackzonetier2",
-          "title": "BZ | Black Zone - Tier 2",
-          "year": 2020,
-          "source": "owner-confirmed",
-          "sourceNote": "Campeã e elenco informados pelo responsável pelo site.",
-          "manual": true,
-          "major": false,
-          "roster": [
-            "Almeida",
-            "Seven",
-            "Aboven",
-            "Jairo",
-            "Luigi",
-            "Fly",
-            "Savio",
-            "Polk"
-          ],
-          "tier": "2"
-        },
-        {
-          "id": "2020:pcpredatorchampionstier2",
-          "title": "PC | Predator Champions - Tier 2",
-          "year": 2020,
-          "source": "owner-confirmed",
-          "sourceNote": "Campeã e elenco informados pelo responsável pelo site.",
-          "manual": true,
-          "major": false,
-          "roster": [
-            "Almeida",
-            "Seven",
-            "Aboven",
-            "Jairo",
-            "Luigi",
-            "Fly",
-            "Savio",
-            "Polk"
-          ],
-          "tier": "2"
-        }
-      ],
-      "members": [
-        {
-          "id": "alfa",
-          "name": "Alfa",
-          "years": [
-            2022
-          ],
-          "sources": [
-            "Campeã e elenco informados pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "almeida",
-          "name": "Almeida",
-          "years": [
-            2022,
-            2021,
-            2020
-          ],
-          "sources": [
-            "Campeã e elenco informados pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "conjure",
-          "name": "c0njure",
-          "years": [
-            2022,
-            2021
-          ],
-          "sources": [
-            "Campeã e elenco informados pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "doria",
-          "name": "Doria",
-          "years": [
-            2022,
-            2021
-          ],
-          "sources": [
-            "Campeã e elenco informados pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "gah",
-          "name": "Gah",
-          "years": [
-            2022,
-            2021
-          ],
-          "sources": [
-            "Campeã e elenco informados pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "raku",
-          "name": "Raku",
-          "years": [
-            2022
-          ],
-          "sources": [
-            "Campeã e elenco informados pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "ryota",
-          "name": "ry0ta",
-          "years": [
-            2022,
-            2021
-          ],
-          "sources": [
-            "Campeã e elenco informados pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "seven",
-          "name": "Seven",
-          "years": [
-            2022,
-            2021,
-            2020
-          ],
-          "sources": [
-            "Campeã e elenco informados pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "wasted",
-          "name": "Wasted",
-          "years": [
-            2022
-          ],
-          "sources": [
-            "Campeã e elenco informados pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "doge",
-          "name": "Doge",
-          "years": [
-            2021
-          ],
-          "sources": [
-            "Campeã e elenco informados pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "lethal",
-          "name": "Lethal",
-          "years": [
-            2021
-          ],
-          "sources": [
-            "Campeã e elenco informados pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "niko",
-          "name": "Niko",
-          "years": [
-            2021
-          ],
-          "sources": [
-            "Campeã e elenco informados pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "passarin",
-          "name": "Passarin",
-          "years": [
-            2021
-          ],
-          "sources": [
-            "Campeã e elenco informados pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "salem",
-          "name": "Salem",
-          "years": [
-            2021
-          ],
-          "sources": [
-            "Campeã e elenco informados pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "aboven",
-          "name": "Aboven",
-          "years": [
-            2020
-          ],
-          "sources": [
-            "Campeã e elenco informados pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "fly",
-          "name": "Fly",
-          "years": [
-            2020
-          ],
-          "sources": [
-            "Campeã e elenco informados pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "jairo",
-          "name": "Jairo",
-          "years": [
-            2020
-          ],
-          "sources": [
-            "Campeã e elenco informados pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "luigi",
-          "name": "Luigi",
-          "years": [
-            2020
-          ],
-          "sources": [
-            "Campeã e elenco informados pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "polk",
-          "name": "Polk",
-          "years": [
-            2020
-          ],
-          "sources": [
-            "Campeã e elenco informados pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "savio",
-          "name": "Savio",
-          "years": [
-            2020
-          ],
-          "sources": [
-            "Campeã e elenco informados pelo responsável pelo site."
-          ]
-        }
-      ],
-      "rankings": [],
-      "searchAliases": [],
-      "logo": {
-        "src": "assets/trs-logo.png",
-        "crop": {
-          "x": 0,
-          "y": 0,
-          "w": 1,
-          "h": 1
-        }
-      }
     },
     {
       "id": "d2w",
@@ -42124,6 +41367,296 @@ window.HBSTV_DATABASE = {
         "tz"
       ],
       "captainId": "aerial"
+    },
+    {
+      "id": "trs",
+      "name": "TRS",
+      "aliases": [
+        "TRS"
+      ],
+      "titles": [
+        {
+          "id": "2022:esleslcuptier2",
+          "title": "ESL | ESL CUP - Tier 2",
+          "year": 2022,
+          "source": "owner-confirmed",
+          "sourceNote": "Campeã e elenco informados pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": [
+            "Almeida",
+            "Gah",
+            "c0njure",
+            "ry0ta",
+            "Seven",
+            "Doria",
+            "Raku",
+            "Alfa"
+          ],
+          "tier": "2"
+        },
+        {
+          "id": "2022:lhatorneiolatino",
+          "title": "LHA | Torneio Latino",
+          "year": 2022,
+          "source": "owner-confirmed",
+          "sourceNote": "Campeã e elenco informados pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": [
+            "Almeida",
+            "Gah",
+            "c0njure",
+            "ry0ta",
+            "Seven",
+            "Doria",
+            "Raku",
+            "Wasted"
+          ],
+          "tier": "1"
+        },
+        {
+          "id": "2020:bzblackzonetier2",
+          "title": "BZ | Black Zone - Tier 2",
+          "year": 2020,
+          "source": "owner-confirmed",
+          "sourceNote": "Campeã e elenco informados pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": [
+            "Almeida",
+            "Seven",
+            "Aboven",
+            "Jairo",
+            "Luigi",
+            "Fly",
+            "Savio",
+            "Polk"
+          ],
+          "tier": "2"
+        }
+      ],
+      "members": [
+        {
+          "id": "alfa",
+          "name": "Alfa",
+          "years": [
+            2022
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "almeida",
+          "name": "Almeida",
+          "years": [
+            2022,
+            2021,
+            2020
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "conjure",
+          "name": "c0njure",
+          "years": [
+            2022,
+            2021
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "doria",
+          "name": "Doria",
+          "years": [
+            2022,
+            2021
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "gah",
+          "name": "Gah",
+          "years": [
+            2022,
+            2021
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "raku",
+          "name": "Raku",
+          "years": [
+            2022
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "ryota",
+          "name": "ry0ta",
+          "years": [
+            2022,
+            2021
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "seven",
+          "name": "Seven",
+          "years": [
+            2022,
+            2021,
+            2020
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "wasted",
+          "name": "Wasted",
+          "years": [
+            2022
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "doge",
+          "name": "Doge",
+          "years": [
+            2021
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "lethal",
+          "name": "Lethal",
+          "years": [
+            2021
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "niko",
+          "name": "Niko",
+          "years": [
+            2021
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "passarin",
+          "name": "Passarin",
+          "years": [
+            2021
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "salem",
+          "name": "Salem",
+          "years": [
+            2021
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "aboven",
+          "name": "Aboven",
+          "years": [
+            2020
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "fly",
+          "name": "Fly",
+          "years": [
+            2020
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "jairo",
+          "name": "Jairo",
+          "years": [
+            2020
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "luigi",
+          "name": "Luigi",
+          "years": [
+            2020
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "polk",
+          "name": "Polk",
+          "years": [
+            2020
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "savio",
+          "name": "Savio",
+          "years": [
+            2020
+          ],
+          "sources": [
+            "Campeã e elenco informados pelo responsável pelo site."
+          ]
+        }
+      ],
+      "rankings": [],
+      "searchAliases": [],
+      "logo": {
+        "src": "assets/trs-logo.png",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        }
+      }
     },
     {
       "id": "vanx",

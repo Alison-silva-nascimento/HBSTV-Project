@@ -897,8 +897,7 @@
     "team": "TRS",
     "year": 2020,
     "titles": [
-      "BZ | Black Zone - Tier 2",
-      "PC | Predator Champions - Tier 2"
+      "BZ | Black Zone - Tier 2"
     ],
     "players": [
       "Almeida",
@@ -916,9 +915,7 @@
   {
     "team": "TRS",
     "year": 2021,
-    "titles": [
-      "BR | Brasileiro - Tier 2"
-    ],
+    "titles": [],
     "players": [
       "Almeida",
       "c0njure",
@@ -935,9 +932,7 @@
   {
     "team": "TRS",
     "year": 2021,
-    "titles": [
-      "CP | Champions PREMIER - Tier 2"
-    ],
+    "titles": [],
     "players": [
       "Almeida",
       "Gah",
@@ -990,9 +985,7 @@
   {
     "team": "TRS",
     "year": 2022,
-    "titles": [
-      "LC | League Cup Season 2 - Tier 2"
-    ],
+    "titles": [],
     "players": [
       "Almeida",
       "c0njure",

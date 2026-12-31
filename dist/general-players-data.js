@@ -808,15 +808,6 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "TRS",
           "major": false,
           "source": "owner-confirmed"
-        },
-        {
-          "id": "2020:pcpredatorchampionstier2",
-          "title": "PC | Predator Champions - Tier 2",
-          "year": 2020,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -1118,15 +1109,6 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2022:lcleaguecups2tier2",
-          "title": "LC | League Cup Season 2 - Tier 2",
-          "year": 2022,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "major:86ed67893904be137a59",
           "title": "TSL | MAJOR",
           "year": 2021,
@@ -1302,15 +1284,6 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2022:lcleaguecups2tier2",
-          "title": "LC | League Cup Season 2 - Tier 2",
-          "year": 2022,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "2022:lhatorneiolatino",
           "title": "LHA | Torneio Latino",
           "year": 2022,
@@ -1320,35 +1293,8 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2021:brbrasileirotier2",
-          "title": "BR | Brasileiro - Tier 2",
-          "year": 2021,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2021:cpchampionspremiertier2",
-          "title": "CP | Champions PREMIER - Tier 2",
-          "year": 2021,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "2020:bzblackzonetier2",
           "title": "BZ | Black Zone - Tier 2",
-          "year": 2020,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2020:pcpredatorchampionstier2",
-          "title": "PC | Predator Champions - Tier 2",
           "year": 2020,
           "teamId": "trs",
           "team": "TRS",
@@ -3512,36 +3458,9 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2022:lcleaguecups2tier2",
-          "title": "LC | League Cup Season 2 - Tier 2",
-          "year": 2022,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "2022:lhatorneiolatino",
           "title": "LHA | Torneio Latino",
           "year": 2022,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2021:brbrasileirotier2",
-          "title": "BR | Brasileiro - Tier 2",
-          "year": 2021,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2021:cpchampionspremiertier2",
-          "title": "CP | Champions PREMIER - Tier 2",
-          "year": 2021,
           "teamId": "trs",
           "team": "TRS",
           "major": false,
@@ -4515,15 +4434,6 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "FNX",
           "major": false,
           "source": "owner-confirmed"
-        },
-        {
-          "id": "2021:brbrasileirotier2",
-          "title": "BR | Brasileiro - Tier 2",
-          "year": 2021,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -4867,15 +4777,6 @@ window.HBSTV_PLAYER_INDEX = {
           "id": "2022:lhatorneiolatino",
           "title": "LHA | Torneio Latino",
           "year": 2022,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2021:cpchampionspremiertier2",
-          "title": "CP | Champions PREMIER - Tier 2",
-          "year": 2021,
           "teamId": "trs",
           "team": "TRS",
           "major": false,
@@ -6152,15 +6053,6 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "TRS",
           "major": false,
           "source": "owner-confirmed"
-        },
-        {
-          "id": "2020:pcpredatorchampionstier2",
-          "title": "PC | Predator Champions - Tier 2",
-          "year": 2020,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -7100,15 +6992,6 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2022:lcleaguecups2tier2",
-          "title": "LC | League Cup Season 2 - Tier 2",
-          "year": 2022,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "2022:lhatorneiolatino",
           "title": "LHA | Torneio Latino",
           "year": 2022,
@@ -7123,15 +7006,6 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2022,
           "teamId": "ence",
           "team": "ENCE",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2021:cpchampionspremiertier2",
-          "title": "CP | Champions PREMIER - Tier 2",
-          "year": 2021,
-          "teamId": "trs",
-          "team": "TRS",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -8951,15 +8825,6 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "TRS",
           "major": false,
           "source": "owner-confirmed"
-        },
-        {
-          "id": "2020:pcpredatorchampionstier2",
-          "title": "PC | Predator Champions - Tier 2",
-          "year": 2020,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -10189,15 +10054,6 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2022:lcleaguecups2tier2",
-          "title": "LC | League Cup Season 2 - Tier 2",
-          "year": 2022,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "2022:lhatorneiolatino",
           "title": "LHA | Torneio Latino",
           "year": 2022,
@@ -10207,26 +10063,8 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2021:cpchampionspremiertier2",
-          "title": "CP | Champions PREMIER - Tier 2",
-          "year": 2021,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "2020:bzblackzonetier2",
           "title": "BZ | Black Zone - Tier 2",
-          "year": 2020,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2020:pcpredatorchampionstier2",
-          "title": "PC | Predator Champions - Tier 2",
           "year": 2020,
           "teamId": "trs",
           "team": "TRS",
@@ -10295,17 +10133,7 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         }
       ],
-      "titles": [
-        {
-          "id": "2021:brbrasileirotier2",
-          "title": "BR | Brasileiro - Tier 2",
-          "year": 2021,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        }
-      ],
+      "titles": [],
       "mvps": [],
       "evps": [],
       "rankings": [],
@@ -10714,15 +10542,6 @@ window.HBSTV_PLAYER_INDEX = {
         {
           "id": "2020:bzblackzonetier2",
           "title": "BZ | Black Zone - Tier 2",
-          "year": 2020,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2020:pcpredatorchampionstier2",
-          "title": "PC | Predator Champions - Tier 2",
           "year": 2020,
           "teamId": "trs",
           "team": "TRS",
@@ -12244,15 +12063,15 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
-          "id": "trs",
-          "name": "TRS",
+          "id": "gt2021",
+          "name": "GT 2021",
           "years": [
             2021
           ]
         },
         {
-          "id": "gt2021",
-          "name": "GT 2021",
+          "id": "trs",
+          "name": "TRS",
           "years": [
             2021
           ]
@@ -12401,15 +12220,6 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2023,
           "teamId": "sqd",
           "team": "SQD",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2021:brbrasileirotier2",
-          "title": "BR | Brasileiro - Tier 2",
-          "year": 2021,
-          "teamId": "trs",
-          "team": "TRS",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -13575,9 +13385,9 @@ window.HBSTV_PLAYER_INDEX = {
       "id": "passarin",
       "name": "Passarin",
       "aliases": [
-        "Pássaro",
         "Passarin",
-        "Passaro"
+        "Passaro",
+        "Pássaro"
       ],
       "realNames": [],
       "teams": [
@@ -13604,15 +13414,6 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "titles": [
-        {
-          "id": "2021:brbrasileirotier2",
-          "title": "BR | Brasileiro - Tier 2",
-          "year": 2021,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        },
         {
           "id": "2020:tslmundialclubs",
           "title": "TSL | MUNDIAL CLUBS 2020",
@@ -13934,15 +13735,6 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "TRS",
           "major": false,
           "source": "owner-confirmed"
-        },
-        {
-          "id": "2020:pcpredatorchampionstier2",
-          "title": "PC | Predator Champions - Tier 2",
-          "year": 2020,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -14194,15 +13986,6 @@ window.HBSTV_PLAYER_INDEX = {
         {
           "id": "2022:esleslcuptier2",
           "title": "ESL | ESL CUP - Tier 2",
-          "year": 2022,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2022:lcleaguecups2tier2",
-          "title": "LC | League Cup Season 2 - Tier 2",
           "year": 2022,
           "teamId": "trs",
           "team": "TRS",
@@ -15255,36 +15038,9 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2022:lcleaguecups2tier2",
-          "title": "LC | League Cup Season 2 - Tier 2",
-          "year": 2022,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "2022:lhatorneiolatino",
           "title": "LHA | Torneio Latino",
           "year": 2022,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2021:brbrasileirotier2",
-          "title": "BR | Brasileiro - Tier 2",
-          "year": 2021,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2021:cpchampionspremiertier2",
-          "title": "CP | Champions PREMIER - Tier 2",
-          "year": 2021,
           "teamId": "trs",
           "team": "TRS",
           "major": false,
@@ -15614,9 +15370,9 @@ window.HBSTV_PLAYER_INDEX = {
       "id": "salem",
       "name": "Salem",
       "aliases": [
-        "Salem",
         "mistery",
         "Mistery",
+        "Salem",
         "SALEM"
       ],
       "realNames": [],
@@ -15703,15 +15459,6 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2023,
           "teamId": "sqd",
           "team": "SQD",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2021:brbrasileirotier2",
-          "title": "BR | Brasileiro - Tier 2",
-          "year": 2021,
-          "teamId": "trs",
-          "team": "TRS",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -16006,15 +15753,6 @@ window.HBSTV_PLAYER_INDEX = {
         {
           "id": "2020:bzblackzonetier2",
           "title": "BZ | Black Zone - Tier 2",
-          "year": 2020,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2020:pcpredatorchampionstier2",
-          "title": "PC | Predator Champions - Tier 2",
           "year": 2020,
           "teamId": "trs",
           "team": "TRS",
@@ -20393,15 +20131,6 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "titles": [
-        {
-          "id": "2022:lcleaguecups2tier2",
-          "title": "LC | League Cup Season 2 - Tier 2",
-          "year": 2022,
-          "teamId": "trs",
-          "team": "TRS",
-          "major": false,
-          "source": "owner-confirmed"
-        },
         {
           "id": "2022:lhatorneiolatino",
           "title": "LHA | Torneio Latino",
