@@ -1,11 +1,46 @@
 {
-  "yunna": {"name": "Yuna", "realName": "Luis", "nationality": "BR", "active": true, "retired": false},
-  "felps": {"name": "FELPS", "nationality": "BR"},
-  "ralzee": {"name": "RALZEE", "nationality": "RU"},
-  "scr1mx": {"name": "Scr1mx", "realName": "Yan", "hallOfFame": true, "retired": true},
-  "luc6s": {"name":"luc6s","realName":"Lucas","nationality":"BR","active":true,"retired":false},
-  "emize": {"name": "Emize", "registered": true, "active": true, "retired": false, "nationality": "BR"},
-  "gah": {"name": "Gah", "realName": "Gabriel", "active": true, "retired": false, "nationality": "BR"},
+  "yunna": {
+    "name": "Yuna",
+    "realName": "Luis",
+    "nationality": "BR",
+    "active": true,
+    "retired": false
+  },
+  "felps": {
+    "name": "FELPS",
+    "nationality": "BR"
+  },
+  "ralzee": {
+    "name": "RALZEE",
+    "nationality": "RU"
+  },
+  "scr1mx": {
+    "name": "Scr1mx",
+    "realName": "Yan",
+    "hallOfFame": true,
+    "retired": true
+  },
+  "luc6s": {
+    "name": "luc6s",
+    "realName": "Lucas",
+    "nationality": "BR",
+    "active": true,
+    "retired": false
+  },
+  "emize": {
+    "name": "Emize",
+    "registered": true,
+    "active": true,
+    "retired": false,
+    "nationality": "BR"
+  },
+  "gah": {
+    "name": "Gah",
+    "realName": "Gabriel",
+    "active": true,
+    "retired": false,
+    "nationality": "BR"
+  },
   "nescau": {
     "name": "Nescau",
     "realName": "Kauan"
@@ -495,8 +530,11 @@
     "nationality": "BR"
   },
   "seven": {
-    "name": "seven",
-    "nationality": "BR"
+    "name": "Leans",
+    "nationality": "BR",
+    "realName": "Raphael",
+    "retired": true,
+    "active": false
   },
   "shenny": {
     "name": "Shenny",
@@ -719,5 +757,8 @@
     "name": "Vat",
     "active": true,
     "retired": false
+  },
+  "sevenwsl": {
+    "name": "Seven"
   }
 }

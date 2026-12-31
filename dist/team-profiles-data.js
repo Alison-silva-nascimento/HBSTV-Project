@@ -6392,362 +6392,6 @@ window.HBSTV_TEAMS = [
     "captainId": "strong"
   },
   {
-    "id": "svicious",
-    "name": "Svicious",
-    "aliases": [
-      "SVICIOUS",
-      "SV"
-    ],
-    "titles": [
-      {
-        "id": "2023:gzgtrleague",
-        "title": "GAMEZONE | GTR LEAGUE [TIER S]",
-        "year": 2023,
-        "source": "events-2023",
-        "major": false,
-        "roster": [],
-        "blocks": [
-          {
-            "type": "heading",
-            "text": "GTR LEAGUE",
-            "level": 2
-          },
-          {
-            "type": "heading",
-            "text": "GAMEZONE | GTR LEAGUE [TIER S]",
-            "level": 4
-          },
-          {
-            "type": "text",
-            "text": "MVP  Benji´´Micho´´"
-          },
-          {
-            "type": "text",
-            "text": "EVP´S"
-          },
-          {
-            "type": "text",
-            "text": "´´NIKO´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Tamashi´´"
-          },
-          {
-            "type": "text",
-            "text": "´´RN´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Downbad´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Salty´´"
-          },
-          {
-            "type": "text",
-            "text": "CAMPEÃO [SV]"
-          },
-          {
-            "type": "text",
-            "text": "´´Downbad´´"
-          },
-          {
-            "type": "text",
-            "text": "´´bondrewd´´"
-          },
-          {
-            "type": "text",
-            "text": "´´calamity´´"
-          },
-          {
-            "type": "text",
-            "text": "´´invicible´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Salty´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Micho´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Angeles´´"
-          },
-          {
-            "type": "image",
-            "src": "assets/archive/cc0a9de0e40bb571e22d.png",
-            "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/Captura%20de%20tela%202023-12-10%20153950.png/:/cr=t:1.48%25,l:0%25,w:100%25,h:97.03%25/rs=w:400,h:400,cg:true",
-            "alt": ""
-          }
-        ]
-      },
-      {
-        "id": "2023:ranksworlds",
-        "title": "RANK S | WORLDS 2023 [TIER S]",
-        "year": 2023,
-        "source": "events-2023",
-        "major": false,
-        "roster": [
-          "KreiN",
-          "Mainya",
-          "Bondrewd",
-          "Salty",
-          "Invoke",
-          "Benji",
-          "Locas",
-          "Xzr"
-        ],
-        "blocks": [
-          {
-            "type": "heading",
-            "text": "WORLDS",
-            "level": 2
-          },
-          {
-            "type": "heading",
-            "text": "RANK S | WORLDS 2023 [TIER S]",
-            "level": 4
-          },
-          {
-            "type": "text",
-            "text": "MVP Nills´´Salty´´"
-          },
-          {
-            "type": "text",
-            "text": "EVP´s"
-          },
-          {
-            "type": "text",
-            "text": "´´NIKO ´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Tamashi ´´"
-          },
-          {
-            "type": "text",
-            "text": "´´h0pe´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Tenz´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Bondrewd´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Ler1x´´"
-          },
-          {
-            "type": "text",
-            "text": "´´T10´´"
-          },
-          {
-            "type": "text",
-            "text": "´´BENZIN´´"
-          },
-          {
-            "type": "text",
-            "text": "CAMPEÃO [SV]"
-          },
-          {
-            "type": "text",
-            "text": "PLAYERS"
-          },
-          {
-            "type": "text",
-            "text": "´´KreiN´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Mainya´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Bondrewd´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Salty´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Invoke´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Benji´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Locas´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Xzr´´"
-          },
-          {
-            "type": "image",
-            "src": "assets/archive/9ec5c170975e2b57a712.jpeg",
-            "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202023-11-05%20at%2021.55.03.jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
-            "alt": ""
-          }
-        ]
-      },
-      {
-        "id": "2020:wslwsltournoment",
-        "title": "WSL | WSL Tournoment",
-        "year": 2020,
-        "source": "owner-confirmed",
-        "sourceNote": "Campeã e elenco da WSL Tournoment 2020 confirmados pelo responsável pelo site.",
-        "manual": true,
-        "major": false,
-        "roster": [
-          "KreiN",
-          "Aim",
-          "Roblox",
-          "TenZ",
-          "Doge"
-        ]
-      }
-    ],
-    "members": [
-      {
-        "id": "benji",
-        "name": "Benji",
-        "years": [
-          2023
-        ],
-        "sources": [
-          "events-2023"
-        ]
-      },
-      {
-        "id": "bondrewd",
-        "name": "Bondrewd",
-        "years": [
-          2023
-        ],
-        "sources": [
-          "events-2023"
-        ]
-      },
-      {
-        "id": "invoke",
-        "name": "Invoke",
-        "years": [
-          2023
-        ],
-        "sources": [
-          "events-2023"
-        ]
-      },
-      {
-        "id": "krein",
-        "name": "KreiN",
-        "years": [
-          2023,
-          2020
-        ],
-        "sources": [
-          "events-2023",
-          "Campeã e elenco da WSL Tournoment 2020 confirmados pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "salty",
-        "name": "Salty",
-        "years": [
-          2023
-        ],
-        "sources": [
-          "events-2023"
-        ]
-      },
-      {
-        "id": "tenz",
-        "name": "TENZ",
-        "years": [
-          2023,
-          2020
-        ],
-        "sources": [
-          "events-2023",
-          "Campeã e elenco da WSL Tournoment 2020 confirmados pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "xzr",
-        "name": "Xzr",
-        "years": [
-          2023
-        ],
-        "sources": [
-          "events-2023"
-        ]
-      },
-      {
-        "id": "aim",
-        "name": "Aim",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Campeã e elenco da WSL Tournoment 2020 confirmados pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "doge",
-        "name": "Doge",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Campeã e elenco da WSL Tournoment 2020 confirmados pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "roblox",
-        "name": "Roblox",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Campeã e elenco da WSL Tournoment 2020 confirmados pelo responsável pelo site."
-        ]
-      }
-    ],
-    "rankings": [
-      {
-        "year": 2023,
-        "rank": 3
-      },
-      {
-        "year": 2021,
-        "rank": 3
-      }
-    ],
-    "logo": {
-      "src": "assets/archive/1820aa6462d811fec48e.jpg",
-      "crop": {
-        "x": 0.17475728155339806,
-        "y": 0.42337662337662335,
-        "w": 0.1796116504854369,
-        "h": 0.16017316017316016
-      }
-    },
-    "searchAliases": [
-      "sv",
-      "svicious"
-    ]
-  },
-  {
     "id": "thunderzgaming",
     "name": "THUNDERZ GAMING",
     "aliases": [
@@ -7569,6 +7213,217 @@ window.HBSTV_TEAMS = [
       "visionary",
       "vissionary"
     ]
+  },
+  {
+    "id": "astralis",
+    "name": "AST 2020",
+    "aliases": [
+      "ASTRALIS",
+      "AST 2020"
+    ],
+    "titles": [
+      {
+        "id": "major:4ed7f41456f8697e77c6",
+        "title": "GSE | MAJOR Adrenaline",
+        "year": 2020,
+        "source": "major-history",
+        "major": true,
+        "roster": [
+          "4i20",
+          "Scuba",
+          "Balboa",
+          "Arthur14o",
+          "Enfer",
+          "ZenK"
+        ],
+        "blocks": [
+          {
+            "type": "heading",
+            "text": "GSE | MAJOR [2020]",
+            "level": 4
+          },
+          {
+            "type": "image",
+            "src": "assets/archive/4ed7f41456f8697e77c6.jpg",
+            "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/33cf980f-25dc-4314-8869-0894265e0c6e.jpg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:388,cg:true",
+            "alt": ""
+          },
+          {
+            "type": "text",
+            "text": "CAMPEÃO [Astralis]"
+          },
+          {
+            "type": "text",
+            "text": "FINAL [AST Vs VANX]"
+          }
+        ],
+        "legacyEventId": "2020:gsemajor",
+        "rosterSourceImage": "assets/archive/4ed7f41456f8697e77c6.jpg"
+      },
+      {
+        "id": "2020:wslwsltournoment",
+        "title": "WSL | WSL Tournoment",
+        "year": 2020,
+        "source": "owner-confirmed",
+        "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "Bezia",
+          "Beck",
+          "DekoH",
+          "Tabsenn",
+          "Seven WSL",
+          "Ezeq"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "id": "4i2o",
+        "name": "4i20",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "major-history"
+        ]
+      },
+      {
+        "id": "arthur14o",
+        "name": "Arthur14o",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "major-history"
+        ]
+      },
+      {
+        "id": "balboa",
+        "name": "Balboa",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "major-history"
+        ]
+      },
+      {
+        "id": "enfer",
+        "name": "Enfer",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "major-history"
+        ]
+      },
+      {
+        "id": "scuba",
+        "name": "Scuba",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "major-history"
+        ]
+      },
+      {
+        "id": "zenk",
+        "name": "ZenK",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "major-history"
+        ]
+      },
+      {
+        "id": "bezia",
+        "name": "Bezia",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "beck",
+        "name": "Beck",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "dekoh",
+        "name": "DekoH",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "tabsenn",
+        "name": "Tabsenn",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "sevenwsl",
+        "name": "Seven WSL",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "ezeq",
+        "name": "Ezeq",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      }
+    ],
+    "rankings": [
+      {
+        "year": 2020,
+        "rank": 3
+      },
+      {
+        "year": 2018,
+        "rank": 5
+      }
+    ],
+    "logo": {
+      "src": "assets/archive/dfd80ec13b6069c38926.jpg",
+      "crop": {
+        "x": 0.16185897435897437,
+        "y": 0.425531914893617,
+        "w": 0.1794871794871795,
+        "h": 0.15886524822695036
+      }
+    },
+    "searchAliases": [
+      "ast",
+      "ast2020"
+    ],
+    "captainId": "balboa"
   },
   {
     "id": "crazyshadows",
@@ -9064,6 +8919,16 @@ window.HBSTV_TEAMS = [
     ],
     "members": [
       {
+        "id": "conjure",
+        "name": "c0njure",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã e elenco da LCB Masters 2020 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
         "id": "dekoh",
         "name": "DekoH",
         "years": [
@@ -9074,8 +8939,8 @@ window.HBSTV_TEAMS = [
         ]
       },
       {
-        "id": "detroit",
-        "name": "Detroit",
+        "id": "feed",
+        "name": "FeeD",
         "years": [
           2020
         ],
@@ -9142,16 +9007,6 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "Título, elenco e campeã da EBS Season 1 2020 confirmados pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "trembb",
-        "name": "Trembb",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Campeã e elenco da LCB Masters 2020 confirmados pelo responsável pelo site."
         ]
       },
       {
@@ -9657,6 +9512,346 @@ window.HBSTV_TEAMS = [
       "saintsteam"
     ],
     "captainId": "yoda"
+  },
+  {
+    "id": "svicious",
+    "name": "Svicious",
+    "aliases": [
+      "SVICIOUS",
+      "SV"
+    ],
+    "titles": [
+      {
+        "id": "2023:gzgtrleague",
+        "title": "GAMEZONE | GTR LEAGUE [TIER S]",
+        "year": 2023,
+        "source": "events-2023",
+        "major": false,
+        "roster": [],
+        "blocks": [
+          {
+            "type": "heading",
+            "text": "GTR LEAGUE",
+            "level": 2
+          },
+          {
+            "type": "heading",
+            "text": "GAMEZONE | GTR LEAGUE [TIER S]",
+            "level": 4
+          },
+          {
+            "type": "text",
+            "text": "MVP  Benji´´Micho´´"
+          },
+          {
+            "type": "text",
+            "text": "EVP´S"
+          },
+          {
+            "type": "text",
+            "text": "´´NIKO´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Tamashi´´"
+          },
+          {
+            "type": "text",
+            "text": "´´RN´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Downbad´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Salty´´"
+          },
+          {
+            "type": "text",
+            "text": "CAMPEÃO [SV]"
+          },
+          {
+            "type": "text",
+            "text": "´´Downbad´´"
+          },
+          {
+            "type": "text",
+            "text": "´´bondrewd´´"
+          },
+          {
+            "type": "text",
+            "text": "´´calamity´´"
+          },
+          {
+            "type": "text",
+            "text": "´´invicible´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Salty´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Micho´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Angeles´´"
+          },
+          {
+            "type": "image",
+            "src": "assets/archive/cc0a9de0e40bb571e22d.png",
+            "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/Captura%20de%20tela%202023-12-10%20153950.png/:/cr=t:1.48%25,l:0%25,w:100%25,h:97.03%25/rs=w:400,h:400,cg:true",
+            "alt": ""
+          }
+        ]
+      },
+      {
+        "id": "2023:ranksworlds",
+        "title": "RANK S | WORLDS 2023 [TIER S]",
+        "year": 2023,
+        "source": "events-2023",
+        "major": false,
+        "roster": [
+          "KreiN",
+          "Mainya",
+          "Bondrewd",
+          "Salty",
+          "Invoke",
+          "Benji",
+          "Locas",
+          "Xzr"
+        ],
+        "blocks": [
+          {
+            "type": "heading",
+            "text": "WORLDS",
+            "level": 2
+          },
+          {
+            "type": "heading",
+            "text": "RANK S | WORLDS 2023 [TIER S]",
+            "level": 4
+          },
+          {
+            "type": "text",
+            "text": "MVP Nills´´Salty´´"
+          },
+          {
+            "type": "text",
+            "text": "EVP´s"
+          },
+          {
+            "type": "text",
+            "text": "´´NIKO ´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Tamashi ´´"
+          },
+          {
+            "type": "text",
+            "text": "´´h0pe´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Tenz´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Bondrewd´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Ler1x´´"
+          },
+          {
+            "type": "text",
+            "text": "´´T10´´"
+          },
+          {
+            "type": "text",
+            "text": "´´BENZIN´´"
+          },
+          {
+            "type": "text",
+            "text": "CAMPEÃO [SV]"
+          },
+          {
+            "type": "text",
+            "text": "PLAYERS"
+          },
+          {
+            "type": "text",
+            "text": "´´KreiN´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Mainya´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Bondrewd´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Salty´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Invoke´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Benji´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Locas´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Xzr´´"
+          },
+          {
+            "type": "image",
+            "src": "assets/archive/9ec5c170975e2b57a712.jpeg",
+            "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202023-11-05%20at%2021.55.03.jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
+            "alt": ""
+          }
+        ]
+      }
+    ],
+    "members": [
+      {
+        "id": "benji",
+        "name": "Benji",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "events-2023"
+        ]
+      },
+      {
+        "id": "bondrewd",
+        "name": "Bondrewd",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "events-2023"
+        ]
+      },
+      {
+        "id": "invoke",
+        "name": "Invoke",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "events-2023"
+        ]
+      },
+      {
+        "id": "krein",
+        "name": "KreiN",
+        "years": [
+          2023,
+          2020
+        ],
+        "sources": [
+          "events-2023",
+          "Campeã e elenco da WSL Tournoment 2020 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "salty",
+        "name": "Salty",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "events-2023"
+        ]
+      },
+      {
+        "id": "tenz",
+        "name": "TENZ",
+        "years": [
+          2023,
+          2020
+        ],
+        "sources": [
+          "events-2023",
+          "Campeã e elenco da WSL Tournoment 2020 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "xzr",
+        "name": "Xzr",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "events-2023"
+        ]
+      },
+      {
+        "id": "aim",
+        "name": "Aim",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã e elenco da WSL Tournoment 2020 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "doge",
+        "name": "Doge",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã e elenco da WSL Tournoment 2020 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "roblox",
+        "name": "Roblox",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã e elenco da WSL Tournoment 2020 confirmados pelo responsável pelo site."
+        ]
+      }
+    ],
+    "rankings": [
+      {
+        "year": 2023,
+        "rank": 3
+      },
+      {
+        "year": 2021,
+        "rank": 3
+      }
+    ],
+    "logo": {
+      "src": "assets/archive/1820aa6462d811fec48e.jpg",
+      "crop": {
+        "x": 0.17475728155339806,
+        "y": 0.42337662337662335,
+        "w": 0.1796116504854369,
+        "h": 0.16017316017316016
+      }
+    },
+    "searchAliases": [
+      "sv",
+      "svicious"
+    ]
   },
   {
     "id": "teaminfinity",
@@ -10242,140 +10437,6 @@ window.HBSTV_TEAMS = [
       }
     },
     "captainId": "guiofc"
-  },
-  {
-    "id": "astralis",
-    "name": "AST 2020",
-    "aliases": [
-      "ASTRALIS",
-      "AST 2020"
-    ],
-    "titles": [
-      {
-        "id": "major:4ed7f41456f8697e77c6",
-        "title": "GSE | MAJOR Adrenaline",
-        "year": 2020,
-        "source": "major-history",
-        "major": true,
-        "roster": [
-          "4i20",
-          "Scuba",
-          "Balboa",
-          "Arthur14o",
-          "Enfer",
-          "ZenK"
-        ],
-        "blocks": [
-          {
-            "type": "heading",
-            "text": "GSE | MAJOR [2020]",
-            "level": 4
-          },
-          {
-            "type": "image",
-            "src": "assets/archive/4ed7f41456f8697e77c6.jpg",
-            "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/33cf980f-25dc-4314-8869-0894265e0c6e.jpg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:388,cg:true",
-            "alt": ""
-          },
-          {
-            "type": "text",
-            "text": "CAMPEÃO [Astralis]"
-          },
-          {
-            "type": "text",
-            "text": "FINAL [AST Vs VANX]"
-          }
-        ],
-        "legacyEventId": "2020:gsemajor",
-        "rosterSourceImage": "assets/archive/4ed7f41456f8697e77c6.jpg"
-      }
-    ],
-    "members": [
-      {
-        "id": "4i2o",
-        "name": "4i20",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "major-history"
-        ]
-      },
-      {
-        "id": "arthur14o",
-        "name": "Arthur14o",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "major-history"
-        ]
-      },
-      {
-        "id": "balboa",
-        "name": "Balboa",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "major-history"
-        ]
-      },
-      {
-        "id": "enfer",
-        "name": "Enfer",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "major-history"
-        ]
-      },
-      {
-        "id": "scuba",
-        "name": "Scuba",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "major-history"
-        ]
-      },
-      {
-        "id": "zenk",
-        "name": "ZenK",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "major-history"
-        ]
-      }
-    ],
-    "rankings": [
-      {
-        "year": 2020,
-        "rank": 3
-      },
-      {
-        "year": 2018,
-        "rank": 5
-      }
-    ],
-    "logo": {
-      "src": "assets/archive/dfd80ec13b6069c38926.jpg",
-      "crop": {
-        "x": 0.16185897435897437,
-        "y": 0.425531914893617,
-        "w": 0.1794871794871795,
-        "h": 0.15886524822695036
-      }
-    },
-    "searchAliases": [
-      "ast",
-      "ast2020"
-    ],
-    "captainId": "balboa"
   },
   {
     "id": "bm",

@@ -235,5 +235,20 @@
       "Xacau",
       "Amz"
     ]
+  },
+  {
+    "previousId": "2020:wslwsltournoment",
+    "id": "2020:wslwsltournoment",
+    "title": "WSL | WSL Tournoment",
+    "year": 2020,
+    "teamId": "astralis",
+    "roster": [
+      "Bezia",
+      "Beck",
+      "DekoH",
+      "Tabsenn",
+      "Seven WSL",
+      "Ezeq"
+    ]
   }
 ]
