@@ -62,8 +62,6 @@ const uriId = value => typeof value==='string' && /^[0-9a-f-]{36}$/.test(value);
 export async function accountStatsRequest({request,env,path,readBody,authorize,json,rateLimit}) {
   const db=env.DB, url=new URL(request.url), method=request.method;
   if (path==='account-stats' && method==='GET') {
-    const experimentalLocal = env.HBSTV_LOCAL_ALL_TIME === 'true' &&
-      ['127.0.0.1','localhost','[::1]'].includes(url.hostname);
     const player=url.searchParams.get('player');
     if (!players.has(player)) return json({error:'Jogador não encontrado.'},404);
     const {results}=await db.prepare(`
@@ -72,10 +70,11 @@ export async function accountStatsRequest({request,env,path,readBody,authorize,j
       WHERE s.player_id=? AND r.status='approved'
       ORDER BY COALESCE(json_extract(r.payload,'$.capturedAt'),s.submitted_at) DESC,r.reviewed_at DESC LIMIT 12`).bind(player).all();
     const records=results.map(row=>{
-      const {accountId,playerId,nick,accountCreatedAt,reportedKd,reportedHk,...data}=JSON.parse(row.payload);
+      const {accountId,playerId,nick,accountCreatedAt,reportedKd,reportedHk,showManualKd,...data}=JSON.parse(row.payload);
       return {...accountMetrics(data),approvedAt:row.reviewed_at,
+        ...(player === 'shelzz' && showManualKd === true && Number.isFinite(reportedKd) ? {manualKd:reportedKd} : {}),
         ...(row.content_type === 'application/x-hbstv-manual' ? {manual:true} : {}),
-        ...(experimentalLocal ? {allTimeRating:experimentalAllTime(data)} : {})};
+        allTimeRating:experimentalAllTime(data)};
     });
     return json({records,submissionsEnabled:!!(env.PLAYER_STATS_EVIDENCE && env.ADMIN_TOKEN?.length>=24)});
   }

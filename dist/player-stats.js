@@ -15,8 +15,11 @@
     ['opening', 'Opening', 'Duelos de abertura'],
     ['closing', 'Closing', 'Fechamento de rounds'],
     ['sniping', 'Sniping', 'Atuação com sniper'],
-    ['utility', 'Utility', 'Uso de utilitários']
+    ['clutching', 'Clutching', 'Desempenho em situações de clutch']
   ];
+  const shelzzSkills = {firepower:82, entrying:68, opening:70, sniping:30, trading:68, closing:85, clutching:85};
+  const skillsFor = (playerId, recorded) => playerId === 'shelzz' ? shelzzSkills : recorded;
+  const skillSource = playerId => playerId === 'shelzz' ? 'Avaliação editorial HBSTV.' : 'Pontuação informada na fonte.';
   // Match statistics must be supplied independently from career achievements.
   // A record is displayed only when it has an identified source.
   window.HBSTV_PLAYER_PERFORMANCE = window.HBSTV_PLAYER_PERFORMANCE || {};
@@ -25,6 +28,7 @@
     ? new Intl.NumberFormat('pt-BR', {maximumFractionDigits: 2}).format(value) + suffix : '—';
   const modes = {queue:'Queue',cvc:'CvC',tournament:'Torneio'};
   const display = format;
+  const displayKd = value => number(value) ? value.toFixed(2)+'%' : '—';
   function showSnapshot(panel, rows, selected) {
     const latest = rows[selected];
     const history = rows.filter(row => row.mode === latest.mode && row.scope === latest.scope && row.scope === 'monthly' && row.period !== latest.period);
@@ -51,11 +55,11 @@
       card.querySelector('small').textContent = number(latest[key]) ? description : 'Sem registro';
     });
     panel.querySelectorAll('.ps-skill').forEach((card,i)=>{
-      const value = latest.skills?.[skills[i][0]];
+      const value = skillsFor(panel.dataset.playerId, latest.skills)?.[skills[i][0]];
       const available = number(value) && value>=0 && value<=100;
       card.classList.toggle('is-unrecorded', !available);
-      card.querySelector('summary small').textContent = available ? `${format(value)}/100` : '—';
-      card.querySelector('details p').textContent = skills[i][2] + (available ? '. Pontuação informada na fonte.' : '. Pontuação ainda não registrada.');
+      card.querySelector('summary small').textContent = available ? `${format(value)}%` : '—';
+      card.querySelector('details p').textContent = skills[i][2] + '. ' + (available ? skillSource(panel.dataset.playerId) : 'Pontuação ainda não registrada.');
       const track = card.querySelector('.ps-skill-track');
       track.querySelector('span').style.width = available ? value+'%' : '0%';
       if (available) {
@@ -73,15 +77,15 @@
     const fields = [['matches','Partidas'],['kills','Kills'],['deaths','Deaths'],['kd','K/D'],['winRate','Win rate','%'],['wins','Vitórias'],['losses','Derrotas'],['mmr','MMR'],['maps','Mapas']];
     const info = panel.querySelector('[data-competitive-summary]');
     info.innerHTML = `<label>Recorte <select>${rows.map((row,i)=>`<option value="${i}"${i===selected?' selected':''}>${esc(modes[row.mode])} · ${row.scope==='monthly'?'Mensal':'Acumulado'} · ${esc(row.period)}</option>`).join('')}</select></label>
-      <div class="ps-career"><h4>Desempenho competitivo</h4><div>${fields.map(([key,label,suffix])=>`<div><b>${display(latest[key],suffix)}</b><span>${label}</span></div>`).join('')}<div><b>${esc(latest.level || '—')}</b><span>Nível competitivo</span></div></div></div>
+      <div class="ps-career"><h4>Desempenho competitivo</h4><div>${fields.map(([key,label,suffix])=>`<div><b>${key==='kd'?displayKd(latest[key]):display(latest[key],suffix)}</b><span>${label}</span></div>`).join('')}<div><b>${esc(latest.level || '—')}</b><span>Nível competitivo</span></div></div></div>
       <p class="ps-source">Fonte: ${esc(latest.source)} · Coleta: ${esc(latest.collected_at)} · Atualização: ${esc(latest.approved_at.slice(0,10))}</p>
       <p class="ps-source">Overall HBSTV · — <span class="ps-unavailable">Em validação</span></p>
-      ${history.length ? `<details><summary>Histórico mensal · ${esc(modes[latest.mode])}</summary><ul>${history.map(row=>`<li>${esc(row.period)} · Rating ${display(row.rating)} · K/D ${display(row.kd)} · Partidas ${display(row.matches)}</li>`).join('')}</ul></details>` : ''}`;
+      ${history.length ? `<details><summary>Histórico mensal · ${esc(modes[latest.mode])}</summary><ul>${history.map(row=>`<li>${esc(row.period)} · Rating ${display(row.rating)} · K/D ${displayKd(row.kd)} · Partidas ${display(row.matches)}</li>`).join('')}</ul></details>` : ''}`;
     const details = (title, items, columns) => !items?.length ? '' : `<details open><summary>${title} · ${items.length}</summary><ul>${items.map(item=>`<li><strong>${esc(item.label)}</strong> · ${columns.map(column=>column(item)).join(' · ')}</li>`).join('')}</ul></details>`;
     info.insertAdjacentHTML('beforeend',
       details('Por mapa · agregado do StrikeHub',latest.mapStats,[
         row=>`${display(row.matches)} partidas`,row=>`Vitórias ${display(row.winRate,'%')}`,
-        row=>`K/D ${display(row.kd)}`,row=>`Rating ${display(row.rating)}`
+        row=>`K/D ${displayKd(row.kd)}`,row=>`Rating ${display(row.rating)}`
       ]));
     info.querySelector('select').onchange = event => showSnapshot(panel, rows, Number(event.target.value));
     panel.querySelector('.ps-note')?.remove();
@@ -147,7 +151,7 @@
       </div>
       ${!hasMetrics ? '<p class="ps-note">As métricas de partidas ainda não foram registradas. Títulos e prêmios não são usados para estimar rating ou habilidades.</p>' : ''}
       <p class="ps-source ps-unavailable">— Estatística indisponível para o recorte.</p>
-      <div class="ps-skills">${skills.map(([key, label, description]) => { const value = data.skills?.[key], available = number(value) && value >= 0 && value <= 100; return `<div class="ps-skill${available ? '' : ' is-unrecorded'}"><details><summary><span>${label}</span><small>${available ? `${format(value)}/100` : 'Sem registro'}</small></summary><p>${description}. ${available ? 'Pontuação informada na fonte do registro.' : 'Pontuação ainda não registrada.'}</p></details><div class="ps-skill-track" ${available ? `role="meter" aria-label="${label}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${value}"` : 'aria-hidden="true"'}><span style="width:${available ? value : 0}%"></span></div></div>`; }).join('')}</div>
+      <div class="ps-skills">${skills.map(([key, label, description]) => { const value = skillsFor(player.id, data.skills)?.[key], available = number(value) && value >= 0 && value <= 100; return `<div class="ps-skill${available ? '' : ' is-unrecorded'}"><details><summary><span>${label}</span><small>${available ? `${format(value)}%` : 'Sem registro'}</small></summary><p>${description}. ${available ? skillSource(player.id) : 'Pontuação ainda não registrada.'}</p></details><div class="ps-skill-track" ${available ? `role="meter" aria-label="${label}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${value}"` : 'aria-hidden="true"'}><span style="width:${available ? value : 0}%"></span></div></div>`; }).join('')}</div>
       <div data-account-submit></div>
       <div class="ps-career"><h4>Histórico documentado</h4><div>${[[titleCount,'Títulos'],[mvpCount,'MVPs'],[evpCount,'EVPs'],[rankings.length,'Top 20 anuais']].map(([value,label])=>`<div><b>${esc(value)}</b><span>${label}</span></div>`).join('')}</div></div>
       ${data.source ? `<p class="ps-source">Fonte: ${esc(data.source)}</p>` : ''}

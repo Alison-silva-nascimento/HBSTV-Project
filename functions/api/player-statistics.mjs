@@ -18,7 +18,7 @@ for (const [alias, target] of Object.entries(canonical.aliases)) {
 
 const counts = ['kills','deaths','matches','wins','losses','maps'];
 const metrics = ['rating','tRating','ctRating','kd','winRate','mmr','roundSwing','dpr','kast','multiKill','adr','kpr'];
-const skills = ['firepower','entrying','trading','opening','closing','sniping','utility'];
+const skills = ['firepower','entrying','trading','opening','closing','sniping','utility','clutching'];
 const detailLists = ['mapStats','matchHistory','tournamentStats'];
 const modes = ['queue','cvc','tournament'];
 const scopes = ['monthly','cumulative'];

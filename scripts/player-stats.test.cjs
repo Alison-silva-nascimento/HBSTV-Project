@@ -48,8 +48,13 @@ test('every Hall of Fame player can render stats with unrecorded match metrics',
     assert(html.includes('data-hof-panel="stats"'), id);
     assert(html.includes('Aguardando estatísticas'), id);
     assert.equal((html.match(/class="ps-metric"/g) || []).length, 6, id);
-    assert.equal((html.match(/class="ps-skill /g) || []).length, 7, id);
-    assert(!html.includes('role="meter"'), id);
+    assert.equal((html.match(/class="ps-skill(?: |")/g) || []).length, 7, id);
+    assert(html.includes('Clutching'), id);
+    if (id === 'shelzz') {
+      assert.deepEqual([...html.matchAll(/aria-valuenow="(\d+)"/g)].map(match=>Number(match[1])), [82,68,68,70,85,30,85]);
+    } else {
+      assert(!html.includes('role="meter"'), id);
+    }
   }
 });
 
@@ -69,7 +74,7 @@ test('unattributed stats and invalid skill values are not rendered as performanc
   window.HBSTV_PLAYER_PERFORMANCE.rn = {rating:1.95, skills:{firepower:95}};
   let html = window.renderHofPlayerStats(player);
   assert(html.includes('Aguardando estatísticas'));
-  assert(!html.includes('95/100'));
+  assert(!html.includes('95%'));
   window.HBSTV_PLAYER_PERFORMANCE.rn = {source:'<img>', skills:{firepower:101, utility:-1}};
   html = window.renderHofPlayerStats(player);
   assert(!html.includes('role="meter"'));

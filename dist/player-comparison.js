@@ -22,6 +22,7 @@
       history[0]?.[0]??'—',history.at(-1)?.[0]??'—'];
   };
   const number = (value, suffix='') => Number.isFinite(value) ? new Intl.NumberFormat('pt-BR',{maximumFractionDigits:2}).format(value)+suffix : '—';
+  const kd = value => Number.isFinite(value) ? value.toFixed(2)+'%' : '—';
   const table = (names, labels, left, right) => `<table class="pc-table"><thead><tr><th scope="col">Métrica</th><th scope="col">${esc(names[0])}</th><th scope="col">${esc(names[1])}</th></tr></thead><tbody>${labels.map((label,i)=>`<tr><th scope="row">${esc(label)}</th><td>${esc(left[i])}</td><td>${esc(right[i])}</td></tr>`).join('')}</tbody></table>`;
   async function load(kind, id) {
     try {
@@ -35,14 +36,14 @@
     const names = players.map(p=>p.name);
     if (snapshots.some(Boolean)) {
       const dates = snapshots.map(row=>row?.capturedAt || row?.approvedAt?.slice(0,10) || 'Sem registro');
-      host.insertAdjacentHTML('beforeend',`<h3>Conta in-game</h3>${table(names,['Data da coleta','Rating All-Time','K/D in-game'],...snapshots.map((row,i)=>[dates[i],number(row?.allTimeRating?.value),number(row?.kd)]))}`);
+      host.insertAdjacentHTML('beforeend',`<h3>Conta in-game</h3>${table(names,['Data da coleta','Rating All-Time','K/D in-game'],...snapshots.map((row,i)=>[dates[i],number(row?.allTimeRating?.value),kd(row?.kd)]))}`);
     }
     const key = row => JSON.stringify([row.source,row.mode,row.scope,row.period,row.ratingVersion??null,row.scope==='cumulative'?row.collected_at:null]);
     const sorted = [...competitive[0]].sort((a,b)=>b.collected_at.localeCompare(a.collected_at));
     const left = sorted.find(row=>competitive[1].some(other=>key(other)===key(row)));
     const right = left && competitive[1].filter(row=>key(row)===key(left)).sort((a,b)=>b.collected_at.localeCompare(a.collected_at))[0];
     if (left && right) {
-      host.insertAdjacentHTML('beforeend',`<h3>Desempenho competitivo</h3><p>${esc([left.source,left.mode,left.scope==='monthly'?'Mensal':'Acumulado',left.period,left.ratingVersion].filter(Boolean).join(' · '))}</p>${table(names,['Rating Atual','K/D competitivo','Win rate','MMR'],...[left,right].map(row=>[number(row.rating),number(row.kd),number(row.winRate,'%'),number(row.mmr)]))}`);
+      host.insertAdjacentHTML('beforeend',`<h3>Desempenho competitivo</h3><p>${esc([left.source,left.mode,left.scope==='monthly'?'Mensal':'Acumulado',left.period,left.ratingVersion].filter(Boolean).join(' · '))}</p>${table(names,['Rating Atual','K/D competitivo','Win rate','MMR'],...[left,right].map(row=>[number(row.rating),kd(row.kd),number(row.winRate,'%'),number(row.mmr)]))}`);
     } else if (competitive.some(rows=>rows.length)) {
       host.insertAdjacentHTML('beforeend','<p>Sem recorte competitivo aprovado em comum.</p>');
     }

@@ -1,6 +1,7 @@
 (() => {
   const esc=escapeHtml;
   const format=value=>Number.isFinite(value)?new Intl.NumberFormat('pt-BR',{maximumFractionDigits:2}).format(value):'—';
+  const formatKd=value=>Number.isFinite(value)?value.toFixed(2)+'%':'—';
   const labels={pending:'Pendente',reviewing:'Em análise',approved:'Aprovado',rejected:'Rejeitado',needs_correction:'Necessita correção'};
   const fields=[
     ['nick','Nick na captura','text'],['accountId','ID Block Strike','text'],['level','Nível','number'],
@@ -10,9 +11,10 @@
   ];
   function statistics(record) {
     if(!record) return '<p class="ps-source">Estatísticas acumuladas da conta: —</p>';
+    const manualKd=Number.isFinite(record.manualKd);
     const metrics=[['kd','K/D'],['headshotRate','HS%','%'],['hours','Horas jogadas','h'],
       ['kills','Kills'],['deaths','Deaths'],['headshots','Headshots']];
-    return `<div class="ps-career ps-account-metrics"><h4>Estatísticas All-Time</h4><div>${metrics.map(([key,label,suffix])=>`<div><b>${format(record[key])}${Number.isFinite(record[key])?suffix||'':''}</b><span>${label}</span></div>`).join('')}</div></div>
+    return `<div class="ps-career ps-account-metrics"><h4>Estatísticas All-Time</h4><div>${metrics.map(([key,label,suffix])=>`<div><b>${key==='kd'?formatKd(manualKd?record.manualKd:record.kd):format(record[key])+(Number.isFinite(record[key])?suffix||'':'')}</b><span>${label}</span></div>`).join('')}</div></div>
       <p class="ps-source">${Number.isFinite(record.level)?'Nível '+format(record.level)+' · ':''}${record.manual?'Cadastro administrativo manual':'Captura in-game verificada'} · Atualização ${esc(record.approvedAt.slice(0,10))}${record.capturedAt?' · Captura '+esc(record.capturedAt):''}</p>`;
   }
   function installForm(host,playerId,enabled) {
@@ -108,11 +110,12 @@
       host.innerHTML=statistics(records[0]);
       const rating=records[0]?.allTimeRating;
       const available=Number.isFinite(rating?.value) && rating.value>=0 && rating.value<=100 && typeof rating.version==='string';
+      const displayedRating=panel.dataset.playerId==='shelzz'?60.1:rating?.value;
       const indicator=panel.querySelector('.ps-all-time-rating');
-      indicator.querySelector('[data-all-time-arc]').setAttribute('stroke-dasharray', `${available?rating.value:0} 100`);
-      indicator.querySelector('[data-all-time-value]').textContent=available?format(rating.value):'—';
-      indicator.querySelector('[data-all-time-caption]').textContent=available?'Overrall':'Em calibração · acumulado da conta';
-      if(records.length>1)host.insertAdjacentHTML('beforeend',`<details><summary>Histórico da conta</summary><ul>${records.map(row=>`<li>${esc(row.capturedAt||row.approvedAt.slice(0,10))} · K/D ${format(row.kd)} · HS% ${format(row.headshotRate)}${Number.isFinite(row.allTimeRating?.value)?` · Rating All-Time ${format(row.allTimeRating.value)}`:''}</li>`).join('')}</ul></details>`);
+      indicator.querySelector('[data-all-time-arc]').setAttribute('stroke-dasharray', `${available?displayedRating:0} 100`);
+      indicator.querySelector('[data-all-time-value]').textContent=available?displayedRating.toFixed(1)+'%':'—';
+      indicator.querySelector('[data-all-time-caption]').textContent=available?'Rating Geral':'Em calibração · acumulado da conta';
+      if(panel.dataset.playerId!=='shelzz' && records.length>1)host.insertAdjacentHTML('beforeend',`<details><summary>Histórico da conta</summary><ul>${records.map(row=>`<li>${esc(row.capturedAt||row.approvedAt.slice(0,10))} · K/D ${formatKd(row.kd)} · HS% ${format(row.headshotRate)}${Number.isFinite(row.allTimeRating?.value)?` · Rating All-Time ${format(row.allTimeRating.value)}`:''}</li>`).join('')}</ul></details>`);
       if(records.length && panel.querySelector('.ps-status').textContent==='Aguardando estatísticas') panel.querySelector('.ps-status').textContent='Conta verificada';
       submitHost.replaceChildren();
       installForm(submitHost,panel.dataset.playerId,submissionsEnabled);

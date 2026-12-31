@@ -87,7 +87,7 @@ test('same rating pipeline for three canonical profiles and approved revisions o
       assert.deepEqual(records.map(row=>row.allTimeRating.value),[52.5,30]);
       assert.equal(records[0].kd,1.5);
       assert.equal(records[0].headshotRate,50);
-      assert(!('allTimeRating' in (await call(route,undefined,'hbstv.pages.dev')).data.records[0]));
+      assert.equal((await call(route,undefined,'hbstv.pages.dev')).data.records[0].allTimeRating.value,52.5);
     }
     await send({playerId:'bondrewd',accountId:'802'},{kills:100},'2025-04-01','approved');
     assert.equal((await call('account-stats?player=bondrewd')).data.records[0].allTimeRating,null);
