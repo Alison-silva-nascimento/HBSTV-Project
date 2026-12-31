@@ -1185,5 +1185,24 @@
     ],
     "rosterConfirmed": true,
     "source": "Campeã, elenco e MVP confirmados pelo responsável pelo site."
+  },
+  {
+    "team": "VANX",
+    "year": 2020,
+    "titles": [
+      "BSL | BSL Cup"
+    ],
+    "players": [
+      "zMAT",
+      "Bale",
+      "Jigsaw",
+      "Oskar",
+      "inovate",
+      "Force",
+      "Scuba",
+      "SpinarD"
+    ],
+    "rosterConfirmed": true,
+    "source": "Campeã e elenco confirmados pelo responsável pelo site. Sem MVP e EVPs registrados pela organização."
   }
 ]

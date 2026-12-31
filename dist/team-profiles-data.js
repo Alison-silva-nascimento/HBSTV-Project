@@ -6917,6 +6917,183 @@ window.HBSTV_TEAMS = [
     "captainId": "aerial"
   },
   {
+    "id": "vanx",
+    "name": "VANX",
+    "aliases": [
+      "VANX"
+    ],
+    "titles": [
+      {
+        "id": "2020:elitestrike",
+        "title": "? | Elite Strike 2020",
+        "year": 2020,
+        "source": "owner-confirmed",
+        "sourceNote": "Títulos e elenco de 2020 informados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "Oskar",
+          "Scuba",
+          "Force",
+          "Bale",
+          "SpinarD",
+          "zMAT",
+          "iNovate"
+        ]
+      },
+      {
+        "id": "2020:bslbslcup",
+        "title": "BSL | BSL Cup",
+        "year": 2020,
+        "source": "owner-confirmed",
+        "sourceNote": "Campeã e elenco confirmados pelo responsável pelo site. Sem MVP e EVPs registrados pela organização.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "zMAT",
+          "Bale",
+          "Jigsaw",
+          "Oskar",
+          "inovate",
+          "Force",
+          "Scuba",
+          "SpinarD"
+        ]
+      },
+      {
+        "id": "2020:gseevolutionchampionship",
+        "title": "GSE | Evolution Championship III",
+        "year": 2020,
+        "source": "owner-confirmed",
+        "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "Oskar",
+          "Scuba",
+          "Force",
+          "Bale",
+          "SpinarD",
+          "zMAT",
+          "iNovate"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "id": "bale",
+        "name": "Bale",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Títulos e elenco de 2020 informados pelo responsável pelo site.",
+          "Campeã e elenco confirmados pelo responsável pelo site. Sem MVP e EVPs registrados pela organização.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "force",
+        "name": "Force",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Títulos e elenco de 2020 informados pelo responsável pelo site.",
+          "Campeã e elenco confirmados pelo responsável pelo site. Sem MVP e EVPs registrados pela organização.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "inovate",
+        "name": "iNovate",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Títulos e elenco de 2020 informados pelo responsável pelo site.",
+          "Campeã e elenco confirmados pelo responsável pelo site. Sem MVP e EVPs registrados pela organização.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "jigsaw",
+        "name": "Jigsaw",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã e elenco confirmados pelo responsável pelo site. Sem MVP e EVPs registrados pela organização."
+        ]
+      },
+      {
+        "id": "oskar",
+        "name": "Oskar",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Títulos e elenco de 2020 informados pelo responsável pelo site.",
+          "Campeã e elenco confirmados pelo responsável pelo site. Sem MVP e EVPs registrados pela organização.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "scuba",
+        "name": "Scuba",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Títulos e elenco de 2020 informados pelo responsável pelo site.",
+          "Campeã e elenco confirmados pelo responsável pelo site. Sem MVP e EVPs registrados pela organização.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "spinard",
+        "name": "SpinarD",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Títulos e elenco de 2020 informados pelo responsável pelo site.",
+          "Campeã e elenco confirmados pelo responsável pelo site. Sem MVP e EVPs registrados pela organização.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "zmat",
+        "name": "zMAT",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Títulos e elenco de 2020 informados pelo responsável pelo site.",
+          "Campeã e elenco confirmados pelo responsável pelo site. Sem MVP e EVPs registrados pela organização.",
+          "owner-confirmed"
+        ]
+      }
+    ],
+    "rankings": [
+      {
+        "year": 2020,
+        "rank": 2
+      }
+    ],
+    "logo": {
+      "src": "assets/archive/dfd80ec13b6069c38926.jpg",
+      "crop": {
+        "x": 0.16185897435897437,
+        "y": 0.22695035460992907,
+        "w": 0.1794871794871795,
+        "h": 0.15886524822695036
+      }
+    },
+    "searchAliases": [],
+    "captainId": "zmat"
+  },
+  {
     "id": "vissionary",
     "name": "Vissionary",
     "aliases": [
@@ -9838,147 +10015,6 @@ window.HBSTV_TEAMS = [
         "h": 1
       }
     }
-  },
-  {
-    "id": "vanx",
-    "name": "VANX",
-    "aliases": [
-      "VANX"
-    ],
-    "titles": [
-      {
-        "id": "2020:elitestrike",
-        "title": "? | Elite Strike 2020",
-        "year": 2020,
-        "source": "owner-confirmed",
-        "sourceNote": "Títulos e elenco de 2020 informados pelo responsável pelo site.",
-        "manual": true,
-        "major": false,
-        "roster": [
-          "Oskar",
-          "Scuba",
-          "Force",
-          "Bale",
-          "SpinarD",
-          "zMAT",
-          "iNovate"
-        ]
-      },
-      {
-        "id": "2020:gseevolutionchampionship",
-        "title": "GSE | Evolution Championship III",
-        "year": 2020,
-        "source": "owner-confirmed",
-        "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
-        "manual": true,
-        "major": false,
-        "roster": [
-          "Oskar",
-          "Scuba",
-          "Force",
-          "Bale",
-          "SpinarD",
-          "zMAT",
-          "iNovate"
-        ]
-      }
-    ],
-    "members": [
-      {
-        "id": "bale",
-        "name": "Bale",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Títulos e elenco de 2020 informados pelo responsável pelo site.",
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "force",
-        "name": "Force",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Títulos e elenco de 2020 informados pelo responsável pelo site.",
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "inovate",
-        "name": "iNovate",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Títulos e elenco de 2020 informados pelo responsável pelo site.",
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "oskar",
-        "name": "Oskar",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Títulos e elenco de 2020 informados pelo responsável pelo site.",
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "scuba",
-        "name": "Scuba",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Títulos e elenco de 2020 informados pelo responsável pelo site.",
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "spinard",
-        "name": "SpinarD",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Títulos e elenco de 2020 informados pelo responsável pelo site.",
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "zmat",
-        "name": "zMAT",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Títulos e elenco de 2020 informados pelo responsável pelo site.",
-          "owner-confirmed"
-        ]
-      }
-    ],
-    "rankings": [
-      {
-        "year": 2020,
-        "rank": 2
-      }
-    ],
-    "logo": {
-      "src": "assets/archive/dfd80ec13b6069c38926.jpg",
-      "crop": {
-        "x": 0.16185897435897437,
-        "y": 0.22695035460992907,
-        "w": 0.1794871794871795,
-        "h": 0.15886524822695036
-      }
-    },
-    "searchAliases": [],
-    "captainId": "zmat"
   },
   {
     "id": "00",

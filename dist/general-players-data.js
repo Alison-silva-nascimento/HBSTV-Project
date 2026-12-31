@@ -2295,6 +2295,15 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         },
         {
+          "id": "2020:bslbslcup",
+          "title": "BSL | BSL Cup",
+          "year": 2020,
+          "teamId": "vanx",
+          "team": "VANX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2020:gseevolutionchampionship",
           "title": "GSE | Evolution Championship III",
           "year": 2020,
@@ -6456,6 +6465,15 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         },
         {
+          "id": "2020:bslbslcup",
+          "title": "BSL | BSL Cup",
+          "year": 2020,
+          "teamId": "vanx",
+          "team": "VANX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2020:gseevolutionchampionship",
           "title": "GSE | Evolution Championship III",
           "year": 2020,
@@ -8138,10 +8156,10 @@ window.HBSTV_PLAYER_INDEX = {
     },
     {
       "id": "inovate",
-      "name": "inovate",
+      "name": "iNovate",
       "aliases": [
-        "inovate",
         "iNovate",
+        "inovate",
         "Inovate"
       ],
       "realNames": [],
@@ -8188,6 +8206,15 @@ window.HBSTV_PLAYER_INDEX = {
         {
           "id": "2020:elitestrike",
           "title": "? | Elite Strike 2020",
+          "year": 2020,
+          "teamId": "vanx",
+          "team": "VANX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:bslbslcup",
+          "title": "BSL | BSL Cup",
           "year": 2020,
           "teamId": "vanx",
           "team": "VANX",
@@ -9186,6 +9213,13 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "vanx",
+          "name": "VANX",
+          "years": [
+            2020
+          ]
+        },
+        {
           "id": "pn",
           "name": "PN",
           "years": [
@@ -9227,6 +9261,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2021,
           "teamId": "csl",
           "team": "CSL 2021",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:bslbslcup",
+          "title": "BSL | BSL Cup",
+          "year": 2020,
+          "teamId": "vanx",
+          "team": "VANX",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -12680,17 +12723,17 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "events-2023"
         },
         {
-          "id": "2020:tslmundialclubs",
-          "title": "TSL | MUNDIAL CLUBS 2020",
+          "id": "2020:elitestrike",
+          "title": "? | Elite Strike 2020",
           "year": 2020,
-          "teamId": "st",
-          "team": "SAINTS TEAM",
+          "teamId": "vanx",
+          "team": "VANX",
           "major": false,
           "source": "owner-confirmed"
         },
         {
-          "id": "2020:elitestrike",
-          "title": "? | Elite Strike 2020",
+          "id": "2020:bslbslcup",
+          "title": "BSL | BSL Cup",
           "year": 2020,
           "teamId": "vanx",
           "team": "VANX",
@@ -12703,6 +12746,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2020,
           "teamId": "vanx",
           "team": "VANX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:tslmundialclubs",
+          "title": "TSL | MUNDIAL CLUBS 2020",
+          "year": 2020,
+          "teamId": "st",
+          "team": "SAINTS TEAM",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -16340,6 +16392,15 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         },
         {
+          "id": "2020:bslbslcup",
+          "title": "BSL | BSL Cup",
+          "year": 2020,
+          "teamId": "vanx",
+          "team": "VANX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2020:gseevolutionchampionship",
           "title": "GSE | Evolution Championship III",
           "year": 2020,
@@ -17511,6 +17572,15 @@ window.HBSTV_PLAYER_INDEX = {
         {
           "id": "2020:elitestrike",
           "title": "? | Elite Strike 2020",
+          "year": 2020,
+          "teamId": "vanx",
+          "team": "VANX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:bslbslcup",
+          "title": "BSL | BSL Cup",
           "year": 2020,
           "teamId": "vanx",
           "team": "VANX",
@@ -21440,15 +21510,15 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "teams": [
         {
-          "id": "ibp",
-          "name": "IBP",
+          "id": "vanx",
+          "name": "VANX",
           "years": [
             2020
           ]
         },
         {
-          "id": "vanx",
-          "name": "VANX",
+          "id": "ibp",
+          "name": "IBP",
           "years": [
             2020
           ]
@@ -21463,17 +21533,17 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "titles": [
         {
-          "id": "2020:lcbmasters",
-          "title": "LCB | Masters 2020",
+          "id": "2020:elitestrike",
+          "title": "? | Elite Strike 2020",
           "year": 2020,
-          "teamId": "ibp",
-          "team": "IBP",
+          "teamId": "vanx",
+          "team": "VANX",
           "major": false,
           "source": "owner-confirmed"
         },
         {
-          "id": "2020:elitestrike",
-          "title": "? | Elite Strike 2020",
+          "id": "2020:bslbslcup",
+          "title": "BSL | BSL Cup",
           "year": 2020,
           "teamId": "vanx",
           "team": "VANX",
@@ -21486,6 +21556,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2020,
           "teamId": "vanx",
           "team": "VANX",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:lcbmasters",
+          "title": "LCB | Masters 2020",
+          "year": 2020,
+          "teamId": "ibp",
+          "team": "IBP",
           "major": false,
           "source": "owner-confirmed"
         },
