@@ -982,6 +982,38 @@ window.HBSTV_PLAYER_INDEX = {
       "hallOfFame": true
     },
     {
+      "id": "aim",
+      "name": "Aim",
+      "aliases": [
+        "Aim"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "svicious",
+          "name": "Svicious",
+          "years": [
+            2020
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2020:wslwsltournoment",
+          "title": "WSL | WSL Tournoment",
+          "year": 2020,
+          "teamId": "svicious",
+          "team": "Svicious",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
       "id": "akashi",
       "name": "Akashi",
       "aliases": [
@@ -1648,6 +1680,15 @@ window.HBSTV_PLAYER_INDEX = {
         {
           "id": "2019:gsehpls3",
           "title": "GSE | Hardness Pro League Season 3",
+          "year": 2019,
+          "teamId": "tsy2019",
+          "team": "TSY",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetoc20",
+          "title": "GSE | TOC 2.0",
           "year": 2019,
           "teamId": "tsy2019",
           "team": "TSY",
@@ -4405,6 +4446,13 @@ window.HBSTV_PLAYER_INDEX = {
           "years": [
             2021
           ]
+        },
+        {
+          "id": "svicious",
+          "name": "Svicious",
+          "years": [
+            2020
+          ]
         }
       ],
       "titles": [
@@ -4423,6 +4471,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2021,
           "teamId": "trs",
           "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:wslwsltournoment",
+          "title": "WSL | WSL Tournoment",
+          "year": 2020,
+          "teamId": "svicious",
+          "team": "Svicious",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -5694,6 +5751,15 @@ window.HBSTV_PLAYER_INDEX = {
         {
           "id": "2019:gsehpls3",
           "title": "GSE | Hardness Pro League Season 3",
+          "year": 2019,
+          "teamId": "tsy2019",
+          "team": "TSY",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetoc20",
+          "title": "GSE | TOC 2.0",
           "year": 2019,
           "teamId": "tsy2019",
           "team": "TSY",
@@ -9033,27 +9099,36 @@ window.HBSTV_PLAYER_INDEX = {
       "id": "jhow",
       "name": "Jhow",
       "aliases": [
-        "JhowW",
-        "Jhow"
+        "Jhow",
+        "JhowW"
       ],
       "realNames": [],
       "teams": [
-        {
-          "id": "gc2019",
-          "name": "GC 2019",
-          "years": [
-            2019
-          ]
-        },
         {
           "id": "tsy2019",
           "name": "TSY",
           "years": [
             2019
           ]
+        },
+        {
+          "id": "gc2019",
+          "name": "GC 2019",
+          "years": [
+            2019
+          ]
         }
       ],
       "titles": [
+        {
+          "id": "2019:gsetoc20",
+          "title": "GSE | TOC 2.0",
+          "year": 2019,
+          "teamId": "tsy2019",
+          "team": "TSY",
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "major:7713f3c1b8fa50d7e849",
           "title": "GSE | Brasil Extreme Masters MAJOR",
@@ -9594,7 +9669,8 @@ window.HBSTV_PLAYER_INDEX = {
           "id": "svicious",
           "name": "Svicious",
           "years": [
-            2023
+            2023,
+            2020
           ]
         }
       ],
@@ -9607,6 +9683,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "Svicious",
           "major": false,
           "source": "events-2023"
+        },
+        {
+          "id": "2020:wslwsltournoment",
+          "title": "WSL | WSL Tournoment",
+          "year": 2020,
+          "teamId": "svicious",
+          "team": "Svicious",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -14459,6 +14544,15 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         },
         {
+          "id": "2019:gsetoc20",
+          "title": "GSE | TOC 2.0",
+          "year": 2019,
+          "teamId": "tsy2019",
+          "team": "TSY",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2019:gsebrasilextrememasterslegendsstage",
           "title": "GSE | Brasil Extreme Masters Legends Stage",
           "year": 2019,
@@ -14591,8 +14685,26 @@ window.HBSTV_PLAYER_INDEX = {
         "Roblox"
       ],
       "realNames": [],
-      "teams": [],
-      "titles": [],
+      "teams": [
+        {
+          "id": "svicious",
+          "name": "Svicious",
+          "years": [
+            2020
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2020:wslwsltournoment",
+          "title": "WSL | WSL Tournoment",
+          "year": 2020,
+          "teamId": "svicious",
+          "team": "Svicious",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "mvps": [],
       "evps": [],
       "rankings": [
@@ -14932,6 +15044,15 @@ window.HBSTV_PLAYER_INDEX = {
         {
           "id": "2019:gsehpls3",
           "title": "GSE | Hardness Pro League Season 3",
+          "year": 2019,
+          "teamId": "tsy2019",
+          "team": "TSY",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetoc20",
+          "title": "GSE | TOC 2.0",
           "year": 2019,
           "teamId": "tsy2019",
           "team": "TSY",
@@ -18977,6 +19098,7 @@ window.HBSTV_PLAYER_INDEX = {
       "name": "TENZ",
       "aliases": [
         "Mainya",
+        "TenZ",
         "tenz",
         "downbad",
         "Downbad",
@@ -18990,7 +19112,8 @@ window.HBSTV_PLAYER_INDEX = {
           "id": "svicious",
           "name": "Svicious",
           "years": [
-            2023
+            2023,
+            2020
           ]
         },
         {
@@ -19017,6 +19140,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2022,
           "teamId": "skl",
           "team": "SKL",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:wslwsltournoment",
+          "title": "WSL | WSL Tournoment",
+          "year": 2020,
+          "teamId": "svicious",
+          "team": "Svicious",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -20502,29 +20634,38 @@ window.HBSTV_PLAYER_INDEX = {
     },
     {
       "id": "xacau",
-      "name": "XACAU",
+      "name": "Xacau",
       "aliases": [
-        "XACAU",
-        "Xacau"
+        "Xacau",
+        "XACAU"
       ],
       "realNames": [],
       "teams": [
-        {
-          "id": "gc2019",
-          "name": "GC 2019",
-          "years": [
-            2019
-          ]
-        },
         {
           "id": "tsy2019",
           "name": "TSY",
           "years": [
             2019
           ]
+        },
+        {
+          "id": "gc2019",
+          "name": "GC 2019",
+          "years": [
+            2019
+          ]
         }
       ],
       "titles": [
+        {
+          "id": "2019:gsetoc20",
+          "title": "GSE | TOC 2.0",
+          "year": 2019,
+          "teamId": "tsy2019",
+          "team": "TSY",
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "major:7713f3c1b8fa50d7e849",
           "title": "GSE | Brasil Extreme Masters MAJOR",

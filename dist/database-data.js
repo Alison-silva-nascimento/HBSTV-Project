@@ -1539,6 +1539,39 @@ window.HBSTV_DATABASE = {
       ]
     },
     {
+      "id": "aim",
+      "name": "Aim",
+      "aliases": [
+        "Aim"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "svicious",
+          "name": "Svicious",
+          "years": [
+            2020
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2020:wslwsltournoment",
+          "title": "WSL | WSL Tournoment",
+          "year": 2020,
+          "teamId": "svicious",
+          "team": "Svicious",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": [],
+      "topFiveTeams": []
+    },
+    {
       "id": "akashi",
       "name": "Akashi",
       "aliases": [
@@ -2330,6 +2363,15 @@ window.HBSTV_DATABASE = {
           "year": 2019,
           "teamId": "gc2019",
           "team": "GC 2019",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetoc20",
+          "title": "GSE | TOC 2.0",
+          "year": 2019,
+          "teamId": "tsy2019",
+          "team": "TSY",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -6026,6 +6068,13 @@ window.HBSTV_DATABASE = {
           "years": [
             2021
           ]
+        },
+        {
+          "id": "svicious",
+          "name": "Svicious",
+          "years": [
+            2020
+          ]
         }
       ],
       "titles": [
@@ -6044,6 +6093,15 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "teamId": "trs",
           "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:wslwsltournoment",
+          "title": "WSL | WSL Tournoment",
+          "year": 2020,
+          "teamId": "svicious",
+          "team": "Svicious",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -7680,6 +7738,15 @@ window.HBSTV_DATABASE = {
         {
           "id": "2019:gseproleague",
           "title": "GSE | Pro League Season 2",
+          "year": 2019,
+          "teamId": "tsy2019",
+          "team": "TSY",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetoc20",
+          "title": "GSE | TOC 2.0",
           "year": 2019,
           "teamId": "tsy2019",
           "team": "TSY",
@@ -12211,21 +12278,21 @@ window.HBSTV_DATABASE = {
       "id": "jhow",
       "name": "Jhow",
       "aliases": [
-        "JhowW",
-        "Jhow"
+        "Jhow",
+        "JhowW"
       ],
       "realNames": [],
       "teams": [
         {
-          "id": "gc2019",
-          "name": "GC 2019",
+          "id": "tsy2019",
+          "name": "TSY",
           "years": [
             2019
           ]
         },
         {
-          "id": "tsy2019",
-          "name": "TSY",
+          "id": "gc2019",
+          "name": "GC 2019",
           "years": [
             2019
           ]
@@ -12247,6 +12314,15 @@ window.HBSTV_DATABASE = {
           "year": 2019,
           "teamId": "gc2019",
           "team": "GC 2019",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetoc20",
+          "title": "GSE | TOC 2.0",
+          "year": 2019,
+          "teamId": "tsy2019",
+          "team": "TSY",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -12938,7 +13014,8 @@ window.HBSTV_DATABASE = {
           "id": "svicious",
           "name": "Svicious",
           "years": [
-            2023
+            2023,
+            2020
           ]
         }
       ],
@@ -12951,6 +13028,15 @@ window.HBSTV_DATABASE = {
           "team": "Svicious",
           "major": false,
           "source": "events-2023"
+        },
+        {
+          "id": "2020:wslwsltournoment",
+          "title": "WSL | WSL Tournoment",
+          "year": 2020,
+          "teamId": "svicious",
+          "team": "Svicious",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -19108,6 +19194,15 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         },
         {
+          "id": "2019:gsetoc20",
+          "title": "GSE | TOC 2.0",
+          "year": 2019,
+          "teamId": "tsy2019",
+          "team": "TSY",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2019:gsetourii",
           "title": "GSE | Tour II 2019",
           "year": 2019,
@@ -19176,6 +19271,13 @@ window.HBSTV_DATABASE = {
         {
           "id": "2019:gsehpls3",
           "title": "GSE | Hardness Pro League Season 3",
+          "year": 2019,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetoc20",
+          "title": "GSE | TOC 2.0",
           "year": 2019,
           "major": false,
           "source": "owner-confirmed"
@@ -19578,8 +19680,26 @@ window.HBSTV_DATABASE = {
         "Roblox"
       ],
       "realNames": [],
-      "teams": [],
-      "titles": [],
+      "teams": [
+        {
+          "id": "svicious",
+          "name": "Svicious",
+          "years": [
+            2020
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2020:wslwsltournoment",
+          "title": "WSL | WSL Tournoment",
+          "year": 2020,
+          "teamId": "svicious",
+          "team": "Svicious",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "mvps": [],
       "evps": [],
       "rankings": [
@@ -19992,6 +20112,15 @@ window.HBSTV_DATABASE = {
           "year": 2019,
           "teamId": "s8",
           "team": "S8",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetoc20",
+          "title": "GSE | TOC 2.0",
+          "year": 2019,
+          "teamId": "tsy2019",
+          "team": "TSY",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -25819,6 +25948,7 @@ window.HBSTV_DATABASE = {
       "name": "TENZ",
       "aliases": [
         "Mainya",
+        "TenZ",
         "tenz",
         "downbad",
         "Downbad",
@@ -25832,7 +25962,8 @@ window.HBSTV_DATABASE = {
           "id": "svicious",
           "name": "Svicious",
           "years": [
-            2023
+            2023,
+            2020
           ]
         },
         {
@@ -25859,6 +25990,15 @@ window.HBSTV_DATABASE = {
           "year": 2022,
           "teamId": "skl",
           "team": "SKL",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:wslwsltournoment",
+          "title": "WSL | WSL Tournoment",
+          "year": 2020,
+          "teamId": "svicious",
+          "team": "Svicious",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -27834,23 +27974,23 @@ window.HBSTV_DATABASE = {
     },
     {
       "id": "xacau",
-      "name": "XACAU",
+      "name": "Xacau",
       "aliases": [
-        "XACAU",
-        "Xacau"
+        "Xacau",
+        "XACAU"
       ],
       "realNames": [],
       "teams": [
         {
-          "id": "gc2019",
-          "name": "GC 2019",
+          "id": "tsy2019",
+          "name": "TSY",
           "years": [
             2019
           ]
         },
         {
-          "id": "tsy2019",
-          "name": "TSY",
+          "id": "gc2019",
+          "name": "GC 2019",
           "years": [
             2019
           ]
@@ -27865,6 +28005,15 @@ window.HBSTV_DATABASE = {
           "team": "GC 2019",
           "major": true,
           "source": "major-history"
+        },
+        {
+          "id": "2019:gsetoc20",
+          "title": "GSE | TOC 2.0",
+          "year": 2019,
+          "teamId": "tsy2019",
+          "team": "TSY",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -33689,6 +33838,33 @@ window.HBSTV_DATABASE = {
       "tier": "S"
     },
     {
+      "id": "2020:wslwsltournoment",
+      "title": "WSL | WSL Tournoment",
+      "year": 2020,
+      "organizer": "WSL",
+      "major": false,
+      "winners": [
+        "svicious"
+      ],
+      "roster": [
+        "krein",
+        "aim",
+        "roblox",
+        "tenz",
+        "doge"
+      ],
+      "mvps": [],
+      "evps": [],
+      "sources": [
+        "owner-confirmed"
+      ],
+      "notes": [
+        "Campeã e elenco da WSL Tournoment 2020 confirmados pelo responsável pelo site."
+      ],
+      "images": [],
+      "tier": "S"
+    },
+    {
       "id": "2019:gsebrasilextrememasterslegendsstage",
       "title": "GSE | Brasil Extreme Masters Legends Stage",
       "year": 2019,
@@ -34109,6 +34285,38 @@ window.HBSTV_DATABASE = {
       "images": [],
       "mvs": [],
       "tier": "S"
+    },
+    {
+      "id": "2019:gsetoc20",
+      "title": "GSE | TOC 2.0",
+      "year": 2019,
+      "organizer": "GSE",
+      "major": false,
+      "winners": [
+        "tsy2019"
+      ],
+      "roster": [
+        "rn",
+        "feeh",
+        "ryota",
+        "jhow",
+        "xacau",
+        "amz"
+      ],
+      "mvps": [
+        "rn"
+      ],
+      "evps": [],
+      "sources": [
+        "owner-confirmed"
+      ],
+      "notes": [
+        "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+        "Premiações individuais confirmadas pelo responsável pelo site."
+      ],
+      "images": [],
+      "tier": "S",
+      "mvs": []
     },
     {
       "id": "2019:gsetoc",
@@ -38498,6 +38706,288 @@ window.HBSTV_DATABASE = {
       "iglId": "mary"
     },
     {
+      "id": "tsy2019",
+      "name": "TSY",
+      "seasonLineup": {
+        "year": 2019,
+        "players": [
+          "amz",
+          "RN",
+          "SanSey",
+          "Ryota",
+          "WhezZ",
+          "FeeH",
+          "SicK",
+          "DrakeN"
+        ]
+      },
+      "aliases": [
+        "Temp Stormy",
+        "TSY",
+        "Temp Stormy / GC 2019",
+        "Temp Stormy / Goblins Cheating",
+        "tempstormy",
+        "tsy",
+        "tsy2019"
+      ],
+      "searchAliases": [
+        "tempstormy",
+        "tsy",
+        "tsy2019"
+      ],
+      "titles": [
+        {
+          "id": "2019:gsehpls3",
+          "title": "GSE | Hardness Pro League Season 3",
+          "year": 2019,
+          "source": "owner-confirmed",
+          "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": [
+            "RN",
+            "amz",
+            "WhezZ",
+            "SanSey",
+            "Draken",
+            "ry0ta",
+            "AdreN",
+            "FeeH"
+          ],
+          "tier": "S"
+        },
+        {
+          "id": "2019:gseproleague",
+          "title": "GSE | Pro League Season 2",
+          "year": 2019,
+          "source": "owner-confirmed",
+          "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": [],
+          "tier": "S"
+        },
+        {
+          "id": "2019:gsetoc20",
+          "title": "GSE | TOC 2.0",
+          "year": 2019,
+          "source": "owner-confirmed",
+          "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": [
+            "RN",
+            "FeeH",
+            "ry0ta",
+            "Jhow",
+            "Xacau",
+            "Amz"
+          ],
+          "tier": "S"
+        },
+        {
+          "id": "2019:gsetourii",
+          "title": "GSE | Tour II 2019",
+          "year": 2019,
+          "source": "top-1-teams-of-years",
+          "major": false,
+          "roster": [],
+          "summary": true,
+          "tier": "S"
+        },
+        {
+          "id": "2019:gsetuessone",
+          "title": "GSE | TUES Season 1",
+          "year": 2019,
+          "source": "owner-confirmed",
+          "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": [],
+          "tier": "S"
+        }
+      ],
+      "members": [
+        {
+          "id": "adren",
+          "name": "AdreN",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "amz",
+          "name": "Amz",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "major-history",
+            "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
+            "Título e escalação da TOBS Season 1 de 2019 confirmados pelo responsável pelo site.",
+            "Campeã, elenco e MVP confirmados pelo responsável pelo site.",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "draken",
+          "name": "Draken",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "fabri",
+          "name": "Fabri",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "feeh",
+          "name": "FeeH",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "major-history",
+            "Campeã, elenco e MVP confirmados pelo responsável pelo site.",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "jhow",
+          "name": "Jhow",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "major-history",
+            "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
+            "Título e escalação da TOBS Season 1 de 2019 confirmados pelo responsável pelo site.",
+            "Campeã, elenco e MVP confirmados pelo responsável pelo site.",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "rn",
+          "name": "RN",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "major-history",
+            "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
+            "Título e escalação da TOBS Season 1 de 2019 confirmados pelo responsável pelo site.",
+            "Campeã, elenco e MVP confirmados pelo responsável pelo site.",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "ryota",
+          "name": "ry0ta",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "Campeã, elenco e MVP confirmados pelo responsável pelo site.",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "scream",
+          "name": "ScreaM",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "top-1-teams-of-years"
+          ]
+        },
+        {
+          "id": "sick",
+          "name": "Sick",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
+            "Título e escalação da TOBS Season 1 de 2019 confirmados pelo responsável pelo site.",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "whezz",
+          "name": "Whezz",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "major-history",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "xacau",
+          "name": "Xacau",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "major-history",
+            "Campeã, elenco e MVP confirmados pelo responsável pelo site.",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "sansey",
+          "name": "SanSey",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "owner-confirmed"
+          ]
+        }
+      ],
+      "rankings": [
+        {
+          "year": 2019,
+          "rank": 1
+        }
+      ],
+      "logo": {
+        "src": "assets/archive/11cb7cafd00935923831.jpg",
+        "crop": {
+          "x": 0.027070063694267517,
+          "y": 0.031029619181946404,
+          "w": 0.17834394904458598,
+          "h": 0.15796897038081806
+        }
+      },
+      "captainId": "amz"
+    },
+    {
       "id": "controlz",
       "name": "CONTROL Z",
       "aliases": [
@@ -39528,263 +40018,6 @@ window.HBSTV_DATABASE = {
       "iglId": "jhou"
     },
     {
-      "id": "tsy2019",
-      "name": "TSY",
-      "seasonLineup": {
-        "year": 2019,
-        "players": [
-          "amz",
-          "RN",
-          "SanSey",
-          "Ryota",
-          "WhezZ",
-          "FeeH",
-          "SicK",
-          "DrakeN"
-        ]
-      },
-      "aliases": [
-        "Temp Stormy",
-        "TSY",
-        "Temp Stormy / GC 2019",
-        "Temp Stormy / Goblins Cheating",
-        "tempstormy",
-        "tsy",
-        "tsy2019"
-      ],
-      "searchAliases": [
-        "tempstormy",
-        "tsy",
-        "tsy2019"
-      ],
-      "titles": [
-        {
-          "id": "2019:gsehpls3",
-          "title": "GSE | Hardness Pro League Season 3",
-          "year": 2019,
-          "source": "owner-confirmed",
-          "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
-          "manual": true,
-          "major": false,
-          "roster": [
-            "RN",
-            "amz",
-            "WhezZ",
-            "SanSey",
-            "Draken",
-            "ry0ta",
-            "AdreN",
-            "FeeH"
-          ],
-          "tier": "S"
-        },
-        {
-          "id": "2019:gseproleague",
-          "title": "GSE | Pro League Season 2",
-          "year": 2019,
-          "source": "owner-confirmed",
-          "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
-          "manual": true,
-          "major": false,
-          "roster": [],
-          "tier": "S"
-        },
-        {
-          "id": "2019:gsetourii",
-          "title": "GSE | Tour II 2019",
-          "year": 2019,
-          "source": "top-1-teams-of-years",
-          "major": false,
-          "roster": [],
-          "summary": true,
-          "tier": "S"
-        },
-        {
-          "id": "2019:gsetuessone",
-          "title": "GSE | TUES Season 1",
-          "year": 2019,
-          "source": "owner-confirmed",
-          "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
-          "manual": true,
-          "major": false,
-          "roster": [],
-          "tier": "S"
-        }
-      ],
-      "members": [
-        {
-          "id": "adren",
-          "name": "AdreN",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "owner-confirmed"
-          ]
-        },
-        {
-          "id": "amz",
-          "name": "Amz",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "major-history",
-            "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
-            "Título e escalação da TOBS Season 1 de 2019 confirmados pelo responsável pelo site.",
-            "owner-confirmed"
-          ]
-        },
-        {
-          "id": "draken",
-          "name": "Draken",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "owner-confirmed"
-          ]
-        },
-        {
-          "id": "fabri",
-          "name": "Fabri",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "owner-confirmed"
-          ]
-        },
-        {
-          "id": "feeh",
-          "name": "FeeH",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "major-history",
-            "owner-confirmed"
-          ]
-        },
-        {
-          "id": "jhow",
-          "name": "Jhow",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "major-history",
-            "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
-            "Título e escalação da TOBS Season 1 de 2019 confirmados pelo responsável pelo site.",
-            "owner-confirmed"
-          ]
-        },
-        {
-          "id": "rn",
-          "name": "RN",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "major-history",
-            "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
-            "Título e escalação da TOBS Season 1 de 2019 confirmados pelo responsável pelo site.",
-            "owner-confirmed"
-          ]
-        },
-        {
-          "id": "ryota",
-          "name": "ry0ta",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "owner-confirmed"
-          ]
-        },
-        {
-          "id": "scream",
-          "name": "ScreaM",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "top-1-teams-of-years"
-          ]
-        },
-        {
-          "id": "sick",
-          "name": "Sick",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
-            "Título e escalação da TOBS Season 1 de 2019 confirmados pelo responsável pelo site.",
-            "owner-confirmed"
-          ]
-        },
-        {
-          "id": "whezz",
-          "name": "Whezz",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "major-history",
-            "owner-confirmed"
-          ]
-        },
-        {
-          "id": "xacau",
-          "name": "Xacau",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "top-1-teams-of-years",
-            "major-history"
-          ]
-        },
-        {
-          "id": "sansey",
-          "name": "SanSey",
-          "years": [
-            2019
-          ],
-          "sources": [
-            "owner-confirmed"
-          ]
-        }
-      ],
-      "rankings": [
-        {
-          "year": 2019,
-          "rank": 1
-        }
-      ],
-      "logo": {
-        "src": "assets/archive/11cb7cafd00935923831.jpg",
-        "crop": {
-          "x": 0.027070063694267517,
-          "y": 0.031029619181946404,
-          "w": 0.17834394904458598,
-          "h": 0.15796897038081806
-        }
-      },
-      "captainId": "amz"
-    },
-    {
       "id": "aura",
       "name": "AURA",
       "aliases": [
@@ -40539,6 +40772,7 @@ window.HBSTV_DATABASE = {
             "major-history",
             "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
             "Título e escalação da TOBS Season 1 de 2019 confirmados pelo responsável pelo site.",
+            "Campeã, elenco e MVP confirmados pelo responsável pelo site.",
             "owner-confirmed"
           ]
         },
@@ -40574,6 +40808,7 @@ window.HBSTV_DATABASE = {
           "sources": [
             "top-1-teams-of-years",
             "major-history",
+            "Campeã, elenco e MVP confirmados pelo responsável pelo site.",
             "owner-confirmed"
           ]
         },
@@ -40610,6 +40845,7 @@ window.HBSTV_DATABASE = {
             "major-history",
             "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
             "Título e escalação da TOBS Season 1 de 2019 confirmados pelo responsável pelo site.",
+            "Campeã, elenco e MVP confirmados pelo responsável pelo site.",
             "owner-confirmed"
           ]
         },
@@ -40634,6 +40870,19 @@ window.HBSTV_DATABASE = {
             "major-history",
             "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
             "Título e escalação da TOBS Season 1 de 2019 confirmados pelo responsável pelo site.",
+            "Campeã, elenco e MVP confirmados pelo responsável pelo site.",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "ryota",
+          "name": "ry0ta",
+          "years": [
+            2019
+          ],
+          "sources": [
+            "top-1-teams-of-years",
+            "Campeã, elenco e MVP confirmados pelo responsável pelo site.",
             "owner-confirmed"
           ]
         },
@@ -40693,7 +40942,9 @@ window.HBSTV_DATABASE = {
           ],
           "sources": [
             "top-1-teams-of-years",
-            "major-history"
+            "major-history",
+            "Campeã, elenco e MVP confirmados pelo responsável pelo site.",
+            "owner-confirmed"
           ]
         },
         {
@@ -41461,6 +41712,367 @@ window.HBSTV_DATABASE = {
         "rz3r"
       ],
       "captainId": "strong"
+    },
+    {
+      "id": "svicious",
+      "name": "Svicious",
+      "aliases": [
+        "SVICIOUS",
+        "SV",
+        "sv",
+        "svicious"
+      ],
+      "titles": [
+        {
+          "id": "2023:gzgtrleague",
+          "title": "GAMEZONE | GTR LEAGUE",
+          "year": 2023,
+          "source": "events-2023",
+          "major": false,
+          "roster": [],
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "GTR LEAGUE",
+              "level": 2
+            },
+            {
+              "type": "heading",
+              "text": "GAMEZONE | GTR LEAGUE [TIER S]",
+              "level": 4
+            },
+            {
+              "type": "text",
+              "text": "MVP  Benji´´Micho´´"
+            },
+            {
+              "type": "text",
+              "text": "EVP´S"
+            },
+            {
+              "type": "text",
+              "text": "´´NIKO´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Tamashi´´"
+            },
+            {
+              "type": "text",
+              "text": "´´RN´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Downbad´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Salty´´"
+            },
+            {
+              "type": "text",
+              "text": "CAMPEÃO [SV]"
+            },
+            {
+              "type": "text",
+              "text": "´´Downbad´´"
+            },
+            {
+              "type": "text",
+              "text": "´´bondrewd´´"
+            },
+            {
+              "type": "text",
+              "text": "´´calamity´´"
+            },
+            {
+              "type": "text",
+              "text": "´´invicible´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Salty´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Micho´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Angeles´´"
+            },
+            {
+              "type": "image",
+              "src": "assets/archive/cc0a9de0e40bb571e22d.png",
+              "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/Captura%20de%20tela%202023-12-10%20153950.png/:/cr=t:1.48%25,l:0%25,w:100%25,h:97.03%25/rs=w:400,h:400,cg:true",
+              "alt": ""
+            }
+          ],
+          "tier": "S"
+        },
+        {
+          "id": "2023:ranksworlds",
+          "title": "RANK S | WORLDS 2023",
+          "year": 2023,
+          "source": "events-2023",
+          "major": false,
+          "roster": [
+            "KreiN",
+            "Mainya",
+            "Bondrewd",
+            "Salty",
+            "Invoke",
+            "Benji",
+            "Locas",
+            "Xzr"
+          ],
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "WORLDS",
+              "level": 2
+            },
+            {
+              "type": "heading",
+              "text": "RANK S | WORLDS 2023 [TIER S]",
+              "level": 4
+            },
+            {
+              "type": "text",
+              "text": "MVP Nills´´Salty´´"
+            },
+            {
+              "type": "text",
+              "text": "EVP´s"
+            },
+            {
+              "type": "text",
+              "text": "´´NIKO ´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Tamashi ´´"
+            },
+            {
+              "type": "text",
+              "text": "´´h0pe´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Tenz´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Bondrewd´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Ler1x´´"
+            },
+            {
+              "type": "text",
+              "text": "´´T10´´"
+            },
+            {
+              "type": "text",
+              "text": "´´BENZIN´´"
+            },
+            {
+              "type": "text",
+              "text": "CAMPEÃO [SV]"
+            },
+            {
+              "type": "text",
+              "text": "PLAYERS"
+            },
+            {
+              "type": "text",
+              "text": "´´KreiN´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Mainya´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Bondrewd´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Salty´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Invoke´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Benji´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Locas´´"
+            },
+            {
+              "type": "text",
+              "text": "´´Xzr´´"
+            },
+            {
+              "type": "image",
+              "src": "assets/archive/9ec5c170975e2b57a712.jpeg",
+              "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202023-11-05%20at%2021.55.03.jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
+              "alt": ""
+            }
+          ],
+          "tier": "S"
+        },
+        {
+          "id": "2020:wslwsltournoment",
+          "title": "WSL | WSL Tournoment",
+          "year": 2020,
+          "source": "owner-confirmed",
+          "sourceNote": "Campeã e elenco da WSL Tournoment 2020 confirmados pelo responsável pelo site.",
+          "manual": true,
+          "major": false,
+          "roster": [
+            "KreiN",
+            "Aim",
+            "Roblox",
+            "TenZ",
+            "Doge"
+          ],
+          "tier": "S"
+        }
+      ],
+      "members": [
+        {
+          "id": "benji",
+          "name": "Benji",
+          "years": [
+            2023
+          ],
+          "sources": [
+            "events-2023"
+          ]
+        },
+        {
+          "id": "bondrewd",
+          "name": "Bondrewd",
+          "years": [
+            2023
+          ],
+          "sources": [
+            "events-2023"
+          ]
+        },
+        {
+          "id": "invoke",
+          "name": "Invoke",
+          "years": [
+            2023
+          ],
+          "sources": [
+            "events-2023"
+          ]
+        },
+        {
+          "id": "krein",
+          "name": "KreiN",
+          "years": [
+            2023,
+            2020
+          ],
+          "sources": [
+            "events-2023",
+            "Campeã e elenco da WSL Tournoment 2020 confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "salty",
+          "name": "Salty",
+          "years": [
+            2023
+          ],
+          "sources": [
+            "events-2023"
+          ]
+        },
+        {
+          "id": "tenz",
+          "name": "TENZ",
+          "years": [
+            2023,
+            2020
+          ],
+          "sources": [
+            "events-2023",
+            "Campeã e elenco da WSL Tournoment 2020 confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "xzr",
+          "name": "Xzr",
+          "years": [
+            2023
+          ],
+          "sources": [
+            "events-2023"
+          ]
+        },
+        {
+          "id": "aim",
+          "name": "Aim",
+          "years": [
+            2020
+          ],
+          "sources": [
+            "Campeã e elenco da WSL Tournoment 2020 confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "doge",
+          "name": "Doge",
+          "years": [
+            2020
+          ],
+          "sources": [
+            "Campeã e elenco da WSL Tournoment 2020 confirmados pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "roblox",
+          "name": "Roblox",
+          "years": [
+            2020
+          ],
+          "sources": [
+            "Campeã e elenco da WSL Tournoment 2020 confirmados pelo responsável pelo site."
+          ]
+        }
+      ],
+      "rankings": [
+        {
+          "year": 2023,
+          "rank": 3
+        },
+        {
+          "year": 2021,
+          "rank": 3
+        }
+      ],
+      "logo": {
+        "src": "assets/archive/1820aa6462d811fec48e.jpg",
+        "crop": {
+          "x": 0.17475728155339806,
+          "y": 0.42337662337662335,
+          "w": 0.1796116504854369,
+          "h": 0.16017316017316016
+        }
+      },
+      "searchAliases": [
+        "sv",
+        "svicious"
+      ]
     },
     {
       "id": "thunderzgaming",
@@ -44246,316 +44858,6 @@ window.HBSTV_DATABASE = {
         "saintsteam"
       ],
       "captainId": "yoda"
-    },
-    {
-      "id": "svicious",
-      "name": "Svicious",
-      "aliases": [
-        "SVICIOUS",
-        "SV",
-        "sv",
-        "svicious"
-      ],
-      "titles": [
-        {
-          "id": "2023:gzgtrleague",
-          "title": "GAMEZONE | GTR LEAGUE",
-          "year": 2023,
-          "source": "events-2023",
-          "major": false,
-          "roster": [],
-          "blocks": [
-            {
-              "type": "heading",
-              "text": "GTR LEAGUE",
-              "level": 2
-            },
-            {
-              "type": "heading",
-              "text": "GAMEZONE | GTR LEAGUE [TIER S]",
-              "level": 4
-            },
-            {
-              "type": "text",
-              "text": "MVP  Benji´´Micho´´"
-            },
-            {
-              "type": "text",
-              "text": "EVP´S"
-            },
-            {
-              "type": "text",
-              "text": "´´NIKO´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Tamashi´´"
-            },
-            {
-              "type": "text",
-              "text": "´´RN´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Downbad´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Salty´´"
-            },
-            {
-              "type": "text",
-              "text": "CAMPEÃO [SV]"
-            },
-            {
-              "type": "text",
-              "text": "´´Downbad´´"
-            },
-            {
-              "type": "text",
-              "text": "´´bondrewd´´"
-            },
-            {
-              "type": "text",
-              "text": "´´calamity´´"
-            },
-            {
-              "type": "text",
-              "text": "´´invicible´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Salty´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Micho´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Angeles´´"
-            },
-            {
-              "type": "image",
-              "src": "assets/archive/cc0a9de0e40bb571e22d.png",
-              "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/Captura%20de%20tela%202023-12-10%20153950.png/:/cr=t:1.48%25,l:0%25,w:100%25,h:97.03%25/rs=w:400,h:400,cg:true",
-              "alt": ""
-            }
-          ],
-          "tier": "S"
-        },
-        {
-          "id": "2023:ranksworlds",
-          "title": "RANK S | WORLDS 2023",
-          "year": 2023,
-          "source": "events-2023",
-          "major": false,
-          "roster": [
-            "KreiN",
-            "Mainya",
-            "Bondrewd",
-            "Salty",
-            "Invoke",
-            "Benji",
-            "Locas",
-            "Xzr"
-          ],
-          "blocks": [
-            {
-              "type": "heading",
-              "text": "WORLDS",
-              "level": 2
-            },
-            {
-              "type": "heading",
-              "text": "RANK S | WORLDS 2023 [TIER S]",
-              "level": 4
-            },
-            {
-              "type": "text",
-              "text": "MVP Nills´´Salty´´"
-            },
-            {
-              "type": "text",
-              "text": "EVP´s"
-            },
-            {
-              "type": "text",
-              "text": "´´NIKO ´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Tamashi ´´"
-            },
-            {
-              "type": "text",
-              "text": "´´h0pe´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Tenz´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Bondrewd´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Ler1x´´"
-            },
-            {
-              "type": "text",
-              "text": "´´T10´´"
-            },
-            {
-              "type": "text",
-              "text": "´´BENZIN´´"
-            },
-            {
-              "type": "text",
-              "text": "CAMPEÃO [SV]"
-            },
-            {
-              "type": "text",
-              "text": "PLAYERS"
-            },
-            {
-              "type": "text",
-              "text": "´´KreiN´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Mainya´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Bondrewd´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Salty´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Invoke´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Benji´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Locas´´"
-            },
-            {
-              "type": "text",
-              "text": "´´Xzr´´"
-            },
-            {
-              "type": "image",
-              "src": "assets/archive/9ec5c170975e2b57a712.jpeg",
-              "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202023-11-05%20at%2021.55.03.jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:400,h:400,cg:true",
-              "alt": ""
-            }
-          ],
-          "tier": "S"
-        }
-      ],
-      "members": [
-        {
-          "id": "benji",
-          "name": "Benji",
-          "years": [
-            2023
-          ],
-          "sources": [
-            "events-2023"
-          ]
-        },
-        {
-          "id": "bondrewd",
-          "name": "Bondrewd",
-          "years": [
-            2023
-          ],
-          "sources": [
-            "events-2023"
-          ]
-        },
-        {
-          "id": "invoke",
-          "name": "Invoke",
-          "years": [
-            2023
-          ],
-          "sources": [
-            "events-2023"
-          ]
-        },
-        {
-          "id": "krein",
-          "name": "KreiN",
-          "years": [
-            2023
-          ],
-          "sources": [
-            "events-2023"
-          ]
-        },
-        {
-          "id": "salty",
-          "name": "Salty",
-          "years": [
-            2023
-          ],
-          "sources": [
-            "events-2023"
-          ]
-        },
-        {
-          "id": "tenz",
-          "name": "TENZ",
-          "years": [
-            2023
-          ],
-          "sources": [
-            "events-2023"
-          ]
-        },
-        {
-          "id": "xzr",
-          "name": "Xzr",
-          "years": [
-            2023
-          ],
-          "sources": [
-            "events-2023"
-          ]
-        }
-      ],
-      "rankings": [
-        {
-          "year": 2023,
-          "rank": 3
-        },
-        {
-          "year": 2021,
-          "rank": 3
-        }
-      ],
-      "logo": {
-        "src": "assets/archive/1820aa6462d811fec48e.jpg",
-        "crop": {
-          "x": 0.17475728155339806,
-          "y": 0.42337662337662335,
-          "w": 0.1796116504854369,
-          "h": 0.16017316017316016
-        }
-      },
-      "searchAliases": [
-        "sv",
-        "svicious"
-      ]
     },
     {
       "id": "teaminfinity",

@@ -1152,5 +1152,38 @@
     ],
     "rosterConfirmed": true,
     "source": "Campeã PN e elenco confirmados pelo responsável pelo site."
+  },
+  {
+    "team": "SV",
+    "year": 2020,
+    "titles": [
+      "WSL | WSL Tournoment"
+    ],
+    "players": [
+      "KreiN",
+      "Aim",
+      "Roblox",
+      "TenZ",
+      "Doge"
+    ],
+    "rosterConfirmed": true,
+    "source": "Campeã e elenco da WSL Tournoment 2020 confirmados pelo responsável pelo site."
+  },
+  {
+    "team": "TSY",
+    "year": 2019,
+    "titles": [
+      "GSE | TOC 2.0"
+    ],
+    "players": [
+      "RN",
+      "FeeH",
+      "ry0ta",
+      "Jhow",
+      "Xacau",
+      "Amz"
+    ],
+    "rosterConfirmed": true,
+    "source": "Campeã, elenco e MVP confirmados pelo responsável pelo site."
   }
 ]
