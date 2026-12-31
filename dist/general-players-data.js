@@ -1672,6 +1672,15 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "major-history"
         },
         {
+          "id": "2019:gsetobss1",
+          "title": "GSE | TOBS Season 1",
+          "year": 2019,
+          "teamId": "gc2019",
+          "team": "GC 2019",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "major:188f48896736e07cbe4d",
           "title": "TSL | MAJOR PREMIERE 2.0",
           "year": 2018,
@@ -2260,15 +2269,6 @@ window.HBSTV_PLAYER_INDEX = {
         {
           "id": "2020:gseevolutionchampionship",
           "title": "GSE | Evolution Championship III",
-          "year": 2020,
-          "teamId": "vanx",
-          "team": "VANX",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2020:suvohloftuscup",
-          "title": "SUVOH | Loftus Cup 2020",
           "year": 2020,
           "teamId": "vanx",
           "team": "VANX",
@@ -2903,8 +2903,8 @@ window.HBSTV_PLAYER_INDEX = {
       "name": "Brizado",
       "aliases": [
         "briza",
-        "Briza",
         "Brizado",
+        "Briza",
         "BRIZADO"
       ],
       "realNames": [
@@ -2933,15 +2933,15 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
-          "id": "tecz2019",
-          "name": "TECZ 2019",
+          "id": "gc2019",
+          "name": "GC 2019",
           "years": [
             2019
           ]
         },
         {
-          "id": "gc2019",
-          "name": "GC 2019",
+          "id": "tecz2019",
+          "name": "TECZ 2019",
           "years": [
             2019
           ]
@@ -2993,6 +2993,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2023,
           "teamId": "g3x",
           "team": "G3X",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetobss1",
+          "title": "GSE | TOBS Season 1",
+          "year": 2019,
+          "teamId": "gc2019",
+          "team": "GC 2019",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -3245,6 +3254,13 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "csl",
+          "name": "CSL",
+          "years": [
+            2021
+          ]
+        },
+        {
           "id": "teaminfinity",
           "name": "Team Infinity",
           "years": [
@@ -3442,6 +3458,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2021,
           "teamId": "trs",
           "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2021:suvohloftuscups3",
+          "title": "SuvoH | Loftus Cup Season 2",
+          "year": 2021,
+          "teamId": "csl",
+          "team": "CSL",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -4231,8 +4256,26 @@ window.HBSTV_PLAYER_INDEX = {
         "DekoH"
       ],
       "realNames": [],
-      "teams": [],
-      "titles": [],
+      "teams": [
+        {
+          "id": "ibp",
+          "name": "IBP",
+          "years": [
+            2020
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2020:lcbmasters",
+          "title": "LCB | Masters 2020",
+          "year": 2020,
+          "teamId": "ibp",
+          "team": "IBP",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "mvps": [],
       "evps": [],
       "rankings": [],
@@ -4272,6 +4315,38 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "D2W",
           "major": false,
           "source": "events-2023"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
+      "id": "detroit",
+      "name": "Detroit",
+      "aliases": [
+        "Detroit"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "ibp",
+          "name": "IBP",
+          "years": [
+            2020
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2020:lcbmasters",
+          "title": "LCB | Masters 2020",
+          "year": 2020,
+          "teamId": "ibp",
+          "team": "IBP",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -4843,6 +4918,38 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "ak-de-ouro-awards"
         }
       ]
+    },
+    {
+      "id": "dvs",
+      "name": "dvs",
+      "aliases": [
+        "dvs"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "gc2019",
+          "name": "GC 2019",
+          "years": [
+            2019
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2019:gsetobss1",
+          "title": "GSE | TOBS Season 1",
+          "year": 2019,
+          "teamId": "gc2019",
+          "team": "GC 2019",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
     },
     {
       "id": "elige",
@@ -5644,6 +5751,13 @@ window.HBSTV_PLAYER_INDEX = {
             2022,
             2021
           ]
+        },
+        {
+          "id": "csl",
+          "name": "CSL",
+          "years": [
+            2021
+          ]
         }
       ],
       "titles": [
@@ -5689,6 +5803,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2021,
           "teamId": "luvv",
           "team": "LUVV",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2021:suvohloftuscups3",
+          "title": "SuvoH | Loftus Cup Season 2",
+          "year": 2021,
+          "teamId": "csl",
+          "team": "CSL",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -6273,15 +6396,6 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2020:suvohloftuscup",
-          "title": "SUVOH | Loftus Cup 2020",
-          "year": 2020,
-          "teamId": "vanx",
-          "team": "VANX",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "2020:tslcbbs40",
           "title": "TSL | CBBS 4.0 2020",
           "year": 2020,
@@ -6687,6 +6801,13 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "csl",
+          "name": "CSL",
+          "years": [
+            2021
+          ]
+        },
+        {
           "id": "ntc",
           "name": "NTC",
           "years": [
@@ -6836,6 +6957,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2021,
           "teamId": "trs",
           "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2021:suvohloftuscups3",
+          "title": "SuvoH | Loftus Cup Season 2",
+          "year": 2021,
+          "teamId": "csl",
+          "team": "CSL",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -7366,15 +7496,15 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
-          "id": "crazyshadows2019",
-          "name": "CSR 2019",
+          "id": "gc2019",
+          "name": "GC 2019",
           "years": [
             2019
           ]
         },
         {
-          "id": "gc2019",
-          "name": "GC 2019",
+          "id": "crazyshadows2019",
+          "name": "CSR 2019",
           "years": [
             2019
           ]
@@ -7467,6 +7597,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2023,
           "teamId": "pure",
           "team": "PURE",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetobss1",
+          "title": "GSE | TOBS Season 1",
+          "year": 2019,
+          "teamId": "gc2019",
+          "team": "GC 2019",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -7901,10 +8040,10 @@ window.HBSTV_PLAYER_INDEX = {
     },
     {
       "id": "inovate",
-      "name": "iNovate",
+      "name": "inovate",
       "aliases": [
-        "iNovate",
         "inovate",
+        "iNovate",
         "Inovate"
       ],
       "realNames": [],
@@ -7926,6 +8065,13 @@ window.HBSTV_PLAYER_INDEX = {
         {
           "id": "chaos2020",
           "name": "CHAOS 2020",
+          "years": [
+            2020
+          ]
+        },
+        {
+          "id": "pn",
+          "name": "PN",
           "years": [
             2020
           ]
@@ -7960,20 +8106,20 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2020:suvohloftuscup",
-          "title": "SUVOH | Loftus Cup 2020",
-          "year": 2020,
-          "teamId": "vanx",
-          "team": "VANX",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "2020:tslcbbs40",
           "title": "TSL | CBBS 4.0 2020",
           "year": 2020,
           "teamId": "chaos2020",
           "team": "CHAOS 2020",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:suvohloftuscup",
+          "title": "SUVOH | Loftus Cup Season One",
+          "year": 2020,
+          "teamId": "pn",
+          "team": "PN",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -8884,6 +9030,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "GC 2019",
           "major": true,
           "source": "major-history"
+        },
+        {
+          "id": "2019:gsetobss1",
+          "title": "GSE | TOBS Season 1",
+          "year": 2019,
+          "teamId": "gc2019",
+          "team": "GC 2019",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -8915,6 +9070,20 @@ window.HBSTV_PLAYER_INDEX = {
             2025,
             2024
           ]
+        },
+        {
+          "id": "csl",
+          "name": "CSL",
+          "years": [
+            2021
+          ]
+        },
+        {
+          "id": "pn",
+          "name": "PN",
+          "years": [
+            2020
+          ]
         }
       ],
       "titles": [
@@ -8944,6 +9113,24 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "Vissionary",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2021:suvohloftuscups3",
+          "title": "SuvoH | Loftus Cup Season 2",
+          "year": 2021,
+          "teamId": "csl",
+          "team": "CSL",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:suvohloftuscup",
+          "title": "SUVOH | Loftus Cup Season One",
+          "year": 2020,
+          "teamId": "pn",
+          "team": "PN",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -10958,6 +11145,13 @@ window.HBSTV_PLAYER_INDEX = {
           "years": [
             2023
           ]
+        },
+        {
+          "id": "ibp",
+          "name": "IBP",
+          "years": [
+            2020
+          ]
         }
       ],
       "titles": [
@@ -10985,6 +11179,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2023,
           "teamId": "sqd",
           "team": "SQD",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:lcbmasters",
+          "title": "LCB | Masters 2020",
+          "year": 2020,
+          "teamId": "ibp",
+          "team": "IBP",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -12272,6 +12475,13 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "pn",
+          "name": "PN",
+          "years": [
+            2020
+          ]
+        },
+        {
           "id": "vanguardelite",
           "name": "VANGUARD ELITE",
           "years": [
@@ -12353,6 +12563,15 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "events-2023"
         },
         {
+          "id": "2020:tslmundialclubs",
+          "title": "TSL | MUNDIAL CLUBS 2020",
+          "year": 2020,
+          "teamId": "st",
+          "team": "SAINTS TEAM",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2020:elitestrike",
           "title": "? | Elite Strike 2020",
           "year": 2020,
@@ -12371,29 +12590,20 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2020:suvohloftuscup",
-          "title": "SUVOH | Loftus Cup 2020",
-          "year": 2020,
-          "teamId": "vanx",
-          "team": "VANX",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2020:tslmundialclubs",
-          "title": "TSL | MUNDIAL CLUBS 2020",
-          "year": 2020,
-          "teamId": "st",
-          "team": "SAINTS TEAM",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "2020:tslcbbs40",
           "title": "TSL | CBBS 4.0 2020",
           "year": 2020,
           "teamId": "chaos2020",
           "team": "CHAOS 2020",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:suvohloftuscup",
+          "title": "SUVOH | Loftus Cup Season One",
+          "year": 2020,
+          "teamId": "pn",
+          "team": "PN",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -12771,7 +12981,8 @@ window.HBSTV_PLAYER_INDEX = {
       "id": "pao",
       "name": "Pão",
       "aliases": [
-        "Pão"
+        "Pão",
+        "Pao"
       ],
       "realNames": [],
       "teams": [
@@ -12787,6 +12998,15 @@ window.HBSTV_PLAYER_INDEX = {
         {
           "id": "2020:ebss1",
           "title": "EBS | SEASON 1 2020",
+          "year": 2020,
+          "teamId": "ibp",
+          "team": "IBP",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:lcbmasters",
+          "title": "LCB | Masters 2020",
           "year": 2020,
           "teamId": "ibp",
           "team": "IBP",
@@ -14225,6 +14445,15 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "major-history"
         },
         {
+          "id": "2019:gsetobss1",
+          "title": "GSE | TOBS Season 1",
+          "year": 2019,
+          "teamId": "gc2019",
+          "team": "GC 2019",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2019:tslforcefield",
           "title": "TSL | Force Field League 2019",
           "year": 2019,
@@ -14490,10 +14719,10 @@ window.HBSTV_PLAYER_INDEX = {
       "name": "ry0ta",
       "aliases": [
         "ry0ta",
+        "ryota",
         "RyOta",
         "Ryota",
         "RYOTA",
-        "ryota",
         "Ry0ta"
       ],
       "realNames": [],
@@ -14510,6 +14739,13 @@ window.HBSTV_PLAYER_INDEX = {
           "name": "TRS",
           "years": [
             2022,
+            2021
+          ]
+        },
+        {
+          "id": "csl",
+          "name": "CSL",
+          "years": [
             2021
           ]
         },
@@ -14613,6 +14849,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2021,
           "teamId": "trs",
           "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2021:suvohloftuscups3",
+          "title": "SuvoH | Loftus Cup Season 2",
+          "year": 2021,
+          "teamId": "csl",
+          "team": "CSL",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -14872,21 +15117,21 @@ window.HBSTV_PLAYER_INDEX = {
       "id": "sadzera",
       "name": "Sadzera",
       "aliases": [
-        "Sadzera",
-        "sadzera"
+        "sadzera",
+        "Sadzera"
       ],
       "realNames": [],
       "teams": [
         {
-          "id": "st",
-          "name": "SAINTS TEAM",
+          "id": "ibp",
+          "name": "IBP",
           "years": [
             2020
           ]
         },
         {
-          "id": "ibp",
-          "name": "IBP",
+          "id": "st",
+          "name": "SAINTS TEAM",
           "years": [
             2020
           ]
@@ -14894,20 +15139,20 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "titles": [
         {
-          "id": "2020:tslmundialclubs",
-          "title": "TSL | MUNDIAL CLUBS 2020",
-          "year": 2020,
-          "teamId": "st",
-          "team": "SAINTS TEAM",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "2020:ebss1",
           "title": "EBS | SEASON 1 2020",
           "year": 2020,
           "teamId": "ibp",
           "team": "IBP",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:tslmundialclubs",
+          "title": "TSL | MUNDIAL CLUBS 2020",
+          "year": 2020,
+          "teamId": "st",
+          "team": "SAINTS TEAM",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -15301,6 +15546,13 @@ window.HBSTV_PLAYER_INDEX = {
           "years": [
             2020
           ]
+        },
+        {
+          "id": "pn",
+          "name": "PN",
+          "years": [
+            2020
+          ]
         }
       ],
       "titles": [
@@ -15319,6 +15571,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2020,
           "teamId": "trs",
           "team": "TRS",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:suvohloftuscup",
+          "title": "SUVOH | Loftus Cup Season One",
+          "year": 2020,
+          "teamId": "pn",
+          "team": "PN",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -15928,15 +16189,6 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2020:suvohloftuscup",
-          "title": "SUVOH | Loftus Cup 2020",
-          "year": 2020,
-          "teamId": "vanx",
-          "team": "VANX",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "major:4ed7f41456f8697e77c6",
           "title": "GSE | MAJOR Adrenaline",
           "year": 2020,
@@ -16188,8 +16440,22 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "csl",
+          "name": "CSL",
+          "years": [
+            2021
+          ]
+        },
+        {
           "id": "st",
           "name": "SAINTS TEAM",
+          "years": [
+            2020
+          ]
+        },
+        {
+          "id": "pn",
+          "name": "PN",
           "years": [
             2020
           ]
@@ -16249,11 +16515,29 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         },
         {
+          "id": "2021:suvohloftuscups3",
+          "title": "SuvoH | Loftus Cup Season 2",
+          "year": 2021,
+          "teamId": "csl",
+          "team": "CSL",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2020:tslmundialclubs",
           "title": "TSL | MUNDIAL CLUBS 2020",
           "year": 2020,
           "teamId": "st",
           "team": "SAINTS TEAM",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:suvohloftuscup",
+          "title": "SUVOH | Loftus Cup Season One",
+          "year": 2020,
+          "teamId": "pn",
+          "team": "PN",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -16672,6 +16956,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "GC 2019",
           "major": false,
           "source": "owner-confirmed"
+        },
+        {
+          "id": "2019:gsetobss1",
+          "title": "GSE | TOBS Season 1",
+          "year": 2019,
+          "teamId": "gc2019",
+          "team": "GC 2019",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -17067,15 +17360,6 @@ window.HBSTV_PLAYER_INDEX = {
         {
           "id": "2020:gseevolutionchampionship",
           "title": "GSE | Evolution Championship III",
-          "year": 2020,
-          "teamId": "vanx",
-          "team": "VANX",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2020:suvohloftuscup",
-          "title": "SUVOH | Loftus Cup 2020",
           "year": 2020,
           "teamId": "vanx",
           "team": "VANX",
@@ -19002,6 +19286,38 @@ window.HBSTV_PLAYER_INDEX = {
       "awards": []
     },
     {
+      "id": "trembb",
+      "name": "Trembb",
+      "aliases": [
+        "Trembb"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "ibp",
+          "name": "IBP",
+          "years": [
+            2020
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2020:lcbmasters",
+          "title": "LCB | Masters 2020",
+          "year": 2020,
+          "teamId": "ibp",
+          "team": "IBP",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
       "id": "trex",
       "name": "trex",
       "aliases": [
@@ -19360,15 +19676,15 @@ window.HBSTV_PLAYER_INDEX = {
       "realNames": [],
       "teams": [
         {
-          "id": "crazyshadows2019",
-          "name": "CSR 2019",
+          "id": "gc2019",
+          "name": "GC 2019",
           "years": [
             2019
           ]
         },
         {
-          "id": "gc2019",
-          "name": "GC 2019",
+          "id": "crazyshadows2019",
+          "name": "CSR 2019",
           "years": [
             2019
           ]
@@ -19389,6 +19705,15 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "titles": [
+        {
+          "id": "2019:gsetobss1",
+          "title": "GSE | TOBS Season 1",
+          "year": 2019,
+          "teamId": "gc2019",
+          "team": "GC 2019",
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2018:tslmajorcupoctober",
           "title": "TSL | MAJOR CUP OCTOBER 2018",
@@ -20935,6 +21260,13 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "teams": [
         {
+          "id": "ibp",
+          "name": "IBP",
+          "years": [
+            2020
+          ]
+        },
+        {
           "id": "vanx",
           "name": "VANX",
           "years": [
@@ -20951,6 +21283,15 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "titles": [
         {
+          "id": "2020:lcbmasters",
+          "title": "LCB | Masters 2020",
+          "year": 2020,
+          "teamId": "ibp",
+          "team": "IBP",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2020:elitestrike",
           "title": "? | Elite Strike 2020",
           "year": 2020,
@@ -20962,15 +21303,6 @@ window.HBSTV_PLAYER_INDEX = {
         {
           "id": "2020:gseevolutionchampionship",
           "title": "GSE | Evolution Championship III",
-          "year": 2020,
-          "teamId": "vanx",
-          "team": "VANX",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2020:suvohloftuscup",
-          "title": "SUVOH | Loftus Cup 2020",
           "year": 2020,
           "teamId": "vanx",
           "team": "VANX",
@@ -21024,6 +21356,15 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "titles": [
+        {
+          "id": "2019:gsetobss1",
+          "title": "GSE | TOBS Season 1",
+          "year": 2019,
+          "teamId": "gc2019",
+          "team": "GC 2019",
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "major:188f48896736e07cbe4d",
           "title": "TSL | MAJOR PREMIERE 2.0",

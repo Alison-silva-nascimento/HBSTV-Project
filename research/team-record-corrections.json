@@ -1101,5 +1101,56 @@
     ],
     "rosterConfirmed": true,
     "source": "Campeã e elenco confirmados pelo responsável pelo site. Sem MVP e EVPs registrados pela organização."
+  },
+  {
+    "team": "GC 2019",
+    "year": 2019,
+    "titles": [
+      "GSE | TOBS Season 1"
+    ],
+    "players": [
+      "RN",
+      "Amz",
+      "Hardzera",
+      "dvs",
+      "Jhow",
+      "Zori",
+      "Brizado",
+      "SicK",
+      "VamP"
+    ],
+    "rosterConfirmed": true,
+    "source": "Título e escalação da TOBS Season 1 de 2019 confirmados pelo responsável pelo site."
+  },
+  {
+    "team": "IBP",
+    "year": 2020,
+    "titles": [
+      "LCB | Masters 2020"
+    ],
+    "players": [
+      "DekoH",
+      "Money",
+      "zMAT",
+      "Pao",
+      "Detroit",
+      "Trembb"
+    ],
+    "rosterConfirmed": true,
+    "source": "Campeã e elenco da LCB Masters 2020 confirmados pelo responsável pelo site."
+  },
+  {
+    "team": "PN",
+    "year": 2020,
+    "titles": [],
+    "players": [
+      "Oskar",
+      "Savio",
+      "SharP",
+      "Inovate",
+      "Jigsaw"
+    ],
+    "rosterConfirmed": true,
+    "source": "Campeã PN e elenco confirmados pelo responsável pelo site."
   }
 ]

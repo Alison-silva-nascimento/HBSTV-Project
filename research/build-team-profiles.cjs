@@ -52,6 +52,7 @@ for(const t of teams.values())for(const r of t.titles)if(r.rosterSourceImage==="
 for(const t of teams.values())for(const r of t.titles)if(r.rosterSourceImage==="assets/archive/86ed67893904be137a59.jpeg")r.title="TSL | MAJOR";
 for(const t of teams.values())for(const r of t.titles)if(r.id==="2018:tslcbbs20")r.title="TSL | CBBS 2.0";
 for(const t of teams.values())for(const r of t.titles)if(r.id==="2018:tslmajorcup")r.title="TSL | MAJOR CUP";
+if (teams.has('pn')) teams.get('pn').logo = {src:'assets/pn-logo.png', crop:{x:0,y:0,w:1,h:1}};
 if (teams.has('yeah')) teams.get('yeah').logo = {src:'assets/yeah-logo.png', crop:{x:0,y:0,w:1,h:1}};
 if (teams.has('ence')) teams.get('ence').logo = {src:'assets/ence-logo-transparent.png', crop:{x:0,y:0,w:1,h:1}};
 if (teams.has('less')) teams.get('less').logo = {src:'assets/less-logo.jpeg', crop:{x:0,y:0,w:1,h:1}};

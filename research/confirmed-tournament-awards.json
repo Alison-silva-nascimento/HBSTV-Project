@@ -694,7 +694,7 @@
   },
   {
     "id": "2021:suvohloftuscups3",
-    "title": "SUVOH | LOFTUS CUP S3",
+    "title": "SuvoH | Loftus Cup Season 2",
     "year": 2021,
     "mvp": [
       "Valknut"
@@ -704,8 +704,13 @@
       "Bronkz",
       "c0njure",
       "4i20",
-      "Noway"
-    ]
+      "Noway",
+      "ryota"
+    ],
+    "mvs": [
+      "c0njure"
+    ],
+    "tier": "S"
   },
   {
     "id": "2019:gseevolutionchampionshipi",
@@ -1144,5 +1149,20 @@
     "tier": "1",
     "mvp": [],
     "evps": []
+  },
+  {
+    "id": "2019:gsetobss1",
+    "title": "GSE | TOBS Season 1",
+    "year": 2019,
+    "mvp": [
+      "Felps"
+    ]
+  },
+  {
+    "id": "2020:suvohloftuscup",
+    "year": 2020,
+    "mvp": [
+      "SharP"
+    ]
   }
 ]

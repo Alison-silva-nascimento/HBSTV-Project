@@ -4559,6 +4559,7 @@ window.HBSTV_TEAMS = [
           "top-1-teams-of-years",
           "major-history",
           "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
+          "Título e escalação da TOBS Season 1 de 2019 confirmados pelo responsável pelo site.",
           "owner-confirmed"
         ]
       },
@@ -4604,7 +4605,9 @@ window.HBSTV_TEAMS = [
         "sources": [
           "top-1-teams-of-years",
           "major-history",
-          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
+          "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
+          "Título e escalação da TOBS Season 1 de 2019 confirmados pelo responsável pelo site.",
+          "owner-confirmed"
         ]
       },
       {
@@ -4617,6 +4620,7 @@ window.HBSTV_TEAMS = [
           "top-1-teams-of-years",
           "major-history",
           "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
+          "Título e escalação da TOBS Season 1 de 2019 confirmados pelo responsável pelo site.",
           "owner-confirmed"
         ]
       },
@@ -4650,6 +4654,7 @@ window.HBSTV_TEAMS = [
         "sources": [
           "top-1-teams-of-years",
           "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
+          "Título e escalação da TOBS Season 1 de 2019 confirmados pelo responsável pelo site.",
           "owner-confirmed"
         ]
       },
@@ -5344,6 +5349,305 @@ window.HBSTV_TEAMS = [
     },
     "searchAliases": [],
     "captainId": "jhou"
+  },
+  {
+    "id": "gc2019",
+    "name": "GC 2019",
+    "aliases": [
+      "GC 2019",
+      "Goblins Cheating",
+      "GC"
+    ],
+    "titles": [
+      {
+        "id": "2019:gsebrasilextrememasterslegendsstage",
+        "title": "GSE | Brasil Extreme Masters Legends Stage",
+        "year": 2019,
+        "source": "owner-confirmed",
+        "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "RN",
+          "SanSey",
+          "WhezZ",
+          "Amz",
+          "FeeH",
+          "DrakeN",
+          "SicK"
+        ]
+      },
+      {
+        "id": "major:7713f3c1b8fa50d7e849",
+        "title": "GSE | Brasil Extreme Masters MAJOR",
+        "year": 2019,
+        "source": "major-history",
+        "major": true,
+        "roster": [
+          "rN",
+          "Amz",
+          "FeeH",
+          "JhowW",
+          "Sansey",
+          "WhezZ",
+          "XACAU",
+          "NESK"
+        ],
+        "summary": true,
+        "blocks": [
+          {
+            "type": "heading",
+            "text": "GSE | MAJOR [2019]",
+            "level": 4
+          },
+          {
+            "type": "image",
+            "src": "assets/archive/7713f3c1b8fa50d7e849.jpeg",
+            "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-03-01%20at%2010.45.18.jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:388,cg:true",
+            "alt": ""
+          },
+          {
+            "type": "text",
+            "text": "CAMPEÃO [Goblins Cheating]"
+          },
+          {
+            "type": "text",
+            "text": "FINAL [GC Vs VE]"
+          }
+        ],
+        "legacyEventId": "2019:gsebrasilextrememasters",
+        "rosterSourceImage": "assets/archive/7713f3c1b8fa50d7e849.jpeg"
+      },
+      {
+        "id": "2019:gsetobss1",
+        "title": "GSE | TOBS Season 1",
+        "year": 2019,
+        "source": "owner-confirmed",
+        "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "RN",
+          "Amz",
+          "Hardzera",
+          "dvs",
+          "Jhow",
+          "Zori",
+          "Brizado",
+          "SicK",
+          "VamP"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "id": "amz",
+        "name": "Amz",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "major-history",
+          "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
+          "Título e escalação da TOBS Season 1 de 2019 confirmados pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "brizado",
+        "name": "Brizado",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
+          "Título e escalação da TOBS Season 1 de 2019 confirmados pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "dvs",
+        "name": "dvs",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "Título e escalação da TOBS Season 1 de 2019 confirmados pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "feeh",
+        "name": "FeeH",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "major-history",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "felps",
+        "name": "Felps",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "hardzera",
+        "name": "Hardzera",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
+          "Título e escalação da TOBS Season 1 de 2019 confirmados pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "jhow",
+        "name": "Jhow",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "major-history",
+          "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
+          "Título e escalação da TOBS Season 1 de 2019 confirmados pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "nesk",
+        "name": "NESK",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "major-history"
+        ]
+      },
+      {
+        "id": "rn",
+        "name": "RN",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "major-history",
+          "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
+          "Título e escalação da TOBS Season 1 de 2019 confirmados pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "sansey",
+        "name": "Sansey",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "major-history",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "sick",
+        "name": "Sick",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
+          "Título e escalação da TOBS Season 1 de 2019 confirmados pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "vamp",
+        "name": "Vamp",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
+          "Título e escalação da TOBS Season 1 de 2019 confirmados pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "whezz",
+        "name": "Whezz",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "major-history",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "xacau",
+        "name": "Xacau",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "top-1-teams-of-years",
+          "major-history"
+        ]
+      },
+      {
+        "id": "zori",
+        "name": "Zori",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
+          "Título e escalação da TOBS Season 1 de 2019 confirmados pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "draken",
+        "name": "DrakeN",
+        "years": [
+          2019
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      }
+    ],
+    "rankings": [],
+    "logo": {
+      "src": "assets/archive/450cbb3f1a617981795b.jpg",
+      "crop": {
+        "x": 0.16719745222929935,
+        "y": 0.42715700141442714,
+        "w": 0.17834394904458598,
+        "h": 0.15841584158415842
+      }
+    },
+    "searchAliases": [
+      "gc",
+      "gc2019",
+      "goblinscheating",
+      "goblinscheating2019"
+    ],
+    "captainId": "amz"
   },
   {
     "id": "miracle",
@@ -6215,165 +6519,6 @@ window.HBSTV_TEAMS = [
     "captainId": "aerial"
   },
   {
-    "id": "vanx",
-    "name": "VANX",
-    "aliases": [
-      "VANX"
-    ],
-    "titles": [
-      {
-        "id": "2020:elitestrike",
-        "title": "? | Elite Strike 2020",
-        "year": 2020,
-        "source": "owner-confirmed",
-        "sourceNote": "Títulos e elenco de 2020 informados pelo responsável pelo site.",
-        "manual": true,
-        "major": false,
-        "roster": [
-          "Oskar",
-          "Scuba",
-          "Force",
-          "Bale",
-          "SpinarD",
-          "zMAT",
-          "iNovate"
-        ]
-      },
-      {
-        "id": "2020:gseevolutionchampionship",
-        "title": "GSE | Evolution Championship III",
-        "year": 2020,
-        "source": "owner-confirmed",
-        "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
-        "manual": true,
-        "major": false,
-        "roster": [
-          "Oskar",
-          "Scuba",
-          "Force",
-          "Bale",
-          "SpinarD",
-          "zMAT",
-          "iNovate"
-        ]
-      },
-      {
-        "id": "2020:suvohloftuscup",
-        "title": "SUVOH | Loftus Cup 2020",
-        "year": 2020,
-        "source": "owner-confirmed",
-        "sourceNote": "Títulos e elenco de 2020 informados pelo responsável pelo site.",
-        "manual": true,
-        "major": false,
-        "roster": [
-          "Oskar",
-          "Scuba",
-          "Force",
-          "Bale",
-          "SpinarD",
-          "zMAT",
-          "iNovate"
-        ]
-      }
-    ],
-    "members": [
-      {
-        "id": "bale",
-        "name": "Bale",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Títulos e elenco de 2020 informados pelo responsável pelo site.",
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "force",
-        "name": "Force",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Títulos e elenco de 2020 informados pelo responsável pelo site.",
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "inovate",
-        "name": "iNovate",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Títulos e elenco de 2020 informados pelo responsável pelo site.",
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "oskar",
-        "name": "Oskar",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Títulos e elenco de 2020 informados pelo responsável pelo site.",
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "scuba",
-        "name": "Scuba",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Títulos e elenco de 2020 informados pelo responsável pelo site.",
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "spinard",
-        "name": "SpinarD",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Títulos e elenco de 2020 informados pelo responsável pelo site.",
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "zmat",
-        "name": "zMAT",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Títulos e elenco de 2020 informados pelo responsável pelo site.",
-          "owner-confirmed"
-        ]
-      }
-    ],
-    "rankings": [
-      {
-        "year": 2020,
-        "rank": 2
-      }
-    ],
-    "logo": {
-      "src": "assets/archive/dfd80ec13b6069c38926.jpg",
-      "crop": {
-        "x": 0.16185897435897437,
-        "y": 0.22695035460992907,
-        "w": 0.1794871794871795,
-        "h": 0.15886524822695036
-      }
-    },
-    "searchAliases": [],
-    "captainId": "zmat"
-  },
-  {
     "id": "vissionary",
     "name": "Vissionary",
     "aliases": [
@@ -6948,13 +7093,20 @@ window.HBSTV_TEAMS = [
       },
       {
         "id": "2021:suvohloftuscups3",
-        "title": "SUVOH | LOFTUS CUP S3",
+        "title": "SuvoH | Loftus Cup Season 2",
         "year": 2021,
         "source": "owner-confirmed",
         "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
         "manual": true,
         "major": false,
-        "roster": []
+        "roster": [
+          "c0njure",
+          "ryota",
+          "Jigsaw",
+          "Felpera",
+          "SharP",
+          "Gah"
+        ]
       }
     ],
     "members": [
@@ -7016,6 +7168,66 @@ window.HBSTV_TEAMS = [
         ],
         "sources": [
           "events-2024"
+        ]
+      },
+      {
+        "id": "conjure",
+        "name": "c0njure",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "ryota",
+        "name": "ry0ta",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "jigsaw",
+        "name": "Jigsaw",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "felpera",
+        "name": "Felpera",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "sharp",
+        "name": "SharP",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "gah",
+        "name": "Gah",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "owner-confirmed"
         ]
       }
     ],
@@ -7946,261 +8158,6 @@ window.HBSTV_TEAMS = [
     "captainId": "h1o"
   },
   {
-    "id": "gc2019",
-    "name": "GC 2019",
-    "aliases": [
-      "GC 2019",
-      "Goblins Cheating",
-      "GC"
-    ],
-    "titles": [
-      {
-        "id": "2019:gsebrasilextrememasterslegendsstage",
-        "title": "GSE | Brasil Extreme Masters Legends Stage",
-        "year": 2019,
-        "source": "owner-confirmed",
-        "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
-        "manual": true,
-        "major": false,
-        "roster": [
-          "RN",
-          "SanSey",
-          "WhezZ",
-          "Amz",
-          "FeeH",
-          "DrakeN",
-          "SicK"
-        ]
-      },
-      {
-        "id": "major:7713f3c1b8fa50d7e849",
-        "title": "GSE | Brasil Extreme Masters MAJOR",
-        "year": 2019,
-        "source": "major-history",
-        "major": true,
-        "roster": [
-          "rN",
-          "Amz",
-          "FeeH",
-          "JhowW",
-          "Sansey",
-          "WhezZ",
-          "XACAU",
-          "NESK"
-        ],
-        "summary": true,
-        "blocks": [
-          {
-            "type": "heading",
-            "text": "GSE | MAJOR [2019]",
-            "level": 4
-          },
-          {
-            "type": "image",
-            "src": "assets/archive/7713f3c1b8fa50d7e849.jpeg",
-            "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-03-01%20at%2010.45.18.jpeg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:388,cg:true",
-            "alt": ""
-          },
-          {
-            "type": "text",
-            "text": "CAMPEÃO [Goblins Cheating]"
-          },
-          {
-            "type": "text",
-            "text": "FINAL [GC Vs VE]"
-          }
-        ],
-        "legacyEventId": "2019:gsebrasilextrememasters",
-        "rosterSourceImage": "assets/archive/7713f3c1b8fa50d7e849.jpeg"
-      }
-    ],
-    "members": [
-      {
-        "id": "amz",
-        "name": "Amz",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "major-history",
-          "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "brizado",
-        "name": "Brizado",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "feeh",
-        "name": "FeeH",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "major-history",
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "felps",
-        "name": "Felps",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "hardzera",
-        "name": "Hardzera",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "jhow",
-        "name": "Jhow",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "major-history",
-          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "nesk",
-        "name": "NESK",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "major-history"
-        ]
-      },
-      {
-        "id": "rn",
-        "name": "RN",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "major-history",
-          "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "sansey",
-        "name": "Sansey",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "major-history",
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "sick",
-        "name": "Sick",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "Passagem pela GC 2019 confirmada pelo responsável pelo site.",
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "vamp",
-        "name": "Vamp",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "whezz",
-        "name": "Whezz",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "major-history",
-          "owner-confirmed"
-        ]
-      },
-      {
-        "id": "xacau",
-        "name": "Xacau",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "top-1-teams-of-years",
-          "major-history"
-        ]
-      },
-      {
-        "id": "zori",
-        "name": "Zori",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "Passagem pela GC 2019 confirmada pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "draken",
-        "name": "DrakeN",
-        "years": [
-          2019
-        ],
-        "sources": [
-          "owner-confirmed"
-        ]
-      }
-    ],
-    "rankings": [],
-    "logo": {
-      "src": "assets/archive/450cbb3f1a617981795b.jpg",
-      "crop": {
-        "x": 0.16719745222929935,
-        "y": 0.42715700141442714,
-        "w": 0.17834394904458598,
-        "h": 0.15841584158415842
-      }
-    },
-    "searchAliases": [
-      "gc",
-      "gc2019",
-      "goblinscheating",
-      "goblinscheating2019"
-    ],
-    "captainId": "amz"
-  },
-  {
     "id": "go",
     "name": "GO",
     "aliases": [
@@ -8736,6 +8693,162 @@ window.HBSTV_TEAMS = [
       "legendaryteam2023"
     ],
     "iglId": "helix"
+  },
+  {
+    "id": "ibp",
+    "name": "IBP",
+    "aliases": [
+      "IBP"
+    ],
+    "titles": [
+      {
+        "id": "2020:ebss1",
+        "title": "EBS | SEASON 1 2020",
+        "year": 2020,
+        "source": "owner-confirmed",
+        "sourceNote": "Título, elenco e campeã da EBS Season 1 2020 confirmados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "Roggers",
+          "Sun",
+          "Madara",
+          "Pão",
+          "sadzera"
+        ]
+      },
+      {
+        "id": "2020:lcbmasters",
+        "title": "LCB | Masters 2020",
+        "year": 2020,
+        "source": "owner-confirmed",
+        "sourceNote": "Campeã e elenco da LCB Masters 2020 confirmados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "DekoH",
+          "Money",
+          "zMAT",
+          "Pao",
+          "Detroit",
+          "Trembb"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "id": "dekoh",
+        "name": "DekoH",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã e elenco da LCB Masters 2020 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "detroit",
+        "name": "Detroit",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã e elenco da LCB Masters 2020 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "madara",
+        "name": "Madara",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Título, elenco e campeã da EBS Season 1 2020 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "money",
+        "name": "Money",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã e elenco da LCB Masters 2020 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "pao",
+        "name": "Pão",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Título, elenco e campeã da EBS Season 1 2020 confirmados pelo responsável pelo site.",
+          "Campeã e elenco da LCB Masters 2020 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "roggers",
+        "name": "Roggers",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Título, elenco e campeã da EBS Season 1 2020 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "sadzera",
+        "name": "sadzera",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Título, elenco e campeã da EBS Season 1 2020 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "sun",
+        "name": "Sun",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Título, elenco e campeã da EBS Season 1 2020 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "trembb",
+        "name": "Trembb",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã e elenco da LCB Masters 2020 confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "zmat",
+        "name": "zMAT",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã e elenco da LCB Masters 2020 confirmados pelo responsável pelo site."
+        ]
+      }
+    ],
+    "rankings": [],
+    "searchAliases": [],
+    "logo": {
+      "src": "assets/ibp-logo.png",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      }
+    }
   },
   {
     "id": "less",
@@ -9881,6 +9994,147 @@ window.HBSTV_TEAMS = [
         "h": 1
       }
     }
+  },
+  {
+    "id": "vanx",
+    "name": "VANX",
+    "aliases": [
+      "VANX"
+    ],
+    "titles": [
+      {
+        "id": "2020:elitestrike",
+        "title": "? | Elite Strike 2020",
+        "year": 2020,
+        "source": "owner-confirmed",
+        "sourceNote": "Títulos e elenco de 2020 informados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "Oskar",
+          "Scuba",
+          "Force",
+          "Bale",
+          "SpinarD",
+          "zMAT",
+          "iNovate"
+        ]
+      },
+      {
+        "id": "2020:gseevolutionchampionship",
+        "title": "GSE | Evolution Championship III",
+        "year": 2020,
+        "source": "owner-confirmed",
+        "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "Oskar",
+          "Scuba",
+          "Force",
+          "Bale",
+          "SpinarD",
+          "zMAT",
+          "iNovate"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "id": "bale",
+        "name": "Bale",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Títulos e elenco de 2020 informados pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "force",
+        "name": "Force",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Títulos e elenco de 2020 informados pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "inovate",
+        "name": "iNovate",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Títulos e elenco de 2020 informados pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "oskar",
+        "name": "Oskar",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Títulos e elenco de 2020 informados pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "scuba",
+        "name": "Scuba",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Títulos e elenco de 2020 informados pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "spinard",
+        "name": "SpinarD",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Títulos e elenco de 2020 informados pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "zmat",
+        "name": "zMAT",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Títulos e elenco de 2020 informados pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      }
+    ],
+    "rankings": [
+      {
+        "year": 2020,
+        "rank": 2
+      }
+    ],
+    "logo": {
+      "src": "assets/archive/dfd80ec13b6069c38926.jpg",
+      "crop": {
+        "x": 0.16185897435897437,
+        "y": 0.22695035460992907,
+        "w": 0.1794871794871795,
+        "h": 0.15886524822695036
+      }
+    },
+    "searchAliases": [],
+    "captainId": "zmat"
   },
   {
     "id": "00",
@@ -11613,94 +11867,6 @@ window.HBSTV_TEAMS = [
     "captainId": "tamashi"
   },
   {
-    "id": "ibp",
-    "name": "IBP",
-    "aliases": [
-      "IBP"
-    ],
-    "titles": [
-      {
-        "id": "2020:ebss1",
-        "title": "EBS | SEASON 1 2020",
-        "year": 2020,
-        "source": "owner-confirmed",
-        "sourceNote": "Título, elenco e campeã da EBS Season 1 2020 confirmados pelo responsável pelo site.",
-        "manual": true,
-        "major": false,
-        "roster": [
-          "Roggers",
-          "Sun",
-          "Madara",
-          "Pão",
-          "sadzera"
-        ]
-      }
-    ],
-    "members": [
-      {
-        "id": "madara",
-        "name": "Madara",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Título, elenco e campeã da EBS Season 1 2020 confirmados pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "pao",
-        "name": "Pão",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Título, elenco e campeã da EBS Season 1 2020 confirmados pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "roggers",
-        "name": "Roggers",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Título, elenco e campeã da EBS Season 1 2020 confirmados pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "sadzera",
-        "name": "sadzera",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Título, elenco e campeã da EBS Season 1 2020 confirmados pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "sun",
-        "name": "Sun",
-        "years": [
-          2020
-        ],
-        "sources": [
-          "Título, elenco e campeã da EBS Season 1 2020 confirmados pelo responsável pelo site."
-        ]
-      }
-    ],
-    "rankings": [],
-    "searchAliases": [],
-    "logo": {
-      "src": "assets/ibp-logo.png",
-      "crop": {
-        "x": 0,
-        "y": 0,
-        "w": 1,
-        "h": 1
-      }
-    }
-  },
-  {
     "id": "kc",
     "name": "KC",
     "aliases": [
@@ -12137,6 +12303,99 @@ window.HBSTV_TEAMS = [
       "p4"
     ],
     "captainId": "4kkp"
+  },
+  {
+    "id": "pn",
+    "name": "PN",
+    "aliases": [
+      "PN"
+    ],
+    "titles": [
+      {
+        "id": "2020:suvohloftuscup",
+        "title": "SUVOH | Loftus Cup Season One",
+        "year": 2020,
+        "source": "owner-confirmed",
+        "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "Oskar",
+          "Savio",
+          "SharP",
+          "Inovate",
+          "Jigsaw"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "id": "inovate",
+        "name": "Inovate",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã PN e elenco confirmados pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "jigsaw",
+        "name": "Jigsaw",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã PN e elenco confirmados pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "oskar",
+        "name": "Oskar",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã PN e elenco confirmados pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "savio",
+        "name": "Savio",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã PN e elenco confirmados pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "sharp",
+        "name": "SharP",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã PN e elenco confirmados pelo responsável pelo site.",
+          "owner-confirmed"
+        ]
+      }
+    ],
+    "rankings": [],
+    "searchAliases": [],
+    "logo": {
+      "src": "assets/pn-logo.png",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      }
+    }
   },
   {
     "id": "pure",

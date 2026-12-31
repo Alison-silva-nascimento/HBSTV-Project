@@ -68,3 +68,7 @@
 
 /* Keep team trophies compact even when mobile layout rules override shared containers. */
 @media(max-width:700px){#team-profile-screen .club-trophy-ribbon{display:flex!important;justify-content:flex-start!important;gap:0;flex-wrap:nowrap}#team-profile-screen .club-trophy-ribbon>button{flex:0 0 60px!important;width:60px;min-width:60px;max-width:60px;margin:0!important;box-sizing:border-box}}
+
+/* The global nav layout must never distribute team trophies across the row. */
+#team-profile-screen nav.club-trophy-ribbon{display:flex;justify-content:flex-start;flex-wrap:nowrap;gap:0;min-width:0;overflow-x:auto}
+#team-profile-screen nav.club-trophy-ribbon>button{flex:0 0 60px;width:60px;min-width:60px;max-width:60px;margin:0;box-sizing:border-box}
