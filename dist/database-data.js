@@ -1383,6 +1383,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": true,
+      "active": false,
       "historicalTitles": [
         {
           "id": "2019:gsetourii",
@@ -2934,6 +2936,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": true,
+      "active": false,
       "topFiveTeams": [
         {
           "teamId": "astralis",
@@ -3316,6 +3320,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": true,
+      "active": false,
       "topFiveTeams": [
         {
           "teamId": "vanx",
@@ -6936,6 +6942,8 @@ window.HBSTV_DATABASE = {
           "source": "ak-de-ouro-awards"
         }
       ],
+      "retired": true,
+      "active": false,
       "topFiveTeams": []
     },
     {
@@ -7171,6 +7179,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": true,
+      "active": false,
       "topFiveTeams": [
         {
           "teamId": "astralis",
@@ -8122,6 +8132,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": true,
+      "active": false,
       "hallOfFame": true,
       "topFiveTeams": [
         {
@@ -8130,8 +8142,7 @@ window.HBSTV_DATABASE = {
           "year": 2019,
           "rank": 1
         }
-      ],
-      "retired": true
+      ]
     },
     {
       "id": "felpera",
@@ -8333,6 +8344,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": true,
+      "active": false,
       "topFiveTeams": []
     },
     {
@@ -9115,6 +9128,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": true,
+      "active": false,
       "hallOfFame": true,
       "topFiveTeams": [
         {
@@ -9358,6 +9373,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": true,
+      "active": false,
       "historicalTitles": [
         {
           "id": "2019:gsetoc",
@@ -16388,6 +16405,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": true,
+      "active": false,
       "hallOfFame": true,
       "seasonTitles": [
         {
@@ -20477,6 +20496,8 @@ window.HBSTV_DATABASE = {
           "source": "ak-de-ouro-awards"
         }
       ],
+      "retired": false,
+      "active": true,
       "historicalTitles": [
         {
           "id": "2019:gsetuessone",
@@ -20674,8 +20695,7 @@ window.HBSTV_DATABASE = {
           "year": 2019,
           "rank": 3
         }
-      ],
-      "retired": true
+      ]
     },
     {
       "id": "roblox",
@@ -21246,6 +21266,8 @@ window.HBSTV_DATABASE = {
           "source": "ak-de-ouro-awards"
         }
       ],
+      "retired": true,
+      "active": false,
       "historicalTitles": [
         {
           "id": "2019:gsetourii",
@@ -22823,6 +22845,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": true,
+      "active": false,
       "historicalTitles": [
         {
           "id": "2019:gsetoc",
@@ -23152,6 +23176,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": true,
+      "active": false,
       "hallOfFame": true,
       "topFiveTeams": [
         {
@@ -24349,6 +24375,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "nationality": "AR",
+      "retired": true,
+      "active": false,
       "topFiveTeams": [
         {
           "teamId": "tsy2019",
@@ -24356,8 +24384,7 @@ window.HBSTV_DATABASE = {
           "year": 2019,
           "rank": 1
         }
-      ],
-      "retired": true
+      ]
     },
     {
       "id": "sink",
@@ -24878,6 +24905,8 @@ window.HBSTV_DATABASE = {
           "source": "ak-de-ouro-awards"
         }
       ],
+      "retired": true,
+      "active": false,
       "topFiveTeams": [
         {
           "teamId": "vanx",
@@ -24937,6 +24966,8 @@ window.HBSTV_DATABASE = {
       "rankings": [],
       "awards": [],
       "nationality": "BR",
+      "retired": false,
+      "active": true,
       "topFiveTeams": [
         {
           "teamId": "sdp2024",
@@ -28937,7 +28968,8 @@ window.HBSTV_DATABASE = {
       ],
       "awards": [],
       "nationality": "BR",
-      "retired": true,
+      "retired": false,
+      "active": true,
       "hallOfFame": true,
       "historicalTitles": [
         {
@@ -29148,6 +29180,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": true,
+      "active": false,
       "topFiveTeams": [
         {
           "teamId": "tsy2019",
@@ -29155,8 +29189,7 @@ window.HBSTV_DATABASE = {
           "year": 2019,
           "rank": 1
         }
-      ],
-      "retired": true
+      ]
     },
     {
       "id": "xdroid",
@@ -29201,6 +29234,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": true,
+      "active": false,
       "topFiveTeams": []
     },
     {

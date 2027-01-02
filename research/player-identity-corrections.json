@@ -47,7 +47,9 @@
   },
   "nescau": {
     "name": "Nescau",
-    "realName": "Kauan"
+    "realName": "Kauan",
+    "retired": true,
+    "active": false
   },
   "sink": {
     "name": "SinK",
@@ -58,7 +60,9 @@
   },
   "sick": {
     "name": "SicK",
-    "nationality": "AR"
+    "nationality": "AR",
+    "retired": true,
+    "active": false
   },
   "fabri": {
     "name": "Fabri",
@@ -151,8 +155,9 @@
     "name": "WhezZ",
     "realName": "Fabricio",
     "nationality": "BR",
-    "retired": true,
-    "hallOfFame": true
+    "retired": false,
+    "hallOfFame": true,
+    "active": true
   },
   "balboa": {
     "name": "Balboa",
@@ -461,7 +466,9 @@
   "michel": {
     "name": "Stonzada",
     "realName": "Michel",
-    "nationality": "BR"
+    "nationality": "BR",
+    "retired": false,
+    "active": true
   },
   "mouss": {
     "name": "Mouss",
@@ -687,7 +694,9 @@
   },
   "adren": {
     "name": "AdreN",
-    "realName": "Caue"
+    "realName": "Caue",
+    "retired": true,
+    "active": false
   },
   "jigsaw": {
     "name": "Jigsaw",
@@ -919,7 +928,9 @@
   },
   "force": {
     "name": "Force",
-    "hallOfFame": true
+    "hallOfFame": true,
+    "retired": true,
+    "active": false
   },
   "narciza": {
     "name": "Narciza",
@@ -939,5 +950,75 @@
     "active": false,
     "retired": true,
     "nationality": "ES"
+  },
+  "bale": {
+    "name": "Bale",
+    "retired": true,
+    "active": false
+  },
+  "spinard": {
+    "name": "SpinarD",
+    "retired": true,
+    "active": false
+  },
+  "arthur14o": {
+    "name": "Arthur14o",
+    "retired": true,
+    "active": false
+  },
+  "enfer": {
+    "name": "Enfer",
+    "retired": true,
+    "active": false
+  },
+  "duckheadzz": {
+    "name": "DuckheadzZ",
+    "retired": true,
+    "active": false
+  },
+  "scuba": {
+    "name": "Scuba",
+    "retired": true,
+    "active": false
+  },
+  "feeh": {
+    "name": "FeeH",
+    "retired": true,
+    "active": false
+  },
+  "finland": {
+    "name": "Finland",
+    "retired": true,
+    "active": false
+  },
+  "fugly": {
+    "name": "FugLY",
+    "retired": true,
+    "active": false
+  },
+  "ryota": {
+    "name": "ry0ta",
+    "retired": true,
+    "active": false
+  },
+  "scream": {
+    "name": "ScreaM",
+    "retired": true,
+    "active": false
+  },
+  "xacau": {
+    "name": "Xacau",
+    "retired": true,
+    "active": false
+  },
+  "xdroid": {
+    "name": "XDROID",
+    "retired": true,
+    "active": false
+  },
+  "rn": {
+    "name": "RN",
+    "active": true,
+    "retired": false
   }
 }

@@ -911,7 +911,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": true,
+      "active": false
     },
     {
       "id": "aerial",
@@ -2017,7 +2019,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": true,
+      "active": false
     },
     {
       "id": "aspen",
@@ -2328,7 +2332,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": true,
+      "active": false
     },
     {
       "id": "beck",
@@ -5060,7 +5066,9 @@ window.HBSTV_PLAYER_INDEX = {
           "sourceImage": "assets/archive/127015a4498591f58c89.png",
           "source": "ak-de-ouro-awards"
         }
-      ]
+      ],
+      "retired": true,
+      "active": false
     },
     {
       "id": "dvs",
@@ -5281,7 +5289,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": true,
+      "active": false
     },
     {
       "id": "enqladee",
@@ -5952,7 +5962,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": true,
+      "active": false
     },
     {
       "id": "felpera",
@@ -6121,7 +6133,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": true,
+      "active": false
     },
     {
       "id": "flamez",
@@ -6673,6 +6687,8 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "awards": [],
+      "retired": true,
+      "active": false,
       "hallOfFame": true
     },
     {
@@ -6834,7 +6850,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": true,
+      "active": false
     },
     {
       "id": "fuyutsuki",
@@ -12242,7 +12260,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": true,
+      "active": false
     },
     {
       "id": "nesk",
@@ -15262,7 +15282,9 @@ window.HBSTV_PLAYER_INDEX = {
           "sourceImage": "assets/archive/9427c471a43e4f8317c6.png",
           "source": "ak-de-ouro-awards"
         }
-      ]
+      ],
+      "retired": false,
+      "active": true
     },
     {
       "id": "roblox",
@@ -15658,7 +15680,9 @@ window.HBSTV_PLAYER_INDEX = {
           "sourceImage": "assets/archive/9427c471a43e4f8317c6.png",
           "source": "ak-de-ouro-awards"
         }
-      ]
+      ],
+      "retired": true,
+      "active": false
     },
     {
       "id": "ryumma",
@@ -16817,7 +16841,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": true,
+      "active": false
     },
     {
       "id": "scuba",
@@ -16978,7 +17004,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": true,
+      "active": false
     },
     {
       "id": "sevenwsl",
@@ -17645,7 +17673,9 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "ak-de-ouro-awards"
         }
       ],
-      "nationality": "AR"
+      "nationality": "AR",
+      "retired": true,
+      "active": false
     },
     {
       "id": "sink",
@@ -18097,7 +18127,9 @@ window.HBSTV_PLAYER_INDEX = {
           "sourceImage": "assets/archive/127015a4498591f58c89.png",
           "source": "ak-de-ouro-awards"
         }
-      ]
+      ],
+      "retired": true,
+      "active": false
     },
     {
       "id": "michel",
@@ -18148,7 +18180,9 @@ window.HBSTV_PLAYER_INDEX = {
       "evps": [],
       "rankings": [],
       "awards": [],
-      "nationality": "BR"
+      "nationality": "BR",
+      "retired": false,
+      "active": true
     },
     {
       "id": "strong",
@@ -21118,7 +21152,8 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "awards": [],
       "nationality": "BR",
-      "retired": true,
+      "retired": false,
+      "active": true,
       "hallOfFame": true
     },
     {
@@ -21292,7 +21327,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": true,
+      "active": false
     },
     {
       "id": "xdroid",
@@ -21322,7 +21359,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": true,
+      "active": false
     },
     {
       "id": "xzr",
