@@ -1253,9 +1253,9 @@
   },
   {
     "team": "URUGUAI",
-    "year": 2023,
+    "year": 2025,
     "titles": [
-      "LHA | WORLD CUP 2023"
+      "LHA | WORLD CUP 2025"
     ],
     "players": [
       "Peztik",
@@ -1279,5 +1279,40 @@
     "players": [],
     "rosterConfirmed": false,
     "source": "Campeã da LCB Masters Season 2 confirmada pelo responsável pelo site. Elenco e premiações ainda não informados."
+  },
+  {
+    "team": "RUSSIA",
+    "year": 2023,
+    "titles": [
+      "LHA | WORLD CUP 2023"
+    ],
+    "players": [
+      "Benji",
+      "RALZEE",
+      "KreiN",
+      "h0pe",
+      "BENZIN"
+    ],
+    "rosterConfirmed": true,
+    "source": "Seleção campeã, elenco e premiações confirmados pelo responsável pelo site."
+  },
+  {
+    "team": "BM",
+    "year": 2024,
+    "titles": [
+      "LHA | Intercontinental"
+    ],
+    "players": [
+      "DevilMayCry",
+      "RALZEE",
+      "London",
+      "Akashi",
+      "Skillzes",
+      "Bonjour",
+      "whiteday",
+      "Trapazoid"
+    ],
+    "rosterConfirmed": true,
+    "source": "Campeã, elenco e premiações confirmados pelo responsável pelo site."
   }
 ]

@@ -106,7 +106,8 @@ window.HBSTV_PLAYER_INDEX = {
     "leans": "Seven",
     "detroit": "c0njure",
     "trembb": "FeeD",
-    "broky": "ScreaM"
+    "broky": "ScreaM",
+    "trapzoid": "Trapazoid"
   },
   "players": [
     {
@@ -1047,6 +1048,7 @@ window.HBSTV_PLAYER_INDEX = {
           "id": "bm",
           "name": "BM",
           "years": [
+            2024,
             2023
           ]
         },
@@ -1059,6 +1061,15 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "titles": [
+        {
+          "id": "2024:lhaintercontinental",
+          "title": "LHA | Intercontinental",
+          "year": 2024,
+          "teamId": "bm",
+          "team": "BM",
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2023:lhaworldcupofclans",
           "title": "LHA | WORLD CUP OF CLANS [TIER S+]",
@@ -2425,6 +2436,13 @@ window.HBSTV_PLAYER_INDEX = {
           "years": [
             2023
           ]
+        },
+        {
+          "id": "russia",
+          "name": "RUSSIA",
+          "years": [
+            2023
+          ]
         }
       ],
       "titles": [
@@ -2463,6 +2481,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "Svicious",
           "major": false,
           "source": "events-2023"
+        },
+        {
+          "id": "2023:lhaworldcup",
+          "title": "LHA | WORLD CUP 2023",
+          "year": 2023,
+          "teamId": "russia",
+          "team": "RUSSIA",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -2485,8 +2512,26 @@ window.HBSTV_PLAYER_INDEX = {
         "BENZ1N"
       ],
       "realNames": [],
-      "teams": [],
-      "titles": [],
+      "teams": [
+        {
+          "id": "russia",
+          "name": "RUSSIA",
+          "years": [
+            2023
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2023:lhaworldcup",
+          "title": "LHA | WORLD CUP 2023",
+          "year": 2023,
+          "teamId": "russia",
+          "team": "RUSSIA",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "mvps": [],
       "evps": [
         {
@@ -2863,6 +2908,13 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "bm",
+          "name": "BM",
+          "years": [
+            2024
+          ]
+        },
+        {
           "id": "controlz",
           "name": "CONTROL Z",
           "years": [
@@ -2906,6 +2958,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "Miracle",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2024:lhaintercontinental",
+          "title": "LHA | Intercontinental",
+          "year": 2024,
+          "teamId": "bm",
+          "team": "BM",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2023:g3xcups2",
@@ -4408,6 +4469,38 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "D2W",
           "major": false,
           "source": "events-2023"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
+      "id": "devilmaycry",
+      "name": "DevilMayCry",
+      "aliases": [
+        "DevilMayCry"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "bm",
+          "name": "BM",
+          "years": [
+            2024
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2024:lhaintercontinental",
+          "title": "LHA | Intercontinental",
+          "year": 2024,
+          "teamId": "bm",
+          "team": "BM",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -7386,6 +7479,13 @@ window.HBSTV_PLAYER_INDEX = {
           "years": [
             2024
           ]
+        },
+        {
+          "id": "russia",
+          "name": "RUSSIA",
+          "years": [
+            2023
+          ]
         }
       ],
       "titles": [
@@ -7424,6 +7524,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "CSL 2024",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2023:lhaworldcup",
+          "title": "LHA | WORLD CUP 2023",
+          "year": 2023,
+          "teamId": "russia",
+          "team": "RUSSIA",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -7614,6 +7723,13 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "uruguai",
+          "name": "URUGUAI",
+          "years": [
+            2025
+          ]
+        },
+        {
           "id": "d2w",
           "name": "D2W",
           "years": [
@@ -7638,13 +7754,6 @@ window.HBSTV_PLAYER_INDEX = {
         {
           "id": "clt",
           "name": "CLT",
-          "years": [
-            2023
-          ]
-        },
-        {
-          "id": "uruguai",
-          "name": "URUGUAI",
           "years": [
             2023
           ]
@@ -7728,6 +7837,15 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "events-2025"
         },
         {
+          "id": "2025:lhaworldcup",
+          "title": "LHA | WORLD CUP 2025",
+          "year": 2025,
+          "teamId": "uruguai",
+          "team": "URUGUAI",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2024:gzgamingelite",
           "title": "GAMEZONE | BRASIL GAMING ELITE [TIER S]",
           "year": 2024,
@@ -7751,15 +7869,6 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2023,
           "teamId": "pure",
           "team": "PURE",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2023:lhaworldcup",
-          "title": "LHA | WORLD CUP 2023",
-          "year": 2023,
-          "teamId": "uruguai",
-          "team": "URUGUAI",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -9775,6 +9884,13 @@ window.HBSTV_PLAYER_INDEX = {
             2023,
             2020
           ]
+        },
+        {
+          "id": "russia",
+          "name": "RUSSIA",
+          "years": [
+            2023
+          ]
         }
       ],
       "titles": [
@@ -9786,6 +9902,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "Svicious",
           "major": false,
           "source": "events-2023"
+        },
+        {
+          "id": "2023:lhaworldcup",
+          "title": "LHA | WORLD CUP 2023",
+          "year": 2023,
+          "teamId": "russia",
+          "team": "RUSSIA",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -10288,15 +10413,15 @@ window.HBSTV_PLAYER_INDEX = {
           "id": "uruguai",
           "name": "URUGUAI",
           "years": [
-            2023
+            2025
           ]
         }
       ],
       "titles": [
         {
-          "id": "2023:lhaworldcup",
-          "title": "LHA | WORLD CUP 2023",
-          "year": 2023,
+          "id": "2025:lhaworldcup",
+          "title": "LHA | WORLD CUP 2025",
+          "year": 2025,
           "teamId": "uruguai",
           "team": "URUGUAI",
           "major": false,
@@ -10312,8 +10437,8 @@ window.HBSTV_PLAYER_INDEX = {
       "id": "london",
       "name": "LondoN",
       "aliases": [
-        "LondoN",
-        "London"
+        "London",
+        "LondoN"
       ],
       "realNames": [],
       "teams": [
@@ -10321,11 +10446,21 @@ window.HBSTV_PLAYER_INDEX = {
           "id": "bm",
           "name": "BM",
           "years": [
+            2024,
             2023
           ]
         }
       ],
       "titles": [
+        {
+          "id": "2024:lhaintercontinental",
+          "title": "LHA | Intercontinental",
+          "year": 2024,
+          "teamId": "bm",
+          "team": "BM",
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2023:lhaworldcupofclans",
           "title": "LHA | WORLD CUP OF CLANS [TIER S+]",
@@ -11265,6 +11400,13 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "uruguai",
+          "name": "URUGUAI",
+          "years": [
+            2025
+          ]
+        },
+        {
           "id": "sdp2024",
           "name": "SDP 2024",
           "years": [
@@ -11281,13 +11423,6 @@ window.HBSTV_PLAYER_INDEX = {
         {
           "id": "gt2023",
           "name": "GT 2023",
-          "years": [
-            2023
-          ]
-        },
-        {
-          "id": "uruguai",
-          "name": "URUGUAI",
           "years": [
             2023
           ]
@@ -11334,6 +11469,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "SX",
           "major": false,
           "source": "events-2025"
+        },
+        {
+          "id": "2025:lhaworldcup",
+          "title": "LHA | WORLD CUP 2025",
+          "year": 2025,
+          "teamId": "uruguai",
+          "team": "URUGUAI",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2024:bcnchallengers",
@@ -11415,15 +11559,6 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "GT 2023",
           "major": true,
           "source": "events-2023"
-        },
-        {
-          "id": "2023:lhaworldcup",
-          "title": "LHA | WORLD CUP 2023",
-          "year": 2023,
-          "teamId": "uruguai",
-          "team": "URUGUAI",
-          "major": false,
-          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -11923,15 +12058,15 @@ window.HBSTV_PLAYER_INDEX = {
           "id": "uruguai",
           "name": "URUGUAI",
           "years": [
-            2023
+            2025
           ]
         }
       ],
       "titles": [
         {
-          "id": "2023:lhaworldcup",
-          "title": "LHA | WORLD CUP 2023",
-          "year": 2023,
+          "id": "2025:lhaworldcup",
+          "title": "LHA | WORLD CUP 2025",
+          "year": 2025,
           "teamId": "uruguai",
           "team": "URUGUAI",
           "major": false,
@@ -12158,6 +12293,20 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "events-2023"
         }
       ],
+      "rankings": [],
+      "awards": []
+    },
+    {
+      "id": "neznho",
+      "name": "neznho",
+      "aliases": [
+        "neznho"
+      ],
+      "realNames": [],
+      "teams": [],
+      "titles": [],
+      "mvps": [],
+      "evps": [],
       "rankings": [],
       "awards": []
     },
@@ -12854,15 +13003,15 @@ window.HBSTV_PLAYER_INDEX = {
           "id": "uruguai",
           "name": "URUGUAI",
           "years": [
-            2023
+            2025
           ]
         }
       ],
       "titles": [
         {
-          "id": "2023:lhaworldcup",
-          "title": "LHA | WORLD CUP 2023",
-          "year": 2023,
+          "id": "2025:lhaworldcup",
+          "title": "LHA | WORLD CUP 2025",
+          "year": 2025,
           "teamId": "uruguai",
           "team": "URUGUAI",
           "major": false,
@@ -13919,15 +14068,15 @@ window.HBSTV_PLAYER_INDEX = {
           "id": "uruguai",
           "name": "URUGUAI",
           "years": [
-            2023
+            2025
           ]
         }
       ],
       "titles": [
         {
-          "id": "2023:lhaworldcup",
-          "title": "LHA | WORLD CUP 2023",
-          "year": 2023,
+          "id": "2025:lhaworldcup",
+          "title": "LHA | WORLD CUP 2025",
+          "year": 2025,
           "teamId": "uruguai",
           "team": "URUGUAI",
           "major": false,
@@ -14372,6 +14521,14 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "teams": [
         {
+          "id": "bm",
+          "name": "BM",
+          "years": [
+            2024,
+            2023
+          ]
+        },
+        {
           "id": "d2w",
           "name": "D2W",
           "years": [
@@ -14379,8 +14536,8 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
-          "id": "bm",
-          "name": "BM",
+          "id": "russia",
+          "name": "RUSSIA",
           "years": [
             2023
           ]
@@ -14394,6 +14551,15 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "titles": [
+        {
+          "id": "2024:lhaintercontinental",
+          "title": "LHA | Intercontinental",
+          "year": 2024,
+          "teamId": "bm",
+          "team": "BM",
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2023:whlworldrankings1",
           "title": "WHL | WORLD RANKING SEASON 1 [TIER S]",
@@ -14420,6 +14586,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "BM",
           "major": false,
           "source": "events-2023"
+        },
+        {
+          "id": "2023:lhaworldcup",
+          "title": "LHA | WORLD CUP 2023",
+          "year": 2023,
+          "teamId": "russia",
+          "team": "RUSSIA",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2023:whlleague",
@@ -17608,11 +17783,21 @@ window.HBSTV_PLAYER_INDEX = {
           "id": "bm",
           "name": "BM",
           "years": [
+            2024,
             2023
           ]
         }
       ],
       "titles": [
+        {
+          "id": "2024:lhaintercontinental",
+          "title": "LHA | Intercontinental",
+          "year": 2024,
+          "teamId": "bm",
+          "team": "BM",
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2023:lhaworldcupofclans",
           "title": "LHA | WORLD CUP OF CLANS [TIER S+]",
@@ -19528,18 +19713,18 @@ window.HBSTV_PLAYER_INDEX = {
       "realNames": [],
       "teams": [
         {
+          "id": "uruguai",
+          "name": "URUGUAI",
+          "years": [
+            2025
+          ]
+        },
+        {
           "id": "svicious",
           "name": "Svicious",
           "years": [
             2023,
             2020
-          ]
-        },
-        {
-          "id": "uruguai",
-          "name": "URUGUAI",
-          "years": [
-            2023
           ]
         },
         {
@@ -19552,6 +19737,15 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "titles": [
         {
+          "id": "2025:lhaworldcup",
+          "title": "LHA | WORLD CUP 2025",
+          "year": 2025,
+          "teamId": "uruguai",
+          "team": "URUGUAI",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2023:ranksworlds",
           "title": "RANK S | WORLDS 2023 [TIER S]",
           "year": 2023,
@@ -19559,15 +19753,6 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "Svicious",
           "major": false,
           "source": "events-2023"
-        },
-        {
-          "id": "2023:lhaworldcup",
-          "title": "LHA | WORLD CUP 2023",
-          "year": 2023,
-          "teamId": "uruguai",
-          "team": "URUGUAI",
-          "major": false,
-          "source": "owner-confirmed"
         },
         {
           "id": "2022:seltournoments2",
@@ -19829,8 +20014,26 @@ window.HBSTV_PLAYER_INDEX = {
         "Trapazoid"
       ],
       "realNames": [],
-      "teams": [],
-      "titles": [],
+      "teams": [
+        {
+          "id": "bm",
+          "name": "BM",
+          "years": [
+            2024
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2024:lhaintercontinental",
+          "title": "LHA | Intercontinental",
+          "year": 2024,
+          "teamId": "bm",
+          "team": "BM",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "mvps": [],
       "evps": [
         {
@@ -20965,11 +21168,21 @@ window.HBSTV_PLAYER_INDEX = {
           "id": "bm",
           "name": "BM",
           "years": [
+            2024,
             2023
           ]
         }
       ],
       "titles": [
+        {
+          "id": "2024:lhaintercontinental",
+          "title": "LHA | Intercontinental",
+          "year": 2024,
+          "teamId": "bm",
+          "team": "BM",
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2023:lhaworldcupofclans",
           "title": "LHA | WORLD CUP OF CLANS [TIER S+]",
@@ -22009,7 +22222,7 @@ window.HBSTV_PLAYER_INDEX = {
           "id": "uruguai",
           "name": "URUGUAI",
           "years": [
-            2023
+            2025
           ]
         },
         {
@@ -22029,9 +22242,9 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "titles": [
         {
-          "id": "2023:lhaworldcup",
-          "title": "LHA | WORLD CUP 2023",
-          "year": 2023,
+          "id": "2025:lhaworldcup",
+          "title": "LHA | WORLD CUP 2025",
+          "year": 2025,
           "teamId": "uruguai",
           "team": "URUGUAI",
           "major": false,

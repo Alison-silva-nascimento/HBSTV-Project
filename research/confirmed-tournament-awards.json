@@ -188,7 +188,8 @@
       "ScreaM",
       "RN",
       "Helix",
-      "c0njure"
+      "c0njure",
+      "Pedrin"
     ],
     "confirmedRoster": [
       "RN"
@@ -1235,9 +1236,9 @@
     "awardsUnreported": true
   },
   {
-    "id": "2023:lhaworldcup",
-    "title": "LHA | WORLD CUP 2023",
-    "year": 2023,
+    "id": "2025:lhaworldcup",
+    "title": "LHA | WORLD CUP 2025",
+    "year": 2025,
     "tier": "S",
     "mvp": [
       "TenZ"
@@ -1300,6 +1301,56 @@
     "year": 2021,
     "mvp": [
       "SharP"
+    ]
+  },
+  {
+    "id": "2023:lhaworldcup",
+    "title": "LHA | WORLD CUP 2023",
+    "year": 2023,
+    "tier": "S",
+    "mvp": [
+      "BENZIN"
+    ],
+    "mvs": [
+      "Benji"
+    ],
+    "evps": [
+      "Benji",
+      "KreiN",
+      "RALZEE",
+      "h0pe",
+      "Bonjour",
+      "neznho",
+      "4i20"
+    ]
+  },
+  {
+    "id": "2024:lhaintercontinental",
+    "title": "LHA | Intercontinental",
+    "year": 2024,
+    "mvp": [
+      "mirezZ"
+    ],
+    "mvs": [
+      "TenZ"
+    ],
+    "evps": [
+      "RALZEE",
+      "BENZIN",
+      "Helix",
+      "Trapazoid",
+      "Fway",
+      "mirezZ",
+      "TenZ",
+      "Tamashi",
+      "Narciza"
+    ]
+  },
+  {
+    "id": "2023:gtrsuperleague",
+    "year": 2023,
+    "evps": [
+      "Pedrin"
     ]
   }
 ]

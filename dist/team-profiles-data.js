@@ -7429,6 +7429,262 @@ window.HBSTV_TEAMS = [
     "captainId": "balboa"
   },
   {
+    "id": "bm",
+    "name": "BM",
+    "aliases": [
+      "BM"
+    ],
+    "titles": [
+      {
+        "id": "2024:lhaintercontinental",
+        "title": "LHA | Intercontinental",
+        "year": 2024,
+        "source": "owner-confirmed",
+        "sourceNote": "Campeã, elenco e premiações confirmados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "DevilMayCry",
+          "RALZEE",
+          "London",
+          "Akashi",
+          "Skillzes",
+          "Bonjour",
+          "whiteday",
+          "Trapazoid"
+        ]
+      },
+      {
+        "id": "2023:lhaworldcupofclans",
+        "title": "LHA | WORLD CUP OF CLANS [TIER S+]",
+        "year": 2023,
+        "source": "events-2023",
+        "major": false,
+        "roster": [
+          "RALZEE",
+          "LondoN",
+          "Akashi",
+          "Skillzes",
+          "bobstars",
+          "whiteday",
+          "teapazoid"
+        ],
+        "blocks": [
+          {
+            "type": "heading",
+            "text": "MUNDIAL",
+            "level": 2
+          },
+          {
+            "type": "heading",
+            "text": "LHA | WORLD CUP OF CLANS [TIER S+]",
+            "level": 4
+          },
+          {
+            "type": "text",
+            "text": "MVP Maxim´´RALZEE´´"
+          },
+          {
+            "type": "text",
+            "text": "EVP´S"
+          },
+          {
+            "type": "text",
+            "text": "´´skillzes´´"
+          },
+          {
+            "type": "text",
+            "text": "´´zMAT´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Whitday´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Tabsenn´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Trapazoide´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Helix´´"
+          },
+          {
+            "type": "text",
+            "text": "´´MirezZ´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Henzo´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Akashi´´"
+          },
+          {
+            "type": "text",
+            "text": "CAMPEÃO [BM]"
+          },
+          {
+            "type": "text",
+            "text": "PLAYERS"
+          },
+          {
+            "type": "text",
+            "text": "´´RALZEE´´"
+          },
+          {
+            "type": "text",
+            "text": "´´LondoN´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Akashi´´"
+          },
+          {
+            "type": "text",
+            "text": "´´Skillzes´´"
+          },
+          {
+            "type": "text",
+            "text": "´´bobstars´´"
+          },
+          {
+            "type": "text",
+            "text": "´´whiteday´´"
+          },
+          {
+            "type": "text",
+            "text": "´´teapazoid´´"
+          },
+          {
+            "type": "image",
+            "src": "assets/archive/b7d8bc3f77abf604358a.jpeg",
+            "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-01-27%20at%2018.42.47.jpeg/:/rs=w:400,h:400,cg:true,m/cr=w:400,h:400",
+            "alt": ""
+          }
+        ]
+      }
+    ],
+    "members": [
+      {
+        "id": "akashi",
+        "name": "Akashi",
+        "years": [
+          2024,
+          2023
+        ],
+        "sources": [
+          "events-2023",
+          "Campeã, elenco e premiações confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "bonjour",
+        "name": "Bonjour",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "Campeã, elenco e premiações confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "devilmaycry",
+        "name": "DevilMayCry",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "Campeã, elenco e premiações confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "london",
+        "name": "LondoN",
+        "years": [
+          2024,
+          2023
+        ],
+        "sources": [
+          "events-2023",
+          "Campeã, elenco e premiações confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "ralzee",
+        "name": "RALZEE",
+        "years": [
+          2024,
+          2023
+        ],
+        "sources": [
+          "events-2023",
+          "Campeã, elenco e premiações confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "skillzes",
+        "name": "Skillzes",
+        "years": [
+          2024,
+          2023
+        ],
+        "sources": [
+          "events-2023",
+          "Campeã, elenco e premiações confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "trapazoid",
+        "name": "Trapazoid",
+        "years": [
+          2024
+        ],
+        "sources": [
+          "Campeã, elenco e premiações confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "whiteday",
+        "name": "whiteday",
+        "years": [
+          2024,
+          2023
+        ],
+        "sources": [
+          "events-2023",
+          "Campeã, elenco e premiações confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "bobstars",
+        "name": "bobstars",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "events-2023"
+        ]
+      },
+      {
+        "id": "teapazoid",
+        "name": "teapazoid",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "events-2023"
+        ]
+      }
+    ],
+    "rankings": [],
+    "searchAliases": []
+  },
+  {
     "id": "crazyshadows",
     "name": "CSR 2018",
     "aliases": [
@@ -10442,203 +10698,6 @@ window.HBSTV_TEAMS = [
     "captainId": "guiofc"
   },
   {
-    "id": "bm",
-    "name": "BM",
-    "aliases": [
-      "BM"
-    ],
-    "titles": [
-      {
-        "id": "2023:lhaworldcupofclans",
-        "title": "LHA | WORLD CUP OF CLANS [TIER S+]",
-        "year": 2023,
-        "source": "events-2023",
-        "major": false,
-        "roster": [
-          "RALZEE",
-          "LondoN",
-          "Akashi",
-          "Skillzes",
-          "bobstars",
-          "whiteday",
-          "teapazoid"
-        ],
-        "blocks": [
-          {
-            "type": "heading",
-            "text": "MUNDIAL",
-            "level": 2
-          },
-          {
-            "type": "heading",
-            "text": "LHA | WORLD CUP OF CLANS [TIER S+]",
-            "level": 4
-          },
-          {
-            "type": "text",
-            "text": "MVP Maxim´´RALZEE´´"
-          },
-          {
-            "type": "text",
-            "text": "EVP´S"
-          },
-          {
-            "type": "text",
-            "text": "´´skillzes´´"
-          },
-          {
-            "type": "text",
-            "text": "´´zMAT´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Whitday´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Tabsenn´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Trapazoide´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Helix´´"
-          },
-          {
-            "type": "text",
-            "text": "´´MirezZ´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Henzo´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Akashi´´"
-          },
-          {
-            "type": "text",
-            "text": "CAMPEÃO [BM]"
-          },
-          {
-            "type": "text",
-            "text": "PLAYERS"
-          },
-          {
-            "type": "text",
-            "text": "´´RALZEE´´"
-          },
-          {
-            "type": "text",
-            "text": "´´LondoN´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Akashi´´"
-          },
-          {
-            "type": "text",
-            "text": "´´Skillzes´´"
-          },
-          {
-            "type": "text",
-            "text": "´´bobstars´´"
-          },
-          {
-            "type": "text",
-            "text": "´´whiteday´´"
-          },
-          {
-            "type": "text",
-            "text": "´´teapazoid´´"
-          },
-          {
-            "type": "image",
-            "src": "assets/archive/b7d8bc3f77abf604358a.jpeg",
-            "originalSrc": "https://img1.wsimg.com/isteam/ip/59989400-dfc1-4501-91c3-d5c38a10d7c1/WhatsApp%20Image%202024-01-27%20at%2018.42.47.jpeg/:/rs=w:400,h:400,cg:true,m/cr=w:400,h:400",
-            "alt": ""
-          }
-        ]
-      }
-    ],
-    "members": [
-      {
-        "id": "akashi",
-        "name": "Akashi",
-        "years": [
-          2023
-        ],
-        "sources": [
-          "events-2023"
-        ]
-      },
-      {
-        "id": "bobstars",
-        "name": "bobstars",
-        "years": [
-          2023
-        ],
-        "sources": [
-          "events-2023"
-        ]
-      },
-      {
-        "id": "london",
-        "name": "LondoN",
-        "years": [
-          2023
-        ],
-        "sources": [
-          "events-2023"
-        ]
-      },
-      {
-        "id": "ralzee",
-        "name": "RALZEE",
-        "years": [
-          2023
-        ],
-        "sources": [
-          "events-2023"
-        ]
-      },
-      {
-        "id": "skillzes",
-        "name": "Skillzes",
-        "years": [
-          2023
-        ],
-        "sources": [
-          "events-2023"
-        ]
-      },
-      {
-        "id": "teapazoid",
-        "name": "teapazoid",
-        "years": [
-          2023
-        ],
-        "sources": [
-          "events-2023"
-        ]
-      },
-      {
-        "id": "whiteday",
-        "name": "whiteday",
-        "years": [
-          2023
-        ],
-        "sources": [
-          "events-2023"
-        ]
-      }
-    ],
-    "rankings": [],
-    "searchAliases": []
-  },
-  {
     "id": "c9",
     "name": "C9",
     "aliases": [
@@ -13101,6 +13160,85 @@ window.HBSTV_TEAMS = [
     "searchAliases": []
   },
   {
+    "id": "russia",
+    "name": "RUSSIA",
+    "aliases": [
+      "RUSSIA"
+    ],
+    "titles": [
+      {
+        "id": "2023:lhaworldcup",
+        "title": "LHA | WORLD CUP 2023",
+        "year": 2023,
+        "source": "owner-confirmed",
+        "sourceNote": "Seleção campeã, elenco e premiações confirmados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "Benji",
+          "RALZEE",
+          "KreiN",
+          "h0pe",
+          "BENZIN"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "id": "benji",
+        "name": "Benji",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Seleção campeã, elenco e premiações confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "benz1n",
+        "name": "BENZ1N",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Seleção campeã, elenco e premiações confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "hope",
+        "name": "h0pe",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Seleção campeã, elenco e premiações confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "krein",
+        "name": "KreiN",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Seleção campeã, elenco e premiações confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "ralzee",
+        "name": "RALZEE",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Seleção campeã, elenco e premiações confirmados pelo responsável pelo site."
+        ]
+      }
+    ],
+    "rankings": [],
+    "searchAliases": []
+  },
+  {
     "id": "s8",
     "name": "S8",
     "aliases": [
@@ -14605,9 +14743,9 @@ window.HBSTV_TEAMS = [
     ],
     "titles": [
       {
-        "id": "2023:lhaworldcup",
-        "title": "LHA | WORLD CUP 2023",
-        "year": 2023,
+        "id": "2025:lhaworldcup",
+        "title": "LHA | WORLD CUP 2025",
+        "year": 2025,
         "source": "owner-confirmed",
         "sourceNote": "Seleção campeã, elenco e premiações confirmados pelo responsável pelo site.",
         "manual": true,
@@ -14629,7 +14767,7 @@ window.HBSTV_TEAMS = [
         "id": "hardzera",
         "name": "Hardzera",
         "years": [
-          2023
+          2025
         ],
         "sources": [
           "Seleção campeã, elenco e premiações confirmados pelo responsável pelo site."
@@ -14639,7 +14777,7 @@ window.HBSTV_TEAMS = [
         "id": "lip1",
         "name": "Lip1",
         "years": [
-          2023
+          2025
         ],
         "sources": [
           "Seleção campeã, elenco e premiações confirmados pelo responsável pelo site."
@@ -14649,7 +14787,7 @@ window.HBSTV_TEAMS = [
         "id": "misuuta",
         "name": "misuuta",
         "years": [
-          2023
+          2025
         ],
         "sources": [
           "Seleção campeã, elenco e premiações confirmados pelo responsável pelo site."
@@ -14659,7 +14797,7 @@ window.HBSTV_TEAMS = [
         "id": "narciza",
         "name": "Narciza",
         "years": [
-          2023
+          2025
         ],
         "sources": [
           "Seleção campeã, elenco e premiações confirmados pelo responsável pelo site."
@@ -14669,7 +14807,7 @@ window.HBSTV_TEAMS = [
         "id": "noztik",
         "name": "Noztik",
         "years": [
-          2023
+          2025
         ],
         "sources": [
           "Seleção campeã, elenco e premiações confirmados pelo responsável pelo site."
@@ -14679,7 +14817,7 @@ window.HBSTV_TEAMS = [
         "id": "peztik",
         "name": "Peztik",
         "years": [
-          2023
+          2025
         ],
         "sources": [
           "Seleção campeã, elenco e premiações confirmados pelo responsável pelo site."
@@ -14689,7 +14827,7 @@ window.HBSTV_TEAMS = [
         "id": "tenz",
         "name": "TENZ",
         "years": [
-          2023
+          2025
         ],
         "sources": [
           "Seleção campeã, elenco e premiações confirmados pelo responsável pelo site."
@@ -14699,7 +14837,7 @@ window.HBSTV_TEAMS = [
         "id": "zunhn",
         "name": "Zunhn",
         "years": [
-          2023
+          2025
         ],
         "sources": [
           "Seleção campeã, elenco e premiações confirmados pelo responsável pelo site."
