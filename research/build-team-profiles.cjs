@@ -182,4 +182,5 @@ for(const config of [
  teams.set(t.id,t);
 }
 
+const ikPedrin=teams.get('iklegends');ikPedrin.members=ikPedrin.members.filter(m=>{if(m.id!=='pedrin')return true;m.years=m.years.filter(y=>y!==2025);return m.years.length>0;});for(const title of ikPedrin.titles.filter(t=>t.year===2025))title.roster=title.roster.filter(n=>nickKey(n)!=='pedrin');
 const list=[...teams.values()].sort((a,b)=>b.titles.length-a.titles.length||a.name.localeCompare(b.name));fs.writeFileSync('dist/team-profiles-data.js','window.HBSTV_TEAMS = '+JSON.stringify(list,null,2)+';\n');console.log(JSON.stringify({teams:list.length,titles:list.reduce((s,t)=>s+t.titles.length,0),memberships:list.reduce((s,t)=>s+t.members.length,0),championshipsWithRoster:list.flatMap(t=>t.titles).filter(r=>r.roster.length).length}));

@@ -16116,7 +16116,9 @@ window.HBSTV_DATABASE = {
       "aliases": [
         "Narciza"
       ],
-      "realNames": [],
+      "realNames": [
+        "Gustavo"
+      ],
       "teams": [
         {
           "id": "uruguai",
@@ -18699,13 +18701,6 @@ window.HBSTV_DATABASE = {
       ],
       "teams": [
         {
-          "id": "iklegends",
-          "name": "IK",
-          "years": [
-            2025
-          ]
-        },
-        {
           "id": "vissionary",
           "name": "Vissionary",
           "years": [
@@ -18727,15 +18722,6 @@ window.HBSTV_DATABASE = {
           "year": 2025,
           "teamId": "vissionary",
           "team": "Vissionary",
-          "major": false,
-          "source": "events-2025"
-        },
-        {
-          "id": "2025:xmsmasterleague",
-          "title": "XMS | MASTER LEAGUE",
-          "year": 2025,
-          "teamId": "iklegends",
-          "team": "IK",
           "major": false,
           "source": "events-2025"
         },
@@ -18810,12 +18796,6 @@ window.HBSTV_DATABASE = {
       "retired": false,
       "active": true,
       "topFiveTeams": [
-        {
-          "teamId": "iklegends",
-          "name": "IK",
-          "year": 2025,
-          "rank": 1
-        },
         {
           "teamId": "vissionary",
           "name": "Vissionary",
@@ -31441,7 +31421,6 @@ window.HBSTV_DATABASE = {
         "lucky",
         "sayorin",
         "helix",
-        "pedrin",
         "zdr",
         "tabsenn",
         "marvywn"
@@ -31457,12 +31436,14 @@ window.HBSTV_DATABASE = {
         "oskar"
       ],
       "sources": [
-        "events-2025"
+        "events-2025",
+        "owner-confirmed"
       ],
       "notes": [],
       "images": [
         "assets/archive/09bd3ad4f7c686fd48aa.png"
       ],
+      "mvs": [],
       "tier": "S"
     },
     {
@@ -32197,7 +32178,7 @@ window.HBSTV_DATABASE = {
       "images": [
         "assets/archive/d74fe98159c135f5ab33.jpeg"
       ],
-      "tier": "S"
+      "tier": "S+"
     },
     {
       "id": "2024:xmsextrememasters",
@@ -38142,7 +38123,6 @@ window.HBSTV_DATABASE = {
             "Lucky",
             "Sayorin",
             "Helix",
-            "Pedrin",
             "Zdr",
             "Tabsen",
             "Marvyw"
@@ -38395,16 +38375,6 @@ window.HBSTV_DATABASE = {
         {
           "id": "niko",
           "name": "Niko",
-          "years": [
-            2025
-          ],
-          "sources": [
-            "events-2025"
-          ]
-        },
-        {
-          "id": "pedrin",
-          "name": "Pedrin",
           "years": [
             2025
           ],
@@ -39359,7 +39329,7 @@ window.HBSTV_DATABASE = {
               "alt": ""
             }
           ],
-          "tier": "S"
+          "tier": "S+"
         },
         {
           "id": "2023:whlworldrankings1",

@@ -12052,7 +12052,9 @@ window.HBSTV_PLAYER_INDEX = {
       "aliases": [
         "Narciza"
       ],
-      "realNames": [],
+      "realNames": [
+        "Gustavo"
+      ],
       "teams": [
         {
           "id": "uruguai",
@@ -13884,13 +13886,6 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "teams": [
         {
-          "id": "iklegends",
-          "name": "IK",
-          "years": [
-            2025
-          ]
-        },
-        {
           "id": "vissionary",
           "name": "Vissionary",
           "years": [
@@ -13906,15 +13901,6 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "titles": [
-        {
-          "id": "2025:xmsmasterleague",
-          "title": "XMS | MASTER LEAGUE",
-          "year": 2025,
-          "teamId": "iklegends",
-          "team": "IK",
-          "major": false,
-          "source": "events-2025"
-        },
         {
           "id": "2025:bsgbpl",
           "title": "BSG | BPL",

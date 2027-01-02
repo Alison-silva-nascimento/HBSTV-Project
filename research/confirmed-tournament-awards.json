@@ -1352,5 +1352,12 @@
     "evps": [
       "Pedrin"
     ]
+  },
+  {
+    "id": "2025:xmsmasterleague",
+    "year": 2025,
+    "excludedRoster": [
+      "Pedrin"
+    ]
   }
 ]

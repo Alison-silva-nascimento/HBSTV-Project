@@ -1502,7 +1502,6 @@ window.HBSTV_TEAMS = [
           "Lucky",
           "Sayorin",
           "Helix",
-          "Pedrin",
           "Zdr",
           "Tabsen",
           "Marvyw"
@@ -1753,16 +1752,6 @@ window.HBSTV_TEAMS = [
       {
         "id": "niko",
         "name": "Niko",
-        "years": [
-          2025
-        ],
-        "sources": [
-          "events-2025"
-        ]
-      },
-      {
-        "id": "pedrin",
-        "name": "Pedrin",
         "years": [
           2025
         ],

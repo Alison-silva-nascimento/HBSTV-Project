@@ -925,7 +925,8 @@
     "name": "Narciza",
     "active": true,
     "retired": false,
-    "nationality": "UY"
+    "nationality": "UY",
+    "realName": "Gustavo"
   },
   "noztik": {
     "name": "Noztik",
