@@ -15142,7 +15142,7 @@ window.HBSTV_PLAYER_INDEX = {
         "roggers"
       ],
       "realNames": [
-        "Rogerio"
+        "Henrique"
       ],
       "teams": [
         {

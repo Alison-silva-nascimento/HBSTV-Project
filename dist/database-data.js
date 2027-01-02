@@ -592,6 +592,13 @@ window.HBSTV_DATABASE = {
           "source": "events-2023"
         },
         {
+          "id": "2021:lcbmasterss3",
+          "title": "LCB | Master Cup",
+          "year": 2021,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2021:suvohloftuscups3",
           "title": "SuvoH | Loftus Cup Season 2",
           "year": 2021,
@@ -16668,6 +16675,13 @@ window.HBSTV_DATABASE = {
           "source": "events-2023"
         },
         {
+          "id": "2021:lcbmasterss3",
+          "title": "LCB | Master Cup",
+          "year": 2021,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "major:007759b02a7d7543b0a1",
           "title": "SUVOH | MAJOR",
           "year": 2021,
@@ -20059,6 +20073,13 @@ window.HBSTV_DATABASE = {
           "source": "events-2023"
         },
         {
+          "id": "2021:lcbmasterss3",
+          "title": "LCB | Master Cup",
+          "year": 2021,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "major:007759b02a7d7543b0a1",
           "title": "SUVOH | MAJOR",
           "year": 2021,
@@ -20417,7 +20438,7 @@ window.HBSTV_DATABASE = {
         "roggers"
       ],
       "realNames": [
-        "Rogerio"
+        "Henrique"
       ],
       "teams": [
         {
@@ -20540,6 +20561,13 @@ window.HBSTV_DATABASE = {
           "title": "WHL | Z TOURNOMENT",
           "year": 2023,
           "source": "events-2023"
+        },
+        {
+          "id": "2021:lcbmasterss3",
+          "title": "LCB | Master Cup",
+          "year": 2021,
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "rankings": [
@@ -29762,6 +29790,13 @@ window.HBSTV_DATABASE = {
       ],
       "evps": [
         {
+          "id": "2021:lcbmasterss3",
+          "title": "LCB | Master Cup",
+          "year": 2021,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2021:pnlpeninsulacup",
           "title": "PNL | Peninsula Cup",
           "year": 2021,
@@ -33250,7 +33285,13 @@ window.HBSTV_DATABASE = {
       "mvps": [
         "4i2o"
       ],
-      "evps": [],
+      "evps": [
+        "4i2o",
+        "niko",
+        "zenn",
+        "rn",
+        "roggers"
+      ],
       "sources": [
         "owner-confirmed"
       ],
