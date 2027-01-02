@@ -562,7 +562,8 @@
     "mvp": [
       "SharP"
     ],
-    "evps": []
+    "evps": [],
+    "title": "TSL | WORLD CUP 2020"
   },
   {
     "id": "2021:mundial",
@@ -570,7 +571,8 @@
     "mvp": [
       "SharP"
     ],
-    "evps": []
+    "evps": [],
+    "title": "LHA | WORLD CUP 2021"
   },
   {
     "id": "major:7713f3c1b8fa50d7e849",
@@ -1018,6 +1020,9 @@
     "year": 2021,
     "excludedRoster": [
       "Insani"
+    ],
+    "confirmedRoster": [
+      "Alfa"
     ]
   },
   {
@@ -1025,6 +1030,9 @@
     "year": 2021,
     "excludedRoster": [
       "Insani"
+    ],
+    "confirmedRoster": [
+      "Alfa"
     ]
   },
   {
@@ -1163,7 +1171,15 @@
     "year": 2020,
     "mvp": [
       "SharP"
-    ]
+    ],
+    "evps": [
+      "4i20",
+      "Bezia",
+      "Oskar",
+      "iNovate",
+      "Jigsaw"
+    ],
+    "title": "SUVOH | Loftus Cup Season 1"
   },
   {
     "id": "2019:gsetoc20",
@@ -1264,6 +1280,18 @@
       "Jigsaw",
       "ShelzZ",
       "iNovate"
+    ]
+  },
+  {
+    "id": "2018:tslmundial",
+    "year": 2018,
+    "title": "TSL | WORLD CUP 2018"
+  },
+  {
+    "id": "2021:riseleaderssone",
+    "year": 2021,
+    "mvp": [
+      "SharP"
     ]
   }
 ]

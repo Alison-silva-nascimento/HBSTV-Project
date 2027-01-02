@@ -12704,7 +12704,7 @@ window.HBSTV_TEAMS = [
     "titles": [
       {
         "id": "2020:suvohloftuscup",
-        "title": "SUVOH | Loftus Cup Season One",
+        "title": "SUVOH | Loftus Cup Season 1",
         "year": 2020,
         "source": "owner-confirmed",
         "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
@@ -13731,7 +13731,8 @@ window.HBSTV_TEAMS = [
           "Mary",
           "Roggers",
           "ScreaM",
-          "ry0ta"
+          "ry0ta",
+          "SharP"
         ]
       }
     ],
@@ -13779,6 +13780,16 @@ window.HBSTV_TEAMS = [
       {
         "id": "scream",
         "name": "ScreaM",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "Campeã e elenco do Mundial 2021 confirmados pelo responsável pelo site; torneio sem vínculo com a TSL."
+        ]
+      },
+      {
+        "id": "sharp",
+        "name": "SharP",
         "years": [
           2021
         ],

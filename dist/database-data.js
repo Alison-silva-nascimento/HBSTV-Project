@@ -350,7 +350,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2018:tslmundial",
-          "title": "TSL | MUNDIAL 2018",
+          "title": "TSL | WORLD CUP 2018",
           "year": 2018,
           "teamId": "selecaobr2018",
           "team": "SELEÇÃO BR 2018",
@@ -606,6 +606,13 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         },
         {
+          "id": "2020:suvohloftuscup",
+          "title": "SUVOH | Loftus Cup Season 1",
+          "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2018:tslcbbs20",
           "title": "TSL | CBBS 2.0",
           "year": 2018,
@@ -728,8 +735,8 @@ window.HBSTV_DATABASE = {
           "source": "hall-of-fame"
         },
         {
-          "id": "2018:tslmundial",
-          "title": "TSL | MUNDIAL 2018",
+          "id": "hof:2018:TSL:mundial",
+          "title": "TSL I MUNDIAL 2018",
           "year": 2018,
           "organizer": "TSL",
           "major": false,
@@ -1100,6 +1107,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": true,
+      "active": false,
       "historicalTitles": [
         {
           "id": "2017:tslmajorcup",
@@ -1745,6 +1754,15 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         },
         {
+          "id": "2021:glbsgameleague",
+          "title": "GLBS | GAME LEAGUE",
+          "year": 2021,
+          "teamId": "gt2021",
+          "team": "GT 2021",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2021:lcbmasterss3",
           "title": "LCB | Masters Season 3",
           "year": 2021,
@@ -1765,6 +1783,15 @@ window.HBSTV_DATABASE = {
         {
           "id": "2021:tslsone",
           "title": "TSL | SEASON ONE",
+          "year": 2021,
+          "teamId": "gt2021",
+          "team": "GT 2021",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2021:tslsmack",
+          "title": "TSL | SMACK",
           "year": 2021,
           "teamId": "gt2021",
           "team": "GT 2021",
@@ -1817,6 +1844,9 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": true,
+      "active": false,
+      "hallOfFame": true,
       "topFiveTeams": [
         {
           "teamId": "gt2021",
@@ -2261,6 +2291,8 @@ window.HBSTV_DATABASE = {
       "rankings": [],
       "awards": [],
       "nationality": "BR",
+      "retired": false,
+      "active": true,
       "topFiveTeams": [
         {
           "teamId": "vissionary",
@@ -2489,6 +2521,8 @@ window.HBSTV_DATABASE = {
           "source": "ak-de-ouro-awards"
         }
       ],
+      "retired": true,
+      "active": false,
       "historicalTitles": [
         {
           "id": "major:188f48896736e07cbe4d",
@@ -2550,8 +2584,7 @@ window.HBSTV_DATABASE = {
           "year": 2017,
           "rank": 1
         }
-      ],
-      "retired": true
+      ]
     },
     {
       "id": "ancelita",
@@ -2629,7 +2662,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2018:tslmundial",
-          "title": "TSL | MUNDIAL 2018",
+          "title": "TSL | WORLD CUP 2018",
           "year": 2018,
           "teamId": "selecaobr2018",
           "team": "SELEÇÃO BR 2018",
@@ -2979,6 +3012,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": true,
+      "active": false,
       "topFiveTeams": [
         {
           "teamId": "stompatopteam",
@@ -3620,6 +3655,13 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         },
         {
+          "id": "2020:suvohloftuscup",
+          "title": "SUVOH | Loftus Cup Season 1",
+          "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2019:gsetobss3",
           "title": "GSE | TOBS Season 3",
           "year": 2019,
@@ -3710,6 +3752,8 @@ window.HBSTV_DATABASE = {
       ],
       "awards": [],
       "nationality": "BR",
+      "retired": true,
+      "active": false,
       "topFiveTeams": [
         {
           "teamId": "stompatopteam",
@@ -4255,8 +4299,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
-      "retired": false,
-      "active": true,
+      "retired": true,
+      "active": false,
       "historicalTitles": [
         {
           "id": "major:188f48896736e07cbe4d",
@@ -4764,7 +4808,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2020:tslmundial",
-          "title": "TSL | MUNDIAL 2020",
+          "title": "TSL | WORLD CUP 2020",
           "year": 2020,
           "teamId": "selecaobr2020",
           "team": "SELEÇÃO BR 2020",
@@ -5344,6 +5388,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": true,
+      "active": false,
       "topFiveTeams": [
         {
           "teamId": "shadowwarrior",
@@ -5469,6 +5515,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": true,
+      "active": false,
       "topFiveTeams": [
         {
           "teamId": "sdpinterlude",
@@ -5755,6 +5803,8 @@ window.HBSTV_DATABASE = {
       "rankings": [],
       "awards": [],
       "nationality": "BR",
+      "retired": true,
+      "active": false,
       "topFiveTeams": [
         {
           "teamId": "fenix",
@@ -5791,6 +5841,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": true,
+      "active": false,
       "topFiveTeams": [
         {
           "teamId": "shadowwarrior",
@@ -5930,6 +5982,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": true,
+      "active": false,
       "topFiveTeams": [
         {
           "teamId": "ae",
@@ -7606,7 +7660,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2018:tslmundial",
-          "title": "TSL | MUNDIAL 2018",
+          "title": "TSL | WORLD CUP 2018",
           "year": 2018,
           "teamId": "selecaobr2018",
           "team": "SELEÇÃO BR 2018",
@@ -7647,6 +7701,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": true,
+      "active": false,
       "hallOfFame": true,
       "topFiveTeams": [
         {
@@ -7673,8 +7729,7 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "rank": 2
         }
-      ],
-      "retired": true
+      ]
     },
     {
       "id": "fear",
@@ -8079,6 +8134,8 @@ window.HBSTV_DATABASE = {
       ],
       "awards": [],
       "nationality": "BR",
+      "retired": true,
+      "active": false,
       "topFiveTeams": [
         {
           "teamId": "gc2018",
@@ -8086,8 +8143,7 @@ window.HBSTV_DATABASE = {
           "year": 2018,
           "rank": 3
         }
-      ],
-      "retired": true
+      ]
     },
     {
       "id": "finland",
@@ -8702,6 +8758,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": true,
+      "active": false,
       "topFiveTeams": [
         {
           "teamId": "crazyshadows2019",
@@ -8827,7 +8885,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2020:tslmundial",
-          "title": "TSL | MUNDIAL 2020",
+          "title": "TSL | WORLD CUP 2020",
           "year": 2020,
           "teamId": "selecaobr2020",
           "team": "SELEÇÃO BR 2020",
@@ -8888,6 +8946,7 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "hallOfFame": true,
       "topFiveTeams": [
         {
           "teamId": "vanx",
@@ -9793,6 +9852,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": true,
+      "active": false,
       "topFiveTeams": [
         {
           "teamId": "stompatopteam",
@@ -10152,6 +10213,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": false,
+      "active": true,
       "topFiveTeams": [
         {
           "teamId": "vissionary",
@@ -10240,6 +10303,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": false,
+      "active": true,
       "topFiveTeams": [
         {
           "teamId": "fenix",
@@ -10512,7 +10577,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2018:tslmundial",
-          "title": "TSL | MUNDIAL 2018",
+          "title": "TSL | WORLD CUP 2018",
           "year": 2018,
           "teamId": "selecaobr2018",
           "team": "SELEÇÃO BR 2018",
@@ -10607,7 +10672,7 @@ window.HBSTV_DATABASE = {
           "source": "hall-of-fame"
         },
         {
-          "id": "2018:tslmundial",
+          "id": "hof:2018:TSL:mundial",
           "title": "TSL | MUNDIAL 2018",
           "year": 2018,
           "organizer": "TSL",
@@ -11269,7 +11334,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2020:suvohloftuscup",
-          "title": "SUVOH | Loftus Cup Season One",
+          "title": "SUVOH | Loftus Cup Season 1",
           "year": 2020,
           "teamId": "pn",
           "team": "PN",
@@ -11318,6 +11383,13 @@ window.HBSTV_DATABASE = {
           "year": 2021,
           "major": false,
           "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:suvohloftuscup",
+          "title": "SUVOH | Loftus Cup Season 1",
+          "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "rankings": [
@@ -11333,6 +11405,9 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": true,
+      "active": false,
+      "hallOfFame": true,
       "topFiveTeams": [
         {
           "teamId": "teaminfinity",
@@ -12025,6 +12100,7 @@ window.HBSTV_DATABASE = {
       ],
       "retired": false,
       "active": true,
+      "hallOfFame": true,
       "topFiveTeams": [
         {
           "teamId": "iklegends",
@@ -12284,8 +12360,8 @@ window.HBSTV_DATABASE = {
       "rankings": [],
       "awards": [],
       "nationality": "UY",
-      "retired": true,
-      "active": false,
+      "retired": false,
+      "active": true,
       "topFiveTeams": [
         {
           "teamId": "exeteam",
@@ -12479,6 +12555,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": true,
+      "active": false,
       "topFiveTeams": [
         {
           "teamId": "tsy2019",
@@ -12492,8 +12570,7 @@ window.HBSTV_DATABASE = {
           "year": 2017,
           "rank": 3
         }
-      ],
-      "retired": true
+      ]
     },
     {
       "id": "jigsaw",
@@ -12584,7 +12661,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2020:suvohloftuscup",
-          "title": "SUVOH | Loftus Cup Season One",
+          "title": "SUVOH | Loftus Cup Season 1",
           "year": 2020,
           "teamId": "pn",
           "team": "PN",
@@ -12620,6 +12697,13 @@ window.HBSTV_DATABASE = {
           "id": "2021:pnlpeninsulacup",
           "title": "PNL | Peninsula Cup",
           "year": 2021,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:suvohloftuscup",
+          "title": "SUVOH | Loftus Cup Season 1",
+          "year": 2020,
           "major": false,
           "source": "owner-confirmed"
         }
@@ -12821,7 +12905,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2018:tslmundial",
-          "title": "TSL | MUNDIAL 2018",
+          "title": "TSL | WORLD CUP 2018",
           "year": 2018,
           "teamId": "selecaobr2018",
           "team": "SELEÇÃO BR 2018",
@@ -13253,6 +13337,8 @@ window.HBSTV_DATABASE = {
           "source": "awards"
         }
       ],
+      "retired": true,
+      "active": false,
       "topFiveTeams": [
         {
           "teamId": "svicious",
@@ -14658,7 +14744,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2021:mundial",
-          "title": "LHA | Mundial 2021",
+          "title": "LHA | WORLD CUP 2021",
           "year": 2021,
           "teamId": "selecaobr2021",
           "team": "SELEÇÃO BR 2021",
@@ -14881,6 +14967,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": false,
+      "active": true,
       "topFiveTeams": []
     },
     {
@@ -15428,6 +15516,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": true,
+      "active": false,
       "topFiveTeams": [
         {
           "teamId": "real",
@@ -15805,6 +15895,9 @@ window.HBSTV_DATABASE = {
       ],
       "rankings": [],
       "awards": [],
+      "nationality": "UY",
+      "retired": false,
+      "active": true,
       "topFiveTeams": []
     },
     {
@@ -15826,6 +15919,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": true,
+      "active": false,
       "topFiveTeams": [
         {
           "teamId": "pir4tas",
@@ -15981,7 +16076,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2020:tslmundial",
-          "title": "TSL | MUNDIAL 2020",
+          "title": "TSL | WORLD CUP 2020",
           "year": 2020,
           "teamId": "selecaobr2020",
           "team": "SELEÇÃO BR 2020",
@@ -17054,6 +17149,8 @@ window.HBSTV_DATABASE = {
       "rankings": [],
       "awards": [],
       "nationality": "BR",
+      "retired": false,
+      "active": true,
       "topFiveTeams": [
         {
           "teamId": "fenix",
@@ -17102,6 +17199,9 @@ window.HBSTV_DATABASE = {
       ],
       "rankings": [],
       "awards": [],
+      "nationality": "UY",
+      "retired": false,
+      "active": true,
       "topFiveTeams": []
     },
     {
@@ -17323,7 +17423,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2020:suvohloftuscup",
-          "title": "SUVOH | Loftus Cup Season One",
+          "title": "SUVOH | Loftus Cup Season 1",
           "year": 2020,
           "teamId": "pn",
           "team": "PN",
@@ -17525,6 +17625,13 @@ window.HBSTV_DATABASE = {
           "year": 2020,
           "major": false,
           "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:suvohloftuscup",
+          "title": "SUVOH | Loftus Cup Season 1",
+          "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "rankings": [
@@ -17592,8 +17699,8 @@ window.HBSTV_DATABASE = {
           "source": "hall-of-fame"
         },
         {
-          "id": "2020:suvohloftuscup",
-          "title": "SUVOH | Loftus Cup Season One",
+          "id": "hof:2020:SUVOH:loftuscupseasonone",
+          "title": "SUVOH | Loftus Cup 2020",
           "year": 2020,
           "organizer": "SUVOH",
           "major": false,
@@ -17794,6 +17901,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": true,
+      "active": false,
       "historicalTitles": [
         {
           "id": "2017:tslmajorcup",
@@ -18111,20 +18220,20 @@ window.HBSTV_DATABASE = {
           "source": "major-history"
         },
         {
-          "id": "2018:tslmundial",
-          "title": "TSL | MUNDIAL 2018",
-          "year": 2018,
-          "teamId": "selecaobr2018",
-          "team": "SELEÇÃO BR 2018",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "2018:tslproleague",
           "title": "TSL | ONE Cup Brasil",
           "year": 2018,
           "teamId": "pentaesports2018",
           "team": "PENTA eSports 2018",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2018:tslmundial",
+          "title": "TSL | WORLD CUP 2018",
+          "year": 2018,
+          "teamId": "selecaobr2018",
+          "team": "SELEÇÃO BR 2018",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -18165,6 +18274,7 @@ window.HBSTV_DATABASE = {
       "awards": [],
       "nationality": "BR",
       "retired": true,
+      "active": false,
       "hallOfFame": true,
       "topFiveTeams": [
         {
@@ -18384,6 +18494,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": false,
+      "active": true,
       "topFiveTeams": [
         {
           "teamId": "iklegends",
@@ -18548,6 +18660,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": true,
+      "active": false,
       "topFiveTeams": [
         {
           "teamId": "real",
@@ -19135,6 +19249,8 @@ window.HBSTV_DATABASE = {
       ],
       "awards": [],
       "nationality": "RU",
+      "retired": false,
+      "active": true,
       "topFiveTeams": []
     },
     {
@@ -19316,6 +19432,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": true,
+      "active": false,
       "topFiveTeams": [
         {
           "teamId": "sdpinterlude",
@@ -19633,7 +19751,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2021:mundial",
-          "title": "LHA | Mundial 2021",
+          "title": "LHA | WORLD CUP 2021",
           "year": 2021,
           "teamId": "selecaobr2021",
           "team": "SELEÇÃO BR 2021",
@@ -19687,7 +19805,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2020:tslmundial",
-          "title": "TSL | MUNDIAL 2020",
+          "title": "TSL | WORLD CUP 2020",
           "year": 2020,
           "teamId": "selecaobr2020",
           "team": "SELEÇÃO BR 2020",
@@ -20223,7 +20341,8 @@ window.HBSTV_DATABASE = {
       "id": "roblox",
       "name": "Roblox",
       "aliases": [
-        "Roblox"
+        "Roblox",
+        "ROBLOX"
       ],
       "realNames": [],
       "teams": [
@@ -20254,6 +20373,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": true,
+      "active": false,
       "topFiveTeams": []
     },
     {
@@ -20345,7 +20466,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2021:mundial",
-          "title": "LHA | Mundial 2021",
+          "title": "LHA | WORLD CUP 2021",
           "year": 2021,
           "teamId": "selecaobr2021",
           "team": "SELEÇÃO BR 2021",
@@ -20553,7 +20674,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2021:mundial",
-          "title": "LHA | Mundial 2021",
+          "title": "LHA | WORLD CUP 2021",
           "year": 2021,
           "teamId": "selecaobr2021",
           "team": "SELEÇÃO BR 2021",
@@ -20607,7 +20728,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2020:tslmundial",
-          "title": "TSL | MUNDIAL 2020",
+          "title": "TSL | WORLD CUP 2020",
           "year": 2020,
           "teamId": "selecaobr2020",
           "team": "SELEÇÃO BR 2020",
@@ -21268,6 +21389,9 @@ window.HBSTV_DATABASE = {
       ],
       "rankings": [],
       "awards": [],
+      "nationality": "ES",
+      "retired": true,
+      "active": false,
       "topFiveTeams": [
         {
           "teamId": "controlz",
@@ -21570,6 +21694,7 @@ window.HBSTV_DATABASE = {
       ],
       "nationality": "BR",
       "retired": true,
+      "active": false,
       "hallOfFame": true,
       "epithet": "The Sniper Demo",
       "topFiveTeams": [
@@ -21628,7 +21753,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2020:suvohloftuscup",
-          "title": "SUVOH | Loftus Cup Season One",
+          "title": "SUVOH | Loftus Cup Season 1",
           "year": 2020,
           "teamId": "pn",
           "team": "PN",
@@ -22144,7 +22269,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2021:mundial",
-          "title": "LHA | Mundial 2021",
+          "title": "LHA | WORLD CUP 2021",
           "year": 2021,
           "teamId": "selecaobr2021",
           "team": "SELEÇÃO BR 2021",
@@ -22189,7 +22314,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2020:tslmundial",
-          "title": "TSL | MUNDIAL 2020",
+          "title": "TSL | WORLD CUP 2020",
           "year": 2020,
           "teamId": "selecaobr2020",
           "team": "SELEÇÃO BR 2020",
@@ -22796,6 +22921,13 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
+          "id": "selecaobr2021",
+          "name": "SELEÇÃO BR 2021",
+          "years": [
+            2021
+          ]
+        },
+        {
           "id": "st",
           "name": "SAINTS TEAM",
           "years": [
@@ -22860,6 +22992,15 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         },
         {
+          "id": "2021:mundial",
+          "title": "LHA | WORLD CUP 2021",
+          "year": 2021,
+          "teamId": "selecaobr2021",
+          "team": "SELEÇÃO BR 2021",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2021:riseleaderssone",
           "title": "RISE LEADERS | SEASON ONE",
           "year": 2021,
@@ -22906,19 +23047,10 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2020:suvohloftuscup",
-          "title": "SUVOH | Loftus Cup Season One",
+          "title": "SUVOH | Loftus Cup Season 1",
           "year": 2020,
           "teamId": "pn",
           "team": "PN",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2020:tslmundial",
-          "title": "TSL | MUNDIAL 2020",
-          "year": 2020,
-          "teamId": "selecaobr2020",
-          "team": "SELEÇÃO BR 2020",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -22930,12 +23062,28 @@ window.HBSTV_DATABASE = {
           "team": "SAINTS TEAM",
           "major": false,
           "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:tslmundial",
+          "title": "TSL | WORLD CUP 2020",
+          "year": 2020,
+          "teamId": "selecaobr2020",
+          "team": "SELEÇÃO BR 2020",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [
         {
           "id": "2021:mundial",
-          "title": "LHA | Mundial 2021",
+          "title": "LHA | WORLD CUP 2021",
+          "year": 2021,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2021:riseleaderssone",
+          "title": "RISE LEADERS | SEASON ONE",
           "year": 2021,
           "major": false,
           "source": "owner-confirmed"
@@ -22949,14 +23097,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2020:suvohloftuscup",
-          "title": "SUVOH | Loftus Cup Season One",
-          "year": 2020,
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
-          "id": "2020:tslmundial",
-          "title": "TSL | MUNDIAL 2020",
+          "title": "SUVOH | Loftus Cup Season 1",
           "year": 2020,
           "major": false,
           "source": "owner-confirmed"
@@ -22971,6 +23112,13 @@ window.HBSTV_DATABASE = {
         {
           "id": "2020:tslnodus",
           "title": "TSL | Nodus",
+          "year": 2020,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:tslmundial",
+          "title": "TSL | WORLD CUP 2020",
           "year": 2020,
           "major": false,
           "source": "owner-confirmed"
@@ -23048,7 +23196,7 @@ window.HBSTV_DATABASE = {
       "active": false,
       "historicalTitles": [
         {
-          "id": "2020:tslmundial",
+          "id": "hof:2020:TSL:mundial",
           "title": "TSL | MUNDIAL 2020",
           "year": 2020,
           "organizer": "TSL",
@@ -23330,20 +23478,20 @@ window.HBSTV_DATABASE = {
           "source": "major-history"
         },
         {
-          "id": "2018:tslmundial",
-          "title": "TSL | MUNDIAL 2018",
-          "year": 2018,
-          "teamId": "selecaobr2018",
-          "team": "SELEÇÃO BR 2018",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "2018:tslproleague",
           "title": "TSL | ONE Cup Brasil",
           "year": 2018,
           "teamId": "pentaesports2018",
           "team": "PENTA eSports 2018",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2018:tslmundial",
+          "title": "TSL | WORLD CUP 2018",
+          "year": 2018,
+          "teamId": "selecaobr2018",
+          "team": "SELEÇÃO BR 2018",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -23476,6 +23624,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "nationality": "BR",
+      "retired": true,
+      "active": false,
       "historicalTitles": [
         {
           "id": "2017:tslmajorcup",
@@ -23510,7 +23660,7 @@ window.HBSTV_DATABASE = {
           "source": "hall-of-fame"
         },
         {
-          "id": "2018:tslmundial",
+          "id": "hof:2018:TSL:mundial",
           "title": "TSL | MUNDIAL 2018",
           "year": 2018,
           "organizer": "TSL",
@@ -23943,6 +24093,8 @@ window.HBSTV_DATABASE = {
       ],
       "awards": [],
       "nationality": "BR",
+      "retired": true,
+      "active": false,
       "topFiveTeams": [
         {
           "teamId": "gc2018",
@@ -23962,8 +24114,7 @@ window.HBSTV_DATABASE = {
           "year": 2017,
           "rank": 1
         }
-      ],
-      "retired": true
+      ]
     },
     {
       "id": "sk4rpier",
@@ -24511,20 +24662,20 @@ window.HBSTV_DATABASE = {
           "source": "major-history"
         },
         {
-          "id": "2018:tslmundial",
-          "title": "TSL | MUNDIAL 2018",
-          "year": 2018,
-          "teamId": "selecaobr2018",
-          "team": "SELEÇÃO BR 2018",
-          "major": false,
-          "source": "owner-confirmed"
-        },
-        {
           "id": "2018:tslproleague",
           "title": "TSL | ONE Cup Brasil",
           "year": 2018,
           "teamId": "pentaesports2018",
           "team": "PENTA eSports 2018",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2018:tslmundial",
+          "title": "TSL | WORLD CUP 2018",
+          "year": 2018,
+          "teamId": "selecaobr2018",
+          "team": "SELEÇÃO BR 2018",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -24595,6 +24746,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "nationality": "BR",
+      "retired": true,
+      "active": false,
       "historicalTitles": [
         {
           "id": "2018:tslmajorcup",
@@ -24621,7 +24774,7 @@ window.HBSTV_DATABASE = {
           "source": "hall-of-fame"
         },
         {
-          "id": "2018:tslmundial",
+          "id": "hof:2018:TSL:mundial",
           "title": "TSL | MUNDIAL 2018",
           "year": 2018,
           "organizer": "TSL",
@@ -24882,6 +25035,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": true,
+      "active": false,
       "topFiveTeams": [
         {
           "teamId": "pir4tas",
@@ -25800,6 +25955,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": true,
+      "active": false,
       "topFiveTeams": [
         {
           "teamId": "shadowwarrior",
@@ -26620,6 +26777,9 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": false,
+      "active": true,
+      "hallOfFame": true,
       "topFiveTeams": [
         {
           "teamId": "svicious",
@@ -28157,6 +28317,7 @@ window.HBSTV_DATABASE = {
       "awards": [],
       "nationality": "BR",
       "retired": true,
+      "active": false,
       "hallOfFame": true,
       "topFiveTeams": [
         {
@@ -29898,6 +30059,7 @@ window.HBSTV_DATABASE = {
       "nationality": "BR",
       "retired": true,
       "active": false,
+      "hallOfFame": true,
       "topFiveTeams": [
         {
           "teamId": "vanx",
@@ -30067,6 +30229,8 @@ window.HBSTV_DATABASE = {
         }
       ],
       "awards": [],
+      "retired": false,
+      "active": true,
       "topFiveTeams": []
     }
   ],
@@ -33201,7 +33365,7 @@ window.HBSTV_DATABASE = {
     },
     {
       "id": "2021:mundial",
-      "title": "LHA | Mundial 2021",
+      "title": "LHA | WORLD CUP 2021",
       "year": 2021,
       "organizer": "LHA",
       "major": false,
@@ -33213,7 +33377,8 @@ window.HBSTV_DATABASE = {
         "mary",
         "roggers",
         "scream",
-        "ryota"
+        "ryota",
+        "sharp"
       ],
       "mvps": [
         "sharp"
@@ -33297,15 +33462,19 @@ window.HBSTV_DATABASE = {
         "surf",
         "ezeq"
       ],
-      "mvps": [],
+      "mvps": [
+        "sharp"
+      ],
       "evps": [],
       "sources": [
         "owner-confirmed"
       ],
       "notes": [
-        "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site."
+        "Títulos e elenco da LUVV em 2021 informados pelo responsável pelo site.",
+        "Premiações individuais confirmadas pelo responsável pelo site."
       ],
       "images": [],
+      "mvs": [],
       "tier": "1"
     },
     {
@@ -34209,7 +34378,7 @@ window.HBSTV_DATABASE = {
     },
     {
       "id": "2020:suvohloftuscup",
-      "title": "SUVOH | Loftus Cup Season One",
+      "title": "SUVOH | Loftus Cup Season 1",
       "year": 2020,
       "organizer": "SUVOH",
       "major": false,
@@ -34226,7 +34395,13 @@ window.HBSTV_DATABASE = {
       "mvps": [
         "sharp"
       ],
-      "evps": [],
+      "evps": [
+        "4i2o",
+        "bezia",
+        "oskar",
+        "inovate",
+        "jigsaw"
+      ],
       "sources": [
         "owner-confirmed"
       ],
@@ -34300,39 +34475,6 @@ window.HBSTV_DATABASE = {
         "source": "Elenco anual da equipe em 2020",
         "kind": "annual-team"
       },
-      "tier": "S"
-    },
-    {
-      "id": "2020:tslmundial",
-      "title": "TSL | MUNDIAL 2020",
-      "year": 2020,
-      "organizer": "TSL",
-      "major": false,
-      "winners": [
-        "selecaobr2020"
-      ],
-      "roster": [
-        "rn",
-        "sharp",
-        "scream",
-        "force",
-        "nescau",
-        "ryota",
-        "conjure"
-      ],
-      "mvps": [
-        "sharp"
-      ],
-      "evps": [],
-      "sources": [
-        "owner-confirmed"
-      ],
-      "notes": [
-        "Campeã e elenco da TSL Mundial 2020 confirmados pelo responsável pelo site.",
-        "Premiações individuais confirmadas pelo responsável pelo site."
-      ],
-      "images": [],
-      "mvs": [],
       "tier": "S"
     },
     {
@@ -34491,6 +34633,39 @@ window.HBSTV_DATABASE = {
       "images": [],
       "mvs": [],
       "tier": "1"
+    },
+    {
+      "id": "2020:tslmundial",
+      "title": "TSL | WORLD CUP 2020",
+      "year": 2020,
+      "organizer": "TSL",
+      "major": false,
+      "winners": [
+        "selecaobr2020"
+      ],
+      "roster": [
+        "rn",
+        "sharp",
+        "scream",
+        "force",
+        "nescau",
+        "ryota",
+        "conjure"
+      ],
+      "mvps": [
+        "sharp"
+      ],
+      "evps": [],
+      "sources": [
+        "owner-confirmed"
+      ],
+      "notes": [
+        "Campeã e elenco da TSL Mundial 2020 confirmados pelo responsável pelo site.",
+        "Premiações individuais confirmadas pelo responsável pelo site."
+      ],
+      "images": [],
+      "mvs": [],
+      "tier": "S"
     },
     {
       "id": "2020:tslworldproleague",
@@ -35767,37 +35942,6 @@ window.HBSTV_DATABASE = {
       "tier": "S+"
     },
     {
-      "id": "2018:tslmundial",
-      "title": "TSL | MUNDIAL 2018",
-      "year": 2018,
-      "organizer": "TSL",
-      "major": false,
-      "winners": [
-        "selecaobr2018"
-      ],
-      "roster": [
-        "shelzz",
-        "4i2o",
-        "strong",
-        "pasha",
-        "fabri",
-        "hardzera",
-        "kmblack",
-        "andr3"
-      ],
-      "mvps": [],
-      "evps": [],
-      "sources": [
-        "owner-confirmed"
-      ],
-      "notes": [
-        "Campeã e elenco da TSL Mundial 2018 confirmados pelo responsável pelo site.",
-        "Premiações individuais confirmadas pelo dono da TSL Victor “Encon”"
-      ],
-      "images": [],
-      "tier": "S"
-    },
-    {
       "id": "2018:tslproleague",
       "title": "TSL | ONE Cup Brasil",
       "year": 2018,
@@ -35838,6 +35982,38 @@ window.HBSTV_DATABASE = {
         "assets/archive/tsl-one-cup-2018-final.png",
         "assets/archive/tsl-one-cup-2018-nauts.png"
       ],
+      "mvs": [],
+      "tier": "S"
+    },
+    {
+      "id": "2018:tslmundial",
+      "title": "TSL | WORLD CUP 2018",
+      "year": 2018,
+      "organizer": "TSL",
+      "major": false,
+      "winners": [
+        "selecaobr2018"
+      ],
+      "roster": [
+        "shelzz",
+        "4i2o",
+        "strong",
+        "pasha",
+        "fabri",
+        "hardzera",
+        "kmblack",
+        "andr3"
+      ],
+      "mvps": [],
+      "evps": [],
+      "sources": [
+        "owner-confirmed"
+      ],
+      "notes": [
+        "Campeã e elenco da TSL Mundial 2018 confirmados pelo responsável pelo site.",
+        "Premiações individuais confirmadas pelo dono da TSL Victor “Encon”"
+      ],
+      "images": [],
       "mvs": [],
       "tier": "S"
     },
@@ -48840,7 +49016,7 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2020:suvohloftuscup",
-          "title": "SUVOH | Loftus Cup Season One",
+          "title": "SUVOH | Loftus Cup Season 1",
           "year": 2020,
           "source": "owner-confirmed",
           "sourceNote": "Edição, campeão e elenco corrigidos pelo responsável pelo site.",
@@ -49633,7 +49809,7 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2018:tslmundial",
-          "title": "TSL | MUNDIAL 2018",
+          "title": "TSL | WORLD CUP 2018",
           "year": 2018,
           "source": "owner-confirmed",
           "sourceNote": "Campeã e elenco da TSL Mundial 2018 confirmados pelo responsável pelo site.",
@@ -49755,7 +49931,7 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2020:tslmundial",
-          "title": "TSL | MUNDIAL 2020",
+          "title": "TSL | WORLD CUP 2020",
           "year": 2020,
           "source": "owner-confirmed",
           "sourceNote": "Campeã e elenco da TSL Mundial 2020 confirmados pelo responsável pelo site.",
@@ -49866,7 +50042,7 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2021:mundial",
-          "title": "LHA | Mundial 2021",
+          "title": "LHA | WORLD CUP 2021",
           "year": 2021,
           "source": "owner-confirmed",
           "sourceNote": "Campeã e elenco do Mundial 2021 confirmados pelo responsável pelo site; torneio sem vínculo com a TSL.",
@@ -49877,7 +50053,8 @@ window.HBSTV_DATABASE = {
             "Mary",
             "Roggers",
             "ScreaM",
-            "ry0ta"
+            "ry0ta",
+            "SharP"
           ],
           "tier": "S"
         }
@@ -49926,6 +50103,16 @@ window.HBSTV_DATABASE = {
         {
           "id": "scream",
           "name": "ScreaM",
+          "years": [
+            2021
+          ],
+          "sources": [
+            "Campeã e elenco do Mundial 2021 confirmados pelo responsável pelo site; torneio sem vínculo com a TSL."
+          ]
+        },
+        {
+          "id": "sharp",
+          "name": "SharP",
           "years": [
             2021
           ],

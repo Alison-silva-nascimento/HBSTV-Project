@@ -817,7 +817,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": true,
+      "active": false
     },
     {
       "id": "aboven",
@@ -1184,7 +1186,10 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": true,
+      "active": false,
+      "hallOfFame": true
     },
     {
       "id": "almeida",
@@ -1587,7 +1592,9 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "rankings": [],
       "awards": [],
-      "nationality": "BR"
+      "nationality": "BR",
+      "retired": false,
+      "active": true
     },
     {
       "id": "amz",
@@ -1780,7 +1787,9 @@ window.HBSTV_PLAYER_INDEX = {
           "sourceImage": "assets/archive/98dbd927447979b7c66e.png",
           "source": "ak-de-ouro-awards"
         }
-      ]
+      ],
+      "retired": true,
+      "active": false
     },
     {
       "id": "ancelita",
@@ -2091,7 +2100,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": true,
+      "active": false
     },
     {
       "id": "atk",
@@ -2683,7 +2694,9 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "awards": [],
-      "nationality": "BR"
+      "nationality": "BR",
+      "retired": true,
+      "active": false
     },
     {
       "id": "bleedingeye",
@@ -3154,8 +3167,8 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "awards": [],
-      "retired": false,
-      "active": true
+      "retired": true,
+      "active": false
     },
     {
       "id": "bronkz",
@@ -3840,7 +3853,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": true,
+      "active": false
     },
     {
       "id": "cheaprain",
@@ -3957,7 +3972,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": true,
+      "active": false
     },
     {
       "id": "chef",
@@ -4168,7 +4185,9 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "rankings": [],
       "awards": [],
-      "nationality": "BR"
+      "nationality": "BR",
+      "retired": true,
+      "active": false
     },
     {
       "id": "crash",
@@ -4196,7 +4215,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": true,
+      "active": false
     },
     {
       "id": "dark",
@@ -4301,7 +4322,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": true,
+      "active": false
     },
     {
       "id": "dekoh",
@@ -5650,7 +5673,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": true,
+      "active": false
     },
     {
       "id": "fear",
@@ -5981,7 +6006,9 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "awards": [],
-      "nationality": "BR"
+      "nationality": "BR",
+      "retired": true,
+      "active": false
     },
     {
       "id": "finland",
@@ -6412,7 +6439,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": true,
+      "active": false
     },
     {
       "id": "force",
@@ -6550,7 +6579,8 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "hallOfFame": true
     },
     {
       "id": "friday",
@@ -7136,7 +7166,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": true,
+      "active": false
     },
     {
       "id": "ghost",
@@ -7433,7 +7465,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": false,
+      "active": true
     },
     {
       "id": "h1o",
@@ -7507,7 +7541,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": false,
+      "active": true
     },
     {
       "id": "h2d",
@@ -8252,7 +8288,7 @@ window.HBSTV_PLAYER_INDEX = {
         },
         {
           "id": "2020:suvohloftuscup",
-          "title": "SUVOH | Loftus Cup Season One",
+          "title": "SUVOH | Loftus Cup Season 1",
           "year": 2020,
           "teamId": "pn",
           "team": "PN",
@@ -8299,7 +8335,10 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": true,
+      "active": false,
+      "hallOfFame": true
     },
     {
       "id": "insani",
@@ -8816,7 +8855,8 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "retired": false,
-      "active": true
+      "active": true,
+      "hallOfFame": true
     },
     {
       "id": "itoshi",
@@ -9031,8 +9071,8 @@ window.HBSTV_PLAYER_INDEX = {
       "rankings": [],
       "awards": [],
       "nationality": "UY",
-      "retired": true,
-      "active": false
+      "retired": false,
+      "active": true
     },
     {
       "id": "jhou",
@@ -9202,7 +9242,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": true,
+      "active": false
     },
     {
       "id": "jigsaw",
@@ -9293,7 +9335,7 @@ window.HBSTV_PLAYER_INDEX = {
         },
         {
           "id": "2020:suvohloftuscup",
-          "title": "SUVOH | Loftus Cup Season One",
+          "title": "SUVOH | Loftus Cup Season 1",
           "year": 2020,
           "teamId": "pn",
           "team": "PN",
@@ -9790,7 +9832,9 @@ window.HBSTV_PLAYER_INDEX = {
           "sourceImage": null,
           "source": "awards"
         }
-      ]
+      ],
+      "retired": true,
+      "active": false
     },
     {
       "id": "kunta",
@@ -11180,7 +11224,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "UA"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": false,
+      "active": true
     },
     {
       "id": "misuuta",
@@ -11571,7 +11617,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": true,
+      "active": false
     },
     {
       "id": "monstter",
@@ -11893,7 +11941,10 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "UY",
+      "retired": false,
+      "active": true
     },
     {
       "id": "nathan",
@@ -11913,7 +11964,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": true,
+      "active": false
     },
     {
       "id": "neguin",
@@ -12785,7 +12838,9 @@ window.HBSTV_PLAYER_INDEX = {
       "evps": [],
       "rankings": [],
       "awards": [],
-      "nationality": "BR"
+      "nationality": "BR",
+      "retired": false,
+      "active": true
     },
     {
       "id": "noztik",
@@ -12817,7 +12872,10 @@ window.HBSTV_PLAYER_INDEX = {
       "mvps": [],
       "evps": [],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "UY",
+      "retired": false,
+      "active": true
     },
     {
       "id": "orichamaro",
@@ -13038,7 +13096,7 @@ window.HBSTV_PLAYER_INDEX = {
         },
         {
           "id": "2020:suvohloftuscup",
-          "title": "SUVOH | Loftus Cup Season One",
+          "title": "SUVOH | Loftus Cup Season 1",
           "year": 2020,
           "teamId": "pn",
           "team": "PN",
@@ -13298,7 +13356,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": true,
+      "active": false
     },
     {
       "id": "page",
@@ -13586,7 +13646,8 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "awards": [],
       "nationality": "BR",
-      "retired": true
+      "retired": true,
+      "active": false
     },
     {
       "id": "passarin",
@@ -13767,7 +13828,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": false,
+      "active": true
     },
     {
       "id": "pedro",
@@ -13894,7 +13957,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": true,
+      "active": false
     },
     {
       "id": "pks",
@@ -14414,7 +14479,9 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "awards": [],
-      "nationality": "RU"
+      "nationality": "RU",
+      "retired": false,
+      "active": true
     },
     {
       "id": "rapunzel",
@@ -14592,7 +14659,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": true,
+      "active": false
     },
     {
       "id": "rawr",
@@ -15038,7 +15107,8 @@ window.HBSTV_PLAYER_INDEX = {
       "id": "roblox",
       "name": "Roblox",
       "aliases": [
-        "Roblox"
+        "Roblox",
+        "ROBLOX"
       ],
       "realNames": [],
       "teams": [
@@ -15060,7 +15130,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "PL"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": true,
+      "active": false
     },
     {
       "id": "roggers",
@@ -15761,7 +15833,10 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "rankings": [],
-      "awards": []
+      "awards": [],
+      "nationality": "ES",
+      "retired": true,
+      "active": false
     },
     {
       "id": "salsicha",
@@ -16011,6 +16086,7 @@ window.HBSTV_PLAYER_INDEX = {
       ],
       "nationality": "BR",
       "retired": true,
+      "active": false,
       "hallOfFame": true,
       "epithet": "The Sniper Demo"
     },
@@ -16049,7 +16125,7 @@ window.HBSTV_PLAYER_INDEX = {
         },
         {
           "id": "2020:suvohloftuscup",
-          "title": "SUVOH | Loftus Cup Season One",
+          "title": "SUVOH | Loftus Cup Season 1",
           "year": 2020,
           "teamId": "pn",
           "team": "PN",
@@ -16826,6 +16902,13 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "selecaobr2021",
+          "name": "SELEÇÃO BR 2021",
+          "years": [
+            2021
+          ]
+        },
+        {
           "id": "st",
           "name": "SAINTS TEAM",
           "years": [
@@ -16910,6 +16993,15 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "owner-confirmed"
         },
         {
+          "id": "2021:mundial",
+          "title": "MUNDIAL 2021",
+          "year": 2021,
+          "teamId": "selecaobr2021",
+          "team": "SELEÇÃO BR 2021",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2020:tslmundialclubs",
           "title": "TSL | MUNDIAL CLUBS 2020",
           "year": 2020,
@@ -16929,7 +17021,7 @@ window.HBSTV_PLAYER_INDEX = {
         },
         {
           "id": "2020:suvohloftuscup",
-          "title": "SUVOH | Loftus Cup Season One",
+          "title": "SUVOH | Loftus Cup Season 1",
           "year": 2020,
           "teamId": "pn",
           "team": "PN",
@@ -17233,7 +17325,9 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "ak-de-ouro-awards"
         }
       ],
-      "nationality": "BR"
+      "nationality": "BR",
+      "retired": true,
+      "active": false
     },
     {
       "id": "shenny",
@@ -17464,7 +17558,9 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "awards": [],
-      "nationality": "BR"
+      "nationality": "BR",
+      "retired": true,
+      "active": false
     },
     {
       "id": "sk4rpier",
@@ -18011,7 +18107,9 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "ak-de-ouro-awards"
         }
       ],
-      "nationality": "BR"
+      "nationality": "BR",
+      "retired": true,
+      "active": false
     },
     {
       "id": "sudeeon",
@@ -18218,7 +18316,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": true,
+      "active": false
     },
     {
       "id": "t1o",
@@ -18905,7 +19005,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": true,
+      "active": false
     },
     {
       "id": "tamashi",
@@ -19517,7 +19619,10 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "PE"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": false,
+      "active": true,
+      "hallOfFame": true
     },
     {
       "id": "terror",
@@ -20677,6 +20782,7 @@ window.HBSTV_PLAYER_INDEX = {
       "awards": [],
       "nationality": "BR",
       "retired": true,
+      "active": false,
       "hallOfFame": true
     },
     {
@@ -21823,7 +21929,8 @@ window.HBSTV_PLAYER_INDEX = {
       "awards": [],
       "nationality": "BR",
       "retired": true,
-      "active": false
+      "active": false,
+      "hallOfFame": true
     },
     {
       "id": "zori",
@@ -21958,7 +22065,9 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
-      "awards": []
+      "awards": [],
+      "retired": false,
+      "active": true
     }
   ],
   "rankingYears": [

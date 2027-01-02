@@ -8,11 +8,15 @@
   },
   "felps": {
     "name": "FELPS",
-    "nationality": "BR"
+    "nationality": "BR",
+    "retired": true,
+    "active": false
   },
   "ralzee": {
     "name": "RALZEE",
-    "nationality": "RU"
+    "nationality": "RU",
+    "retired": false,
+    "active": true
   },
   "scr1mx": {
     "name": "Scr1mx",
@@ -48,7 +52,9 @@
   "sink": {
     "name": "SinK",
     "realName": "Felipe",
-    "nationality": "BR"
+    "nationality": "BR",
+    "retired": true,
+    "active": false
   },
   "sick": {
     "name": "SicK",
@@ -56,7 +62,9 @@
   },
   "fabri": {
     "name": "Fabri",
-    "realName": "Fabrício"
+    "realName": "Fabrício",
+    "retired": true,
+    "active": false
   },
   "ezeq": {
     "name": "Ezeq",
@@ -67,17 +75,21 @@
   },
   "cheaprain": {
     "name": "CheapRain",
-    "realName": "Jean"
+    "realName": "Jean",
+    "retired": true,
+    "active": false
   },
   "brizado": {
     "name": "Brizado",
     "realName": "Juan",
-    "active": true,
-    "retired": false
+    "active": false,
+    "retired": true
   },
   "raulbigode": {
     "name": "Raul Bigode",
-    "realName": "Erick"
+    "realName": "Erick",
+    "retired": true,
+    "active": false
   },
   "fway": {
     "name": "Fway",
@@ -88,18 +100,23 @@
   },
   "pedrin": {
     "name": "Pedrin",
-    "realName": "Pedro"
+    "realName": "Pedro",
+    "retired": false,
+    "active": true
   },
   "strong": {
     "name": "Strong",
     "realName": "Victor",
-    "nationality": "BR"
+    "nationality": "BR",
+    "retired": true,
+    "active": false
   },
   "pasha": {
     "name": "Pasha",
     "realName": "Alysson",
     "retired": true,
-    "nationality": "BR"
+    "nationality": "BR",
+    "active": false
   },
   "kns": {
     "name": "KNS",
@@ -110,7 +127,9 @@
   "shelzz": {
     "name": "ShelzZ",
     "realName": "Alysson",
-    "nationality": "BR"
+    "nationality": "BR",
+    "retired": true,
+    "active": false
   },
   "aspen": {
     "name": "Aspen",
@@ -125,7 +144,8 @@
     "nationality": "BR",
     "retired": true,
     "hallOfFame": true,
-    "epithet": "The Sniper Demo"
+    "epithet": "The Sniper Demo",
+    "active": false
   },
   "whezz": {
     "name": "WhezZ",
@@ -152,8 +172,8 @@
   "jest": {
     "name": "Jest",
     "realName": "Eduardo",
-    "retired": true,
-    "active": false,
+    "retired": false,
+    "active": true,
     "nationality": "UY"
   },
   "zdr": {
@@ -242,7 +262,9 @@
   },
   "amber": {
     "name": "Amber",
-    "nationality": "BR"
+    "nationality": "BR",
+    "retired": false,
+    "active": true
   },
   "ancelita": {
     "name": "Ancelita",
@@ -270,7 +292,9 @@
   },
   "biondi": {
     "name": "Biondi",
-    "nationality": "BR"
+    "nationality": "BR",
+    "retired": true,
+    "active": false
   },
   "broky": {
     "name": "Broky",
@@ -306,7 +330,9 @@
   },
   "covisk": {
     "name": "CovisK",
-    "nationality": "BR"
+    "nationality": "BR",
+    "retired": true,
+    "active": false
   },
   "dark": {
     "name": "DarK",
@@ -471,7 +497,9 @@
   },
   "noxis": {
     "name": "Noxis",
-    "nationality": "BR"
+    "nationality": "BR",
+    "retired": false,
+    "active": true
   },
   "orichamaro": {
     "name": "Orichamaro",
@@ -600,7 +628,8 @@
     "name": "Whartog",
     "hallOfFame": true,
     "retired": true,
-    "nationality": "BR"
+    "nationality": "BR",
+    "active": false
   },
   "wash6k": {
     "name": "Wash6K",
@@ -627,7 +656,8 @@
     "nationality": "BR",
     "realName": "Matheus",
     "retired": true,
-    "active": false
+    "active": false,
+    "hallOfFame": true
   },
   "zori": {
     "name": "Zori",
@@ -640,7 +670,10 @@
     "name": "Benji"
   },
   "tenz": {
-    "name": "TENZ"
+    "name": "TENZ",
+    "retired": false,
+    "active": true,
+    "hallOfFame": true
   },
   "bonjour": {
     "name": "Bonjour",
@@ -649,7 +682,8 @@
   "invoke": {
     "name": "Invoke",
     "active": true,
-    "retired": false
+    "retired": false,
+    "hallOfFame": true
   },
   "adren": {
     "name": "AdreN",
@@ -692,7 +726,9 @@
   },
   "h1o": {
     "name": "H10",
-    "realName": "Henrique"
+    "realName": "Henrique",
+    "retired": false,
+    "active": true
   },
   "tabsenn": {
     "name": "tabsenn",
@@ -768,5 +804,139 @@
     "active": false,
     "nationality": "CL",
     "name": "Bezia"
+  },
+  "inovate": {
+    "name": "iNovate",
+    "retired": true,
+    "active": false,
+    "hallOfFame": true
+  },
+  "alfa": {
+    "name": "Alfa",
+    "retired": true,
+    "active": false,
+    "hallOfFame": true
+  },
+  "roblox": {
+    "name": "Roblox",
+    "retired": true,
+    "active": false
+  },
+  "krein": {
+    "name": "KreiN",
+    "retired": true,
+    "active": false
+  },
+  "4kkp": {
+    "name": "4kkp",
+    "retired": true,
+    "active": false
+  },
+  "amz": {
+    "name": "amz",
+    "retired": true,
+    "active": false
+  },
+  "astro": {
+    "name": "Astr0",
+    "retired": true,
+    "active": false
+  },
+  "chave": {
+    "name": "Chave",
+    "retired": true,
+    "active": false
+  },
+  "crash": {
+    "name": "Crash",
+    "retired": true,
+    "active": false
+  },
+  "dede": {
+    "name": "Dede",
+    "retired": true,
+    "active": false
+  },
+  "fooxy": {
+    "name": "FooXy",
+    "retired": true,
+    "active": false
+  },
+  "galaxy": {
+    "name": "Galaxy",
+    "retired": true,
+    "active": false
+  },
+  "jhow": {
+    "name": "Jhow",
+    "retired": true,
+    "active": false
+  },
+  "monster": {
+    "name": "MonsteR",
+    "retired": true,
+    "active": false
+  },
+  "nathan": {
+    "name": "NathaN",
+    "retired": true,
+    "active": false
+  },
+  "over": {
+    "name": "OveR",
+    "retired": true,
+    "active": false
+  },
+  "ping": {
+    "name": "PinG",
+    "retired": true,
+    "active": false
+  },
+  "syox": {
+    "name": "syoX",
+    "retired": true,
+    "active": false
+  },
+  "taco": {
+    "name": "Tac0",
+    "retired": true,
+    "active": false
+  },
+  "hope": {
+    "name": "h0pe",
+    "retired": false,
+    "active": true
+  },
+  "mirezz": {
+    "name": "mirezZ",
+    "retired": false,
+    "active": true
+  },
+  "zunhn": {
+    "name": "zunhn",
+    "retired": false,
+    "active": true
+  },
+  "force": {
+    "name": "Force",
+    "hallOfFame": true
+  },
+  "narciza": {
+    "name": "Narciza",
+    "active": true,
+    "retired": false,
+    "nationality": "UY"
+  },
+  "noztik": {
+    "name": "Noztik",
+    "active": true,
+    "retired": false,
+    "nationality": "UY"
+  },
+  "salem": {
+    "name": "Salem",
+    "active": false,
+    "retired": true,
+    "nationality": "ES"
   }
 }
