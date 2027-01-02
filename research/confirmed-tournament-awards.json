@@ -1200,5 +1200,38 @@
       "4i20"
     ],
     "tier": "1"
+  },
+  {
+    "id": "2020:gsetoc40",
+    "title": "GSE | TOC 4.0",
+    "year": 2020,
+    "tier": "S",
+    "mvp": [],
+    "evps": [],
+    "awardsUnreported": true
+  },
+  {
+    "id": "2023:lhaworldcup",
+    "title": "LHA | WORLD CUP 2023",
+    "year": 2023,
+    "tier": "S",
+    "mvp": [
+      "TenZ"
+    ],
+    "mvs": [
+      "Akashi"
+    ],
+    "evps": [
+      "4i20",
+      "ZDR",
+      "Bonjour",
+      "RAWR",
+      "SAWPAI",
+      "Noztik",
+      "Jigsaw",
+      "Narciza",
+      "Akashi",
+      "Peztik"
+    ]
   }
 ]

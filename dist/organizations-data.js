@@ -212,5 +212,10 @@ window.RANKS_ORGANIZATIONS = {
   "XMS X BSTV": {
     "src": "assets/org-xms-bstv.svg",
     "name": "XMS × BSTV"
+  },
+  "LHA": {
+    "src": "assets/lha-logo.png",
+    "name": "LHA",
+    "note": "Logo fornecida pelo responsável pelo site."
   }
 };

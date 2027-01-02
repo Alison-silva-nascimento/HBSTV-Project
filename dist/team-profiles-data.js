@@ -2084,6 +2084,23 @@ window.HBSTV_TEAMS = [
         ]
       },
       {
+        "id": "2023:bsikatowice",
+        "title": "BSI | Katowice",
+        "year": 2023,
+        "source": "owner-confirmed",
+        "sourceNote": "Campeã e elenco confirmados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "4i20",
+          "NIKO",
+          "Salem",
+          "Money",
+          "Tamashi",
+          "VNCX"
+        ]
+      },
+      {
         "id": "2023:fxcopafx",
         "title": "FX | Copa FX",
         "year": 2023,
@@ -2191,11 +2208,13 @@ window.HBSTV_TEAMS = [
         "name": "Money",
         "years": [
           2024,
+          2023,
           2021
         ],
         "sources": [
           "events-2024",
-          "Campeã, elenco e MVP confirmados pelo responsável pelo site."
+          "Campeã, elenco e MVP confirmados pelo responsável pelo site.",
+          "Campeã e elenco confirmados pelo responsável pelo site."
         ]
       },
       {
@@ -10994,6 +11013,104 @@ window.HBSTV_TEAMS = [
     "searchAliases": []
   },
   {
+    "id": "csl2020",
+    "name": "CSL 2020",
+    "aliases": [
+      "CSL 2020"
+    ],
+    "titles": [
+      {
+        "id": "2020:gsetoc40",
+        "title": "GSE | TOC 4.0",
+        "year": 2020,
+        "source": "owner-confirmed",
+        "sourceNote": "Campeã e elenco confirmados pelo responsável pelo site. Sem MVP e EVPs registrados pela organização.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "SharP",
+          "ScreaM",
+          "c0njure",
+          "tabsenn",
+          "smooya"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "id": "conjure",
+        "name": "c0njure",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã e elenco confirmados pelo responsável pelo site. Sem MVP e EVPs registrados pela organização."
+        ]
+      },
+      {
+        "id": "scream",
+        "name": "ScreaM",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã e elenco confirmados pelo responsável pelo site. Sem MVP e EVPs registrados pela organização."
+        ]
+      },
+      {
+        "id": "sharp",
+        "name": "SharP",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã e elenco confirmados pelo responsável pelo site. Sem MVP e EVPs registrados pela organização."
+        ]
+      },
+      {
+        "id": "smooya",
+        "name": "smooya",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã e elenco confirmados pelo responsável pelo site. Sem MVP e EVPs registrados pela organização."
+        ]
+      },
+      {
+        "id": "tabsenn",
+        "name": "tabsenn",
+        "years": [
+          2020
+        ],
+        "sources": [
+          "Campeã e elenco confirmados pelo responsável pelo site. Sem MVP e EVPs registrados pela organização."
+        ]
+      }
+    ],
+    "rankings": [],
+    "seasonLineup": {
+      "year": 2020,
+      "players": [
+        "SharP",
+        "ScreaM",
+        "c0njure",
+        "tabsenn",
+        "smooya"
+      ]
+    },
+    "searchAliases": [],
+    "logo": {
+      "src": "assets/csl-logo.png",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      }
+    }
+  },
+  {
     "id": "csl",
     "name": "CSL 2021",
     "aliases": [
@@ -14447,6 +14564,118 @@ window.HBSTV_TEAMS = [
         "h": 1
       }
     }
+  },
+  {
+    "id": "uruguai",
+    "name": "URUGUAI",
+    "aliases": [
+      "URUGUAI"
+    ],
+    "titles": [
+      {
+        "id": "2023:lhaworldcup",
+        "title": "LHA | WORLD CUP 2023",
+        "year": 2023,
+        "source": "owner-confirmed",
+        "sourceNote": "Seleção campeã, elenco e premiações confirmados pelo responsável pelo site.",
+        "manual": true,
+        "major": false,
+        "roster": [
+          "Peztik",
+          "TenZ",
+          "Narciza",
+          "Noztik",
+          "zuhn",
+          "Hardzera",
+          "misuuta",
+          "Lip1"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "id": "hardzera",
+        "name": "Hardzera",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Seleção campeã, elenco e premiações confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "lip1",
+        "name": "Lip1",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Seleção campeã, elenco e premiações confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "misuuta",
+        "name": "misuuta",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Seleção campeã, elenco e premiações confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "narciza",
+        "name": "Narciza",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Seleção campeã, elenco e premiações confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "noztik",
+        "name": "Noztik",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Seleção campeã, elenco e premiações confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "peztik",
+        "name": "Peztik",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Seleção campeã, elenco e premiações confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "tenz",
+        "name": "TENZ",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Seleção campeã, elenco e premiações confirmados pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "zunhn",
+        "name": "Zunhn",
+        "years": [
+          2023
+        ],
+        "sources": [
+          "Seleção campeã, elenco e premiações confirmados pelo responsável pelo site."
+        ]
+      }
+    ],
+    "rankings": [],
+    "searchAliases": []
   },
   {
     "id": "v13",

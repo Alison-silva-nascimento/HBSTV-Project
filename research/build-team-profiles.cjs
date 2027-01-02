@@ -171,6 +171,7 @@ for (const id of ['crazyshadows', 'crazyshadows2019']) {
   }
 }
 
+if(teams.has('csl2020'))teams.get('csl2020').logo={src:'assets/csl-logo.png',crop:{x:0,y:0,w:1,h:1}};
 const cslBase=teams.get('csl');
 for(const config of [
  {id:'csl',year:2021,captain:'Guh',roster:['Guh','Gah','c0njure','ScreaM','SharP','ry0ta','Fugly','Ezeq','Felpera','Jigsaw']},

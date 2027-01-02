@@ -346,6 +346,15 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "events-2024"
         },
         {
+          "id": "2023:bsikatowice",
+          "title": "BSI | Katowice",
+          "year": 2023,
+          "teamId": "controlz",
+          "team": "CONTROL Z",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2023:fxcopafx",
           "title": "FX | Copa FX",
           "year": 2023,
@@ -3336,6 +3345,13 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "csl2020",
+          "name": "CSL 2020",
+          "years": [
+            2020
+          ]
+        },
+        {
           "id": "selecaobr2020",
           "name": "SELEÇÃO BR 2020",
           "years": [
@@ -3519,6 +3535,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2020,
           "teamId": "ibp",
           "team": "IBP",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:gsetoc40",
+          "title": "GSE | TOC 4.0",
+          "year": 2020,
+          "teamId": "csl2020",
+          "team": "CSL 2020",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -7596,6 +7621,13 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "uruguai",
+          "name": "URUGUAI",
+          "years": [
+            2023
+          ]
+        },
+        {
           "id": "gc2019",
           "name": "GC 2019",
           "years": [
@@ -7697,6 +7729,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2023,
           "teamId": "pure",
           "team": "PURE",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2023:lhaworldcup",
+          "title": "LHA | WORLD CUP 2023",
+          "year": 2023,
+          "teamId": "uruguai",
+          "team": "URUGUAI",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -10190,6 +10231,38 @@ window.HBSTV_PLAYER_INDEX = {
       "awards": []
     },
     {
+      "id": "lip1",
+      "name": "Lip1",
+      "aliases": [
+        "Lip1"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "uruguai",
+          "name": "URUGUAI",
+          "years": [
+            2023
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2023:lhaworldcup",
+          "title": "LHA | WORLD CUP 2023",
+          "year": 2023,
+          "teamId": "uruguai",
+          "team": "URUGUAI",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
       "id": "london",
       "name": "LondoN",
       "aliases": [
@@ -11165,6 +11238,13 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "uruguai",
+          "name": "URUGUAI",
+          "years": [
+            2023
+          ]
+        },
+        {
           "id": "systemmouse",
           "name": "System Mouse",
           "years": []
@@ -11287,6 +11367,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "GT 2023",
           "major": true,
           "source": "events-2023"
+        },
+        {
+          "id": "2023:lhaworldcup",
+          "title": "LHA | WORLD CUP 2023",
+          "year": 2023,
+          "teamId": "uruguai",
+          "team": "URUGUAI",
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "mvps": [],
@@ -11381,6 +11470,7 @@ window.HBSTV_PLAYER_INDEX = {
           "name": "CONTROL Z",
           "years": [
             2024,
+            2023,
             2021
           ]
         },
@@ -11417,6 +11507,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "CONTROL Z",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2023:bsikatowice",
+          "title": "BSI | Katowice",
+          "year": 2023,
+          "teamId": "controlz",
+          "team": "CONTROL Z",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2023:seltournoments3",
@@ -11761,6 +11860,38 @@ window.HBSTV_PLAYER_INDEX = {
       "rankings": [],
       "awards": [],
       "nationality": "BR"
+    },
+    {
+      "id": "narciza",
+      "name": "Narciza",
+      "aliases": [
+        "Narciza"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "uruguai",
+          "name": "URUGUAI",
+          "years": [
+            2023
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2023:lhaworldcup",
+          "title": "LHA | WORLD CUP 2023",
+          "year": 2023,
+          "teamId": "uruguai",
+          "team": "URUGUAI",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
     },
     {
       "id": "nathan",
@@ -12201,6 +12332,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "Miracle",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2023:bsikatowice",
+          "title": "BSI | Katowice",
+          "year": 2023,
+          "teamId": "controlz",
+          "team": "CONTROL Z",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2023:fxcopafx",
@@ -12644,6 +12784,38 @@ window.HBSTV_PLAYER_INDEX = {
       "rankings": [],
       "awards": [],
       "nationality": "BR"
+    },
+    {
+      "id": "noztik",
+      "name": "Noztik",
+      "aliases": [
+        "Noztik"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "uruguai",
+          "name": "URUGUAI",
+          "years": [
+            2023
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2023:lhaworldcup",
+          "title": "LHA | WORLD CUP 2023",
+          "year": 2023,
+          "teamId": "uruguai",
+          "team": "URUGUAI",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
     },
     {
       "id": "orichamaro",
@@ -13671,6 +13843,38 @@ window.HBSTV_PLAYER_INDEX = {
       "nationality": "BR"
     },
     {
+      "id": "peztik",
+      "name": "Peztik",
+      "aliases": [
+        "Peztik"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "uruguai",
+          "name": "URUGUAI",
+          "years": [
+            2023
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2023:lhaworldcup",
+          "title": "LHA | WORLD CUP 2023",
+          "year": 2023,
+          "teamId": "uruguai",
+          "team": "URUGUAI",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
       "id": "ping",
       "name": "PinG",
       "aliases": [
@@ -14386,6 +14590,20 @@ window.HBSTV_PLAYER_INDEX = {
           "country": "BR"
         }
       ],
+      "awards": []
+    },
+    {
+      "id": "rawr",
+      "name": "RAWR",
+      "aliases": [
+        "RAWR"
+      ],
+      "realNames": [],
+      "teams": [],
+      "titles": [],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
       "awards": []
     },
     {
@@ -15486,6 +15704,15 @@ window.HBSTV_PLAYER_INDEX = {
           "source": "events-2024"
         },
         {
+          "id": "2023:bsikatowice",
+          "title": "BSI | Katowice",
+          "year": 2023,
+          "teamId": "controlz",
+          "team": "CONTROL Z",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2023:fxcopafx",
           "title": "FX | Copa FX",
           "year": 2023,
@@ -15837,7 +16064,8 @@ window.HBSTV_PLAYER_INDEX = {
       "id": "sawpai",
       "name": "Sawpai",
       "aliases": [
-        "Sawpai"
+        "Sawpai",
+        "SAWPAI"
       ],
       "realNames": [],
       "teams": [
@@ -16159,6 +16387,13 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "csl2020",
+          "name": "CSL 2020",
+          "years": [
+            2020
+          ]
+        },
+        {
           "id": "selecaobr2020",
           "name": "SELEÇÃO BR 2020",
           "years": [
@@ -16251,6 +16486,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2021,
           "teamId": "selecaobr2021",
           "team": "SELEÇÃO BR 2021",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:gsetoc40",
+          "title": "GSE | TOC 4.0",
+          "year": 2020,
+          "teamId": "csl2020",
+          "team": "CSL 2020",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -16586,6 +16830,13 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "csl2020",
+          "name": "CSL 2020",
+          "years": [
+            2020
+          ]
+        },
+        {
           "id": "pn",
           "name": "PN",
           "years": [
@@ -16661,6 +16912,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2020,
           "teamId": "st",
           "team": "SAINTS TEAM",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:gsetoc40",
+          "title": "GSE | TOC 4.0",
+          "year": 2020,
+          "teamId": "csl2020",
+          "team": "CSL 2020",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -17318,6 +17578,38 @@ window.HBSTV_PLAYER_INDEX = {
       "realNames": [],
       "teams": [],
       "titles": [],
+      "mvps": [],
+      "evps": [],
+      "rankings": [],
+      "awards": []
+    },
+    {
+      "id": "smooya",
+      "name": "smooya",
+      "aliases": [
+        "smooya"
+      ],
+      "realNames": [],
+      "teams": [
+        {
+          "id": "csl2020",
+          "name": "CSL 2020",
+          "years": [
+            2020
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "2020:gsetoc40",
+          "title": "GSE | TOC 4.0",
+          "year": 2020,
+          "teamId": "csl2020",
+          "team": "CSL 2020",
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "mvps": [],
       "evps": [],
       "rankings": [],
@@ -18219,6 +18511,13 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "csl2020",
+          "name": "CSL 2020",
+          "years": [
+            2020
+          ]
+        },
+        {
           "id": "mouz",
           "name": "MOUZ",
           "years": [
@@ -18377,6 +18676,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2020,
           "teamId": "crz",
           "team": "CRZ",
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2020:gsetoc40",
+          "title": "GSE | TOC 4.0",
+          "year": 2020,
+          "teamId": "csl2020",
+          "team": "CSL 2020",
           "major": false,
           "source": "owner-confirmed"
         }
@@ -18742,6 +19050,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "Miracle",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2023:bsikatowice",
+          "title": "BSI | Katowice",
+          "year": 2023,
+          "teamId": "controlz",
+          "team": "CONTROL Z",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2023:fxcopafx",
@@ -19114,6 +19431,13 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "uruguai",
+          "name": "URUGUAI",
+          "years": [
+            2023
+          ]
+        },
+        {
           "id": "skl",
           "name": "SKL",
           "years": [
@@ -19130,6 +19454,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "Svicious",
           "major": false,
           "source": "events-2023"
+        },
+        {
+          "id": "2023:lhaworldcup",
+          "title": "LHA | WORLD CUP 2023",
+          "year": 2023,
+          "teamId": "uruguai",
+          "team": "URUGUAI",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2022:seltournoments2",
@@ -19963,10 +20296,10 @@ window.HBSTV_PLAYER_INDEX = {
     },
     {
       "id": "vncx",
-      "name": "Vncx",
+      "name": "VNCX",
       "aliases": [
-        "Vncx",
-        "VNCX"
+        "VNCX",
+        "Vncx"
       ],
       "realNames": [],
       "teams": [
@@ -20034,6 +20367,15 @@ window.HBSTV_PLAYER_INDEX = {
           "team": "Miracle",
           "major": false,
           "source": "events-2024"
+        },
+        {
+          "id": "2023:bsikatowice",
+          "title": "BSI | Katowice",
+          "year": 2023,
+          "teamId": "controlz",
+          "team": "CONTROL Z",
+          "major": false,
+          "source": "owner-confirmed"
         },
         {
           "id": "2023:fxcopafx",
@@ -21548,10 +21890,18 @@ window.HBSTV_PLAYER_INDEX = {
       "name": "zunhn",
       "aliases": [
         "zunhn",
+        "zuhn",
         "Zunhn"
       ],
       "realNames": [],
       "teams": [
+        {
+          "id": "uruguai",
+          "name": "URUGUAI",
+          "years": [
+            2023
+          ]
+        },
         {
           "id": "ence",
           "name": "ENCE",
@@ -21568,6 +21918,15 @@ window.HBSTV_PLAYER_INDEX = {
         }
       ],
       "titles": [
+        {
+          "id": "2023:lhaworldcup",
+          "title": "LHA | WORLD CUP 2023",
+          "year": 2023,
+          "teamId": "uruguai",
+          "team": "URUGUAI",
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2022:suvohrevelationscup",
           "title": "SUVOH | Revelations Cup",

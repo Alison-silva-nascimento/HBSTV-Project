@@ -1215,5 +1215,58 @@
     ],
     "rosterConfirmed": true,
     "source": "Campeã, elenco e MVP confirmados pelo responsável pelo site."
+  },
+  {
+    "team": "CSL 2020",
+    "year": 2020,
+    "titles": [
+      "GSE | TOC 4.0"
+    ],
+    "players": [
+      "SharP",
+      "ScreaM",
+      "c0njure",
+      "tabsenn",
+      "smooya"
+    ],
+    "rosterConfirmed": true,
+    "seasonLineup": true,
+    "source": "Campeã e elenco confirmados pelo responsável pelo site. Sem MVP e EVPs registrados pela organização."
+  },
+  {
+    "team": "RZ",
+    "year": 2023,
+    "titles": [
+      "BSI | Katowice"
+    ],
+    "players": [
+      "4i20",
+      "NIKO",
+      "Salem",
+      "Money",
+      "Tamashi",
+      "VNCX"
+    ],
+    "rosterConfirmed": true,
+    "source": "Campeã e elenco confirmados pelo responsável pelo site."
+  },
+  {
+    "team": "URUGUAI",
+    "year": 2023,
+    "titles": [
+      "LHA | WORLD CUP 2023"
+    ],
+    "players": [
+      "Peztik",
+      "TenZ",
+      "Narciza",
+      "Noztik",
+      "zuhn",
+      "Hardzera",
+      "misuuta",
+      "Lip1"
+    ],
+    "rosterConfirmed": true,
+    "source": "Seleção campeã, elenco e premiações confirmados pelo responsável pelo site."
   }
 ]
