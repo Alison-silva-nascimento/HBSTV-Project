@@ -1037,7 +1037,7 @@
     "team": "GT 2021",
     "year": 2021,
     "titles": [
-      "LCB | Masters Season 2"
+      "LCB | Masters Season 3"
     ],
     "players": [],
     "rosterConfirmed": false,
@@ -1268,5 +1268,15 @@
     ],
     "rosterConfirmed": true,
     "source": "Seleção campeã, elenco e premiações confirmados pelo responsável pelo site."
+  },
+  {
+    "team": "NTC",
+    "year": 2021,
+    "titles": [
+      "LCB | Masters Season 2"
+    ],
+    "players": [],
+    "rosterConfirmed": false,
+    "source": "Campeã da LCB Masters Season 2 confirmada pelo responsável pelo site. Elenco e premiações ainda não informados."
   }
 ]

@@ -993,9 +993,9 @@
     ]
   },
   {
-    "id": "2021:lcbmasterss2",
+    "id": "2021:lcbmasterss3",
     "year": 2021,
-    "title": "LCB | Masters Season 2",
+    "title": "LCB | Masters Season 3",
     "mvp": [
       "4i20"
     ],
@@ -1246,6 +1246,24 @@
     "year": 2025,
     "confirmedRoster": [
       "Insani"
+    ]
+  },
+  {
+    "id": "2021:lcbmasterss2",
+    "title": "LCB | Masters Season 2",
+    "year": 2021,
+    "mvp": [
+      "FugLY"
+    ],
+    "evps": [
+      "ScreaM",
+      "Ry0ta",
+      "TenZ",
+      "Doge",
+      "ROBLOX",
+      "Jigsaw",
+      "ShelzZ",
+      "iNovate"
     ]
   }
 ]

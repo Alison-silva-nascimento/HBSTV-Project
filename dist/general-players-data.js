@@ -105,7 +105,8 @@ window.HBSTV_PLAYER_INDEX = {
     "another": "Ezeq",
     "leans": "Seven",
     "detroit": "c0njure",
-    "trembb": "FeeD"
+    "trembb": "FeeD",
+    "broky": "ScreaM"
   },
   "players": [
     {
@@ -3155,21 +3156,6 @@ window.HBSTV_PLAYER_INDEX = {
       "awards": [],
       "retired": false,
       "active": true
-    },
-    {
-      "id": "broky",
-      "name": "Broky",
-      "aliases": [
-        "Broky"
-      ],
-      "realNames": [],
-      "teams": [],
-      "titles": [],
-      "mvps": [],
-      "evps": [],
-      "rankings": [],
-      "awards": [],
-      "nationality": "BR"
     },
     {
       "id": "bronkz",
@@ -16334,6 +16320,7 @@ window.HBSTV_PLAYER_INDEX = {
         "ScreaM",
         "Kscerato",
         "SCREAM",
+        "Broky",
         "scream"
       ],
       "realNames": [],

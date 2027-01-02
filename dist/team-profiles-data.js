@@ -3143,8 +3143,8 @@ window.HBSTV_TEAMS = [
         "roster": []
       },
       {
-        "id": "2021:lcbmasterss2",
-        "title": "LCB | Masters Season 2",
+        "id": "2021:lcbmasterss3",
+        "title": "LCB | Masters Season 3",
         "year": 2021,
         "source": "owner-confirmed",
         "sourceNote": "Campeã confirmada pelo responsável. Elenco da edição a confirmar.",
@@ -3870,6 +3870,166 @@ window.HBSTV_TEAMS = [
       }
     },
     "captainId": "amz"
+  },
+  {
+    "id": "ntc",
+    "name": "NTC",
+    "aliases": [
+      "NTC"
+    ],
+    "titles": [
+      {
+        "id": "2021:lcbmasterss2",
+        "title": "LCB | Masters Season 2",
+        "year": 2021,
+        "source": "owner-confirmed",
+        "sourceNote": "Campeã da LCB Masters Season 2 confirmada pelo responsável pelo site. Elenco e premiações ainda não informados.",
+        "manual": true,
+        "major": false,
+        "roster": []
+      },
+      {
+        "id": "2021:gsemasters",
+        "title": "GSE | Masters Inverno",
+        "year": 2021,
+        "source": "top-1-teams-of-years",
+        "major": false,
+        "roster": [],
+        "summary": true
+      },
+      {
+        "id": "2021:lcbproleague",
+        "title": "LCB Pro League",
+        "year": 2021,
+        "source": "top-1-teams-of-years",
+        "major": false,
+        "roster": [],
+        "summary": true
+      },
+      {
+        "id": "2021:pnlpeninsulacup",
+        "title": "PNL Peninsula Cup",
+        "year": 2021,
+        "source": "top-1-teams-of-years",
+        "major": false,
+        "roster": [],
+        "summary": true
+      }
+    ],
+    "members": [
+      {
+        "id": "conjure",
+        "name": "c0njure",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "Passagem registrada no Hall of Fame. Temporada da equipe confirmada pelo responsável pelo site.",
+          "Elenco confirmado pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "fugly",
+        "name": "FugLY",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "Passagem registrada no Hall of Fame. Temporada da equipe confirmada pelo responsável pelo site.",
+          "Elenco confirmado pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "gah",
+        "name": "Gah",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "Passagem registrada no Hall of Fame. Temporada da equipe confirmada pelo responsável pelo site.",
+          "Elenco confirmado pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "nescau",
+        "name": "Nescau",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "Elenco confirmado pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "ryota",
+        "name": "ry0ta",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "Passagem registrada no Hall of Fame. Temporada da equipe confirmada pelo responsável pelo site.",
+          "Elenco confirmado pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "scream",
+        "name": "ScreaM",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "Passagem registrada no Hall of Fame. Temporada da equipe confirmada pelo responsável pelo site.",
+          "Elenco confirmado pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "shelzz",
+        "name": "ShelzZ",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "Passagem registrada no Hall of Fame. Temporada da equipe confirmada pelo responsável pelo site.",
+          "Elenco confirmado pelo responsável pelo site."
+        ]
+      },
+      {
+        "id": "zenn",
+        "name": "zenn",
+        "years": [
+          2021
+        ],
+        "sources": [
+          "Passagem registrada no Hall of Fame. Temporada da equipe confirmada pelo responsável pelo site.",
+          "Elenco confirmado pelo responsável pelo site."
+        ]
+      }
+    ],
+    "rankings": [],
+    "seasonLineup": {
+      "year": 2021,
+      "players": [
+        "ShelzZ",
+        "ScreaM",
+        "Ryota",
+        "c0njure",
+        "zenn",
+        "Nescau",
+        "Gah",
+        "FugLY"
+      ]
+    },
+    "searchAliases": [],
+    "logo": {
+      "src": "assets/ntc-logo-gold.png",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      }
+    },
+    "captainId": "shelzz"
   },
   {
     "id": "sdp2024",
@@ -5735,156 +5895,6 @@ window.HBSTV_TEAMS = [
       "mi"
     ],
     "captainId": "tamashi"
-  },
-  {
-    "id": "ntc",
-    "name": "NTC",
-    "aliases": [
-      "NTC"
-    ],
-    "titles": [
-      {
-        "id": "2021:gsemasters",
-        "title": "GSE | Masters Inverno",
-        "year": 2021,
-        "source": "top-1-teams-of-years",
-        "major": false,
-        "roster": [],
-        "summary": true
-      },
-      {
-        "id": "2021:lcbproleague",
-        "title": "LCB Pro League",
-        "year": 2021,
-        "source": "top-1-teams-of-years",
-        "major": false,
-        "roster": [],
-        "summary": true
-      },
-      {
-        "id": "2021:pnlpeninsulacup",
-        "title": "PNL Peninsula Cup",
-        "year": 2021,
-        "source": "top-1-teams-of-years",
-        "major": false,
-        "roster": [],
-        "summary": true
-      }
-    ],
-    "members": [
-      {
-        "id": "conjure",
-        "name": "c0njure",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "Passagem registrada no Hall of Fame. Temporada da equipe confirmada pelo responsável pelo site.",
-          "Elenco confirmado pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "fugly",
-        "name": "FugLY",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "Passagem registrada no Hall of Fame. Temporada da equipe confirmada pelo responsável pelo site.",
-          "Elenco confirmado pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "gah",
-        "name": "Gah",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "Passagem registrada no Hall of Fame. Temporada da equipe confirmada pelo responsável pelo site.",
-          "Elenco confirmado pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "nescau",
-        "name": "Nescau",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "Elenco confirmado pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "ryota",
-        "name": "ry0ta",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "Passagem registrada no Hall of Fame. Temporada da equipe confirmada pelo responsável pelo site.",
-          "Elenco confirmado pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "scream",
-        "name": "ScreaM",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "Passagem registrada no Hall of Fame. Temporada da equipe confirmada pelo responsável pelo site.",
-          "Elenco confirmado pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "shelzz",
-        "name": "ShelzZ",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "Passagem registrada no Hall of Fame. Temporada da equipe confirmada pelo responsável pelo site.",
-          "Elenco confirmado pelo responsável pelo site."
-        ]
-      },
-      {
-        "id": "zenn",
-        "name": "zenn",
-        "years": [
-          2021
-        ],
-        "sources": [
-          "Passagem registrada no Hall of Fame. Temporada da equipe confirmada pelo responsável pelo site.",
-          "Elenco confirmado pelo responsável pelo site."
-        ]
-      }
-    ],
-    "rankings": [],
-    "seasonLineup": {
-      "year": 2021,
-      "players": [
-        "ShelzZ",
-        "ScreaM",
-        "Ryota",
-        "c0njure",
-        "zenn",
-        "Nescau",
-        "Gah",
-        "FugLY"
-      ]
-    },
-    "searchAliases": [],
-    "logo": {
-      "src": "assets/ntc-logo-gold.png",
-      "crop": {
-        "x": 0,
-        "y": 0,
-        "w": 1,
-        "h": 1
-      }
-    },
-    "captainId": "shelzz"
   },
   {
     "id": "razer",

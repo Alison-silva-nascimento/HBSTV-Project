@@ -286,8 +286,8 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2021:lcbmasterss2",
-          "title": "LCB | Masters Season 2",
+          "id": "2021:lcbmasterss3",
+          "title": "LCB | Masters Season 3",
           "year": 2021,
           "teamId": "gt2021",
           "team": "GT 2021",
@@ -387,8 +387,8 @@ window.HBSTV_DATABASE = {
           "source": "events-2024"
         },
         {
-          "id": "2021:lcbmasterss2",
-          "title": "LCB | Masters Season 2",
+          "id": "2021:lcbmasterss3",
+          "title": "LCB | Masters Season 3",
           "year": 2021,
           "major": false,
           "source": "owner-confirmed"
@@ -996,8 +996,8 @@ window.HBSTV_DATABASE = {
       ],
       "titles": [
         {
-          "id": "2021:lcbmasterss2",
-          "title": "LCB | Masters Season 2",
+          "id": "2021:lcbmasterss3",
+          "title": "LCB | Masters Season 3",
           "year": 2021,
           "teamId": "gt2021",
           "team": "GT 2021",
@@ -1745,8 +1745,8 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2021:lcbmasterss2",
-          "title": "LCB | Masters Season 2",
+          "id": "2021:lcbmasterss3",
+          "title": "LCB | Masters Season 3",
           "year": 2021,
           "teamId": "gt2021",
           "team": "GT 2021",
@@ -4329,30 +4329,6 @@ window.HBSTV_DATABASE = {
       ]
     },
     {
-      "id": "broky",
-      "name": "Broky",
-      "aliases": [
-        "Broky"
-      ],
-      "realNames": [],
-      "teams": [],
-      "titles": [],
-      "mvps": [],
-      "evps": [
-        {
-          "id": "2021:pnlpeninsulacup",
-          "title": "PNL | Peninsula Cup",
-          "year": 2021,
-          "major": false,
-          "source": "owner-confirmed"
-        }
-      ],
-      "rankings": [],
-      "awards": [],
-      "nationality": "BR",
-      "topFiveTeams": []
-    },
-    {
       "id": "bronkz",
       "name": "Bronkz",
       "aliases": [
@@ -6182,6 +6158,13 @@ window.HBSTV_DATABASE = {
           "title": "WHL | ELECTRONIC SPORTS LEAGUE",
           "year": 2023,
           "source": "events-2023"
+        },
+        {
+          "id": "2021:lcbmasterss2",
+          "title": "LCB | Masters Season 2",
+          "year": 2021,
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "rankings": [],
@@ -7324,8 +7307,8 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2021:lcbmasterss2",
-          "title": "LCB | Masters Season 2",
+          "id": "2021:lcbmasterss3",
+          "title": "LCB | Masters Season 3",
           "year": 2021,
           "teamId": "gt2021",
           "team": "GT 2021",
@@ -9071,6 +9054,13 @@ window.HBSTV_DATABASE = {
         }
       ],
       "mvps": [
+        {
+          "id": "2021:lcbmasterss2",
+          "title": "LCB | Masters Season 2",
+          "year": 2021,
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2020:gselocstarsleagueii",
           "title": "GSE | LoC Stars League II",
@@ -11321,6 +11311,13 @@ window.HBSTV_DATABASE = {
           "title": "TSL | BLAST STRIKE LEAGUE",
           "year": 2023,
           "source": "events-2023"
+        },
+        {
+          "id": "2021:lcbmasterss2",
+          "title": "LCB | Masters Season 2",
+          "year": 2021,
+          "major": false,
+          "source": "owner-confirmed"
         }
       ],
       "rankings": [
@@ -12609,6 +12606,13 @@ window.HBSTV_DATABASE = {
           "id": "2023:lhaworldcup",
           "title": "LHA | WORLD CUP 2023",
           "year": 2023,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2021:lcbmasterss2",
+          "title": "LCB | Masters Season 2",
+          "year": 2021,
           "major": false,
           "source": "owner-confirmed"
         },
@@ -16420,8 +16424,8 @@ window.HBSTV_DATABASE = {
           "source": "events-2023"
         },
         {
-          "id": "2021:lcbmasterss2",
-          "title": "LCB | Masters Season 2",
+          "id": "2021:lcbmasterss3",
+          "title": "LCB | Masters Season 3",
           "year": 2021,
           "teamId": "gt2021",
           "team": "GT 2021",
@@ -20233,7 +20237,15 @@ window.HBSTV_DATABASE = {
       ],
       "titles": [],
       "mvps": [],
-      "evps": [],
+      "evps": [
+        {
+          "id": "2021:lcbmasterss2",
+          "title": "LCB | Masters Season 2",
+          "year": 2021,
+          "major": false,
+          "source": "owner-confirmed"
+        }
+      ],
       "rankings": [
         {
           "year": 2021,
@@ -20657,6 +20669,13 @@ window.HBSTV_DATABASE = {
         {
           "id": "2021:gsemasters",
           "title": "GSE | Masters Inverno",
+          "year": 2021,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2021:lcbmasterss2",
+          "title": "LCB | Masters Season 2",
           "year": 2021,
           "major": false,
           "source": "owner-confirmed"
@@ -21942,6 +21961,7 @@ window.HBSTV_DATABASE = {
         "ScreaM",
         "Kscerato",
         "SCREAM",
+        "Broky",
         "scream"
       ],
       "realNames": [],
@@ -22230,6 +22250,20 @@ window.HBSTV_DATABASE = {
         {
           "id": "2021:gsemasters",
           "title": "GSE | Masters Inverno",
+          "year": 2021,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2021:lcbmasterss2",
+          "title": "LCB | Masters Season 2",
+          "year": 2021,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2021:pnlpeninsulacup",
+          "title": "PNL | Peninsula Cup",
           "year": 2021,
           "major": false,
           "source": "owner-confirmed"
@@ -23336,6 +23370,13 @@ window.HBSTV_DATABASE = {
         {
           "id": "2021:gsemasters",
           "title": "GSE | Masters Inverno",
+          "year": 2021,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
+          "id": "2021:lcbmasterss2",
+          "title": "LCB | Masters Season 2",
           "year": 2021,
           "major": false,
           "source": "owner-confirmed"
@@ -26557,6 +26598,13 @@ window.HBSTV_DATABASE = {
           "source": "events-2023"
         },
         {
+          "id": "2021:lcbmasterss2",
+          "title": "LCB | Masters Season 2",
+          "year": 2021,
+          "major": false,
+          "source": "owner-confirmed"
+        },
+        {
           "id": "2020:gselocstarsleagueii",
           "title": "GSE | LoC Stars League II",
           "year": 2020,
@@ -27252,8 +27300,8 @@ window.HBSTV_DATABASE = {
           "source": "events-2023"
         },
         {
-          "id": "2021:lcbmasterss2",
-          "title": "LCB | Masters Season 2",
+          "id": "2021:lcbmasterss3",
+          "title": "LCB | Masters Season 3",
           "year": 2021,
           "teamId": "gt2021",
           "team": "GT 2021",
@@ -27760,8 +27808,8 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2021:lcbmasterss2",
-          "title": "LCB | Masters Season 2",
+          "id": "2021:lcbmasterss3",
+          "title": "LCB | Masters Season 3",
           "year": 2021,
           "teamId": "gt2021",
           "team": "GT 2021",
@@ -29447,8 +29495,8 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2021:lcbmasterss2",
-          "title": "LCB | Masters Season 2",
+          "id": "2021:lcbmasterss3",
+          "title": "LCB | Masters Season 3",
           "year": 2021,
           "teamId": "gt2021",
           "team": "GT 2021",
@@ -30128,7 +30176,8 @@ window.HBSTV_DATABASE = {
     "another": "Ezeq",
     "leans": "Seven",
     "detroit": "c0njure",
-    "trembb": "FeeD"
+    "trembb": "FeeD",
+    "broky": "ScreaM"
   },
   "events": [
     {
@@ -33033,6 +33082,55 @@ window.HBSTV_DATABASE = {
       "organizer": "LCB",
       "major": false,
       "winners": [
+        "ntc"
+      ],
+      "roster": [],
+      "mvps": [
+        "fugly"
+      ],
+      "evps": [
+        "scream",
+        "ryota",
+        "tenz",
+        "doge",
+        "roblox",
+        "jigsaw",
+        "shelzz",
+        "inovate"
+      ],
+      "sources": [
+        "owner-confirmed"
+      ],
+      "notes": [
+        "Campeã da LCB Masters Season 2 confirmada pelo responsável pelo site. Elenco e premiações ainda não informados.",
+        "Premiações individuais confirmadas pelo responsável pelo site."
+      ],
+      "images": [],
+      "mvs": [],
+      "rosterReference": {
+        "players": [
+          "conjure",
+          "fugly",
+          "gah",
+          "nescau",
+          "ryota",
+          "scream",
+          "shelzz",
+          "zenn"
+        ],
+        "year": 2021,
+        "source": "Elenco anual da equipe em 2021",
+        "kind": "annual-team"
+      },
+      "tier": "S"
+    },
+    {
+      "id": "2021:lcbmasterss3",
+      "title": "LCB | Masters Season 3",
+      "year": 2021,
+      "organizer": "LCB",
+      "major": false,
+      "winners": [
         "gt2021"
       ],
       "roster": [],
@@ -33146,7 +33244,7 @@ window.HBSTV_DATABASE = {
         "ryota"
       ],
       "evps": [
-        "broky",
+        "scream",
         "zenn",
         "jigsaw",
         "conjure",
@@ -38989,8 +39087,8 @@ window.HBSTV_DATABASE = {
           "tier": "1"
         },
         {
-          "id": "2021:lcbmasterss2",
-          "title": "LCB | Masters Season 2",
+          "id": "2021:lcbmasterss3",
+          "title": "LCB | Masters Season 3",
           "year": 2021,
           "source": "owner-confirmed",
           "sourceNote": "Campeã confirmada pelo responsável. Elenco da edição a confirmar.",
@@ -39742,6 +39840,177 @@ window.HBSTV_DATABASE = {
         }
       },
       "captainId": "amz"
+    },
+    {
+      "id": "ntc",
+      "name": "NTC",
+      "aliases": [
+        "NTC"
+      ],
+      "titles": [
+        {
+          "id": "2021:lcbmasterss2",
+          "title": "LCB | Masters Season 2",
+          "year": 2021,
+          "source": "owner-confirmed",
+          "sourceNote": "Campeã da LCB Masters Season 2 confirmada pelo responsável pelo site. Elenco e premiações ainda não informados.",
+          "manual": true,
+          "major": false,
+          "roster": [],
+          "tier": "S"
+        },
+        {
+          "id": "2021:gsemasters",
+          "title": "GSE | Masters Inverno",
+          "year": 2021,
+          "source": "top-1-teams-of-years",
+          "major": false,
+          "roster": [],
+          "summary": true,
+          "tier": "S"
+        },
+        {
+          "id": "2021:lcbproleague",
+          "title": "LCB | Pro League",
+          "year": 2021,
+          "source": "top-1-teams-of-years",
+          "major": false,
+          "roster": [],
+          "summary": true,
+          "tier": "S"
+        },
+        {
+          "id": "2021:pnlpeninsulacup",
+          "title": "PNL | Peninsula Cup",
+          "year": 2021,
+          "source": "top-1-teams-of-years",
+          "major": false,
+          "roster": [],
+          "summary": true,
+          "tier": "1"
+        }
+      ],
+      "members": [
+        {
+          "id": "conjure",
+          "name": "c0njure",
+          "years": [
+            2021
+          ],
+          "sources": [
+            "Passagem registrada no Hall of Fame. Temporada da equipe confirmada pelo responsável pelo site.",
+            "Elenco confirmado pelo responsável pelo site.",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "fugly",
+          "name": "FugLY",
+          "years": [
+            2021
+          ],
+          "sources": [
+            "Passagem registrada no Hall of Fame. Temporada da equipe confirmada pelo responsável pelo site.",
+            "Elenco confirmado pelo responsável pelo site.",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "gah",
+          "name": "Gah",
+          "years": [
+            2021
+          ],
+          "sources": [
+            "Passagem registrada no Hall of Fame. Temporada da equipe confirmada pelo responsável pelo site.",
+            "Elenco confirmado pelo responsável pelo site."
+          ]
+        },
+        {
+          "id": "nescau",
+          "name": "Nescau",
+          "years": [
+            2021
+          ],
+          "sources": [
+            "Elenco confirmado pelo responsável pelo site.",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "ryota",
+          "name": "ry0ta",
+          "years": [
+            2021
+          ],
+          "sources": [
+            "Passagem registrada no Hall of Fame. Temporada da equipe confirmada pelo responsável pelo site.",
+            "Elenco confirmado pelo responsável pelo site.",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "scream",
+          "name": "ScreaM",
+          "years": [
+            2021
+          ],
+          "sources": [
+            "Passagem registrada no Hall of Fame. Temporada da equipe confirmada pelo responsável pelo site.",
+            "Elenco confirmado pelo responsável pelo site.",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "shelzz",
+          "name": "ShelzZ",
+          "years": [
+            2021
+          ],
+          "sources": [
+            "Passagem registrada no Hall of Fame. Temporada da equipe confirmada pelo responsável pelo site.",
+            "Elenco confirmado pelo responsável pelo site.",
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "zenn",
+          "name": "zenn",
+          "years": [
+            2021
+          ],
+          "sources": [
+            "Passagem registrada no Hall of Fame. Temporada da equipe confirmada pelo responsável pelo site.",
+            "Elenco confirmado pelo responsável pelo site.",
+            "owner-confirmed"
+          ]
+        }
+      ],
+      "rankings": [],
+      "seasonLineup": {
+        "year": 2021,
+        "players": [
+          "ShelzZ",
+          "ScreaM",
+          "Ryota",
+          "c0njure",
+          "zenn",
+          "Nescau",
+          "Gah",
+          "FugLY"
+        ]
+      },
+      "searchAliases": [],
+      "logo": {
+        "src": "assets/ntc-logo-gold.png",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        }
+      },
+      "captainId": "shelzz"
     },
     {
       "id": "sdp2024",
@@ -41632,166 +41901,6 @@ window.HBSTV_DATABASE = {
         "mi"
       ],
       "captainId": "tamashi"
-    },
-    {
-      "id": "ntc",
-      "name": "NTC",
-      "aliases": [
-        "NTC"
-      ],
-      "titles": [
-        {
-          "id": "2021:gsemasters",
-          "title": "GSE | Masters Inverno",
-          "year": 2021,
-          "source": "top-1-teams-of-years",
-          "major": false,
-          "roster": [],
-          "summary": true,
-          "tier": "S"
-        },
-        {
-          "id": "2021:lcbproleague",
-          "title": "LCB | Pro League",
-          "year": 2021,
-          "source": "top-1-teams-of-years",
-          "major": false,
-          "roster": [],
-          "summary": true,
-          "tier": "S"
-        },
-        {
-          "id": "2021:pnlpeninsulacup",
-          "title": "PNL | Peninsula Cup",
-          "year": 2021,
-          "source": "top-1-teams-of-years",
-          "major": false,
-          "roster": [],
-          "summary": true,
-          "tier": "1"
-        }
-      ],
-      "members": [
-        {
-          "id": "conjure",
-          "name": "c0njure",
-          "years": [
-            2021
-          ],
-          "sources": [
-            "Passagem registrada no Hall of Fame. Temporada da equipe confirmada pelo responsável pelo site.",
-            "Elenco confirmado pelo responsável pelo site.",
-            "owner-confirmed"
-          ]
-        },
-        {
-          "id": "fugly",
-          "name": "FugLY",
-          "years": [
-            2021
-          ],
-          "sources": [
-            "Passagem registrada no Hall of Fame. Temporada da equipe confirmada pelo responsável pelo site.",
-            "Elenco confirmado pelo responsável pelo site.",
-            "owner-confirmed"
-          ]
-        },
-        {
-          "id": "gah",
-          "name": "Gah",
-          "years": [
-            2021
-          ],
-          "sources": [
-            "Passagem registrada no Hall of Fame. Temporada da equipe confirmada pelo responsável pelo site.",
-            "Elenco confirmado pelo responsável pelo site."
-          ]
-        },
-        {
-          "id": "nescau",
-          "name": "Nescau",
-          "years": [
-            2021
-          ],
-          "sources": [
-            "Elenco confirmado pelo responsável pelo site.",
-            "owner-confirmed"
-          ]
-        },
-        {
-          "id": "ryota",
-          "name": "ry0ta",
-          "years": [
-            2021
-          ],
-          "sources": [
-            "Passagem registrada no Hall of Fame. Temporada da equipe confirmada pelo responsável pelo site.",
-            "Elenco confirmado pelo responsável pelo site.",
-            "owner-confirmed"
-          ]
-        },
-        {
-          "id": "scream",
-          "name": "ScreaM",
-          "years": [
-            2021
-          ],
-          "sources": [
-            "Passagem registrada no Hall of Fame. Temporada da equipe confirmada pelo responsável pelo site.",
-            "Elenco confirmado pelo responsável pelo site.",
-            "owner-confirmed"
-          ]
-        },
-        {
-          "id": "shelzz",
-          "name": "ShelzZ",
-          "years": [
-            2021
-          ],
-          "sources": [
-            "Passagem registrada no Hall of Fame. Temporada da equipe confirmada pelo responsável pelo site.",
-            "Elenco confirmado pelo responsável pelo site.",
-            "owner-confirmed"
-          ]
-        },
-        {
-          "id": "zenn",
-          "name": "zenn",
-          "years": [
-            2021
-          ],
-          "sources": [
-            "Passagem registrada no Hall of Fame. Temporada da equipe confirmada pelo responsável pelo site.",
-            "Elenco confirmado pelo responsável pelo site.",
-            "owner-confirmed"
-          ]
-        }
-      ],
-      "rankings": [],
-      "seasonLineup": {
-        "year": 2021,
-        "players": [
-          "ShelzZ",
-          "ScreaM",
-          "Ryota",
-          "c0njure",
-          "zenn",
-          "Nescau",
-          "Gah",
-          "FugLY"
-        ]
-      },
-      "searchAliases": [],
-      "logo": {
-        "src": "assets/ntc-logo-gold.png",
-        "crop": {
-          "x": 0,
-          "y": 0,
-          "w": 1,
-          "h": 1
-        }
-      },
-      "captainId": "shelzz"
     },
     {
       "id": "razer",
