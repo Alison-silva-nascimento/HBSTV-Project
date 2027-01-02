@@ -32019,7 +32019,8 @@ window.HBSTV_DATABASE = {
       "images": [],
       "mvs": [
         "tenz"
-      ]
+      ],
+      "tier": "S"
     },
     {
       "id": "2024:llpstrikeones4",
@@ -44175,7 +44176,8 @@ window.HBSTV_DATABASE = {
             "Bonjour",
             "whiteday",
             "Trapazoid"
-          ]
+          ],
+          "tier": "S"
         },
         {
           "id": "2023:lhaworldcupofclans",
