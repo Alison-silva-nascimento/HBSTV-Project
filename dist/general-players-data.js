@@ -8345,6 +8345,13 @@ window.HBSTV_PLAYER_INDEX = {
           ]
         },
         {
+          "id": "sdpinterlude",
+          "name": "SDP 2025",
+          "years": [
+            2025
+          ]
+        },
+        {
           "id": "controlz",
           "name": "CONTROL Z",
           "years": [
@@ -8439,6 +8446,15 @@ window.HBSTV_PLAYER_INDEX = {
           "year": 2025,
           "teamId": "kc",
           "team": "KC",
+          "major": false,
+          "source": "events-2025"
+        },
+        {
+          "id": "2025:bcnchallengerschampionship",
+          "title": "BCN | CHALLENGERS CHAMPIONSHIP",
+          "year": 2025,
+          "teamId": "sdpinterlude",
+          "team": "SDP 2025",
           "major": false,
           "source": "events-2025"
         },

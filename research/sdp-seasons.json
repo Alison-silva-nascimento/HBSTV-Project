@@ -1,19 +1,91 @@
 {
   "2024": {
     "id": "sdp2024",
-    "lineup": ["Jhou", "Gah", "Misuuta", "c0njure", "Raul Bigode", "Fway", "ShelzZ", "CheapRain", "Seven", "Almeida", "Ghost"],
+    "lineup": [
+      "Jhou",
+      "Gah",
+      "Misuuta",
+      "c0njure",
+      "Raul Bigode",
+      "Fway",
+      "ShelzZ",
+      "CheapRain",
+      "Seven",
+      "Almeida",
+      "Ghost"
+    ],
     "champions": {
-      "2024:bcnchallengers": ["Jhou", "Misuuta", "c0njure", "Raul Bigode", "Gah", "Stonzada", "Ghost"],
-      "2024:gscopadoscampeoes": ["c0njure", "Gah", "Jhou", "Lucky", "Doria", "Stonzada", "Misuuta", "Raul Bigode", "Fway", "Ghost"],
-      "2024:premierpremierleaguea": ["Jhou", "Gah", "Misuuta", "Fway", "Raul Bigode", "Lucky", "c0njure", "Doria", "ShelzZ"],
-      "2024:llpstrikeones4": ["c0njure", "NIKO", "Jhou", "Misuuta", "Fway", "Gah", "ShelzZ", "Ghost"]
+      "2024:bcnchallengers": [
+        "Jhou",
+        "Misuuta",
+        "c0njure",
+        "Raul Bigode",
+        "Gah",
+        "Stonzada",
+        "Ghost"
+      ],
+      "2024:gscopadoscampeoes": [
+        "c0njure",
+        "Gah",
+        "Jhou",
+        "Lucky",
+        "Doria",
+        "Stonzada",
+        "Misuuta",
+        "Raul Bigode",
+        "Fway",
+        "Ghost"
+      ],
+      "2024:premierpremierleaguea": [
+        "Jhou",
+        "Gah",
+        "Misuuta",
+        "Fway",
+        "Raul Bigode",
+        "Lucky",
+        "c0njure",
+        "Doria",
+        "ShelzZ"
+      ],
+      "2024:llpstrikeones4": [
+        "c0njure",
+        "NIKO",
+        "Jhou",
+        "Misuuta",
+        "Fway",
+        "Gah",
+        "ShelzZ",
+        "Ghost"
+      ]
     }
   },
   "2025": {
     "id": "sdpinterlude",
-    "lineup": ["Jhou", "Gah", "Misuuta", "Raul Bigode", "RN", "c0njure", "Lucky", "CheapRain", "Seven", "Almeida"],
+    "lineup": [
+      "Jhou",
+      "Gah",
+      "Misuuta",
+      "Raul Bigode",
+      "RN",
+      "c0njure",
+      "Lucky",
+      "CheapRain",
+      "Seven",
+      "Almeida"
+    ],
     "champions": {
-      "2025:bcnchallengerschampionship": ["Jhou", "Gah", "Misuuta", "Raul Bigode", "RN", "c0njure", "Lucky", "CheapRain", "Ghost"]
+      "2025:bcnchallengerschampionship": [
+        "Jhou",
+        "Gah",
+        "Misuuta",
+        "Raul Bigode",
+        "RN",
+        "c0njure",
+        "Lucky",
+        "CheapRain",
+        "Ghost",
+        "Insani"
+      ]
     }
   }
 }

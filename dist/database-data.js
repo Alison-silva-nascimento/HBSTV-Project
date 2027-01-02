@@ -11381,6 +11381,13 @@ window.HBSTV_DATABASE = {
           ]
         },
         {
+          "id": "sdpinterlude",
+          "name": "SDP 2025",
+          "years": [
+            2025
+          ]
+        },
+        {
           "id": "controlz",
           "name": "CONTROL Z",
           "years": [
@@ -11424,6 +11431,24 @@ window.HBSTV_DATABASE = {
         }
       ],
       "titles": [
+        {
+          "id": "2025:bcnchallengerschampionship",
+          "title": "BCN | CHALLENGERS CHAMPIONSHIP",
+          "year": 2025,
+          "teamId": "sdpinterlude",
+          "team": "SDP 2025",
+          "major": false,
+          "source": "events-2025"
+        },
+        {
+          "id": "2025:bcnfinals",
+          "title": "BCN | FINALS 25",
+          "year": 2025,
+          "teamId": "iklegends",
+          "team": "IK",
+          "major": false,
+          "source": "owner-confirmed"
+        },
         {
           "id": "2025:bcnleague",
           "title": "BCN | LEAGUE 2025",
@@ -11780,6 +11805,12 @@ window.HBSTV_DATABASE = {
           "name": "IK",
           "year": 2025,
           "rank": 1
+        },
+        {
+          "teamId": "sdpinterlude",
+          "name": "SDP 2025",
+          "year": 2025,
+          "rank": 3
         },
         {
           "teamId": "vissionary",
@@ -30201,7 +30232,8 @@ window.HBSTV_DATABASE = {
         "conjure",
         "lucky",
         "cheaprain",
-        "ghost"
+        "ghost",
+        "insani"
       ],
       "mvps": [
         "conjure"
@@ -30216,12 +30248,14 @@ window.HBSTV_DATABASE = {
         "tabsenn"
       ],
       "sources": [
-        "events-2025"
+        "events-2025",
+        "owner-confirmed"
       ],
       "notes": [],
       "images": [
         "assets/archive/140360d71af2ad14ce2e.png"
       ],
+      "mvs": [],
       "tier": "S"
     },
     {
@@ -30318,7 +30352,8 @@ window.HBSTV_DATABASE = {
         "tamashi",
         "zdr",
         "hardzera",
-        "conjure"
+        "conjure",
+        "insani"
       ],
       "mvps": [
         "t1o"
@@ -30331,12 +30366,14 @@ window.HBSTV_DATABASE = {
         "tabsenn"
       ],
       "sources": [
-        "events-2025"
+        "events-2025",
+        "owner-confirmed"
       ],
       "notes": [],
       "images": [
         "assets/archive/611bc8a2309f233d112e.png"
       ],
+      "mvs": [],
       "tier": "S"
     },
     {
@@ -37459,7 +37496,8 @@ window.HBSTV_DATABASE = {
           "sources": [
             "top-1-teams-of-years",
             "events-2025",
-            "Elenco do perfil confirmado pelo responsável pelo site."
+            "Elenco do perfil confirmado pelo responsável pelo site.",
+            "owner-confirmed"
           ]
         },
         {
@@ -49204,7 +49242,8 @@ window.HBSTV_DATABASE = {
             "c0njure",
             "Lucky",
             "CheapRain",
-            "Ghost"
+            "Ghost",
+            "Insani"
           ],
           "blocks": [
             {
@@ -49420,6 +49459,16 @@ window.HBSTV_DATABASE = {
         {
           "id": "ghost",
           "name": "Ghost",
+          "years": [
+            2025
+          ],
+          "sources": [
+            "owner-confirmed"
+          ]
+        },
+        {
+          "id": "insani",
+          "name": "Insani",
           "years": [
             2025
           ],

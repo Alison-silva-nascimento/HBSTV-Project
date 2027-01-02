@@ -13198,7 +13198,8 @@ window.HBSTV_TEAMS = [
           "c0njure",
           "Lucky",
           "CheapRain",
-          "Ghost"
+          "Ghost",
+          "Insani"
         ],
         "blocks": [
           {
@@ -13413,6 +13414,16 @@ window.HBSTV_TEAMS = [
       {
         "id": "ghost",
         "name": "Ghost",
+        "years": [
+          2025
+        ],
+        "sources": [
+          "owner-confirmed"
+        ]
+      },
+      {
+        "id": "insani",
+        "name": "Insani",
         "years": [
           2025
         ],
