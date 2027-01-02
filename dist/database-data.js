@@ -287,7 +287,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2021:lcbmasterss3",
-          "title": "LCB | Masters Season 3",
+          "title": "LCB | Master Cup",
           "year": 2021,
           "teamId": "gt2021",
           "team": "GT 2021",
@@ -388,7 +388,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2021:lcbmasterss3",
-          "title": "LCB | Masters Season 3",
+          "title": "LCB | Master Cup",
           "year": 2021,
           "major": false,
           "source": "owner-confirmed"
@@ -751,6 +751,14 @@ window.HBSTV_DATABASE = {
           "source": "hall-of-fame"
         },
         {
+          "id": "hof:2021:LCB:masters",
+          "title": "LCB | MASTERS 2021",
+          "year": 2021,
+          "organizer": "LCB",
+          "major": false,
+          "source": "hall-of-fame"
+        },
+        {
           "id": "hof:2021:SUVOH:loftuscups3",
           "title": "SUVOH | LOFTUS CUP 2021",
           "year": 2021,
@@ -1004,7 +1012,7 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2021:lcbmasterss3",
-          "title": "LCB | Masters Season 3",
+          "title": "LCB | Master Cup",
           "year": 2021,
           "teamId": "gt2021",
           "team": "GT 2021",
@@ -1147,6 +1155,14 @@ window.HBSTV_DATABASE = {
           "title": "TSL | WORLD PRO LEAGUE 2020",
           "year": 2020,
           "organizer": "TSL",
+          "major": false,
+          "source": "hall-of-fame-3"
+        },
+        {
+          "id": "hof:2021:LCB:masters",
+          "title": "LCB | MASTERS 2021",
+          "year": 2021,
+          "organizer": "LCB",
           "major": false,
           "source": "hall-of-fame-3"
         },
@@ -1764,7 +1780,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2021:lcbmasterss3",
-          "title": "LCB | Masters Season 3",
+          "title": "LCB | Master Cup",
           "year": 2021,
           "teamId": "gt2021",
           "team": "GT 2021",
@@ -4745,7 +4761,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2021:lcbmasters",
-          "title": "LCB | Masters",
+          "title": "LCB | Masters Season 2",
           "year": 2021,
           "teamId": "teaminfinity",
           "team": "Team Infinity",
@@ -7362,7 +7378,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2021:lcbmasterss3",
-          "title": "LCB | Masters Season 3",
+          "title": "LCB | Master Cup",
           "year": 2021,
           "teamId": "gt2021",
           "team": "GT 2021",
@@ -7467,6 +7483,14 @@ window.HBSTV_DATABASE = {
           "title": "SuvoH | Lotus Cup",
           "year": 2021,
           "organizer": "SUVOH",
+          "major": false,
+          "source": "hall-of-fame-3"
+        },
+        {
+          "id": "2021:lcbmasterss3",
+          "title": "LCB | Master Cup",
+          "year": 2021,
+          "organizer": "LCB",
           "major": false,
           "source": "hall-of-fame-3"
         },
@@ -9068,7 +9092,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2021:lcbmasters",
-          "title": "LCB | Masters",
+          "title": "LCB | Masters Season 2",
           "year": 2021,
           "teamId": "teaminfinity",
           "team": "Team Infinity",
@@ -16520,7 +16544,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2021:lcbmasterss3",
-          "title": "LCB | Masters Season 3",
+          "title": "LCB | Master Cup",
           "year": 2021,
           "teamId": "gt2021",
           "team": "GT 2021",
@@ -16700,6 +16724,14 @@ window.HBSTV_DATABASE = {
           "title": "TSL | SUZUKA",
           "year": 2021,
           "organizer": "TSL",
+          "major": false,
+          "source": "hall-of-fame"
+        },
+        {
+          "id": "hof:2021:LCB:masters",
+          "title": "LCB | Masters 2021",
+          "year": 2021,
+          "organizer": "LCB",
           "major": false,
           "source": "hall-of-fame"
         },
@@ -20656,7 +20688,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2021:lcbmasters",
-          "title": "LCB | Masters",
+          "title": "LCB | Masters Season 2",
           "year": 2021,
           "teamId": "teaminfinity",
           "team": "Team Infinity",
@@ -22251,7 +22283,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2021:lcbmasters",
-          "title": "LCB | Masters",
+          "title": "LCB | Masters Season 2",
           "year": 2021,
           "teamId": "teaminfinity",
           "team": "Team Infinity",
@@ -23434,7 +23466,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2021:lcbmasters",
-          "title": "LCB | Masters",
+          "title": "LCB | Masters Season 2",
           "year": 2021,
           "teamId": "teaminfinity",
           "team": "Team Infinity",
@@ -27461,7 +27493,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2021:lcbmasterss3",
-          "title": "LCB | Masters Season 3",
+          "title": "LCB | Master Cup",
           "year": 2021,
           "teamId": "gt2021",
           "team": "GT 2021",
@@ -27969,7 +28001,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2021:lcbmasterss3",
-          "title": "LCB | Masters Season 3",
+          "title": "LCB | Master Cup",
           "year": 2021,
           "teamId": "gt2021",
           "team": "GT 2021",
@@ -29647,20 +29679,20 @@ window.HBSTV_DATABASE = {
           "source": "owner-confirmed"
         },
         {
-          "id": "2021:lcbmasters",
-          "title": "LCB | Masters",
+          "id": "2021:lcbmasterss3",
+          "title": "LCB | Master Cup",
           "year": 2021,
-          "teamId": "teaminfinity",
-          "team": "Team Infinity",
+          "teamId": "gt2021",
+          "team": "GT 2021",
           "major": false,
           "source": "owner-confirmed"
         },
         {
-          "id": "2021:lcbmasterss3",
-          "title": "LCB | Masters Season 3",
+          "id": "2021:lcbmasters",
+          "title": "LCB | Masters Season 2",
           "year": 2021,
-          "teamId": "gt2021",
-          "team": "GT 2021",
+          "teamId": "teaminfinity",
+          "team": "Team Infinity",
           "major": false,
           "source": "owner-confirmed"
         },
@@ -33206,31 +33238,37 @@ window.HBSTV_DATABASE = {
       "tier": "S"
     },
     {
-      "id": "2021:lcbmasters",
-      "title": "LCB | Masters",
+      "id": "2021:lcbmasterss3",
+      "title": "LCB | Master Cup",
       "year": 2021,
       "organizer": "LCB",
       "major": false,
       "winners": [
-        "teaminfinity"
+        "gt2021"
       ],
       "roster": [],
-      "mvps": [],
+      "mvps": [
+        "4i2o"
+      ],
       "evps": [],
       "sources": [
-        "top-1-teams-of-years",
         "owner-confirmed"
       ],
-      "notes": [],
+      "notes": [
+        "Campeã confirmada pelo responsável. Elenco da edição a confirmar.",
+        "Premiações individuais confirmadas pelo responsável pelo site."
+      ],
       "images": [],
       "mvs": [],
       "rosterReference": {
         "players": [
-          "shelzz",
-          "ryota",
-          "scream",
-          "conjure",
-          "fugly",
+          "4i2o",
+          "4kkp",
+          "alfa",
+          "ezeq",
+          "niko",
+          "valknut",
+          "vncx",
           "zenn"
         ],
         "year": 2021,
@@ -33289,37 +33327,31 @@ window.HBSTV_DATABASE = {
       "tier": "S"
     },
     {
-      "id": "2021:lcbmasterss3",
-      "title": "LCB | Masters Season 3",
+      "id": "2021:lcbmasters",
+      "title": "LCB | Masters Season 2",
       "year": 2021,
       "organizer": "LCB",
       "major": false,
       "winners": [
-        "gt2021"
+        "teaminfinity"
       ],
       "roster": [],
-      "mvps": [
-        "4i2o"
-      ],
+      "mvps": [],
       "evps": [],
       "sources": [
+        "top-1-teams-of-years",
         "owner-confirmed"
       ],
-      "notes": [
-        "Campeã confirmada pelo responsável. Elenco da edição a confirmar.",
-        "Premiações individuais confirmadas pelo responsável pelo site."
-      ],
+      "notes": [],
       "images": [],
       "mvs": [],
       "rosterReference": {
         "players": [
-          "4i2o",
-          "4kkp",
-          "alfa",
-          "ezeq",
-          "niko",
-          "valknut",
-          "vncx",
+          "shelzz",
+          "ryota",
+          "scream",
+          "conjure",
+          "fugly",
           "zenn"
         ],
         "year": 2021,
@@ -39264,7 +39296,7 @@ window.HBSTV_DATABASE = {
         },
         {
           "id": "2021:lcbmasterss3",
-          "title": "LCB | Masters Season 3",
+          "title": "LCB | Master Cup",
           "year": 2021,
           "source": "owner-confirmed",
           "sourceNote": "Campeã confirmada pelo responsável. Elenco da edição a confirmar.",
@@ -46126,7 +46158,7 @@ window.HBSTV_DATABASE = {
       "titles": [
         {
           "id": "2021:lcbmasters",
-          "title": "LCB | Masters",
+          "title": "LCB | Masters Season 2",
           "year": 2021,
           "source": "top-1-teams-of-years",
           "major": false,
